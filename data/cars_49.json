@@ -1,0 +1,62 @@
+{
+  "brand_id": 49,
+  "brand": "Xiaomi",
+  "models": [
+    {
+      "id": "xiaomi-su7",
+      "name": "SU7",
+      "body_type": "Sedan",
+      "status": "upcoming",
+      "price_min": 3800000,
+      "price_max": 3800000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/%28CHN-Shanghai%29_Private_Xiaomi_SU7_%E6%B2%AAA7WE106_2024-11-24.jpg/960px-%28CHN-Shanghai%29_Private_Xiaomi_SU7_%E6%B2%AAA7WE106_2024-11-24.jpg",
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "xiaomi-su7-max",
+          "variant_name": "Max AWD (101 kWh)",
+          "fuel_type": "Electric",
+          "transmission": "Single-Speed AWD",
+          "ex_showroom_price_inr": 3800000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": 101.0,
+            "power_bhp": 663.0,
+            "torque_nm": 838.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": 800.0,
+            "seating_capacity": 5,
+            "boot_space_litres": 517,
+            "ground_clearance_mm": 145,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 7,
+              "ncap_rating": "5.0★ (Reported / Estimated)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        }
+      ]
+    }
+  ]
+}

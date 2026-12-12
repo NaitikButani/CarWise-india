@@ -1,0 +1,62 @@
+{
+  "brand_id": 15,
+  "brand": "Citroen",
+  "models": [
+    {
+      "id": "citroen-c3",
+      "name": "C3",
+      "body_type": "Hatchback",
+      "status": "on_sale",
+      "price_min": 849000,
+      "price_max": 849000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Citro%C3%ABn_C3_Hybrid_110_%C3%AB-DSC6_Max_%28IV%29_%E2%80%93_f_05042026.jpg/960px-Citro%C3%ABn_C3_Hybrid_110_%C3%AB-DSC6_Max_%28IV%29_%E2%80%93_f_05042026.jpg",
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "citroen-c3-petrol",
+          "variant_name": "Shine 1.2 Turbo AT",
+          "fuel_type": "Petrol",
+          "transmission": "6-Speed Manual / 6-Speed AT",
+          "ex_showroom_price_inr": 849000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 108.6,
+            "torque_nm": 205.0,
+            "claimed_mileage_kmpl": 19.3,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 315,
+            "ground_clearance_mm": 180,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "3.0★ (6 Airbags & ESP (Updated))",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+# Environment secrets (MongoDB Atlas URI, CarsXE & Auto.dev API keys)
+.env
+backend/.env
+
+# Python virtual environment & caches
+.venv/
+backend/.venv/
+__pycache__/
+*.pyc
+
+# Node dependencies & production build
+node_modules/
+frontend/node_modules/
+frontend/dist/

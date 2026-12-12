@@ -1,0 +1,1148 @@
+{
+  "brand_id": 6,
+  "brand": "Kia",
+  "models": [
+    {
+      "id": "kia-sonet",
+      "name": "Sonet",
+      "body_type": "Compact SUV",
+      "status": "on_sale",
+      "price_min": 745000,
+      "price_max": 1436000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/2021_Kia_Sonet_1.5_Premiere_%28Indonesia%29_front_view_03.jpg/960px-2021_Kia_Sonet_1.5_Premiere_%28Indonesia%29_front_view_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "kia-sonet-glacier-white",
+          "name": "Glacier White Pearl",
+          "hex": "#F5F5F0",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "kia-sonet-hte",
+            "kia-sonet-xline-at"
+          ]
+        },
+        {
+          "colour_id": "kia-sonet-aurora-black",
+          "name": "Aurora Black Pearl",
+          "hex": "#15171C",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "kia-sonet-hte",
+            "kia-sonet-xline-at"
+          ]
+        },
+        {
+          "colour_id": "kia-sonet-intense-red",
+          "name": "Intense Red",
+          "hex": "#A6192E",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "kia-sonet-hte",
+            "kia-sonet-xline-at"
+          ]
+        },
+        {
+          "colour_id": "kia-sonet-imperial-blue",
+          "name": "Imperial Blue",
+          "hex": "#1B3F72",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "kia-sonet-hte",
+            "kia-sonet-xline-at"
+          ]
+        },
+        {
+          "colour_id": "kia-sonet-glacier-white-dt",
+          "name": "Glacier White Pearl",
+          "hex": "#F5F5F0",
+          "finish": "pearl",
+          "dual_tone": true,
+          "roof_colour_name": "Aurora Black",
+          "roof_hex": "#15171C",
+          "extra_cost_inr": null,
+          "special_program": null,
+          "available_in_variants": [
+            "kia-sonet-xline-at"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "kia-sonet-hte",
+          "variant_name": "HTE MT",
+          "fuel_type": "Petrol",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 745000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.kia.com"
+        },
+        {
+          "variant_id": "kia-sonet-xline-at",
+          "variant_name": "X-Line Diesel AT",
+          "fuel_type": "Diesel",
+          "transmission": "Torque Converter",
+          "ex_showroom_price_inr": 1436000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.kia.com"
+        }
+      ]
+    },
+    {
+      "id": "kia-syros",
+      "name": "Syros",
+      "body_type": "Compact SUV",
+      "status": "on_sale",
+      "price_min": 842000,
+      "price_max": 1582000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/2025_Kia_Syros_1.5_HTX%2B_%28O%29_%28India%29_front_view_01.jpg/960px-2025_Kia_Syros_1.5_HTX%2B_%28O%29_%28India%29_front_view_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "kia-syros-glacier-white",
+          "name": "Glacier White Pearl",
+          "hex": "#F5F5F0",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "kia-syros-htk",
+            "kia-syros-htx-plus-at"
+          ]
+        },
+        {
+          "colour_id": "kia-syros-aurora-black",
+          "name": "Aurora Black Pearl",
+          "hex": "#15171C",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "kia-syros-htk",
+            "kia-syros-htx-plus-at"
+          ]
+        },
+        {
+          "colour_id": "kia-syros-intense-red",
+          "name": "Intense Red",
+          "hex": "#A6192E",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "kia-syros-htk",
+            "kia-syros-htx-plus-at"
+          ]
+        },
+        {
+          "colour_id": "kia-syros-imperial-blue",
+          "name": "Imperial Blue",
+          "hex": "#1B3F72",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "kia-syros-htk",
+            "kia-syros-htx-plus-at"
+          ]
+        },
+        {
+          "colour_id": "kia-syros-glacier-white-dt",
+          "name": "Glacier White Pearl",
+          "hex": "#F5F5F0",
+          "finish": "pearl",
+          "dual_tone": true,
+          "roof_colour_name": "Aurora Black",
+          "roof_hex": "#15171C",
+          "extra_cost_inr": null,
+          "special_program": null,
+          "available_in_variants": [
+            "kia-syros-htx-plus-at"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "kia-syros-htk",
+          "variant_name": "HTK Petrol MT",
+          "fuel_type": "Petrol",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 842000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.kia.com"
+        },
+        {
+          "variant_id": "kia-syros-htx-plus-at",
+          "variant_name": "HTX+ Diesel AT",
+          "fuel_type": "Diesel",
+          "transmission": "Torque Converter",
+          "ex_showroom_price_inr": 1582000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.kia.com"
+        }
+      ]
+    },
+    {
+      "id": "kia-carens",
+      "name": "Carens Clavis",
+      "body_type": "MPV",
+      "status": "on_sale",
+      "price_min": 1112000,
+      "price_max": 2179000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/2016_Kia_Rondo_LX_Value_in_Sterling_Metallic%2C_Front_Right%2C_05-18-2023.jpg/960px-2016_Kia_Rondo_LX_Value_in_Sterling_Metallic%2C_Front_Right%2C_05-18-2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "kia-carens-glacier-white",
+          "name": "Glacier White Pearl",
+          "hex": "#F5F5F0",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "kia-carens-premium",
+            "kia-carens-luxury-plus"
+          ]
+        },
+        {
+          "colour_id": "kia-carens-aurora-black",
+          "name": "Aurora Black Pearl",
+          "hex": "#15171C",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "kia-carens-premium",
+            "kia-carens-luxury-plus"
+          ]
+        },
+        {
+          "colour_id": "kia-carens-intense-red",
+          "name": "Intense Red",
+          "hex": "#A6192E",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "kia-carens-premium",
+            "kia-carens-luxury-plus"
+          ]
+        },
+        {
+          "colour_id": "kia-carens-imperial-blue",
+          "name": "Imperial Blue",
+          "hex": "#1B3F72",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "kia-carens-premium",
+            "kia-carens-luxury-plus"
+          ]
+        },
+        {
+          "colour_id": "kia-carens-glacier-white-dt",
+          "name": "Glacier White Pearl",
+          "hex": "#F5F5F0",
+          "finish": "pearl",
+          "dual_tone": true,
+          "roof_colour_name": "Aurora Black",
+          "roof_hex": "#15171C",
+          "extra_cost_inr": null,
+          "special_program": null,
+          "available_in_variants": [
+            "kia-carens-luxury-plus"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "kia-carens-premium",
+          "variant_name": "Premium MT",
+          "fuel_type": "Petrol",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 1112000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 7,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.kia.com"
+        },
+        {
+          "variant_id": "kia-carens-luxury-plus",
+          "variant_name": "Luxury Plus AT",
+          "fuel_type": "Diesel",
+          "transmission": "Torque Converter",
+          "ex_showroom_price_inr": 2179000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 7,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.kia.com"
+        }
+      ]
+    },
+    {
+      "id": "kia-carnival",
+      "name": "Carnival",
+      "body_type": "MPV",
+      "status": "on_sale",
+      "price_min": 5965000,
+      "price_max": 5965000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/2025_Kia_Carnival_Hybrid_EX%2C_front_right%2C_10-12-2025.jpg/960px-2025_Kia_Carnival_Hybrid_EX%2C_front_right%2C_10-12-2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "kia-carnival-glacier-white",
+          "name": "Glacier White Pearl",
+          "hex": "#F5F5F0",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "kia-carnival-limousine"
+          ]
+        },
+        {
+          "colour_id": "kia-carnival-aurora-black",
+          "name": "Aurora Black Pearl",
+          "hex": "#15171C",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "kia-carnival-limousine"
+          ]
+        },
+        {
+          "colour_id": "kia-carnival-intense-red",
+          "name": "Intense Red",
+          "hex": "#A6192E",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "kia-carnival-limousine"
+          ]
+        },
+        {
+          "colour_id": "kia-carnival-imperial-blue",
+          "name": "Imperial Blue",
+          "hex": "#1B3F72",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "kia-carnival-limousine"
+          ]
+        },
+        {
+          "colour_id": "kia-carnival-glacier-white-dt",
+          "name": "Glacier White Pearl",
+          "hex": "#F5F5F0",
+          "finish": "pearl",
+          "dual_tone": true,
+          "roof_colour_name": "Aurora Black",
+          "roof_hex": "#15171C",
+          "extra_cost_inr": null,
+          "special_program": null,
+          "available_in_variants": [
+            "kia-carnival-limousine"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "kia-carnival-limousine",
+          "variant_name": "Limousine Plus",
+          "fuel_type": "Diesel",
+          "transmission": "8-Speed AT",
+          "ex_showroom_price_inr": 5965000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 7,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.kia.com"
+        }
+      ]
+    },
+    {
+      "id": "kia-ev6",
+      "name": "EV6",
+      "body_type": "Crossover",
+      "status": "on_sale",
+      "price_min": 6597000,
+      "price_max": 6597000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/2021_Kia_EV6_GT-Line_S.jpg/960px-2021_Kia_EV6_GT-Line_S.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "kia-ev6-glacier-white",
+          "name": "Glacier White Pearl",
+          "hex": "#F5F5F0",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "kia-ev6-gt-line-awd"
+          ]
+        },
+        {
+          "colour_id": "kia-ev6-aurora-black",
+          "name": "Aurora Black Pearl",
+          "hex": "#15171C",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "kia-ev6-gt-line-awd"
+          ]
+        },
+        {
+          "colour_id": "kia-ev6-intense-red",
+          "name": "Intense Red",
+          "hex": "#A6192E",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "kia-ev6-gt-line-awd"
+          ]
+        },
+        {
+          "colour_id": "kia-ev6-imperial-blue",
+          "name": "Imperial Blue",
+          "hex": "#1B3F72",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "kia-ev6-gt-line-awd"
+          ]
+        },
+        {
+          "colour_id": "kia-ev6-glacier-white-dt",
+          "name": "Glacier White Pearl",
+          "hex": "#F5F5F0",
+          "finish": "pearl",
+          "dual_tone": true,
+          "roof_colour_name": "Aurora Black",
+          "roof_hex": "#15171C",
+          "extra_cost_inr": null,
+          "special_program": null,
+          "available_in_variants": [
+            "kia-ev6-gt-line-awd"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "kia-ev6-gt-line-awd",
+          "variant_name": "GT-Line AWD",
+          "fuel_type": "Electric",
+          "transmission": "Single-speed",
+          "ex_showroom_price_inr": 6597000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.kia.com"
+        }
+      ]
+    },
+    {
+      "id": "kia-ev9",
+      "name": "EV9",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 13000000,
+      "price_max": 13000000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Kia_EV9_1X7A2472.jpg/960px-Kia_EV9_1X7A2472.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "kia-ev9-glacier-white",
+          "name": "Glacier White Pearl",
+          "hex": "#F5F5F0",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "kia-ev9-gt-line-awd"
+          ]
+        },
+        {
+          "colour_id": "kia-ev9-aurora-black",
+          "name": "Aurora Black Pearl",
+          "hex": "#15171C",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "kia-ev9-gt-line-awd"
+          ]
+        },
+        {
+          "colour_id": "kia-ev9-intense-red",
+          "name": "Intense Red",
+          "hex": "#A6192E",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "kia-ev9-gt-line-awd"
+          ]
+        },
+        {
+          "colour_id": "kia-ev9-imperial-blue",
+          "name": "Imperial Blue",
+          "hex": "#1B3F72",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "kia-ev9-gt-line-awd"
+          ]
+        },
+        {
+          "colour_id": "kia-ev9-glacier-white-dt",
+          "name": "Glacier White Pearl",
+          "hex": "#F5F5F0",
+          "finish": "pearl",
+          "dual_tone": true,
+          "roof_colour_name": "Aurora Black",
+          "roof_hex": "#15171C",
+          "extra_cost_inr": null,
+          "special_program": null,
+          "available_in_variants": [
+            "kia-ev9-gt-line-awd"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "kia-ev9-gt-line-awd",
+          "variant_name": "GT-Line AWD",
+          "fuel_type": "Electric",
+          "transmission": "Single-speed",
+          "ex_showroom_price_inr": 13000000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 6,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.kia.com"
+        }
+      ]
+    },
+    {
+      "id": "kia-seltos",
+      "name": "Seltos",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 1125000,
+      "price_max": 2182000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Kia_Seltos_SP2_PE_Snow_White_Pearl_%2817%29_%28cropped%29.jpg/960px-Kia_Seltos_SP2_PE_Snow_White_Pearl_%2817%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "seltos-glacier-white",
+          "name": "Glacier White Pearl",
+          "hex": "#F5F5F0",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "kia-seltos-hte",
+            "kia-seltos-htx",
+            "kia-seltos-xline"
+          ]
+        },
+        {
+          "colour_id": "seltos-aurora-black",
+          "name": "Aurora Black Pearl",
+          "hex": "#15171C",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "kia-seltos-hte",
+            "kia-seltos-htx",
+            "kia-seltos-xline"
+          ]
+        },
+        {
+          "colour_id": "seltos-intense-red",
+          "name": "Intense Red",
+          "hex": "#A6192E",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "kia-seltos-hte",
+            "kia-seltos-htx"
+          ]
+        },
+        {
+          "colour_id": "seltos-imperial-blue",
+          "name": "Imperial Blue",
+          "hex": "#1B3F72",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "kia-seltos-hte",
+            "kia-seltos-htx"
+          ]
+        },
+        {
+          "colour_id": "seltos-matte-graphite",
+          "name": "X-Line Matte Graphite",
+          "hex": "#3B3E44",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": null,
+          "available_in_variants": [
+            "kia-seltos-xline"
+          ]
+        },
+        {
+          "colour_id": "seltos-white-dt",
+          "name": "Glacier White Pearl",
+          "hex": "#F5F5F0",
+          "finish": "pearl",
+          "dual_tone": true,
+          "roof_colour_name": "Aurora Black",
+          "roof_hex": "#15171C",
+          "extra_cost_inr": null,
+          "special_program": null,
+          "available_in_variants": [
+            "kia-seltos-htx",
+            "kia-seltos-xline"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "kia-seltos-hte",
+          "variant_name": "HTE Petrol MT",
+          "fuel_type": "Petrol",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 1125000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.kia.com"
+        },
+        {
+          "variant_id": "kia-seltos-htx",
+          "variant_name": "HTX Diesel AT",
+          "fuel_type": "Diesel",
+          "transmission": "Torque Converter",
+          "ex_showroom_price_inr": 1689000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.kia.com"
+        },
+        {
+          "variant_id": "kia-seltos-xline",
+          "variant_name": "X-Line Diesel / Turbo AT",
+          "fuel_type": "Diesel",
+          "transmission": "Torque Converter",
+          "ex_showroom_price_inr": 2182000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.kia.com"
+        }
+      ]
+    }
+  ]
+}

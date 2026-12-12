@@ -1,0 +1,1417 @@
+{
+  "brand_id": 7,
+  "brand": "Toyota",
+  "models": [
+    {
+      "id": "toyota-urban-cruiser-hyryder",
+      "name": "Urban Cruiser Hyryder",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 1114000,
+      "price_max": 1999000,
+      "image_url": "",
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "toyota-hyryder-hybrid",
+          "variant_name": "S e-Drive Strong Hybrid",
+          "fuel_type": "Strong Hybrid",
+          "transmission": "e-CVT Automatic",
+          "ex_showroom_price_inr": 1666000,
+          "specs": {
+            "engine_cc": 1490,
+            "battery_kwh": 0.76,
+            "power_bhp": 114.0,
+            "torque_nm": 141.0,
+            "claimed_mileage_kmpl": 27.97,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 265,
+            "ground_clearance_mm": 210,
+            "tyre_size": "215/60 R17"
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "4.0★ (Toyota Global Platform)",
+              "adas": null,
+              "abs": true,
+              "esc": true,
+              "camera": "Yes (V Trim)"
+            },
+            "comfort": {
+              "ventilated_front_seats": true,
+              "ventilated_rear_seats": null,
+              "sunroof": "Panoramic (G/V)",
+              "climate_control": "Single-Zone Auto",
+              "rear_ac_vents": true,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": 6,
+              "speaker_brand": "Arkamys"
+            }
+          },
+          "source_url": ""
+        },
+        {
+          "variant_id": "toyota-hyryder-e-neodrive-mild-hybrid-mt",
+          "variant_name": "E NeoDrive Mild Hybrid MT",
+          "fuel_type": "Mild Hybrid",
+          "transmission": "5-Speed Manual",
+          "ex_showroom_price_inr": 1114000,
+          "specs": {
+            "engine_cc": 1490,
+            "battery_kwh": null,
+            "power_bhp": 101.6,
+            "torque_nm": 136.8,
+            "claimed_mileage_kmpl": 21.1,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 265,
+            "ground_clearance_mm": 210,
+            "tyre_size": "215/60 R17"
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "4.0★ (Toyota Global Platform)",
+              "adas": null,
+              "abs": true,
+              "esc": true,
+              "camera": "Yes (V Trim)"
+            },
+            "comfort": {
+              "ventilated_front_seats": true,
+              "ventilated_rear_seats": null,
+              "sunroof": "Panoramic (G/V)",
+              "climate_control": "Single-Zone Auto",
+              "rear_ac_vents": true,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": 6,
+              "speaker_brand": "Arkamys"
+            }
+          },
+          "source_url": ""
+        },
+        {
+          "variant_id": "toyota-hyryder-v-strong-hybrid-e-cvt",
+          "variant_name": "V Strong Hybrid e-CVT",
+          "fuel_type": "Strong Hybrid",
+          "transmission": "e-CVT Automatic",
+          "ex_showroom_price_inr": 1999000,
+          "specs": {
+            "engine_cc": 1490,
+            "battery_kwh": 0.76,
+            "power_bhp": 114.0,
+            "torque_nm": 141.0,
+            "claimed_mileage_kmpl": 27.97,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 265,
+            "ground_clearance_mm": 210,
+            "tyre_size": "215/60 R17"
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "4.0★ (Toyota Global Platform)",
+              "adas": null,
+              "abs": true,
+              "esc": true,
+              "camera": "Yes (V Trim)"
+            },
+            "comfort": {
+              "ventilated_front_seats": true,
+              "ventilated_rear_seats": null,
+              "sunroof": "Panoramic (G/V)",
+              "climate_control": "Single-Zone Auto",
+              "rear_ac_vents": true,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": 6,
+              "speaker_brand": "Arkamys"
+            }
+          },
+          "source_url": ""
+        }
+      ]
+    },
+    {
+      "id": "toyota-glanza",
+      "name": "Glanza",
+      "body_type": "Hatchback",
+      "status": "on_sale",
+      "price_min": 699000,
+      "price_max": 1098000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Toyota_Glanza_%28front%29.jpg/960px-Toyota_Glanza_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "toyota-glanza-platinum-white",
+          "name": "Platinum White Pearl",
+          "hex": "#F4F5F0",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "toyota-glanza-e",
+            "toyota-glanza-v-amt"
+          ]
+        },
+        {
+          "colour_id": "toyota-glanza-attitude-black",
+          "name": "Attitude Black",
+          "hex": "#17191E",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "toyota-glanza-e",
+            "toyota-glanza-v-amt"
+          ]
+        },
+        {
+          "colour_id": "toyota-glanza-silver-metallic",
+          "name": "Silver Metallic",
+          "hex": "#C0C5CE",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "toyota-glanza-e",
+            "toyota-glanza-v-amt"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "toyota-glanza-e",
+          "variant_name": "E MT",
+          "fuel_type": "Petrol",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 699000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.toyotabharat.com"
+        },
+        {
+          "variant_id": "toyota-glanza-v-amt",
+          "variant_name": "V AMT",
+          "fuel_type": "Petrol",
+          "transmission": "AMT",
+          "ex_showroom_price_inr": 1098000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.toyotabharat.com"
+        }
+      ]
+    },
+    {
+      "id": "toyota-taisor",
+      "name": "Urban Cruiser Taisor",
+      "body_type": "Crossover",
+      "status": "on_sale",
+      "price_min": 743000,
+      "price_max": 1294000,
+      "image_url": "",
+      "colours": [
+        {
+          "colour_id": "toyota-taisor-platinum-white",
+          "name": "Platinum White Pearl",
+          "hex": "#F4F5F0",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "toyota-taisor-e",
+            "toyota-taisor-v-at"
+          ]
+        },
+        {
+          "colour_id": "toyota-taisor-attitude-black",
+          "name": "Attitude Black",
+          "hex": "#17191E",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "toyota-taisor-e",
+            "toyota-taisor-v-at"
+          ]
+        },
+        {
+          "colour_id": "toyota-taisor-silver-metallic",
+          "name": "Silver Metallic",
+          "hex": "#C0C5CE",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "toyota-taisor-e",
+            "toyota-taisor-v-at"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "toyota-taisor-e",
+          "variant_name": "E MT",
+          "fuel_type": "Petrol",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 743000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.toyotabharat.com"
+        },
+        {
+          "variant_id": "toyota-taisor-v-at",
+          "variant_name": "V Turbo AT",
+          "fuel_type": "Petrol",
+          "transmission": "Torque Converter",
+          "ex_showroom_price_inr": 1294000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.toyotabharat.com"
+        }
+      ]
+    },
+    {
+      "id": "toyota-rumion",
+      "name": "Rumion",
+      "body_type": "MPV",
+      "status": "on_sale",
+      "price_min": 979000,
+      "price_max": 1421000,
+      "image_url": "",
+      "colours": [
+        {
+          "colour_id": "toyota-rumion-platinum-white",
+          "name": "Platinum White Pearl",
+          "hex": "#F4F5F0",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "toyota-rumion-s-mt",
+            "toyota-rumion-v-at"
+          ]
+        },
+        {
+          "colour_id": "toyota-rumion-attitude-black",
+          "name": "Attitude Black",
+          "hex": "#17191E",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "toyota-rumion-s-mt",
+            "toyota-rumion-v-at"
+          ]
+        },
+        {
+          "colour_id": "toyota-rumion-silver-metallic",
+          "name": "Silver Metallic",
+          "hex": "#C0C5CE",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "toyota-rumion-s-mt",
+            "toyota-rumion-v-at"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "toyota-rumion-s-mt",
+          "variant_name": "S MT",
+          "fuel_type": "Petrol",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 979000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 7,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.toyotabharat.com"
+        },
+        {
+          "variant_id": "toyota-rumion-v-at",
+          "variant_name": "V AT",
+          "fuel_type": "Petrol",
+          "transmission": "Torque Converter",
+          "ex_showroom_price_inr": 1421000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 7,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.toyotabharat.com"
+        }
+      ]
+    },
+    {
+      "id": "toyota-innova-crysta",
+      "name": "Innova Crysta",
+      "body_type": "MPV",
+      "status": "on_sale",
+      "price_min": 1995000,
+      "price_max": 2710000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Toyota_Innova_Zenix_2.0_V_%28III%29_%E2%80%93_f_22032025.jpg/960px-Toyota_Innova_Zenix_2.0_V_%28III%29_%E2%80%93_f_22032025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "toyota-innova-crysta-platinum-white",
+          "name": "Platinum White Pearl",
+          "hex": "#F4F5F0",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "toyota-crysta-gx",
+            "toyota-crysta-zx"
+          ]
+        },
+        {
+          "colour_id": "toyota-innova-crysta-attitude-black",
+          "name": "Attitude Black",
+          "hex": "#17191E",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "toyota-crysta-gx",
+            "toyota-crysta-zx"
+          ]
+        },
+        {
+          "colour_id": "toyota-innova-crysta-silver-metallic",
+          "name": "Silver Metallic",
+          "hex": "#C0C5CE",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "toyota-crysta-gx",
+            "toyota-crysta-zx"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "toyota-crysta-gx",
+          "variant_name": "GX Diesel MT",
+          "fuel_type": "Diesel",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 1995000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 7,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.toyotabharat.com"
+        },
+        {
+          "variant_id": "toyota-crysta-zx",
+          "variant_name": "ZX Diesel MT",
+          "fuel_type": "Diesel",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 2710000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 7,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.toyotabharat.com"
+        }
+      ]
+    },
+    {
+      "id": "toyota-innova-hycross",
+      "name": "Innova Hycross",
+      "body_type": "MPV",
+      "status": "on_sale",
+      "price_min": 1959000,
+      "price_max": 3199000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Toyota_Innova_Zenix_2.0_V_%28III%29_%E2%80%93_f_22032025.jpg/960px-Toyota_Innova_Zenix_2.0_V_%28III%29_%E2%80%93_f_22032025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "toyota-innova-hycross-platinum-white",
+          "name": "Platinum White Pearl",
+          "hex": "#F4F5F0",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "toyota-hycross-gx",
+            "toyota-hycross-zx-o-hybrid"
+          ]
+        },
+        {
+          "colour_id": "toyota-innova-hycross-attitude-black",
+          "name": "Attitude Black",
+          "hex": "#17191E",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "toyota-hycross-gx",
+            "toyota-hycross-zx-o-hybrid"
+          ]
+        },
+        {
+          "colour_id": "toyota-innova-hycross-silver-metallic",
+          "name": "Silver Metallic",
+          "hex": "#C0C5CE",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "toyota-hycross-gx",
+            "toyota-hycross-zx-o-hybrid"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "toyota-hycross-gx",
+          "variant_name": "GX Petrol",
+          "fuel_type": "Petrol",
+          "transmission": "CVT",
+          "ex_showroom_price_inr": 1959000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 7,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.toyotabharat.com"
+        },
+        {
+          "variant_id": "toyota-hycross-zx-o-hybrid",
+          "variant_name": "ZX(O) Strong Hybrid",
+          "fuel_type": "Strong Hybrid",
+          "transmission": "e-CVT",
+          "ex_showroom_price_inr": 3199000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 7,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.toyotabharat.com"
+        }
+      ]
+    },
+    {
+      "id": "toyota-hilux",
+      "name": "Hilux",
+      "body_type": "Pickup",
+      "status": "on_sale",
+      "price_min": 3199000,
+      "price_max": 3669000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/2016_Toyota_HiLux_Invincible_D-4D_4WD_2.4_Front.jpg/960px-2016_Toyota_HiLux_Invincible_D-4D_4WD_2.4_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "toyota-hilux-platinum-white",
+          "name": "Platinum White Pearl",
+          "hex": "#F4F5F0",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "toyota-hilux-std",
+            "toyota-hilux-high-at"
+          ]
+        },
+        {
+          "colour_id": "toyota-hilux-attitude-black",
+          "name": "Attitude Black",
+          "hex": "#17191E",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "toyota-hilux-std",
+            "toyota-hilux-high-at"
+          ]
+        },
+        {
+          "colour_id": "toyota-hilux-silver-metallic",
+          "name": "Silver Metallic",
+          "hex": "#C0C5CE",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "toyota-hilux-std",
+            "toyota-hilux-high-at"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "toyota-hilux-std",
+          "variant_name": "STD 4x4 MT",
+          "fuel_type": "Diesel",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 3199000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.toyotabharat.com"
+        },
+        {
+          "variant_id": "toyota-hilux-high-at",
+          "variant_name": "High 4x4 AT",
+          "fuel_type": "Diesel",
+          "transmission": "Torque Converter",
+          "ex_showroom_price_inr": 3669000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.toyotabharat.com"
+        }
+      ]
+    },
+    {
+      "id": "toyota-fortuner",
+      "name": "Fortuner",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 3511000,
+      "price_max": 4877000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/2015_Toyota_Fortuner_%28New_Zealand%29.jpg/960px-2015_Toyota_Fortuner_%28New_Zealand%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "toyota-fortuner-platinum-white",
+          "name": "Platinum White Pearl",
+          "hex": "#F4F5F0",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "toyota-fortuner-4x2",
+            "toyota-fortuner-legender"
+          ]
+        },
+        {
+          "colour_id": "toyota-fortuner-attitude-black",
+          "name": "Attitude Black",
+          "hex": "#17191E",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "toyota-fortuner-4x2",
+            "toyota-fortuner-legender"
+          ]
+        },
+        {
+          "colour_id": "toyota-fortuner-silver-metallic",
+          "name": "Silver Metallic",
+          "hex": "#C0C5CE",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "toyota-fortuner-4x2",
+            "toyota-fortuner-legender"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "toyota-fortuner-4x2",
+          "variant_name": "4x2 Petrol/Diesel MT",
+          "fuel_type": "Diesel",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 3511000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 7,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.toyotabharat.com"
+        },
+        {
+          "variant_id": "toyota-fortuner-legender",
+          "variant_name": "Legender 4x4 AT",
+          "fuel_type": "Diesel",
+          "transmission": "Torque Converter",
+          "ex_showroom_price_inr": 4877000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 7,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.toyotabharat.com"
+        }
+      ]
+    },
+    {
+      "id": "toyota-vellfire",
+      "name": "Vellfire",
+      "body_type": "MPV",
+      "status": "on_sale",
+      "price_min": 12000000,
+      "price_max": 13000000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/2018-2023_Toyota_Alphard_X.jpg/960px-2018-2023_Toyota_Alphard_X.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "toyota-vellfire-platinum-white",
+          "name": "Platinum White Pearl",
+          "hex": "#F4F5F0",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "toyota-vellfire-hi",
+            "toyota-vellfire-vip"
+          ]
+        },
+        {
+          "colour_id": "toyota-vellfire-attitude-black",
+          "name": "Attitude Black",
+          "hex": "#17191E",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "toyota-vellfire-hi",
+            "toyota-vellfire-vip"
+          ]
+        },
+        {
+          "colour_id": "toyota-vellfire-silver-metallic",
+          "name": "Silver Metallic",
+          "hex": "#C0C5CE",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "toyota-vellfire-hi",
+            "toyota-vellfire-vip"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "toyota-vellfire-hi",
+          "variant_name": "Hi Hybrid",
+          "fuel_type": "Strong Hybrid",
+          "transmission": "e-CVT",
+          "ex_showroom_price_inr": 12000000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 7,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.toyotabharat.com"
+        },
+        {
+          "variant_id": "toyota-vellfire-vip",
+          "variant_name": "VIP Executive Lounge",
+          "fuel_type": "Strong Hybrid",
+          "transmission": "e-CVT",
+          "ex_showroom_price_inr": 13000000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 7,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.toyotabharat.com"
+        }
+      ]
+    },
+    {
+      "id": "toyota-land-cruiser-300",
+      "name": "Land Cruiser 300",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 21800000,
+      "price_max": 21800000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/2021_Toyota_Land_Cruiser_300_3.4_ZX_%28Colombia%29_front_view_04.png/960px-2021_Toyota_Land_Cruiser_300_3.4_ZX_%28Colombia%29_front_view_04.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "toyota-land-cruiser-300-platinum-white",
+          "name": "Platinum White Pearl",
+          "hex": "#F4F5F0",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "toyota-lc300-zx"
+          ]
+        },
+        {
+          "colour_id": "toyota-land-cruiser-300-attitude-black",
+          "name": "Attitude Black",
+          "hex": "#17191E",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "toyota-lc300-zx"
+          ]
+        },
+        {
+          "colour_id": "toyota-land-cruiser-300-silver-metallic",
+          "name": "Silver Metallic",
+          "hex": "#C0C5CE",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "toyota-lc300-zx"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "toyota-lc300-zx",
+          "variant_name": "ZX Diesel 4WD",
+          "fuel_type": "Diesel",
+          "transmission": "10-Speed AT",
+          "ex_showroom_price_inr": 21800000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.toyotabharat.com"
+        }
+      ]
+    }
+  ]
+}

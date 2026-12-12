@@ -1,0 +1,62 @@
+{
+  "brand_id": 31,
+  "brand": "McLaren",
+  "models": [
+    {
+      "id": "mclaren-750s",
+      "name": "750S",
+      "body_type": "Coupe",
+      "status": "on_sale",
+      "price_min": 59100000,
+      "price_max": 59100000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/2018_McLaren_720S_V8_S-A_4.0.jpg/960px-2018_McLaren_720S_V8_S-A_4.0.jpg",
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "mclaren-750s-coupe",
+          "variant_name": "4.0L V8 Coupe",
+          "fuel_type": "Petrol",
+          "transmission": "7-Speed SSG DCT",
+          "ex_showroom_price_inr": 59100000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 740.0,
+            "torque_nm": 800.0,
+            "claimed_mileage_kmpl": 8.2,
+            "claimed_range_km": null,
+            "seating_capacity": 2,
+            "boot_space_litres": 210,
+            "ground_clearance_mm": 110,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 4,
+              "ncap_rating": "5.0★ (Reported / Estimated)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "brand_id": 35,
+  "brand": "BYD",
+  "models": [
+    {
+      "id": "byd-atto-3",
+      "name": "Atto 3",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 2499000,
+      "price_max": 3399000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/BYD_Atto_3_1X7A6491.jpg/960px-BYD_Atto_3_1X7A6491.jpg",
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "byd-atto3-ev",
+          "variant_name": "Dynamic / Superior (60.4 kWh)",
+          "fuel_type": "Electric",
+          "transmission": "Single-Speed Automatic",
+          "ex_showroom_price_inr": 2499000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": 60.48,
+            "power_bhp": 201.0,
+            "torque_nm": 310.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": 521.0,
+            "seating_capacity": 5,
+            "boot_space_litres": 440,
+            "ground_clearance_mm": 175,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 7,
+              "ncap_rating": "5.0★ (Euro NCAP 5-Star)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        },
+        {
+          "variant_id": "byd-atto3-dynamic-49-9-kwh",
+          "variant_name": "Dynamic (49.9 kWh)",
+          "fuel_type": "Electric",
+          "transmission": "Single-Speed Automatic",
+          "ex_showroom_price_inr": 2499000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": 49.92,
+            "power_bhp": 201.0,
+            "torque_nm": 310.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": 468.0,
+            "seating_capacity": 5,
+            "boot_space_litres": 440,
+            "ground_clearance_mm": 175,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 7,
+              "ncap_rating": "5.0★ (Euro NCAP 5-Star)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        },
+        {
+          "variant_id": "byd-atto3-superior-60-4-kwh",
+          "variant_name": "Superior (60.4 kWh)",
+          "fuel_type": "Electric",
+          "transmission": "Single-Speed Automatic",
+          "ex_showroom_price_inr": 3399000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": 60.48,
+            "power_bhp": 201.0,
+            "torque_nm": 310.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": 521.0,
+            "seating_capacity": 5,
+            "boot_space_litres": 440,
+            "ground_clearance_mm": 175,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 7,
+              "ncap_rating": "5.0★ (Euro NCAP 5-Star)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        }
+      ]
+    },
+    {
+      "id": "byd-sealion-7",
+      "name": "Sealion 7",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 4190000,
+      "price_max": 5590000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/2025_BYD_Sealion_7_Performance_front.jpg/960px-2025_BYD_Sealion_7_Performance_front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "sealion7-cosmos-black",
+          "name": "Cosmos Black",
+          "hex": "#16181C",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "byd-sealion7-dynamic",
+            "byd-sealion7-premium",
+            "byd-sealion7-performance"
+          ]
+        },
+        {
+          "colour_id": "sealion7-aurora-white",
+          "name": "Aurora White",
+          "hex": "#F4F5F2",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "byd-sealion7-dynamic",
+            "byd-sealion7-premium",
+            "byd-sealion7-performance"
+          ]
+        },
+        {
+          "colour_id": "sealion7-atlantis-grey",
+          "name": "Atlantis Grey",
+          "hex": "#5F666D",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "byd-sealion7-dynamic",
+            "byd-sealion7-premium",
+            "byd-sealion7-performance"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "byd-sealion7-dynamic",
+          "variant_name": "Dynamic 71.8 kWh RWD",
+          "fuel_type": "Electric",
+          "transmission": "Single-speed",
+          "ex_showroom_price_inr": 4190000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": 71.8,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://bydautoindia.com"
+        },
+        {
+          "variant_id": "byd-sealion7-premium",
+          "variant_name": "Premium 82.56 kWh RWD",
+          "fuel_type": "Electric",
+          "transmission": "Single-speed",
+          "ex_showroom_price_inr": 4990000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": 82.56,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://bydautoindia.com"
+        },
+        {
+          "variant_id": "byd-sealion7-performance",
+          "variant_name": "Performance 82.56 kWh AWD",
+          "fuel_type": "Electric",
+          "transmission": "Single-speed",
+          "ex_showroom_price_inr": 5590000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": 82.56,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://bydautoindia.com"
+        }
+      ]
+    }
+  ]
+}

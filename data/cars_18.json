@@ -1,0 +1,3918 @@
+{
+  "brand_id": 18,
+  "brand": "BMW",
+  "models": [
+    {
+      "id": "bmw-2-series-gran-coupe",
+      "name": "2 Series Gran Coupe",
+      "body_type": "Sedan",
+      "status": "on_sale",
+      "price_min": 4580000,
+      "price_max": 4890000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/BMW_F44_1X7A6109.jpg/960px-BMW_F44_1X7A6109.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "bmw-2-series-gran-coupe-alpine-white",
+          "name": "Alpine White",
+          "hex": "#F4F4F0",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-218i-m-sport",
+            "bmw-220i-m-sport-pro"
+          ]
+        },
+        {
+          "colour_id": "bmw-2-series-gran-coupe-black-sapphire",
+          "name": "Black Sapphire",
+          "hex": "#181A1F",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-218i-m-sport",
+            "bmw-220i-m-sport-pro"
+          ]
+        },
+        {
+          "colour_id": "bmw-2-series-gran-coupe-mineral-white",
+          "name": "Mineral White",
+          "hex": "#EAEBE6",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-218i-m-sport",
+            "bmw-220i-m-sport-pro"
+          ]
+        },
+        {
+          "colour_id": "bmw-2-series-gran-coupe-portimao-blue",
+          "name": "M Portimao Blue",
+          "hex": "#1D4989",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-218i-m-sport",
+            "bmw-220i-m-sport-pro"
+          ]
+        },
+        {
+          "colour_id": "bmw-2-series-gran-coupe-skyscraper-grey",
+          "name": "Skyscraper Grey",
+          "hex": "#7D8287",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-218i-m-sport",
+            "bmw-220i-m-sport-pro"
+          ]
+        },
+        {
+          "colour_id": "bmw-2-series-gran-coupe-frozen-pure-grey",
+          "name": "Frozen Pure Grey",
+          "hex": "#6C7076",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "BMW Individual",
+          "available_in_variants": [
+            "bmw-218i-m-sport",
+            "bmw-220i-m-sport-pro"
+          ]
+        },
+        {
+          "colour_id": "bmw-2-series-gran-coupe-frozen-portimao-blue",
+          "name": "Frozen Portimao Blue",
+          "hex": "#24548C",
+          "finish": "satin",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "BMW Individual",
+          "available_in_variants": [
+            "bmw-218i-m-sport",
+            "bmw-220i-m-sport-pro"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "bmw-218i-m-sport",
+          "variant_name": "218i M Sport",
+          "fuel_type": "Petrol",
+          "transmission": "7-Speed DCT",
+          "ex_showroom_price_inr": 4580000,
+          "specs": {
+            "engine_cc": 1499,
+            "battery_kwh": null,
+            "power_bhp": 154.0,
+            "torque_nm": 230.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Euro NCAP)",
+              "adas": null,
+              "abs": true,
+              "esc": true,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "Panoramic",
+              "climate_control": true,
+              "rear_ac_vents": true,
+              "powered_seats": true
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.bmw.in"
+        },
+        {
+          "variant_id": "bmw-220i-m-sport-pro",
+          "variant_name": "220i M Sport Pro",
+          "fuel_type": "Petrol",
+          "transmission": "7-Speed DCT",
+          "ex_showroom_price_inr": 4890000,
+          "specs": {
+            "engine_cc": 1499,
+            "battery_kwh": null,
+            "power_bhp": 156.0,
+            "torque_nm": 230.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Euro NCAP)",
+              "adas": null,
+              "abs": true,
+              "esc": true,
+              "camera": "Rear"
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "Panoramic",
+              "climate_control": true,
+              "rear_ac_vents": true,
+              "powered_seats": true
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.bmw.in"
+        }
+      ]
+    },
+    {
+      "id": "bmw-x1",
+      "name": "X1",
+      "body_type": "Compact SUV",
+      "status": "on_sale",
+      "price_min": 5160000,
+      "price_max": 5290000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/2022_BMW_X1_sDrive18d_M_Sport_MHEV_Automatic_2.0.jpg/960px-2022_BMW_X1_sDrive18d_M_Sport_MHEV_Automatic_2.0.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "bmw-x1-alpine-white",
+          "name": "Alpine White",
+          "hex": "#F4F4F0",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-x1-sdrive18d-m-sport",
+            "bmw-x1-sdrive18i-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-x1-black-sapphire",
+          "name": "Black Sapphire",
+          "hex": "#181A1F",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-x1-sdrive18d-m-sport",
+            "bmw-x1-sdrive18i-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-x1-mineral-white",
+          "name": "Mineral White",
+          "hex": "#EAEBE6",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-x1-sdrive18d-m-sport",
+            "bmw-x1-sdrive18i-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-x1-portimao-blue",
+          "name": "M Portimao Blue",
+          "hex": "#1D4989",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-x1-sdrive18d-m-sport",
+            "bmw-x1-sdrive18i-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-x1-skyscraper-grey",
+          "name": "Skyscraper Grey",
+          "hex": "#7D8287",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-x1-sdrive18d-m-sport",
+            "bmw-x1-sdrive18i-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-x1-frozen-pure-grey",
+          "name": "Frozen Pure Grey",
+          "hex": "#6C7076",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "BMW Individual",
+          "available_in_variants": [
+            "bmw-x1-sdrive18d-m-sport",
+            "bmw-x1-sdrive18i-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-x1-frozen-portimao-blue",
+          "name": "Frozen Portimao Blue",
+          "hex": "#24548C",
+          "finish": "satin",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "BMW Individual",
+          "available_in_variants": [
+            "bmw-x1-sdrive18d-m-sport",
+            "bmw-x1-sdrive18i-m-sport"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "bmw-x1-sdrive18d-m-sport",
+          "variant_name": "sDrive18d M Sport",
+          "fuel_type": "Diesel",
+          "transmission": "7-Speed DCT",
+          "ex_showroom_price_inr": 5160000,
+          "specs": {
+            "engine_cc": 1995,
+            "battery_kwh": null,
+            "power_bhp": 147.5,
+            "torque_nm": 360.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Euro NCAP)",
+              "adas": null,
+              "abs": true,
+              "esc": true,
+              "camera": "Rear"
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "Panoramic",
+              "climate_control": true,
+              "rear_ac_vents": true,
+              "powered_seats": true
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.bmw.in"
+        },
+        {
+          "variant_id": "bmw-x1-sdrive18i-m-sport",
+          "variant_name": "sDrive18i M Sport",
+          "fuel_type": "Petrol",
+          "transmission": "7-Speed DCT",
+          "ex_showroom_price_inr": 5290000,
+          "specs": {
+            "engine_cc": 1499,
+            "battery_kwh": null,
+            "power_bhp": 134.1,
+            "torque_nm": 230.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Euro NCAP)",
+              "adas": null,
+              "abs": true,
+              "esc": true,
+              "camera": "Rear"
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "Panoramic",
+              "climate_control": true,
+              "rear_ac_vents": true,
+              "powered_seats": true
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.bmw.in"
+        }
+      ]
+    },
+    {
+      "id": "bmw-ix1",
+      "name": "iX1 LWB",
+      "body_type": "Compact SUV",
+      "status": "on_sale",
+      "price_min": 5470000,
+      "price_max": 6690000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/2022_BMW_X1_sDrive18d_M_Sport_MHEV_Automatic_2.0.jpg/960px-2022_BMW_X1_sDrive18d_M_Sport_MHEV_Automatic_2.0.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "bmw-ix1-alpine-white",
+          "name": "Alpine White",
+          "hex": "#F4F4F0",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-ix1-edrive20l-m-sport",
+            "bmw-ix1-xdrive30-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-ix1-black-sapphire",
+          "name": "Black Sapphire",
+          "hex": "#181A1F",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-ix1-edrive20l-m-sport",
+            "bmw-ix1-xdrive30-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-ix1-mineral-white",
+          "name": "Mineral White",
+          "hex": "#EAEBE6",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-ix1-edrive20l-m-sport",
+            "bmw-ix1-xdrive30-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-ix1-portimao-blue",
+          "name": "M Portimao Blue",
+          "hex": "#1D4989",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-ix1-edrive20l-m-sport",
+            "bmw-ix1-xdrive30-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-ix1-skyscraper-grey",
+          "name": "Skyscraper Grey",
+          "hex": "#7D8287",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-ix1-edrive20l-m-sport",
+            "bmw-ix1-xdrive30-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-ix1-frozen-pure-grey",
+          "name": "Frozen Pure Grey",
+          "hex": "#6C7076",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "BMW Individual",
+          "available_in_variants": [
+            "bmw-ix1-edrive20l-m-sport",
+            "bmw-ix1-xdrive30-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-ix1-frozen-portimao-blue",
+          "name": "Frozen Portimao Blue",
+          "hex": "#24548C",
+          "finish": "satin",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "BMW Individual",
+          "available_in_variants": [
+            "bmw-ix1-edrive20l-m-sport",
+            "bmw-ix1-xdrive30-m-sport"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "bmw-ix1-edrive20l-m-sport",
+          "variant_name": "eDrive20L M Sport",
+          "fuel_type": "Electric",
+          "transmission": "Single-speed",
+          "ex_showroom_price_inr": 5470000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": 66.4,
+            "power_bhp": 204.0,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": 531.0,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Euro NCAP)",
+              "adas": true,
+              "abs": true,
+              "esc": true,
+              "camera": "360-degree"
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "Panoramic",
+              "climate_control": true,
+              "rear_ac_vents": true,
+              "powered_seats": true
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.bmw.in"
+        },
+        {
+          "variant_id": "bmw-ix1-xdrive30-m-sport",
+          "variant_name": "xDrive30 M Sport",
+          "fuel_type": "Electric",
+          "transmission": "Single-speed",
+          "ex_showroom_price_inr": 6690000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": 66.4,
+            "power_bhp": 313.0,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": 440.0,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Euro NCAP)",
+              "adas": true,
+              "abs": true,
+              "esc": true,
+              "camera": "360-degree"
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "Panoramic",
+              "climate_control": true,
+              "rear_ac_vents": true,
+              "powered_seats": true
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.bmw.in"
+        }
+      ]
+    },
+    {
+      "id": "bmw-3-series-gran-limousine",
+      "name": "3 Series Gran Limousine",
+      "body_type": "Sedan",
+      "status": "on_sale",
+      "price_min": 6270000,
+      "price_max": 6420000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/2019_BMW_318d_SE_Automatic_2.0_Front.jpg/960px-2019_BMW_318d_SE_Automatic_2.0_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "bmw-3-series-gran-limousine-alpine-white",
+          "name": "Alpine White",
+          "hex": "#F4F4F0",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-330li-m-sport",
+            "bmw-320ld-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-3-series-gran-limousine-black-sapphire",
+          "name": "Black Sapphire",
+          "hex": "#181A1F",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-330li-m-sport",
+            "bmw-320ld-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-3-series-gran-limousine-mineral-white",
+          "name": "Mineral White",
+          "hex": "#EAEBE6",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-330li-m-sport",
+            "bmw-320ld-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-3-series-gran-limousine-portimao-blue",
+          "name": "M Portimao Blue",
+          "hex": "#1D4989",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-330li-m-sport",
+            "bmw-320ld-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-3-series-gran-limousine-skyscraper-grey",
+          "name": "Skyscraper Grey",
+          "hex": "#7D8287",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-330li-m-sport",
+            "bmw-320ld-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-3-series-gran-limousine-frozen-pure-grey",
+          "name": "Frozen Pure Grey",
+          "hex": "#6C7076",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "BMW Individual",
+          "available_in_variants": [
+            "bmw-320ld-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-3-series-gran-limousine-frozen-portimao-blue",
+          "name": "Frozen Portimao Blue",
+          "hex": "#24548C",
+          "finish": "satin",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "BMW Individual",
+          "available_in_variants": [
+            "bmw-320ld-m-sport"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "bmw-330li-m-sport",
+          "variant_name": "330Li M Sport",
+          "fuel_type": "Petrol",
+          "transmission": "8-Speed Steptronic AT",
+          "ex_showroom_price_inr": 6270000,
+          "specs": {
+            "engine_cc": 1998,
+            "battery_kwh": null,
+            "power_bhp": 258.0,
+            "torque_nm": 400.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 480,
+            "ground_clearance_mm": 135,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Euro NCAP)",
+              "adas": null,
+              "abs": true,
+              "esc": true,
+              "camera": "360-degree"
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "Panoramic",
+              "climate_control": true,
+              "rear_ac_vents": true,
+              "powered_seats": true
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.bmw.in"
+        },
+        {
+          "variant_id": "bmw-320ld-m-sport",
+          "variant_name": "320Ld M Sport",
+          "fuel_type": "Diesel",
+          "transmission": "8-Speed Steptronic AT",
+          "ex_showroom_price_inr": 6420000,
+          "specs": {
+            "engine_cc": 1998,
+            "battery_kwh": null,
+            "power_bhp": 188.0,
+            "torque_nm": 400.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 480,
+            "ground_clearance_mm": 135,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Euro NCAP)",
+              "adas": null,
+              "abs": true,
+              "esc": true,
+              "camera": "360-degree"
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "Panoramic",
+              "climate_control": true,
+              "rear_ac_vents": true,
+              "powered_seats": true
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.bmw.in"
+        }
+      ]
+    },
+    {
+      "id": "bmw-m340i",
+      "name": "M340i",
+      "body_type": "Sedan",
+      "status": "on_sale",
+      "price_min": 7780000,
+      "price_max": 7780000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/2019_BMW_318d_SE_Automatic_2.0_Front.jpg/960px-2019_BMW_318d_SE_Automatic_2.0_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "bmw-m340i-alpine-white",
+          "name": "Alpine White",
+          "hex": "#F4F4F0",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-m340i-xdrive"
+          ]
+        },
+        {
+          "colour_id": "bmw-m340i-black-sapphire",
+          "name": "Black Sapphire",
+          "hex": "#181A1F",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-m340i-xdrive"
+          ]
+        },
+        {
+          "colour_id": "bmw-m340i-mineral-white",
+          "name": "Mineral White",
+          "hex": "#EAEBE6",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-m340i-xdrive"
+          ]
+        },
+        {
+          "colour_id": "bmw-m340i-portimao-blue",
+          "name": "M Portimao Blue",
+          "hex": "#1D4989",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-m340i-xdrive"
+          ]
+        },
+        {
+          "colour_id": "bmw-m340i-skyscraper-grey",
+          "name": "Skyscraper Grey",
+          "hex": "#7D8287",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-m340i-xdrive"
+          ]
+        },
+        {
+          "colour_id": "bmw-m340i-frozen-pure-grey",
+          "name": "Frozen Pure Grey",
+          "hex": "#6C7076",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "BMW Individual",
+          "available_in_variants": [
+            "bmw-m340i-xdrive"
+          ]
+        },
+        {
+          "colour_id": "bmw-m340i-frozen-portimao-blue",
+          "name": "Frozen Portimao Blue",
+          "hex": "#24548C",
+          "finish": "satin",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "BMW Individual",
+          "available_in_variants": [
+            "bmw-m340i-xdrive"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "bmw-m340i-xdrive",
+          "variant_name": "M340i xDrive",
+          "fuel_type": "Mild Hybrid",
+          "transmission": "8-Speed Steptronic Sport AT",
+          "ex_showroom_price_inr": 7780000,
+          "specs": {
+            "engine_cc": 2998,
+            "battery_kwh": null,
+            "power_bhp": 369.0,
+            "torque_nm": 500.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 480,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Euro NCAP)",
+              "adas": true,
+              "abs": true,
+              "esc": true,
+              "camera": "360-degree"
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "Single-pane",
+              "climate_control": true,
+              "rear_ac_vents": true,
+              "powered_seats": true
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.bmw.in"
+        }
+      ]
+    },
+    {
+      "id": "bmw-x3",
+      "name": "X3",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 6990000,
+      "price_max": 7820000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/BMW_G45_20_IMG_3794.jpg/960px-BMW_G45_20_IMG_3794.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "bmw-x3-alpine-white",
+          "name": "Alpine White",
+          "hex": "#F4F4F0",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-x3-xdrive20-m-sport",
+            "bmw-x3-xdrive30-m-sport-pro",
+            "bmw-x3-xdrive20d-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-x3-black-sapphire",
+          "name": "Black Sapphire",
+          "hex": "#181A1F",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-x3-xdrive20-m-sport",
+            "bmw-x3-xdrive30-m-sport-pro",
+            "bmw-x3-xdrive20d-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-x3-mineral-white",
+          "name": "Mineral White",
+          "hex": "#EAEBE6",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-x3-xdrive20-m-sport",
+            "bmw-x3-xdrive30-m-sport-pro",
+            "bmw-x3-xdrive20d-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-x3-portimao-blue",
+          "name": "M Portimao Blue",
+          "hex": "#1D4989",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-x3-xdrive20-m-sport",
+            "bmw-x3-xdrive30-m-sport-pro",
+            "bmw-x3-xdrive20d-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-x3-skyscraper-grey",
+          "name": "Skyscraper Grey",
+          "hex": "#7D8287",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-x3-xdrive20-m-sport",
+            "bmw-x3-xdrive30-m-sport-pro",
+            "bmw-x3-xdrive20d-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-x3-frozen-pure-grey",
+          "name": "Frozen Pure Grey",
+          "hex": "#6C7076",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "BMW Individual",
+          "available_in_variants": [
+            "bmw-x3-xdrive20-m-sport",
+            "bmw-x3-xdrive30-m-sport-pro",
+            "bmw-x3-xdrive20d-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-x3-frozen-portimao-blue",
+          "name": "Frozen Portimao Blue",
+          "hex": "#24548C",
+          "finish": "satin",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "BMW Individual",
+          "available_in_variants": [
+            "bmw-x3-xdrive20-m-sport",
+            "bmw-x3-xdrive30-m-sport-pro",
+            "bmw-x3-xdrive20d-m-sport"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "bmw-x3-xdrive20-m-sport",
+          "variant_name": "xDrive20 M Sport",
+          "fuel_type": "Mild Hybrid",
+          "transmission": "8-Speed Steptronic AT",
+          "ex_showroom_price_inr": 6990000,
+          "specs": {
+            "engine_cc": 1998,
+            "battery_kwh": null,
+            "power_bhp": 204.0,
+            "torque_nm": 310.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Euro NCAP)",
+              "adas": true,
+              "abs": true,
+              "esc": true,
+              "camera": "360-degree"
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "Panoramic",
+              "climate_control": true,
+              "rear_ac_vents": true,
+              "powered_seats": true
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.bmw.in"
+        },
+        {
+          "variant_id": "bmw-x3-xdrive30-m-sport-pro",
+          "variant_name": "xDrive30 M Sport Pro",
+          "fuel_type": "Mild Hybrid",
+          "transmission": "8-Speed Steptronic AT",
+          "ex_showroom_price_inr": 7450000,
+          "specs": {
+            "engine_cc": 1998,
+            "battery_kwh": null,
+            "power_bhp": 255.0,
+            "torque_nm": 400.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Euro NCAP)",
+              "adas": true,
+              "abs": true,
+              "esc": true,
+              "camera": "360-degree"
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "Panoramic",
+              "climate_control": true,
+              "rear_ac_vents": true,
+              "powered_seats": true
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.bmw.in"
+        },
+        {
+          "variant_id": "bmw-x3-xdrive20d-m-sport",
+          "variant_name": "xDrive20d M Sport",
+          "fuel_type": "Diesel",
+          "transmission": "8-Speed Steptronic AT",
+          "ex_showroom_price_inr": 7820000,
+          "specs": {
+            "engine_cc": 1995,
+            "battery_kwh": null,
+            "power_bhp": 194.0,
+            "torque_nm": 400.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Euro NCAP)",
+              "adas": true,
+              "abs": true,
+              "esc": true,
+              "camera": "360-degree"
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "Panoramic",
+              "climate_control": true,
+              "rear_ac_vents": true,
+              "powered_seats": true
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.bmw.in"
+        }
+      ]
+    },
+    {
+      "id": "bmw-i4",
+      "name": "i4",
+      "body_type": "Sedan",
+      "status": "on_sale",
+      "price_min": 7250000,
+      "price_max": 7750000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/BMW_i4_IMG_6695.jpg/960px-BMW_i4_IMG_6695.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "bmw-i4-alpine-white",
+          "name": "Alpine White",
+          "hex": "#F4F4F0",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-i4-edrive35-m-sport",
+            "bmw-i4-edrive40-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-i4-black-sapphire",
+          "name": "Black Sapphire",
+          "hex": "#181A1F",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-i4-edrive35-m-sport",
+            "bmw-i4-edrive40-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-i4-mineral-white",
+          "name": "Mineral White",
+          "hex": "#EAEBE6",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-i4-edrive35-m-sport",
+            "bmw-i4-edrive40-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-i4-portimao-blue",
+          "name": "M Portimao Blue",
+          "hex": "#1D4989",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-i4-edrive35-m-sport",
+            "bmw-i4-edrive40-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-i4-skyscraper-grey",
+          "name": "Skyscraper Grey",
+          "hex": "#7D8287",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-i4-edrive35-m-sport",
+            "bmw-i4-edrive40-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-i4-frozen-pure-grey",
+          "name": "Frozen Pure Grey",
+          "hex": "#6C7076",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "BMW Individual",
+          "available_in_variants": [
+            "bmw-i4-edrive35-m-sport",
+            "bmw-i4-edrive40-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-i4-frozen-portimao-blue",
+          "name": "Frozen Portimao Blue",
+          "hex": "#24548C",
+          "finish": "satin",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "BMW Individual",
+          "available_in_variants": [
+            "bmw-i4-edrive35-m-sport",
+            "bmw-i4-edrive40-m-sport"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "bmw-i4-edrive35-m-sport",
+          "variant_name": "eDrive35 M Sport",
+          "fuel_type": "Electric",
+          "transmission": "Single-speed",
+          "ex_showroom_price_inr": 7250000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": 70.2,
+            "power_bhp": 281.0,
+            "torque_nm": 400.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": 483.0,
+            "seating_capacity": 5,
+            "boot_space_litres": 470,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": true,
+              "esc": true,
+              "camera": "360-degree"
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "Single-pane",
+              "climate_control": true,
+              "rear_ac_vents": true,
+              "powered_seats": true
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.bmw.in"
+        },
+        {
+          "variant_id": "bmw-i4-edrive40-m-sport",
+          "variant_name": "eDrive40 M Sport",
+          "fuel_type": "Electric",
+          "transmission": "Single-speed",
+          "ex_showroom_price_inr": 7750000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": 83.9,
+            "power_bhp": 335.0,
+            "torque_nm": 430.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": 590.0,
+            "seating_capacity": 5,
+            "boot_space_litres": 470,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": true,
+              "esc": true,
+              "camera": "360-degree"
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "Single-pane",
+              "climate_control": true,
+              "rear_ac_vents": true,
+              "powered_seats": true
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.bmw.in"
+        }
+      ]
+    },
+    {
+      "id": "bmw-5-series-lwb",
+      "name": "5 Series LWB",
+      "body_type": "Sedan",
+      "status": "on_sale",
+      "price_min": 7580000,
+      "price_max": 7580000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/BMW_G60_520i_1X7A2443.jpg/960px-BMW_G60_520i_1X7A2443.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "bmw-5-series-lwb-alpine-white",
+          "name": "Alpine White",
+          "hex": "#F4F4F0",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-530li-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-5-series-lwb-black-sapphire",
+          "name": "Black Sapphire",
+          "hex": "#181A1F",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-530li-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-5-series-lwb-mineral-white",
+          "name": "Mineral White",
+          "hex": "#EAEBE6",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-530li-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-5-series-lwb-portimao-blue",
+          "name": "M Portimao Blue",
+          "hex": "#1D4989",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-530li-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-5-series-lwb-skyscraper-grey",
+          "name": "Skyscraper Grey",
+          "hex": "#7D8287",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-530li-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-5-series-lwb-frozen-pure-grey",
+          "name": "Frozen Pure Grey",
+          "hex": "#6C7076",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "BMW Individual",
+          "available_in_variants": [
+            "bmw-530li-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-5-series-lwb-frozen-portimao-blue",
+          "name": "Frozen Portimao Blue",
+          "hex": "#24548C",
+          "finish": "satin",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "BMW Individual",
+          "available_in_variants": [
+            "bmw-530li-m-sport"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "bmw-530li-m-sport",
+          "variant_name": "530Li M Sport LWB",
+          "fuel_type": "Mild Hybrid",
+          "transmission": "8-Speed Steptronic AT",
+          "ex_showroom_price_inr": 7580000,
+          "specs": {
+            "engine_cc": 1998,
+            "battery_kwh": null,
+            "power_bhp": 255.0,
+            "torque_nm": 400.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Euro NCAP)",
+              "adas": true,
+              "abs": true,
+              "esc": true,
+              "camera": "360-degree"
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "Panoramic",
+              "climate_control": true,
+              "rear_ac_vents": true,
+              "powered_seats": true
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.bmw.in"
+        }
+      ]
+    },
+    {
+      "id": "bmw-i5",
+      "name": "i5",
+      "body_type": "Sedan",
+      "status": "on_sale",
+      "price_min": 7960000,
+      "price_max": 12000000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/BMW_G60_520i_1X7A2443.jpg/960px-BMW_G60_520i_1X7A2443.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "bmw-i5-alpine-white",
+          "name": "Alpine White",
+          "hex": "#F4F4F0",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-i5-lwb-edrive40",
+            "bmw-i5-m60-xdrive"
+          ]
+        },
+        {
+          "colour_id": "bmw-i5-black-sapphire",
+          "name": "Black Sapphire",
+          "hex": "#181A1F",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-i5-lwb-edrive40",
+            "bmw-i5-m60-xdrive"
+          ]
+        },
+        {
+          "colour_id": "bmw-i5-mineral-white",
+          "name": "Mineral White",
+          "hex": "#EAEBE6",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-i5-lwb-edrive40",
+            "bmw-i5-m60-xdrive"
+          ]
+        },
+        {
+          "colour_id": "bmw-i5-portimao-blue",
+          "name": "M Portimao Blue",
+          "hex": "#1D4989",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-i5-lwb-edrive40",
+            "bmw-i5-m60-xdrive"
+          ]
+        },
+        {
+          "colour_id": "bmw-i5-skyscraper-grey",
+          "name": "Skyscraper Grey",
+          "hex": "#7D8287",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-i5-lwb-edrive40",
+            "bmw-i5-m60-xdrive"
+          ]
+        },
+        {
+          "colour_id": "bmw-i5-frozen-pure-grey",
+          "name": "Frozen Pure Grey",
+          "hex": "#6C7076",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "BMW Individual",
+          "available_in_variants": [
+            "bmw-i5-lwb-edrive40",
+            "bmw-i5-m60-xdrive"
+          ]
+        },
+        {
+          "colour_id": "bmw-i5-frozen-portimao-blue",
+          "name": "Frozen Portimao Blue",
+          "hex": "#24548C",
+          "finish": "satin",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "BMW Individual",
+          "available_in_variants": [
+            "bmw-i5-lwb-edrive40",
+            "bmw-i5-m60-xdrive"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "bmw-i5-lwb-edrive40",
+          "variant_name": "i5 LWB eDrive40",
+          "fuel_type": "Electric",
+          "transmission": "Single-speed",
+          "ex_showroom_price_inr": 7960000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": 81.6,
+            "power_bhp": 268.0,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": 669.0,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Euro NCAP)",
+              "adas": true,
+              "abs": true,
+              "esc": true,
+              "camera": "360-degree"
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "Panoramic",
+              "climate_control": true,
+              "rear_ac_vents": true,
+              "powered_seats": true
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.bmw.in"
+        },
+        {
+          "variant_id": "bmw-i5-m60-xdrive",
+          "variant_name": "i5 M60 xDrive",
+          "fuel_type": "Electric",
+          "transmission": "Single-speed",
+          "ex_showroom_price_inr": 12000000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": 83.9,
+            "power_bhp": 593.0,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": 516.0,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Euro NCAP)",
+              "adas": true,
+              "abs": true,
+              "esc": true,
+              "camera": "360-degree"
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "Panoramic",
+              "climate_control": true,
+              "rear_ac_vents": true,
+              "powered_seats": true
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.bmw.in"
+        }
+      ]
+    },
+    {
+      "id": "bmw-z4",
+      "name": "Z4 Roadster",
+      "body_type": "Convertible",
+      "status": "on_sale",
+      "price_min": 9050000,
+      "price_max": 9520000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/2019_BMW_Z4_M40i_Front.jpg/960px-2019_BMW_Z4_M40i_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "bmw-z4-alpine-white",
+          "name": "Alpine White",
+          "hex": "#F4F4F0",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-z4-m40i-at",
+            "bmw-z4-m40i-pure-impulse"
+          ]
+        },
+        {
+          "colour_id": "bmw-z4-black-sapphire",
+          "name": "Black Sapphire",
+          "hex": "#181A1F",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-z4-m40i-at",
+            "bmw-z4-m40i-pure-impulse"
+          ]
+        },
+        {
+          "colour_id": "bmw-z4-mineral-white",
+          "name": "Mineral White",
+          "hex": "#EAEBE6",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-z4-m40i-at",
+            "bmw-z4-m40i-pure-impulse"
+          ]
+        },
+        {
+          "colour_id": "bmw-z4-portimao-blue",
+          "name": "M Portimao Blue",
+          "hex": "#1D4989",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-z4-m40i-at",
+            "bmw-z4-m40i-pure-impulse"
+          ]
+        },
+        {
+          "colour_id": "bmw-z4-skyscraper-grey",
+          "name": "Skyscraper Grey",
+          "hex": "#7D8287",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-z4-m40i-at",
+            "bmw-z4-m40i-pure-impulse"
+          ]
+        },
+        {
+          "colour_id": "bmw-z4-frozen-pure-grey",
+          "name": "Frozen Pure Grey",
+          "hex": "#6C7076",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "BMW Individual",
+          "available_in_variants": [
+            "bmw-z4-m40i-at",
+            "bmw-z4-m40i-pure-impulse"
+          ]
+        },
+        {
+          "colour_id": "bmw-z4-frozen-portimao-blue",
+          "name": "Frozen Portimao Blue",
+          "hex": "#24548C",
+          "finish": "satin",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "BMW Individual",
+          "available_in_variants": [
+            "bmw-z4-m40i-at",
+            "bmw-z4-m40i-pure-impulse"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "bmw-z4-m40i-at",
+          "variant_name": "M40i Automatic",
+          "fuel_type": "Petrol",
+          "transmission": "8-Speed Steptronic Sport AT",
+          "ex_showroom_price_inr": 9050000,
+          "specs": {
+            "engine_cc": 2998,
+            "battery_kwh": null,
+            "power_bhp": 335.0,
+            "torque_nm": 500.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 2,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": true,
+              "esc": true,
+              "camera": "Rear"
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "Convertible Soft Top",
+              "climate_control": true,
+              "rear_ac_vents": null,
+              "powered_seats": true
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.bmw.in"
+        },
+        {
+          "variant_id": "bmw-z4-m40i-pure-impulse",
+          "variant_name": "M40i Pure Impulse Manual",
+          "fuel_type": "Petrol",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 9520000,
+          "specs": {
+            "engine_cc": 2998,
+            "battery_kwh": null,
+            "power_bhp": 335.0,
+            "torque_nm": 500.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 2,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": true,
+              "esc": true,
+              "camera": "Rear"
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "Convertible Soft Top",
+              "climate_control": true,
+              "rear_ac_vents": null,
+              "powered_seats": true
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.bmw.in"
+        }
+      ]
+    },
+    {
+      "id": "bmw-x5",
+      "name": "X5",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 9520000,
+      "price_max": 10800000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_BMW_X5_M50d_Automatic_3.0.jpg/960px-2019_BMW_X5_M50d_Automatic_3.0.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "bmw-x5-alpine-white",
+          "name": "Alpine White",
+          "hex": "#F4F4F0",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-x5-xdrive40i-xline",
+            "bmw-x5-xdrive30d-xline",
+            "bmw-x5-xdrive40i-m-sport-pro",
+            "bmw-x5-xdrive30d-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-x5-black-sapphire",
+          "name": "Black Sapphire",
+          "hex": "#181A1F",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-x5-xdrive40i-xline",
+            "bmw-x5-xdrive30d-xline",
+            "bmw-x5-xdrive40i-m-sport-pro",
+            "bmw-x5-xdrive30d-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-x5-mineral-white",
+          "name": "Mineral White",
+          "hex": "#EAEBE6",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-x5-xdrive40i-xline",
+            "bmw-x5-xdrive30d-xline",
+            "bmw-x5-xdrive40i-m-sport-pro",
+            "bmw-x5-xdrive30d-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-x5-portimao-blue",
+          "name": "M Portimao Blue",
+          "hex": "#1D4989",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-x5-xdrive40i-xline",
+            "bmw-x5-xdrive30d-xline",
+            "bmw-x5-xdrive40i-m-sport-pro",
+            "bmw-x5-xdrive30d-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-x5-skyscraper-grey",
+          "name": "Skyscraper Grey",
+          "hex": "#7D8287",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-x5-xdrive40i-xline",
+            "bmw-x5-xdrive30d-xline",
+            "bmw-x5-xdrive40i-m-sport-pro",
+            "bmw-x5-xdrive30d-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-x5-frozen-pure-grey",
+          "name": "Frozen Pure Grey",
+          "hex": "#6C7076",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "BMW Individual",
+          "available_in_variants": [
+            "bmw-x5-xdrive40i-xline",
+            "bmw-x5-xdrive30d-xline",
+            "bmw-x5-xdrive40i-m-sport-pro",
+            "bmw-x5-xdrive30d-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-x5-frozen-portimao-blue",
+          "name": "Frozen Portimao Blue",
+          "hex": "#24548C",
+          "finish": "satin",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "BMW Individual",
+          "available_in_variants": [
+            "bmw-x5-xdrive40i-xline",
+            "bmw-x5-xdrive30d-xline",
+            "bmw-x5-xdrive40i-m-sport-pro",
+            "bmw-x5-xdrive30d-m-sport"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "bmw-x5-xdrive40i-xline",
+          "variant_name": "xDrive40i xLine",
+          "fuel_type": "Mild Hybrid",
+          "transmission": "8-Speed Steptronic AT",
+          "ex_showroom_price_inr": 9520000,
+          "specs": {
+            "engine_cc": 2998,
+            "battery_kwh": null,
+            "power_bhp": 375.0,
+            "torque_nm": 520.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 650,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "",
+              "adas": true,
+              "abs": true,
+              "esc": true,
+              "camera": "360-degree"
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "Panoramic",
+              "climate_control": true,
+              "rear_ac_vents": true,
+              "powered_seats": true
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.bmw.in"
+        },
+        {
+          "variant_id": "bmw-x5-xdrive30d-xline",
+          "variant_name": "xDrive30d xLine",
+          "fuel_type": "Diesel",
+          "transmission": "8-Speed Steptronic AT",
+          "ex_showroom_price_inr": 9720000,
+          "specs": {
+            "engine_cc": 2993,
+            "battery_kwh": null,
+            "power_bhp": 282.0,
+            "torque_nm": 650.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 650,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "",
+              "adas": true,
+              "abs": true,
+              "esc": true,
+              "camera": "360-degree"
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "Panoramic",
+              "climate_control": true,
+              "rear_ac_vents": true,
+              "powered_seats": true
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.bmw.in"
+        },
+        {
+          "variant_id": "bmw-x5-xdrive40i-m-sport-pro",
+          "variant_name": "xDrive40i M Sport Pro",
+          "fuel_type": "Mild Hybrid",
+          "transmission": "8-Speed Steptronic AT",
+          "ex_showroom_price_inr": 10600000,
+          "specs": {
+            "engine_cc": 2998,
+            "battery_kwh": null,
+            "power_bhp": 375.0,
+            "torque_nm": 520.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 650,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "",
+              "adas": true,
+              "abs": true,
+              "esc": true,
+              "camera": "360-degree"
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "Panoramic",
+              "climate_control": true,
+              "rear_ac_vents": true,
+              "powered_seats": true
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.bmw.in"
+        },
+        {
+          "variant_id": "bmw-x5-xdrive30d-m-sport",
+          "variant_name": "xDrive30d M Sport",
+          "fuel_type": "Diesel",
+          "transmission": "8-Speed Steptronic AT",
+          "ex_showroom_price_inr": 10800000,
+          "specs": {
+            "engine_cc": 2993,
+            "battery_kwh": null,
+            "power_bhp": 282.0,
+            "torque_nm": 650.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 650,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "",
+              "adas": true,
+              "abs": true,
+              "esc": true,
+              "camera": "360-degree"
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "Panoramic",
+              "climate_control": true,
+              "rear_ac_vents": true,
+              "powered_seats": true
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.bmw.in"
+        }
+      ]
+    },
+    {
+      "id": "bmw-m2",
+      "name": "M2",
+      "body_type": "Coupe",
+      "status": "on_sale",
+      "price_min": 10300000,
+      "price_max": 10400000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/BMW_G87_M2_1X7A1838.jpg/960px-BMW_G87_M2_1X7A1838.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "bmw-m2-alpine-white",
+          "name": "Alpine White",
+          "hex": "#F4F4F0",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-m2-coupe-mt",
+            "bmw-m2-coupe-at"
+          ]
+        },
+        {
+          "colour_id": "bmw-m2-black-sapphire",
+          "name": "Black Sapphire",
+          "hex": "#181A1F",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-m2-coupe-mt",
+            "bmw-m2-coupe-at"
+          ]
+        },
+        {
+          "colour_id": "bmw-m2-mineral-white",
+          "name": "Mineral White",
+          "hex": "#EAEBE6",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-m2-coupe-mt",
+            "bmw-m2-coupe-at"
+          ]
+        },
+        {
+          "colour_id": "bmw-m2-portimao-blue",
+          "name": "M Portimao Blue",
+          "hex": "#1D4989",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-m2-coupe-mt",
+            "bmw-m2-coupe-at"
+          ]
+        },
+        {
+          "colour_id": "bmw-m2-skyscraper-grey",
+          "name": "Skyscraper Grey",
+          "hex": "#7D8287",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-m2-coupe-mt",
+            "bmw-m2-coupe-at"
+          ]
+        },
+        {
+          "colour_id": "bmw-m2-frozen-pure-grey",
+          "name": "Frozen Pure Grey",
+          "hex": "#6C7076",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "BMW Individual",
+          "available_in_variants": [
+            "bmw-m2-coupe-mt",
+            "bmw-m2-coupe-at"
+          ]
+        },
+        {
+          "colour_id": "bmw-m2-frozen-portimao-blue",
+          "name": "Frozen Portimao Blue",
+          "hex": "#24548C",
+          "finish": "satin",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "BMW Individual",
+          "available_in_variants": [
+            "bmw-m2-coupe-mt",
+            "bmw-m2-coupe-at"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "bmw-m2-coupe-mt",
+          "variant_name": "M2 Coupe Manual",
+          "fuel_type": "Petrol",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 10300000,
+          "specs": {
+            "engine_cc": 2993,
+            "battery_kwh": null,
+            "power_bhp": 473.0,
+            "torque_nm": 550.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 4,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": true,
+              "esc": true,
+              "camera": "Rear"
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": true,
+              "rear_ac_vents": true,
+              "powered_seats": true
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.bmw.in"
+        },
+        {
+          "variant_id": "bmw-m2-coupe-at",
+          "variant_name": "M2 Coupe Automatic",
+          "fuel_type": "Petrol",
+          "transmission": "8-Speed M Steptronic AT",
+          "ex_showroom_price_inr": 10400000,
+          "specs": {
+            "engine_cc": 2993,
+            "battery_kwh": null,
+            "power_bhp": 473.0,
+            "torque_nm": 600.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 4,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": true,
+              "esc": true,
+              "camera": "Rear"
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": true,
+              "rear_ac_vents": true,
+              "powered_seats": true
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.bmw.in"
+        }
+      ]
+    },
+    {
+      "id": "bmw-x7",
+      "name": "X7",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 12700000,
+      "price_max": 13900000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/BMW_G07_1X7A1696.jpg/960px-BMW_G07_1X7A1696.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "bmw-x7-alpine-white",
+          "name": "Alpine White",
+          "hex": "#F4F4F0",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-x7-xdrive40i-m-sport",
+            "bmw-x7-xdrive40d-dpe",
+            "bmw-x7-xdrive40i-m-sport-sig",
+            "bmw-x7-xdrive40d-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-x7-black-sapphire",
+          "name": "Black Sapphire",
+          "hex": "#181A1F",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-x7-xdrive40i-m-sport",
+            "bmw-x7-xdrive40d-dpe",
+            "bmw-x7-xdrive40i-m-sport-sig",
+            "bmw-x7-xdrive40d-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-x7-mineral-white",
+          "name": "Mineral White",
+          "hex": "#EAEBE6",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-x7-xdrive40i-m-sport",
+            "bmw-x7-xdrive40d-dpe",
+            "bmw-x7-xdrive40i-m-sport-sig",
+            "bmw-x7-xdrive40d-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-x7-portimao-blue",
+          "name": "M Portimao Blue",
+          "hex": "#1D4989",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-x7-xdrive40i-m-sport",
+            "bmw-x7-xdrive40d-dpe",
+            "bmw-x7-xdrive40i-m-sport-sig",
+            "bmw-x7-xdrive40d-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-x7-skyscraper-grey",
+          "name": "Skyscraper Grey",
+          "hex": "#7D8287",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-x7-xdrive40i-m-sport",
+            "bmw-x7-xdrive40d-dpe",
+            "bmw-x7-xdrive40i-m-sport-sig",
+            "bmw-x7-xdrive40d-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-x7-frozen-pure-grey",
+          "name": "Frozen Pure Grey",
+          "hex": "#6C7076",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "BMW Individual",
+          "available_in_variants": [
+            "bmw-x7-xdrive40i-m-sport",
+            "bmw-x7-xdrive40d-dpe",
+            "bmw-x7-xdrive40i-m-sport-sig",
+            "bmw-x7-xdrive40d-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-x7-frozen-portimao-blue",
+          "name": "Frozen Portimao Blue",
+          "hex": "#24548C",
+          "finish": "satin",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "BMW Individual",
+          "available_in_variants": [
+            "bmw-x7-xdrive40i-m-sport",
+            "bmw-x7-xdrive40d-dpe",
+            "bmw-x7-xdrive40i-m-sport-sig",
+            "bmw-x7-xdrive40d-m-sport"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "bmw-x7-xdrive40i-m-sport",
+          "variant_name": "xDrive40i M Sport",
+          "fuel_type": "Mild Hybrid",
+          "transmission": "8-Speed Steptronic AT",
+          "ex_showroom_price_inr": 12700000,
+          "specs": {
+            "engine_cc": 2998,
+            "battery_kwh": null,
+            "power_bhp": 375.0,
+            "torque_nm": 520.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 6,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "",
+              "adas": true,
+              "abs": true,
+              "esc": true,
+              "camera": "360-degree"
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "Panoramic",
+              "climate_control": true,
+              "rear_ac_vents": true,
+              "powered_seats": true
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.bmw.in"
+        },
+        {
+          "variant_id": "bmw-x7-xdrive40d-dpe",
+          "variant_name": "xDrive40d Design Pure Excellence",
+          "fuel_type": "Diesel",
+          "transmission": "8-Speed Steptronic AT",
+          "ex_showroom_price_inr": 13000000,
+          "specs": {
+            "engine_cc": 2993,
+            "battery_kwh": null,
+            "power_bhp": 335.0,
+            "torque_nm": 700.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 6,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "",
+              "adas": true,
+              "abs": true,
+              "esc": true,
+              "camera": "360-degree"
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "Panoramic",
+              "climate_control": true,
+              "rear_ac_vents": true,
+              "powered_seats": true
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.bmw.in"
+        },
+        {
+          "variant_id": "bmw-x7-xdrive40i-m-sport-sig",
+          "variant_name": "xDrive40i M Sport Signature",
+          "fuel_type": "Mild Hybrid",
+          "transmission": "8-Speed Steptronic AT",
+          "ex_showroom_price_inr": 13300000,
+          "specs": {
+            "engine_cc": 2998,
+            "battery_kwh": null,
+            "power_bhp": 381.0,
+            "torque_nm": 540.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 6,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "",
+              "adas": true,
+              "abs": true,
+              "esc": true,
+              "camera": "360-degree"
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "Panoramic",
+              "climate_control": true,
+              "rear_ac_vents": true,
+              "powered_seats": true
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.bmw.in"
+        },
+        {
+          "variant_id": "bmw-x7-xdrive40d-m-sport",
+          "variant_name": "xDrive40d M Sport",
+          "fuel_type": "Diesel",
+          "transmission": "8-Speed Steptronic AT",
+          "ex_showroom_price_inr": 13900000,
+          "specs": {
+            "engine_cc": 2993,
+            "battery_kwh": null,
+            "power_bhp": 340.0,
+            "torque_nm": 700.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 6,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "",
+              "adas": true,
+              "abs": true,
+              "esc": true,
+              "camera": "360-degree"
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "Panoramic",
+              "climate_control": true,
+              "rear_ac_vents": true,
+              "powered_seats": true
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.bmw.in"
+        }
+      ]
+    },
+    {
+      "id": "bmw-ix",
+      "name": "iX",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 14000000,
+      "price_max": 14000000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/BMW_iX_IAA_2021_1X7A0204.jpg/960px-BMW_iX_IAA_2021_1X7A0204.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "bmw-ix-alpine-white",
+          "name": "Alpine White",
+          "hex": "#F4F4F0",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-ix-xdrive50"
+          ]
+        },
+        {
+          "colour_id": "bmw-ix-black-sapphire",
+          "name": "Black Sapphire",
+          "hex": "#181A1F",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-ix-xdrive50"
+          ]
+        },
+        {
+          "colour_id": "bmw-ix-mineral-white",
+          "name": "Mineral White",
+          "hex": "#EAEBE6",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-ix-xdrive50"
+          ]
+        },
+        {
+          "colour_id": "bmw-ix-portimao-blue",
+          "name": "M Portimao Blue",
+          "hex": "#1D4989",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-ix-xdrive50"
+          ]
+        },
+        {
+          "colour_id": "bmw-ix-skyscraper-grey",
+          "name": "Skyscraper Grey",
+          "hex": "#7D8287",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-ix-xdrive50"
+          ]
+        },
+        {
+          "colour_id": "bmw-ix-frozen-pure-grey",
+          "name": "Frozen Pure Grey",
+          "hex": "#6C7076",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "BMW Individual",
+          "available_in_variants": [
+            "bmw-ix-xdrive50"
+          ]
+        },
+        {
+          "colour_id": "bmw-ix-frozen-portimao-blue",
+          "name": "Frozen Portimao Blue",
+          "hex": "#24548C",
+          "finish": "satin",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "BMW Individual",
+          "available_in_variants": [
+            "bmw-ix-xdrive50"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "bmw-ix-xdrive50",
+          "variant_name": "xDrive50",
+          "fuel_type": "Electric",
+          "transmission": "Single-speed",
+          "ex_showroom_price_inr": 14000000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": 111.5,
+            "power_bhp": 516.0,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": 635.0,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Euro NCAP)",
+              "adas": true,
+              "abs": true,
+              "esc": true,
+              "camera": "360-degree"
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "Panoramic",
+              "climate_control": true,
+              "rear_ac_vents": true,
+              "powered_seats": true
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.bmw.in"
+        }
+      ]
+    },
+    {
+      "id": "bmw-m4",
+      "name": "M4 Competition",
+      "body_type": "Coupe",
+      "status": "on_sale",
+      "price_min": 15200000,
+      "price_max": 17900000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/2021_BMW_M4_Competition_Automatic_3.0_Front.jpg/960px-2021_BMW_M4_Competition_Automatic_3.0_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "bmw-m4-alpine-white",
+          "name": "Alpine White",
+          "hex": "#F4F4F0",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-m4-competition-xdrive",
+            "bmw-m4-cs"
+          ]
+        },
+        {
+          "colour_id": "bmw-m4-black-sapphire",
+          "name": "Black Sapphire",
+          "hex": "#181A1F",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-m4-competition-xdrive",
+            "bmw-m4-cs"
+          ]
+        },
+        {
+          "colour_id": "bmw-m4-mineral-white",
+          "name": "Mineral White",
+          "hex": "#EAEBE6",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-m4-competition-xdrive",
+            "bmw-m4-cs"
+          ]
+        },
+        {
+          "colour_id": "bmw-m4-portimao-blue",
+          "name": "M Portimao Blue",
+          "hex": "#1D4989",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-m4-competition-xdrive",
+            "bmw-m4-cs"
+          ]
+        },
+        {
+          "colour_id": "bmw-m4-skyscraper-grey",
+          "name": "Skyscraper Grey",
+          "hex": "#7D8287",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-m4-competition-xdrive",
+            "bmw-m4-cs"
+          ]
+        },
+        {
+          "colour_id": "bmw-m4-frozen-pure-grey",
+          "name": "Frozen Pure Grey",
+          "hex": "#6C7076",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "BMW Individual",
+          "available_in_variants": [
+            "bmw-m4-competition-xdrive",
+            "bmw-m4-cs"
+          ]
+        },
+        {
+          "colour_id": "bmw-m4-frozen-portimao-blue",
+          "name": "Frozen Portimao Blue",
+          "hex": "#24548C",
+          "finish": "satin",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "BMW Individual",
+          "available_in_variants": [
+            "bmw-m4-competition-xdrive",
+            "bmw-m4-cs"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "bmw-m4-competition-xdrive",
+          "variant_name": "M4 Competition M xDrive",
+          "fuel_type": "Petrol",
+          "transmission": "8-Speed M Steptronic AT",
+          "ex_showroom_price_inr": 15200000,
+          "specs": {
+            "engine_cc": 2993,
+            "battery_kwh": null,
+            "power_bhp": 523.0,
+            "torque_nm": 650.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 4,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": true,
+              "esc": true,
+              "camera": "360-degree"
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": true,
+              "rear_ac_vents": true,
+              "powered_seats": true
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.bmw.in"
+        },
+        {
+          "variant_id": "bmw-m4-cs",
+          "variant_name": "M4 CS",
+          "fuel_type": "Petrol",
+          "transmission": "8-Speed M Steptronic AT",
+          "ex_showroom_price_inr": 17900000,
+          "specs": {
+            "engine_cc": 2993,
+            "battery_kwh": null,
+            "power_bhp": 523.0,
+            "torque_nm": 650.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 4,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": true,
+              "esc": true,
+              "camera": "360-degree"
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": true,
+              "rear_ac_vents": true,
+              "powered_seats": true
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.bmw.in"
+        }
+      ]
+    },
+    {
+      "id": "bmw-7-series",
+      "name": "7 Series",
+      "body_type": "Sedan",
+      "status": "on_sale",
+      "price_min": 19500000,
+      "price_max": 19500000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/BMW_730d_%28G11%2C_Facelift%29_%E2%80%93_f_16012021.jpg/960px-BMW_730d_%28G11%2C_Facelift%29_%E2%80%93_f_16012021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "bmw-7-series-alpine-white",
+          "name": "Alpine White",
+          "hex": "#F4F4F0",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-740i-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-7-series-black-sapphire",
+          "name": "Black Sapphire",
+          "hex": "#181A1F",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-740i-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-7-series-mineral-white",
+          "name": "Mineral White",
+          "hex": "#EAEBE6",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-740i-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-7-series-portimao-blue",
+          "name": "M Portimao Blue",
+          "hex": "#1D4989",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-740i-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-7-series-skyscraper-grey",
+          "name": "Skyscraper Grey",
+          "hex": "#7D8287",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-740i-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-7-series-frozen-pure-grey",
+          "name": "Frozen Pure Grey",
+          "hex": "#6C7076",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "BMW Individual",
+          "available_in_variants": [
+            "bmw-740i-m-sport"
+          ]
+        },
+        {
+          "colour_id": "bmw-7-series-frozen-portimao-blue",
+          "name": "Frozen Portimao Blue",
+          "hex": "#24548C",
+          "finish": "satin",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "BMW Individual",
+          "available_in_variants": [
+            "bmw-740i-m-sport"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "bmw-740i-m-sport",
+          "variant_name": "740i M Sport",
+          "fuel_type": "Mild Hybrid",
+          "transmission": "8-Speed Steptronic AT",
+          "ex_showroom_price_inr": 19500000,
+          "specs": {
+            "engine_cc": 2998,
+            "battery_kwh": null,
+            "power_bhp": 381.0,
+            "torque_nm": 520.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "",
+              "adas": true,
+              "abs": true,
+              "esc": true,
+              "camera": "360-degree"
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "Panoramic",
+              "climate_control": true,
+              "rear_ac_vents": true,
+              "powered_seats": true
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.bmw.in"
+        }
+      ]
+    },
+    {
+      "id": "bmw-i7",
+      "name": "i7",
+      "body_type": "Sedan",
+      "status": "on_sale",
+      "price_min": 19500000,
+      "price_max": 26500000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/BMW_G70_M760e_xDrive_DSC_7348.jpg/960px-BMW_G70_M760e_xDrive_DSC_7348.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "bmw-i7-alpine-white",
+          "name": "Alpine White",
+          "hex": "#F4F4F0",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-i7-edrive50",
+            "bmw-i7-m70-xdrive"
+          ]
+        },
+        {
+          "colour_id": "bmw-i7-black-sapphire",
+          "name": "Black Sapphire",
+          "hex": "#181A1F",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-i7-edrive50",
+            "bmw-i7-m70-xdrive"
+          ]
+        },
+        {
+          "colour_id": "bmw-i7-mineral-white",
+          "name": "Mineral White",
+          "hex": "#EAEBE6",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-i7-edrive50",
+            "bmw-i7-m70-xdrive"
+          ]
+        },
+        {
+          "colour_id": "bmw-i7-portimao-blue",
+          "name": "M Portimao Blue",
+          "hex": "#1D4989",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-i7-edrive50",
+            "bmw-i7-m70-xdrive"
+          ]
+        },
+        {
+          "colour_id": "bmw-i7-skyscraper-grey",
+          "name": "Skyscraper Grey",
+          "hex": "#7D8287",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-i7-edrive50",
+            "bmw-i7-m70-xdrive"
+          ]
+        },
+        {
+          "colour_id": "bmw-i7-frozen-pure-grey",
+          "name": "Frozen Pure Grey",
+          "hex": "#6C7076",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "BMW Individual",
+          "available_in_variants": [
+            "bmw-i7-edrive50",
+            "bmw-i7-m70-xdrive"
+          ]
+        },
+        {
+          "colour_id": "bmw-i7-frozen-portimao-blue",
+          "name": "Frozen Portimao Blue",
+          "hex": "#24548C",
+          "finish": "satin",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "BMW Individual",
+          "available_in_variants": [
+            "bmw-i7-edrive50",
+            "bmw-i7-m70-xdrive"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "bmw-i7-edrive50",
+          "variant_name": "eDrive50 M Sport",
+          "fuel_type": "Electric",
+          "transmission": "Single-speed",
+          "ex_showroom_price_inr": 19500000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": 101.7,
+            "power_bhp": 449.0,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": 603.0,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "",
+              "adas": true,
+              "abs": true,
+              "esc": true,
+              "camera": "360-degree"
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "Panoramic",
+              "climate_control": true,
+              "rear_ac_vents": true,
+              "powered_seats": true
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.bmw.in"
+        },
+        {
+          "variant_id": "bmw-i7-m70-xdrive",
+          "variant_name": "M70 xDrive",
+          "fuel_type": "Electric",
+          "transmission": "Single-speed",
+          "ex_showroom_price_inr": 26500000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": 101.7,
+            "power_bhp": 650.0,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": 560.0,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "",
+              "adas": true,
+              "abs": true,
+              "esc": true,
+              "camera": "360-degree"
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "Panoramic",
+              "climate_control": true,
+              "rear_ac_vents": true,
+              "powered_seats": true
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.bmw.in"
+        }
+      ]
+    },
+    {
+      "id": "bmw-m5",
+      "name": "M5",
+      "body_type": "Sedan",
+      "status": "on_sale",
+      "price_min": 19900000,
+      "price_max": 19900000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/BMW_M5_%28G90%29_IMG_3266.jpg/960px-BMW_M5_%28G90%29_IMG_3266.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "bmw-m5-alpine-white",
+          "name": "Alpine White",
+          "hex": "#F4F4F0",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-m5-phev-xdrive"
+          ]
+        },
+        {
+          "colour_id": "bmw-m5-black-sapphire",
+          "name": "Black Sapphire",
+          "hex": "#181A1F",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-m5-phev-xdrive"
+          ]
+        },
+        {
+          "colour_id": "bmw-m5-mineral-white",
+          "name": "Mineral White",
+          "hex": "#EAEBE6",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-m5-phev-xdrive"
+          ]
+        },
+        {
+          "colour_id": "bmw-m5-portimao-blue",
+          "name": "M Portimao Blue",
+          "hex": "#1D4989",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-m5-phev-xdrive"
+          ]
+        },
+        {
+          "colour_id": "bmw-m5-skyscraper-grey",
+          "name": "Skyscraper Grey",
+          "hex": "#7D8287",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-m5-phev-xdrive"
+          ]
+        },
+        {
+          "colour_id": "bmw-m5-frozen-pure-grey",
+          "name": "Frozen Pure Grey",
+          "hex": "#6C7076",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "BMW Individual",
+          "available_in_variants": [
+            "bmw-m5-phev-xdrive"
+          ]
+        },
+        {
+          "colour_id": "bmw-m5-frozen-portimao-blue",
+          "name": "Frozen Portimao Blue",
+          "hex": "#24548C",
+          "finish": "satin",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "BMW Individual",
+          "available_in_variants": [
+            "bmw-m5-phev-xdrive"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "bmw-m5-phev-xdrive",
+          "variant_name": "M5 Sedan PHEV",
+          "fuel_type": "Plug-in Hybrid",
+          "transmission": "8-Speed M Steptronic AT",
+          "ex_showroom_price_inr": 19900000,
+          "specs": {
+            "engine_cc": 4395,
+            "battery_kwh": null,
+            "power_bhp": 717.0,
+            "torque_nm": 1000.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "",
+              "adas": true,
+              "abs": true,
+              "esc": true,
+              "camera": "360-degree"
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": true,
+              "rear_ac_vents": true,
+              "powered_seats": true
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.bmw.in"
+        }
+      ]
+    },
+    {
+      "id": "bmw-xm",
+      "name": "XM",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 26000000,
+      "price_max": 31500000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/BMW_XM_%28G09%29_IMG_7778.jpg/960px-BMW_XM_%28G09%29_IMG_7778.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "bmw-xm-alpine-white",
+          "name": "Alpine White",
+          "hex": "#F4F4F0",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-xm-xdrive",
+            "bmw-xm-label"
+          ]
+        },
+        {
+          "colour_id": "bmw-xm-black-sapphire",
+          "name": "Black Sapphire",
+          "hex": "#181A1F",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-xm-xdrive",
+            "bmw-xm-label"
+          ]
+        },
+        {
+          "colour_id": "bmw-xm-mineral-white",
+          "name": "Mineral White",
+          "hex": "#EAEBE6",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-xm-xdrive",
+            "bmw-xm-label"
+          ]
+        },
+        {
+          "colour_id": "bmw-xm-portimao-blue",
+          "name": "M Portimao Blue",
+          "hex": "#1D4989",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-xm-xdrive",
+            "bmw-xm-label"
+          ]
+        },
+        {
+          "colour_id": "bmw-xm-skyscraper-grey",
+          "name": "Skyscraper Grey",
+          "hex": "#7D8287",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "bmw-xm-xdrive",
+            "bmw-xm-label"
+          ]
+        },
+        {
+          "colour_id": "bmw-xm-frozen-pure-grey",
+          "name": "Frozen Pure Grey",
+          "hex": "#6C7076",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "BMW Individual",
+          "available_in_variants": [
+            "bmw-xm-xdrive",
+            "bmw-xm-label"
+          ]
+        },
+        {
+          "colour_id": "bmw-xm-frozen-portimao-blue",
+          "name": "Frozen Portimao Blue",
+          "hex": "#24548C",
+          "finish": "satin",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "BMW Individual",
+          "available_in_variants": [
+            "bmw-xm-xdrive",
+            "bmw-xm-label"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "bmw-xm-xdrive",
+          "variant_name": "XM xDrive PHEV",
+          "fuel_type": "Plug-in Hybrid",
+          "transmission": "8-Speed M Steptronic AT",
+          "ex_showroom_price_inr": 26000000,
+          "specs": {
+            "engine_cc": 4395,
+            "battery_kwh": null,
+            "power_bhp": 644.0,
+            "torque_nm": 800.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "",
+              "adas": true,
+              "abs": true,
+              "esc": true,
+              "camera": "360-degree"
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": true,
+              "rear_ac_vents": true,
+              "powered_seats": true
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.bmw.in"
+        },
+        {
+          "variant_id": "bmw-xm-label",
+          "variant_name": "XM Label",
+          "fuel_type": "Plug-in Hybrid",
+          "transmission": "8-Speed M Steptronic AT",
+          "ex_showroom_price_inr": 31500000,
+          "specs": {
+            "engine_cc": 4395,
+            "battery_kwh": null,
+            "power_bhp": 737.0,
+            "torque_nm": 1000.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "",
+              "adas": true,
+              "abs": true,
+              "esc": true,
+              "camera": "360-degree"
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": true,
+              "rear_ac_vents": true,
+              "powered_seats": true
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.bmw.in"
+        }
+      ]
+    }
+  ]
+}

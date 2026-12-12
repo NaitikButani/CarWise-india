@@ -1,0 +1,62 @@
+{
+  "brand_id": 20,
+  "brand": "Mini",
+  "models": [
+    {
+      "id": "mini-cooper-s",
+      "name": "Cooper S",
+      "body_type": "Hatchback",
+      "status": "on_sale",
+      "price_min": 4490000,
+      "price_max": 4490000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Mini_Hatch_%28J01%29_Ditzingen_Mobil_IMG_9772_%28cropped%29.jpg/960px-Mini_Hatch_%28J01%29_Ditzingen_Mobil_IMG_9772_%28cropped%29.jpg",
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "mini-cooper-s",
+          "variant_name": "2.0L Turbo Essential / Classic",
+          "fuel_type": "Petrol",
+          "transmission": "7-Speed DCT",
+          "ex_showroom_price_inr": 4490000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 201.0,
+            "torque_nm": 300.0,
+            "claimed_mileage_kmpl": 14.8,
+            "claimed_range_km": null,
+            "seating_capacity": 4,
+            "boot_space_litres": 210,
+            "ground_clearance_mm": 140,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Reported / Estimated)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "brand_id": 22,
+  "brand": "Jaguar",
+  "models": [
+    {
+      "id": "jaguar-f-pace",
+      "name": "F-Pace",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 7290000,
+      "price_max": 7290000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Jaguar_F-Pace_AWD_20d_registered_March_2019_1999cc_01_%28cropped%29.jpg/960px-Jaguar_F-Pace_AWD_20d_registered_March_2019_1999cc_01_%28cropped%29.jpg",
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "jaguar-fpace-d200",
+          "variant_name": "R-Dynamic S D200 Diesel",
+          "fuel_type": "Mild Hybrid",
+          "transmission": "8-Speed Automatic AWD",
+          "ex_showroom_price_inr": 7290000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 201.0,
+            "torque_nm": 430.0,
+            "claimed_mileage_kmpl": 14.5,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 613,
+            "ground_clearance_mm": 213,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Reported / Estimated)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        }
+      ]
+    }
+  ]
+}

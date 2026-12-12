@@ -1,0 +1,106 @@
+{
+  "brand_id": 16,
+  "brand": "Isuzu",
+  "models": [
+    {
+      "id": "isuzu-v-cross",
+      "name": "V-Cross",
+      "body_type": "Pickup",
+      "status": "on_sale",
+      "price_min": 2550000,
+      "price_max": 3050000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Isuzu_D-Max_%28third_generation%29_autoMOBIL_T%C3%BCbingen_2025_DSC_2758.jpg/960px-Isuzu_D-Max_%28third_generation%29_autoMOBIL_T%C3%BCbingen_2025_DSC_2758.jpg",
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "isuzu-vcross-mt",
+          "variant_name": "Z 4x4 1.9D MT",
+          "fuel_type": "Diesel",
+          "transmission": "6-Speed Manual 4WD",
+          "ex_showroom_price_inr": 2550000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 161.0,
+            "torque_nm": 360.0,
+            "claimed_mileage_kmpl": 13.0,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 400,
+            "ground_clearance_mm": 225,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "4.0★ (Reported / Estimated)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        },
+        {
+          "variant_id": "isuzu-vcross-at",
+          "variant_name": "Z Prestige 4x4 AT",
+          "fuel_type": "Diesel",
+          "transmission": "6-Speed Automatic 4WD",
+          "ex_showroom_price_inr": 3050000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 161.0,
+            "torque_nm": 360.0,
+            "claimed_mileage_kmpl": 12.4,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 400,
+            "ground_clearance_mm": 225,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "4.0★ (Reported / Estimated)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        }
+      ]
+    }
+  ]
+}

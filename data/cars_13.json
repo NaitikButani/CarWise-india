@@ -1,0 +1,150 @@
+{
+  "brand_id": 13,
+  "brand": "Nissan",
+  "models": [
+    {
+      "id": "nissan-magnite",
+      "name": "Magnite",
+      "body_type": "Compact SUV",
+      "status": "on_sale",
+      "price_min": 599000,
+      "price_max": 919000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Nissan_Magnite_2025_1.0_Exclusive_at_WTC_Montevideo_-_04.jpg/960px-Nissan_Magnite_2025_1.0_Exclusive_at_WTC_Montevideo_-_04.jpg",
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "nissan-magnite-petrol",
+          "variant_name": "Tekna+ 1.0 Turbo CVT",
+          "fuel_type": "Petrol",
+          "transmission": "5-Speed Manual / CVT",
+          "ex_showroom_price_inr": 899000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 98.6,
+            "torque_nm": 152.0,
+            "claimed_mileage_kmpl": 19.9,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 336,
+            "ground_clearance_mm": 205,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "4.0★ (Global NCAP (4-Star) + 6 Airbags)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        },
+        {
+          "variant_id": "nissan-magnite-visia-1-0-na-mt",
+          "variant_name": "Visia 1.0 NA MT",
+          "fuel_type": "Petrol",
+          "transmission": "5-Speed Manual",
+          "ex_showroom_price_inr": 599000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 71.0,
+            "torque_nm": 96.0,
+            "claimed_mileage_kmpl": 19.4,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 336,
+            "ground_clearance_mm": 205,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "4.0★ (Global NCAP (4-Star) + 6 Airbags)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        },
+        {
+          "variant_id": "nissan-magnite-n-connecta-1-0-turbo-mt",
+          "variant_name": "N-Connecta 1.0 Turbo MT",
+          "fuel_type": "Petrol",
+          "transmission": "5-Speed Manual",
+          "ex_showroom_price_inr": 919000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 98.6,
+            "torque_nm": 152.0,
+            "claimed_mileage_kmpl": 20.0,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 336,
+            "ground_clearance_mm": 205,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "4.0★ (Global NCAP (4-Star) + 6 Airbags)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        }
+      ]
+    }
+  ]
+}

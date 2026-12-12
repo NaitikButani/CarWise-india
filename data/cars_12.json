@@ -1,0 +1,206 @@
+{
+  "brand_id": 12,
+  "brand": "Renault",
+  "models": [
+    {
+      "id": "renault-triber",
+      "name": "Triber",
+      "body_type": "MPV",
+      "status": "on_sale",
+      "price_min": 600000,
+      "price_max": 897000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/2021_Renault_Triber_RXZ_%28Indonesia%29_front_view.jpg/960px-2021_Renault_Triber_RXZ_%28Indonesia%29_front_view.jpg",
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "renault-triber-petrol",
+          "variant_name": "RXZ",
+          "fuel_type": "Petrol",
+          "transmission": "5-Speed Manual / AMT",
+          "ex_showroom_price_inr": 822000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 71.0,
+            "torque_nm": 96.0,
+            "claimed_mileage_kmpl": 19.0,
+            "claimed_range_km": null,
+            "seating_capacity": 7,
+            "boot_space_litres": 625,
+            "ground_clearance_mm": 182,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 4,
+              "ncap_rating": "4.0★ (Global NCAP)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        },
+        {
+          "variant_id": "renault-triber-rxe-mt",
+          "variant_name": "RXE MT",
+          "fuel_type": "Petrol",
+          "transmission": "5-Speed Manual",
+          "ex_showroom_price_inr": 600000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 71.0,
+            "torque_nm": 96.0,
+            "claimed_mileage_kmpl": 19.0,
+            "claimed_range_km": null,
+            "seating_capacity": 7,
+            "boot_space_litres": 625,
+            "ground_clearance_mm": 182,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 4,
+              "ncap_rating": "4.0★ (Global NCAP)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        },
+        {
+          "variant_id": "renault-triber-rxz-easy-r-amt",
+          "variant_name": "RXZ Easy-R AMT",
+          "fuel_type": "Petrol",
+          "transmission": "5-Speed AMT",
+          "ex_showroom_price_inr": 897000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 71.0,
+            "torque_nm": 96.0,
+            "claimed_mileage_kmpl": 18.2,
+            "claimed_range_km": null,
+            "seating_capacity": 7,
+            "boot_space_litres": 625,
+            "ground_clearance_mm": 182,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 4,
+              "ncap_rating": "4.0★ (Global NCAP)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        }
+      ]
+    },
+    {
+      "id": "renault-duster-new-gen",
+      "name": "Duster (New Gen)",
+      "body_type": "SUV",
+      "status": "upcoming",
+      "price_min": 1190000,
+      "price_max": 1190000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Dacia_Duster_TCe_130_Extreme_%28III%29_%E2%80%93_f_13102024.jpg/960px-Dacia_Duster_TCe_130_Extreme_%28III%29_%E2%80%93_f_13102024.jpg",
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "renault-duster-new",
+          "variant_name": "Turbo Petrol Expected",
+          "fuel_type": "Petrol",
+          "transmission": "6-Speed Manual / Automatic",
+          "ex_showroom_price_inr": 1190000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 128.0,
+            "torque_nm": 230.0,
+            "claimed_mileage_kmpl": 18.5,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 472,
+            "ground_clearance_mm": 209,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "4.0★ (Euro NCAP / Expected BNCAP)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        }
+      ]
+    }
+  ]
+}

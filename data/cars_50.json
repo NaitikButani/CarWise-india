@@ -1,0 +1,62 @@
+{
+  "brand_id": 50,
+  "brand": "Koenigsegg",
+  "models": [
+    {
+      "id": "koenigsegg-gemera",
+      "name": "Gemera",
+      "body_type": "Coupe",
+      "status": "upcoming",
+      "price_min": 150000000,
+      "price_max": 150000000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Koenigsegg_Gemera.jpg/960px-Koenigsegg_Gemera.jpg",
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "koenigsegg-gemera",
+          "variant_name": "HV8 Mega-GT Plug-in Hybrid",
+          "fuel_type": "Plug-in Hybrid",
+          "transmission": "9-Speed LSTT",
+          "ex_showroom_price_inr": 150000000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": 14.0,
+            "power_bhp": 2300.0,
+            "torque_nm": 2750.0,
+            "claimed_mileage_kmpl": 9.0,
+            "claimed_range_km": null,
+            "seating_capacity": 4,
+            "boot_space_litres": 200,
+            "ground_clearance_mm": 115,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Reported / Estimated)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        }
+      ]
+    }
+  ]
+}

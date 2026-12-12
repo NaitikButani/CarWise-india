@@ -1,0 +1,62 @@
+{
+  "brand_id": 26,
+  "brand": "Rolls-Royce",
+  "models": [
+    {
+      "id": "rolls-royce-ghost",
+      "name": "Ghost",
+      "body_type": "Sedan",
+      "status": "on_sale",
+      "price_min": 89500000,
+      "price_max": 89500000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/2022_Rolls-Royce_Ghost_Black_Badge_in_Arctic_White%2C_front_left.jpg/960px-2022_Rolls-Royce_Ghost_Black_Badge_in_Arctic_White%2C_front_left.jpg",
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "rolls-royce-ghost",
+          "variant_name": "Series II Standard",
+          "fuel_type": "Petrol",
+          "transmission": "8-Speed Satellite Aided AT",
+          "ex_showroom_price_inr": 89500000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 563.0,
+            "torque_nm": 850.0,
+            "claimed_mileage_kmpl": 6.3,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 507,
+            "ground_clearance_mm": 150,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 8,
+              "ncap_rating": "5.0★ (Reported / Estimated)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,484 @@
+{
+  "brand_id": 8,
+  "brand": "Honda",
+  "models": [
+    {
+      "id": "honda-amaze",
+      "name": "Amaze",
+      "body_type": "Sedan",
+      "status": "on_sale",
+      "price_min": 799000,
+      "price_max": 1090000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Honda_Amaze_%28front%29.png/960px-Honda_Amaze_%28front%29.png",
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "honda-amaze-petrol",
+          "variant_name": "VX CVT",
+          "fuel_type": "Petrol",
+          "transmission": "5-Speed Manual / Smooth CVT",
+          "ex_showroom_price_inr": 999000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 89.0,
+            "torque_nm": 110.0,
+            "claimed_mileage_kmpl": 19.5,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 416,
+            "ground_clearance_mm": 172,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "4.0★ (Global NCAP / ADAS)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        },
+        {
+          "variant_id": "honda-amaze-v-petrol-mt",
+          "variant_name": "V Petrol MT",
+          "fuel_type": "Petrol",
+          "transmission": "5-Speed Manual",
+          "ex_showroom_price_inr": 799000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 89.0,
+            "torque_nm": 110.0,
+            "claimed_mileage_kmpl": 19.5,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 416,
+            "ground_clearance_mm": 172,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "4.0★ (Global NCAP / ADAS)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        },
+        {
+          "variant_id": "honda-amaze-zx-cvt-honda-sensing-adas",
+          "variant_name": "ZX CVT (Honda Sensing ADAS)",
+          "fuel_type": "Petrol",
+          "transmission": "CVT Automatic",
+          "ex_showroom_price_inr": 1090000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 89.0,
+            "torque_nm": 110.0,
+            "claimed_mileage_kmpl": 19.5,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 416,
+            "ground_clearance_mm": 172,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "4.0★ (Global NCAP / ADAS)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        }
+      ]
+    },
+    {
+      "id": "honda-city-e-hev",
+      "name": "City e:HEV",
+      "body_type": "Sedan",
+      "status": "on_sale",
+      "price_min": 1182000,
+      "price_max": 1900000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Honda_City_1.5_i-VTEC_V_%28VIII%2C_Facelift%29_%E2%80%93_f_22032025.jpg/960px-Honda_City_1.5_i-VTEC_V_%28VIII%2C_Facelift%29_%E2%80%93_f_22032025.jpg",
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "honda-city-ehev",
+          "variant_name": "V / ZX Strong Hybrid",
+          "fuel_type": "Strong Hybrid",
+          "transmission": "e-CVT Automatic",
+          "ex_showroom_price_inr": 1900000,
+          "specs": {
+            "engine_cc": 1498,
+            "battery_kwh": 0.78,
+            "power_bhp": 124.7,
+            "torque_nm": 253.0,
+            "claimed_mileage_kmpl": 27.1,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 410,
+            "ground_clearance_mm": 165,
+            "tyre_size": "185/55 R16"
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (ASEAN NCAP 5-Star + ADAS)",
+              "adas": null,
+              "abs": true,
+              "esc": true,
+              "camera": "LaneWatch (Left Blind Spot)"
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "Single-Pane Electric",
+              "climate_control": "Single-Zone Auto",
+              "rear_ac_vents": true,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": 8,
+              "speaker_brand": "Honda OEM"
+            }
+          },
+          "source_url": ""
+        },
+        {
+          "variant_id": "honda-city-v-i-vtec-petrol-mt",
+          "variant_name": "V i-VTEC Petrol MT",
+          "fuel_type": "Petrol",
+          "transmission": "6-Speed Manual",
+          "ex_showroom_price_inr": 1182000,
+          "specs": {
+            "engine_cc": 1498,
+            "battery_kwh": null,
+            "power_bhp": 119.3,
+            "torque_nm": 145.0,
+            "claimed_mileage_kmpl": 17.8,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 410,
+            "ground_clearance_mm": 165,
+            "tyre_size": "185/55 R16"
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (ASEAN NCAP 5-Star + ADAS)",
+              "adas": null,
+              "abs": true,
+              "esc": true,
+              "camera": "LaneWatch (Left Blind Spot)"
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "Single-Pane Electric",
+              "climate_control": "Single-Zone Auto",
+              "rear_ac_vents": true,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": 8,
+              "speaker_brand": "Honda OEM"
+            }
+          },
+          "source_url": ""
+        },
+        {
+          "variant_id": "honda-city-zx-i-vtec-cvt",
+          "variant_name": "ZX i-VTEC CVT",
+          "fuel_type": "Petrol",
+          "transmission": "7-Step CVT Automatic",
+          "ex_showroom_price_inr": 1635000,
+          "specs": {
+            "engine_cc": 1498,
+            "battery_kwh": null,
+            "power_bhp": 119.3,
+            "torque_nm": 145.0,
+            "claimed_mileage_kmpl": 18.4,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 410,
+            "ground_clearance_mm": 165,
+            "tyre_size": "185/55 R16"
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (ASEAN NCAP 5-Star + ADAS)",
+              "adas": null,
+              "abs": true,
+              "esc": true,
+              "camera": "LaneWatch (Left Blind Spot)"
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "Single-Pane Electric",
+              "climate_control": "Single-Zone Auto",
+              "rear_ac_vents": true,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": 8,
+              "speaker_brand": "Honda OEM"
+            }
+          },
+          "source_url": ""
+        }
+      ]
+    },
+    {
+      "id": "honda-elevate",
+      "name": "Elevate",
+      "body_type": "Compact SUV",
+      "status": "on_sale",
+      "price_min": 1180000,
+      "price_max": 1840000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/2026_Honda_WR-V_Prestige_%28Colombia%29_front_view.jpg/960px-2026_Honda_WR-V_Prestige_%28Colombia%29_front_view.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "elevate-platinum-white",
+          "name": "Platinum White Pearl",
+          "hex": "#F4F5F0",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "honda-elevate-sv",
+            "honda-elevate-vx-cvt",
+            "honda-elevate-zx-black"
+          ]
+        },
+        {
+          "colour_id": "elevate-obsidian-blue",
+          "name": "Obsidian Blue Pearl",
+          "hex": "#1A355E",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "honda-elevate-sv",
+            "honda-elevate-vx-cvt"
+          ]
+        },
+        {
+          "colour_id": "elevate-crystal-black",
+          "name": "Crystal Black Pearl",
+          "hex": "#16181D",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "honda-elevate-zx-black"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "honda-elevate-sv",
+          "variant_name": "SV Petrol MT",
+          "fuel_type": "Petrol",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 1180000,
+          "specs": {
+            "engine_cc": 1498,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.hondacarindia.com"
+        },
+        {
+          "variant_id": "honda-elevate-vx-cvt",
+          "variant_name": "VX Petrol CVT",
+          "fuel_type": "Petrol",
+          "transmission": "CVT",
+          "ex_showroom_price_inr": 1539000,
+          "specs": {
+            "engine_cc": 1498,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.hondacarindia.com"
+        },
+        {
+          "variant_id": "honda-elevate-zx-black",
+          "variant_name": "ZX+ Black Edition CVT",
+          "fuel_type": "Petrol",
+          "transmission": "CVT",
+          "ex_showroom_price_inr": 1840000,
+          "specs": {
+            "engine_cc": 1498,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.hondacarindia.com"
+        }
+      ]
+    }
+  ]
+}

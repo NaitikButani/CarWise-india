@@ -1,0 +1,2793 @@
+{
+  "brand_id": 17,
+  "brand": "Mercedes-Benz",
+  "models": [
+    {
+      "id": "mercedes-benz-a-class",
+      "name": "A-Class Limousine",
+      "body_type": "Sedan",
+      "status": "on_sale",
+      "price_min": 4600000,
+      "price_max": 4850000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/2018_Mercedes-Benz_A200_AMG_Line_Premium_Automatic_1.3_Front.jpg/960px-2018_Mercedes-Benz_A200_AMG_Line_Premium_Automatic_1.3_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "mercedes-benz-a-class-polar-white",
+          "name": "Polar White",
+          "hex": "#F4F4F1",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mercedes-a200",
+            "mercedes-a200d"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-a-class-obsidian-black",
+          "name": "Obsidian Black",
+          "hex": "#16181C",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mercedes-a200",
+            "mercedes-a200d"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-a-class-high-tech-silver",
+          "name": "High-tech Silver",
+          "hex": "#B8BEC6",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mercedes-a200",
+            "mercedes-a200d"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-a-class-opalite-white",
+          "name": "Opalite White Bright",
+          "hex": "#EFEFE9",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Mercedes manufaktur",
+          "available_in_variants": [
+            "mercedes-a200",
+            "mercedes-a200d"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-a-class-night-black-magno",
+          "name": "Night Black Magno",
+          "hex": "#1F2126",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Mercedes manufaktur",
+          "available_in_variants": [
+            "mercedes-a200d"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-a-class-selenite-grey-magno",
+          "name": "Selenite Grey Magno",
+          "hex": "#5E636A",
+          "finish": "satin",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Mercedes manufaktur",
+          "available_in_variants": [
+            "mercedes-a200d"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "mercedes-a200",
+          "variant_name": "A 200",
+          "fuel_type": "Petrol",
+          "transmission": "7-Speed DCT",
+          "ex_showroom_price_inr": 4600000,
+          "specs": {
+            "engine_cc": 1332,
+            "battery_kwh": null,
+            "power_bhp": 161.0,
+            "torque_nm": 270.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.mercedes-benz.co.in"
+        },
+        {
+          "variant_id": "mercedes-a200d",
+          "variant_name": "A 200d",
+          "fuel_type": "Diesel",
+          "transmission": "8-Speed DCT",
+          "ex_showroom_price_inr": 4850000,
+          "specs": {
+            "engine_cc": 1950,
+            "battery_kwh": null,
+            "power_bhp": 147.0,
+            "torque_nm": 320.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.mercedes-benz.co.in"
+        }
+      ]
+    },
+    {
+      "id": "mercedes-benz-gla",
+      "name": "GLA",
+      "body_type": "Compact SUV",
+      "status": "on_sale",
+      "price_min": 5180000,
+      "price_max": 5500000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Mercedes-Benz_GLA_250_e_AMG_Line_%28H_247%29_%E2%80%93_f_11042021_%28exposure_adjusted%29.jpg/960px-Mercedes-Benz_GLA_250_e_AMG_Line_%28H_247%29_%E2%80%93_f_11042021_%28exposure_adjusted%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "mercedes-benz-gla-polar-white",
+          "name": "Polar White",
+          "hex": "#F4F4F1",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mercedes-gla-200",
+            "mercedes-gla-220d"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-gla-obsidian-black",
+          "name": "Obsidian Black",
+          "hex": "#16181C",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mercedes-gla-200",
+            "mercedes-gla-220d"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-gla-high-tech-silver",
+          "name": "High-tech Silver",
+          "hex": "#B8BEC6",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mercedes-gla-200",
+            "mercedes-gla-220d"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-gla-opalite-white",
+          "name": "Opalite White Bright",
+          "hex": "#EFEFE9",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Mercedes manufaktur",
+          "available_in_variants": [
+            "mercedes-gla-200",
+            "mercedes-gla-220d"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-gla-night-black-magno",
+          "name": "Night Black Magno",
+          "hex": "#1F2126",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Mercedes manufaktur",
+          "available_in_variants": [
+            "mercedes-gla-220d"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-gla-selenite-grey-magno",
+          "name": "Selenite Grey Magno",
+          "hex": "#5E636A",
+          "finish": "satin",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Mercedes manufaktur",
+          "available_in_variants": [
+            "mercedes-gla-220d"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "mercedes-gla-200",
+          "variant_name": "GLA 200",
+          "fuel_type": "Petrol",
+          "transmission": "7-Speed DCT",
+          "ex_showroom_price_inr": 5180000,
+          "specs": {
+            "engine_cc": 1332,
+            "battery_kwh": null,
+            "power_bhp": 161.0,
+            "torque_nm": 270.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.mercedes-benz.co.in"
+        },
+        {
+          "variant_id": "mercedes-gla-220d",
+          "variant_name": "GLA 220d 4MATIC",
+          "fuel_type": "Diesel",
+          "transmission": "8-Speed DCT",
+          "ex_showroom_price_inr": 5500000,
+          "specs": {
+            "engine_cc": 1950,
+            "battery_kwh": null,
+            "power_bhp": 187.0,
+            "torque_nm": 400.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.mercedes-benz.co.in"
+        }
+      ]
+    },
+    {
+      "id": "mercedes-benz-c-class",
+      "name": "C-Class",
+      "body_type": "Sedan",
+      "status": "on_sale",
+      "price_min": 6100000,
+      "price_max": 6900000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Mercedes-Benz_W206_IMG_6380.jpg/960px-Mercedes-Benz_W206_IMG_6380.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "mercedes-benz-c-class-polar-white",
+          "name": "Polar White",
+          "hex": "#F4F4F1",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mercedes-c200",
+            "mercedes-c220d",
+            "mercedes-c300"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-c-class-obsidian-black",
+          "name": "Obsidian Black",
+          "hex": "#16181C",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mercedes-c200",
+            "mercedes-c220d",
+            "mercedes-c300"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-c-class-high-tech-silver",
+          "name": "High-tech Silver",
+          "hex": "#B8BEC6",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mercedes-c200",
+            "mercedes-c220d",
+            "mercedes-c300"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-c-class-opalite-white",
+          "name": "Opalite White Bright",
+          "hex": "#EFEFE9",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Mercedes manufaktur",
+          "available_in_variants": [
+            "mercedes-c200",
+            "mercedes-c220d",
+            "mercedes-c300"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-c-class-night-black-magno",
+          "name": "Night Black Magno",
+          "hex": "#1F2126",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Mercedes manufaktur",
+          "available_in_variants": [
+            "mercedes-c300"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-c-class-selenite-grey-magno",
+          "name": "Selenite Grey Magno",
+          "hex": "#5E636A",
+          "finish": "satin",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Mercedes manufaktur",
+          "available_in_variants": [
+            "mercedes-c300"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "mercedes-c200",
+          "variant_name": "C 200",
+          "fuel_type": "Mild Hybrid",
+          "transmission": "9G-Tronic AT",
+          "ex_showroom_price_inr": 6100000,
+          "specs": {
+            "engine_cc": 1496,
+            "battery_kwh": null,
+            "power_bhp": 201.0,
+            "torque_nm": 300.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.mercedes-benz.co.in"
+        },
+        {
+          "variant_id": "mercedes-c220d",
+          "variant_name": "C 220d",
+          "fuel_type": "Diesel",
+          "transmission": "9G-Tronic AT",
+          "ex_showroom_price_inr": 6400000,
+          "specs": {
+            "engine_cc": 1993,
+            "battery_kwh": null,
+            "power_bhp": 197.0,
+            "torque_nm": 440.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.mercedes-benz.co.in"
+        },
+        {
+          "variant_id": "mercedes-c300",
+          "variant_name": "C 300 AMG Line",
+          "fuel_type": "Petrol",
+          "transmission": "9G-Tronic AT",
+          "ex_showroom_price_inr": 6900000,
+          "specs": {
+            "engine_cc": 1999,
+            "battery_kwh": null,
+            "power_bhp": 255.0,
+            "torque_nm": 400.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.mercedes-benz.co.in"
+        }
+      ]
+    },
+    {
+      "id": "mercedes-benz-eqa",
+      "name": "EQA",
+      "body_type": "Compact SUV",
+      "status": "on_sale",
+      "price_min": 6600000,
+      "price_max": 6600000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Mercedes-Benz_H243_IMG_5876.jpg/960px-Mercedes-Benz_H243_IMG_5876.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "mercedes-benz-eqa-polar-white",
+          "name": "Polar White",
+          "hex": "#F4F4F1",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mercedes-eqa-250-plus"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-eqa-obsidian-black",
+          "name": "Obsidian Black",
+          "hex": "#16181C",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mercedes-eqa-250-plus"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-eqa-high-tech-silver",
+          "name": "High-tech Silver",
+          "hex": "#B8BEC6",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mercedes-eqa-250-plus"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-eqa-opalite-white",
+          "name": "Opalite White Bright",
+          "hex": "#EFEFE9",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Mercedes manufaktur",
+          "available_in_variants": [
+            "mercedes-eqa-250-plus"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-eqa-night-black-magno",
+          "name": "Night Black Magno",
+          "hex": "#1F2126",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Mercedes manufaktur",
+          "available_in_variants": [
+            "mercedes-eqa-250-plus"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-eqa-selenite-grey-magno",
+          "name": "Selenite Grey Magno",
+          "hex": "#5E636A",
+          "finish": "satin",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Mercedes manufaktur",
+          "available_in_variants": [
+            "mercedes-eqa-250-plus"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "mercedes-eqa-250-plus",
+          "variant_name": "EQA 250+",
+          "fuel_type": "Electric",
+          "transmission": "Single-speed",
+          "ex_showroom_price_inr": 6600000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 188.0,
+            "torque_nm": 385.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": 560.0,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.mercedes-benz.co.in"
+        }
+      ]
+    },
+    {
+      "id": "mercedes-benz-eqb",
+      "name": "EQB",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 7450000,
+      "price_max": 7750000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Mercedes-Benz_X243_300_1X7A0422.jpg/960px-Mercedes-Benz_X243_300_1X7A0422.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "mercedes-benz-eqb-polar-white",
+          "name": "Polar White",
+          "hex": "#F4F4F1",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mercedes-eqb-300",
+            "mercedes-eqb-350"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-eqb-obsidian-black",
+          "name": "Obsidian Black",
+          "hex": "#16181C",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mercedes-eqb-300",
+            "mercedes-eqb-350"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-eqb-high-tech-silver",
+          "name": "High-tech Silver",
+          "hex": "#B8BEC6",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mercedes-eqb-300",
+            "mercedes-eqb-350"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-eqb-opalite-white",
+          "name": "Opalite White Bright",
+          "hex": "#EFEFE9",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Mercedes manufaktur",
+          "available_in_variants": [
+            "mercedes-eqb-300",
+            "mercedes-eqb-350"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-eqb-night-black-magno",
+          "name": "Night Black Magno",
+          "hex": "#1F2126",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Mercedes manufaktur",
+          "available_in_variants": [
+            "mercedes-eqb-350"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-eqb-selenite-grey-magno",
+          "name": "Selenite Grey Magno",
+          "hex": "#5E636A",
+          "finish": "satin",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Mercedes manufaktur",
+          "available_in_variants": [
+            "mercedes-eqb-350"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "mercedes-eqb-300",
+          "variant_name": "EQB 300 4MATIC",
+          "fuel_type": "Electric",
+          "transmission": "Single-speed",
+          "ex_showroom_price_inr": 7450000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 225.0,
+            "torque_nm": 390.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 7,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.mercedes-benz.co.in"
+        },
+        {
+          "variant_id": "mercedes-eqb-350",
+          "variant_name": "EQB 350 4MATIC",
+          "fuel_type": "Electric",
+          "transmission": "Single-speed",
+          "ex_showroom_price_inr": 7750000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 288.0,
+            "torque_nm": 520.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.mercedes-benz.co.in"
+        }
+      ]
+    },
+    {
+      "id": "mercedes-benz-glc",
+      "name": "GLC",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 7700000,
+      "price_max": 8600000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Mercedes-Benz_X254_1X7A6343.jpg/960px-Mercedes-Benz_X254_1X7A6343.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "mercedes-benz-glc-polar-white",
+          "name": "Polar White",
+          "hex": "#F4F4F1",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mercedes-glc-220d",
+            "mercedes-glc-300"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-glc-obsidian-black",
+          "name": "Obsidian Black",
+          "hex": "#16181C",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mercedes-glc-220d",
+            "mercedes-glc-300"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-glc-high-tech-silver",
+          "name": "High-tech Silver",
+          "hex": "#B8BEC6",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mercedes-glc-220d",
+            "mercedes-glc-300"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-glc-opalite-white",
+          "name": "Opalite White Bright",
+          "hex": "#EFEFE9",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Mercedes manufaktur",
+          "available_in_variants": [
+            "mercedes-glc-220d",
+            "mercedes-glc-300"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-glc-night-black-magno",
+          "name": "Night Black Magno",
+          "hex": "#1F2126",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Mercedes manufaktur",
+          "available_in_variants": [
+            "mercedes-glc-300"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-glc-selenite-grey-magno",
+          "name": "Selenite Grey Magno",
+          "hex": "#5E636A",
+          "finish": "satin",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Mercedes manufaktur",
+          "available_in_variants": [
+            "mercedes-glc-300"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "mercedes-glc-220d",
+          "variant_name": "GLC 220d 4MATIC",
+          "fuel_type": "Mild Hybrid",
+          "transmission": "9G-Tronic AT",
+          "ex_showroom_price_inr": 7700000,
+          "specs": {
+            "engine_cc": 1993,
+            "battery_kwh": null,
+            "power_bhp": 194.0,
+            "torque_nm": 440.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.mercedes-benz.co.in"
+        },
+        {
+          "variant_id": "mercedes-glc-300",
+          "variant_name": "GLC 300 4MATIC",
+          "fuel_type": "Mild Hybrid",
+          "transmission": "9G-Tronic AT",
+          "ex_showroom_price_inr": 8600000,
+          "specs": {
+            "engine_cc": 1999,
+            "battery_kwh": null,
+            "power_bhp": 255.0,
+            "torque_nm": 400.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.mercedes-benz.co.in"
+        }
+      ]
+    },
+    {
+      "id": "mercedes-benz-e-class",
+      "name": "E-Class LWB",
+      "body_type": "Sedan",
+      "status": "on_sale",
+      "price_min": 7800000,
+      "price_max": 9200000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Mercedes-Benz_W214_1X7A1841.jpg/960px-Mercedes-Benz_W214_1X7A1841.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "mercedes-benz-e-class-polar-white",
+          "name": "Polar White",
+          "hex": "#F4F4F1",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mercedes-e200",
+            "mercedes-e220d",
+            "mercedes-e450"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-e-class-obsidian-black",
+          "name": "Obsidian Black",
+          "hex": "#16181C",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mercedes-e200",
+            "mercedes-e220d",
+            "mercedes-e450"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-e-class-high-tech-silver",
+          "name": "High-tech Silver",
+          "hex": "#B8BEC6",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mercedes-e200",
+            "mercedes-e220d",
+            "mercedes-e450"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-e-class-opalite-white",
+          "name": "Opalite White Bright",
+          "hex": "#EFEFE9",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Mercedes manufaktur",
+          "available_in_variants": [
+            "mercedes-e200",
+            "mercedes-e220d",
+            "mercedes-e450"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-e-class-night-black-magno",
+          "name": "Night Black Magno",
+          "hex": "#1F2126",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Mercedes manufaktur",
+          "available_in_variants": [
+            "mercedes-e450"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-e-class-selenite-grey-magno",
+          "name": "Selenite Grey Magno",
+          "hex": "#5E636A",
+          "finish": "satin",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Mercedes manufaktur",
+          "available_in_variants": [
+            "mercedes-e450"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "mercedes-e200",
+          "variant_name": "E 200 LWB",
+          "fuel_type": "Petrol",
+          "transmission": "9G-Tronic AT",
+          "ex_showroom_price_inr": 7800000,
+          "specs": {
+            "engine_cc": 1999,
+            "battery_kwh": null,
+            "power_bhp": 201.0,
+            "torque_nm": 320.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.mercedes-benz.co.in"
+        },
+        {
+          "variant_id": "mercedes-e220d",
+          "variant_name": "E 220d LWB",
+          "fuel_type": "Diesel",
+          "transmission": "9G-Tronic AT",
+          "ex_showroom_price_inr": 8150000,
+          "specs": {
+            "engine_cc": 1993,
+            "battery_kwh": null,
+            "power_bhp": 194.0,
+            "torque_nm": 400.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.mercedes-benz.co.in"
+        },
+        {
+          "variant_id": "mercedes-e450",
+          "variant_name": "E 450 4MATIC LWB",
+          "fuel_type": "Petrol",
+          "transmission": "9G-Tronic AT",
+          "ex_showroom_price_inr": 9200000,
+          "specs": {
+            "engine_cc": 2999,
+            "battery_kwh": null,
+            "power_bhp": 376.0,
+            "torque_nm": 500.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.mercedes-benz.co.in"
+        }
+      ]
+    },
+    {
+      "id": "mercedes-benz-amg-c43",
+      "name": "AMG C 43 4MATIC",
+      "body_type": "Sedan",
+      "status": "on_sale",
+      "price_min": 9800000,
+      "price_max": 9800000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Mercedes-Benz_W206_IMG_6380.jpg/960px-Mercedes-Benz_W206_IMG_6380.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "mercedes-benz-amg-c43-polar-white",
+          "name": "Polar White",
+          "hex": "#F4F4F1",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mercedes-amg-c43"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-amg-c43-obsidian-black",
+          "name": "Obsidian Black",
+          "hex": "#16181C",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mercedes-amg-c43"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-amg-c43-high-tech-silver",
+          "name": "High-tech Silver",
+          "hex": "#B8BEC6",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mercedes-amg-c43"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-amg-c43-opalite-white",
+          "name": "Opalite White Bright",
+          "hex": "#EFEFE9",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Mercedes manufaktur",
+          "available_in_variants": [
+            "mercedes-amg-c43"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-amg-c43-night-black-magno",
+          "name": "Night Black Magno",
+          "hex": "#1F2126",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Mercedes manufaktur",
+          "available_in_variants": [
+            "mercedes-amg-c43"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-amg-c43-selenite-grey-magno",
+          "name": "Selenite Grey Magno",
+          "hex": "#5E636A",
+          "finish": "satin",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Mercedes manufaktur",
+          "available_in_variants": [
+            "mercedes-amg-c43"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "mercedes-amg-c43",
+          "variant_name": "AMG C 43 4MATIC",
+          "fuel_type": "Mild Hybrid",
+          "transmission": "9-Speed AT",
+          "ex_showroom_price_inr": 9800000,
+          "specs": {
+            "engine_cc": 1991,
+            "battery_kwh": null,
+            "power_bhp": 402.0,
+            "torque_nm": 500.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.mercedes-benz.co.in"
+        }
+      ]
+    },
+    {
+      "id": "mercedes-benz-gle",
+      "name": "GLE",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 9600000,
+      "price_max": 11500000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Mercedes-Benz_GLE_350_d_4MATIC_AMG_Line_%28V_167%29_%E2%80%93_f_18042021.jpg/960px-Mercedes-Benz_GLE_350_d_4MATIC_AMG_Line_%28V_167%29_%E2%80%93_f_18042021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "mercedes-benz-gle-polar-white",
+          "name": "Polar White",
+          "hex": "#F4F4F1",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mercedes-gle-300d",
+            "mercedes-gle-450",
+            "mercedes-gle-450d"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-gle-obsidian-black",
+          "name": "Obsidian Black",
+          "hex": "#16181C",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mercedes-gle-300d",
+            "mercedes-gle-450",
+            "mercedes-gle-450d"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-gle-high-tech-silver",
+          "name": "High-tech Silver",
+          "hex": "#B8BEC6",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mercedes-gle-300d",
+            "mercedes-gle-450",
+            "mercedes-gle-450d"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-gle-opalite-white",
+          "name": "Opalite White Bright",
+          "hex": "#EFEFE9",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Mercedes manufaktur",
+          "available_in_variants": [
+            "mercedes-gle-300d",
+            "mercedes-gle-450",
+            "mercedes-gle-450d"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-gle-night-black-magno",
+          "name": "Night Black Magno",
+          "hex": "#1F2126",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Mercedes manufaktur",
+          "available_in_variants": [
+            "mercedes-gle-450d"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-gle-selenite-grey-magno",
+          "name": "Selenite Grey Magno",
+          "hex": "#5E636A",
+          "finish": "satin",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Mercedes manufaktur",
+          "available_in_variants": [
+            "mercedes-gle-450d"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "mercedes-gle-300d",
+          "variant_name": "GLE 300d 4MATIC",
+          "fuel_type": "Diesel",
+          "transmission": "9G-Tronic AT",
+          "ex_showroom_price_inr": 9600000,
+          "specs": {
+            "engine_cc": 1993,
+            "battery_kwh": null,
+            "power_bhp": 265.0,
+            "torque_nm": 550.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.mercedes-benz.co.in"
+        },
+        {
+          "variant_id": "mercedes-gle-450",
+          "variant_name": "GLE 450 4MATIC",
+          "fuel_type": "Petrol",
+          "transmission": "9G-Tronic AT",
+          "ex_showroom_price_inr": 11000000,
+          "specs": {
+            "engine_cc": 2999,
+            "battery_kwh": null,
+            "power_bhp": 376.0,
+            "torque_nm": 500.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.mercedes-benz.co.in"
+        },
+        {
+          "variant_id": "mercedes-gle-450d",
+          "variant_name": "GLE 450d 4MATIC",
+          "fuel_type": "Diesel",
+          "transmission": "9G-Tronic AT",
+          "ex_showroom_price_inr": 11500000,
+          "specs": {
+            "engine_cc": 2989,
+            "battery_kwh": null,
+            "power_bhp": 362.0,
+            "torque_nm": 750.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.mercedes-benz.co.in"
+        }
+      ]
+    },
+    {
+      "id": "mercedes-benz-gls",
+      "name": "GLS",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 13800000,
+      "price_max": 14300000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Mercedes-Benz_X167_IMG_5259.jpg/960px-Mercedes-Benz_X167_IMG_5259.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "mercedes-benz-gls-polar-white",
+          "name": "Polar White",
+          "hex": "#F4F4F1",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mercedes-gls-450",
+            "mercedes-gls-450d"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-gls-obsidian-black",
+          "name": "Obsidian Black",
+          "hex": "#16181C",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mercedes-gls-450",
+            "mercedes-gls-450d"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-gls-high-tech-silver",
+          "name": "High-tech Silver",
+          "hex": "#B8BEC6",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mercedes-gls-450",
+            "mercedes-gls-450d"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-gls-opalite-white",
+          "name": "Opalite White Bright",
+          "hex": "#EFEFE9",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Mercedes manufaktur",
+          "available_in_variants": [
+            "mercedes-gls-450",
+            "mercedes-gls-450d"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-gls-night-black-magno",
+          "name": "Night Black Magno",
+          "hex": "#1F2126",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Mercedes manufaktur",
+          "available_in_variants": [
+            "mercedes-gls-450d"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-gls-selenite-grey-magno",
+          "name": "Selenite Grey Magno",
+          "hex": "#5E636A",
+          "finish": "satin",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Mercedes manufaktur",
+          "available_in_variants": [
+            "mercedes-gls-450d"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "mercedes-gls-450",
+          "variant_name": "GLS 450 4MATIC",
+          "fuel_type": "Petrol",
+          "transmission": "9G-Tronic AT",
+          "ex_showroom_price_inr": 13800000,
+          "specs": {
+            "engine_cc": 2999,
+            "battery_kwh": null,
+            "power_bhp": 375.0,
+            "torque_nm": 500.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 7,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.mercedes-benz.co.in"
+        },
+        {
+          "variant_id": "mercedes-gls-450d",
+          "variant_name": "GLS 450d 4MATIC",
+          "fuel_type": "Diesel",
+          "transmission": "9G-Tronic AT",
+          "ex_showroom_price_inr": 14300000,
+          "specs": {
+            "engine_cc": 2989,
+            "battery_kwh": null,
+            "power_bhp": 362.0,
+            "torque_nm": 750.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 7,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.mercedes-benz.co.in"
+        }
+      ]
+    },
+    {
+      "id": "mercedes-benz-eqe-suv",
+      "name": "EQE SUV",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 13900000,
+      "price_max": 13900000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Mercedes-Benz_X294_IMG_8682.jpg/960px-Mercedes-Benz_X294_IMG_8682.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "mercedes-benz-eqe-suv-polar-white",
+          "name": "Polar White",
+          "hex": "#F4F4F1",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mercedes-eqe-500-suv"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-eqe-suv-obsidian-black",
+          "name": "Obsidian Black",
+          "hex": "#16181C",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mercedes-eqe-500-suv"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-eqe-suv-high-tech-silver",
+          "name": "High-tech Silver",
+          "hex": "#B8BEC6",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mercedes-eqe-500-suv"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-eqe-suv-opalite-white",
+          "name": "Opalite White Bright",
+          "hex": "#EFEFE9",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Mercedes manufaktur",
+          "available_in_variants": [
+            "mercedes-eqe-500-suv"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-eqe-suv-night-black-magno",
+          "name": "Night Black Magno",
+          "hex": "#1F2126",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Mercedes manufaktur",
+          "available_in_variants": [
+            "mercedes-eqe-500-suv"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-eqe-suv-selenite-grey-magno",
+          "name": "Selenite Grey Magno",
+          "hex": "#5E636A",
+          "finish": "satin",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Mercedes manufaktur",
+          "available_in_variants": [
+            "mercedes-eqe-500-suv"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "mercedes-eqe-500-suv",
+          "variant_name": "EQE 500 4MATIC",
+          "fuel_type": "Electric",
+          "transmission": "Single-speed",
+          "ex_showroom_price_inr": 13900000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 402.0,
+            "torque_nm": 858.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.mercedes-benz.co.in"
+        }
+      ]
+    },
+    {
+      "id": "mercedes-benz-amg-e53",
+      "name": "AMG E 53 Hybrid",
+      "body_type": "Sedan",
+      "status": "on_sale",
+      "price_min": 14500000,
+      "price_max": 14500000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Mercedes-Benz_W214_1X7A1841.jpg/960px-Mercedes-Benz_W214_1X7A1841.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "mercedes-benz-amg-e53-polar-white",
+          "name": "Polar White",
+          "hex": "#F4F4F1",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mercedes-amg-e53-hybrid"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-amg-e53-obsidian-black",
+          "name": "Obsidian Black",
+          "hex": "#16181C",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mercedes-amg-e53-hybrid"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-amg-e53-high-tech-silver",
+          "name": "High-tech Silver",
+          "hex": "#B8BEC6",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mercedes-amg-e53-hybrid"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-amg-e53-opalite-white",
+          "name": "Opalite White Bright",
+          "hex": "#EFEFE9",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Mercedes manufaktur",
+          "available_in_variants": [
+            "mercedes-amg-e53-hybrid"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-amg-e53-night-black-magno",
+          "name": "Night Black Magno",
+          "hex": "#1F2126",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Mercedes manufaktur",
+          "available_in_variants": [
+            "mercedes-amg-e53-hybrid"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-amg-e53-selenite-grey-magno",
+          "name": "Selenite Grey Magno",
+          "hex": "#5E636A",
+          "finish": "satin",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Mercedes manufaktur",
+          "available_in_variants": [
+            "mercedes-amg-e53-hybrid"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "mercedes-amg-e53-hybrid",
+          "variant_name": "AMG E 53 4MATIC+ Hybrid",
+          "fuel_type": "Plug-in Hybrid",
+          "transmission": "9-Speed AT",
+          "ex_showroom_price_inr": 14500000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 604.0,
+            "torque_nm": 750.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.mercedes-benz.co.in"
+        }
+      ]
+    },
+    {
+      "id": "mercedes-benz-eqs",
+      "name": "EQS & Maybach EQS",
+      "body_type": "Sedan",
+      "status": "on_sale",
+      "price_min": 16200000,
+      "price_max": 24500000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Mercedes-Benz_V297_Classic-Days_2022_DSC_0016.jpg/960px-Mercedes-Benz_V297_Classic-Days_2022_DSC_0016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "mercedes-benz-eqs-polar-white",
+          "name": "Polar White",
+          "hex": "#F4F4F1",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mercedes-eqs-580",
+            "mercedes-maybach-eqs-680"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-eqs-obsidian-black",
+          "name": "Obsidian Black",
+          "hex": "#16181C",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mercedes-eqs-580",
+            "mercedes-maybach-eqs-680"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-eqs-high-tech-silver",
+          "name": "High-tech Silver",
+          "hex": "#B8BEC6",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mercedes-eqs-580",
+            "mercedes-maybach-eqs-680"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-eqs-opalite-white",
+          "name": "Opalite White Bright",
+          "hex": "#EFEFE9",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Mercedes manufaktur",
+          "available_in_variants": [
+            "mercedes-eqs-580",
+            "mercedes-maybach-eqs-680"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-eqs-night-black-magno",
+          "name": "Night Black Magno",
+          "hex": "#1F2126",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Mercedes manufaktur",
+          "available_in_variants": [
+            "mercedes-maybach-eqs-680"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-eqs-selenite-grey-magno",
+          "name": "Selenite Grey Magno",
+          "hex": "#5E636A",
+          "finish": "satin",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Mercedes manufaktur",
+          "available_in_variants": [
+            "mercedes-maybach-eqs-680"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "mercedes-eqs-580",
+          "variant_name": "EQS 580 4MATIC",
+          "fuel_type": "Electric",
+          "transmission": "Single-speed",
+          "ex_showroom_price_inr": 16200000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 523.0,
+            "torque_nm": 855.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.mercedes-benz.co.in"
+        },
+        {
+          "variant_id": "mercedes-maybach-eqs-680",
+          "variant_name": "Maybach EQS 680 SUV",
+          "fuel_type": "Electric",
+          "transmission": "Single-speed",
+          "ex_showroom_price_inr": 24500000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 649.0,
+            "torque_nm": 955.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.mercedes-benz.co.in"
+        }
+      ]
+    },
+    {
+      "id": "mercedes-benz-s-class",
+      "name": "S-Class",
+      "body_type": "Sedan",
+      "status": "on_sale",
+      "price_min": 17700000,
+      "price_max": 18600000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Mercedes-Benz_W223_IMG_3951.jpg/960px-Mercedes-Benz_W223_IMG_3951.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "mercedes-benz-s-class-polar-white",
+          "name": "Polar White",
+          "hex": "#F4F4F1",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mercedes-s350d",
+            "mercedes-s450"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-s-class-obsidian-black",
+          "name": "Obsidian Black",
+          "hex": "#16181C",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mercedes-s350d",
+            "mercedes-s450"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-s-class-high-tech-silver",
+          "name": "High-tech Silver",
+          "hex": "#B8BEC6",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mercedes-s350d",
+            "mercedes-s450"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-s-class-opalite-white",
+          "name": "Opalite White Bright",
+          "hex": "#EFEFE9",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Mercedes manufaktur",
+          "available_in_variants": [
+            "mercedes-s350d",
+            "mercedes-s450"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-s-class-night-black-magno",
+          "name": "Night Black Magno",
+          "hex": "#1F2126",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Mercedes manufaktur",
+          "available_in_variants": [
+            "mercedes-s450"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-s-class-selenite-grey-magno",
+          "name": "Selenite Grey Magno",
+          "hex": "#5E636A",
+          "finish": "satin",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Mercedes manufaktur",
+          "available_in_variants": [
+            "mercedes-s450"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "mercedes-s350d",
+          "variant_name": "S 350d",
+          "fuel_type": "Diesel",
+          "transmission": "9G-Tronic AT",
+          "ex_showroom_price_inr": 17700000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 282.0,
+            "torque_nm": 600.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.mercedes-benz.co.in"
+        },
+        {
+          "variant_id": "mercedes-s450",
+          "variant_name": "S 450 4MATIC",
+          "fuel_type": "Petrol",
+          "transmission": "9G-Tronic AT",
+          "ex_showroom_price_inr": 18600000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 362.0,
+            "torque_nm": 500.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.mercedes-benz.co.in"
+        }
+      ]
+    },
+    {
+      "id": "mercedes-benz-g-class",
+      "name": "G-Class",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 25500000,
+      "price_max": 36000000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Mercedes-Benz_W463_G_350_BlueTEC_01_%28cropped%29.jpg/960px-Mercedes-Benz_W463_G_350_BlueTEC_01_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "mercedes-benz-g-class-polar-white",
+          "name": "Polar White",
+          "hex": "#F4F4F1",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mercedes-g450d",
+            "mercedes-amg-g63"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-g-class-obsidian-black",
+          "name": "Obsidian Black",
+          "hex": "#16181C",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mercedes-g450d",
+            "mercedes-amg-g63"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-g-class-high-tech-silver",
+          "name": "High-tech Silver",
+          "hex": "#B8BEC6",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mercedes-g450d",
+            "mercedes-amg-g63"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-g-class-opalite-white",
+          "name": "Opalite White Bright",
+          "hex": "#EFEFE9",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Mercedes manufaktur",
+          "available_in_variants": [
+            "mercedes-g450d",
+            "mercedes-amg-g63"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-g-class-night-black-magno",
+          "name": "Night Black Magno",
+          "hex": "#1F2126",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Mercedes manufaktur",
+          "available_in_variants": [
+            "mercedes-amg-g63"
+          ]
+        },
+        {
+          "colour_id": "mercedes-benz-g-class-selenite-grey-magno",
+          "name": "Selenite Grey Magno",
+          "hex": "#5E636A",
+          "finish": "satin",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Mercedes manufaktur",
+          "available_in_variants": [
+            "mercedes-amg-g63"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "mercedes-g450d",
+          "variant_name": "G 450d",
+          "fuel_type": "Diesel",
+          "transmission": "9G-Tronic AT",
+          "ex_showroom_price_inr": 25500000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 362.0,
+            "torque_nm": 750.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.mercedes-benz.co.in"
+        },
+        {
+          "variant_id": "mercedes-amg-g63",
+          "variant_name": "AMG G 63",
+          "fuel_type": "Petrol",
+          "transmission": "9-Speed AT",
+          "ex_showroom_price_inr": 36000000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 577.0,
+            "torque_nm": 850.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.mercedes-benz.co.in"
+        }
+      ]
+    }
+  ]
+}

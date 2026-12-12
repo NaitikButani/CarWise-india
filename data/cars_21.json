@@ -1,0 +1,361 @@
+{
+  "brand_id": 21,
+  "brand": "Volvo",
+  "models": [
+    {
+      "id": "volvo-ex40-xc40-recharge",
+      "name": "EX40 (XC40 Recharge)",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 5610000,
+      "price_max": 5990000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/2019_Volvo_XC40_T5_Momentum_in_Bright_Silver_Metallic%2C_front_left%2C_2025-09-22.jpg/960px-2019_Volvo_XC40_T5_Momentum_in_Bright_Silver_Metallic%2C_front_left%2C_2025-09-22.jpg",
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "volvo-ex40-ev",
+          "variant_name": "Single Motor Plus (69 kWh)",
+          "fuel_type": "Electric",
+          "transmission": "Single-Speed Automatic",
+          "ex_showroom_price_inr": 5610000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": 69.0,
+            "power_bhp": 238.0,
+            "torque_nm": 420.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": 475.0,
+            "seating_capacity": 5,
+            "boot_space_litres": 452,
+            "ground_clearance_mm": 175,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 7,
+              "ncap_rating": "5.0★ (Euro NCAP 5-Star)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        },
+        {
+          "variant_id": "volvo-ex40-twin-motor-ultimate-awd-78-kwh",
+          "variant_name": "Twin Motor Ultimate AWD (78 kWh)",
+          "fuel_type": "Electric",
+          "transmission": "Single-Speed AWD",
+          "ex_showroom_price_inr": 5990000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": 78.0,
+            "power_bhp": 402.0,
+            "torque_nm": 660.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": 505.0,
+            "seating_capacity": 5,
+            "boot_space_litres": 452,
+            "ground_clearance_mm": 175,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 7,
+              "ncap_rating": "5.0★ (Euro NCAP 5-Star)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        }
+      ]
+    },
+    {
+      "id": "volvo-ex30",
+      "name": "EX30",
+      "body_type": "Compact SUV",
+      "status": "on_sale",
+      "price_min": 4100000,
+      "price_max": 4100000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Volvo_EX30_IMG_8923.jpg/960px-Volvo_EX30_IMG_8923.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "volvo-ex30-cloud-blue",
+          "name": "Cloud Blue",
+          "hex": "#C4D4DF",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "volvo-ex30-ultra"
+          ]
+        },
+        {
+          "colour_id": "volvo-ex30-onyx-black",
+          "name": "Onyx Black",
+          "hex": "#17181C",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "volvo-ex30-ultra"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "volvo-ex30-ultra",
+          "variant_name": "RWD Ultra Electric",
+          "fuel_type": "Electric",
+          "transmission": "Single-speed",
+          "ex_showroom_price_inr": 4100000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.volvocars.com"
+        }
+      ]
+    },
+    {
+      "id": "volvo-xc60",
+      "name": "XC60",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 7090000,
+      "price_max": 7090000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/2018_Volvo_XC60_R-Design_D5_P-Pulse_2.0_Front.jpg/960px-2018_Volvo_XC60_R-Design_D5_P-Pulse_2.0_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "volvo-xc60-crystal-white",
+          "name": "Crystal White",
+          "hex": "#F4F5F1",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "volvo-xc60-b5"
+          ]
+        },
+        {
+          "colour_id": "volvo-xc60-onyx-black",
+          "name": "Onyx Black",
+          "hex": "#17181C",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "volvo-xc60-b5"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "volvo-xc60-b5",
+          "variant_name": "B5 Ultimate Mild-Hybrid",
+          "fuel_type": "Mild Hybrid",
+          "transmission": "8-Speed AT",
+          "ex_showroom_price_inr": 7090000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.volvocars.com"
+        }
+      ]
+    },
+    {
+      "id": "volvo-xc90",
+      "name": "XC90",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 9880000,
+      "price_max": 9880000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Volvo_XC90_T8_AWD_Plug-in_Hybrid_Plus_%28II%2C_2._Facelift%29_%E2%80%93_f_03102025.jpg/960px-Volvo_XC90_T8_AWD_Plug-in_Hybrid_Plus_%28II%2C_2._Facelift%29_%E2%80%93_f_03102025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "volvo-xc90-crystal-white",
+          "name": "Crystal White",
+          "hex": "#F4F5F1",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "volvo-xc90-b5"
+          ]
+        },
+        {
+          "colour_id": "volvo-xc90-onyx-black",
+          "name": "Onyx Black",
+          "hex": "#17181C",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "volvo-xc90-b5"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "volvo-xc90-b5",
+          "variant_name": "B5 AWD 7-Seater",
+          "fuel_type": "Mild Hybrid",
+          "transmission": "8-Speed AT",
+          "ex_showroom_price_inr": 9880000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 7,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.volvocars.com"
+        }
+      ]
+    }
+  ]
+}

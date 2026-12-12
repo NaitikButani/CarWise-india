@@ -1,0 +1,541 @@
+{
+  "brand_id": 10,
+  "brand": "Skoda",
+  "models": [
+    {
+      "id": "skoda-kylaq",
+      "name": "Kylaq",
+      "body_type": "Compact SUV",
+      "status": "on_sale",
+      "price_min": 789000,
+      "price_max": 1440000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/2025_Skoda_Kylaq.png/960px-2025_Skoda_Kylaq.png",
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "skoda-kylaq-petrol",
+          "variant_name": "Signature+ 1.0 TSI",
+          "fuel_type": "Petrol",
+          "transmission": "6-Speed Manual / 6-Speed AT",
+          "ex_showroom_price_inr": 1140000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 114.0,
+            "torque_nm": 178.0,
+            "claimed_mileage_kmpl": 19.6,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 446,
+            "ground_clearance_mm": 189,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Bharat NCAP)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        },
+        {
+          "variant_id": "skoda-kylaq-classic-1-0-tsi-mt",
+          "variant_name": "Classic 1.0 TSI MT",
+          "fuel_type": "Petrol",
+          "transmission": "6-Speed Manual",
+          "ex_showroom_price_inr": 789000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 114.0,
+            "torque_nm": 178.0,
+            "claimed_mileage_kmpl": 19.6,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 446,
+            "ground_clearance_mm": 189,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Bharat NCAP)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        },
+        {
+          "variant_id": "skoda-kylaq-prestige-1-0-tsi-at",
+          "variant_name": "Prestige 1.0 TSI AT",
+          "fuel_type": "Petrol",
+          "transmission": "6-Speed Torque Converter AT",
+          "ex_showroom_price_inr": 1440000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 114.0,
+            "torque_nm": 178.0,
+            "claimed_mileage_kmpl": 19.0,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 446,
+            "ground_clearance_mm": 189,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Bharat NCAP)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        }
+      ]
+    },
+    {
+      "id": "skoda-slavia",
+      "name": "Slavia",
+      "body_type": "Sedan",
+      "status": "on_sale",
+      "price_min": 1000000,
+      "price_max": 1884000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/2021_%C5%A0koda_Slavia_1.5_TSI_Style_%28India%29_front_view.png/960px-2021_%C5%A0koda_Slavia_1.5_TSI_Style_%28India%29_front_view.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "skoda-slavia-candy-white",
+          "name": "Candy White",
+          "hex": "#F4F4F0",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "skoda-slavia-classic",
+            "skoda-slavia-monte-carlo"
+          ]
+        },
+        {
+          "colour_id": "skoda-slavia-deep-black",
+          "name": "Deep Black",
+          "hex": "#17181C",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "skoda-slavia-classic",
+            "skoda-slavia-monte-carlo"
+          ]
+        },
+        {
+          "colour_id": "skoda-slavia-tornado-red",
+          "name": "Tornado Red",
+          "hex": "#B11226",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "skoda-slavia-classic",
+            "skoda-slavia-monte-carlo"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "skoda-slavia-classic",
+          "variant_name": "Classic 1.0 TSI MT",
+          "fuel_type": "Petrol",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 1000000,
+          "specs": {
+            "engine_cc": 999,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.skoda-auto.co.in"
+        },
+        {
+          "variant_id": "skoda-slavia-monte-carlo",
+          "variant_name": "Monte Carlo 1.5 TSI DSG",
+          "fuel_type": "Petrol",
+          "transmission": "7-Speed DCT",
+          "ex_showroom_price_inr": 1884000,
+          "specs": {
+            "engine_cc": 1498,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.skoda-auto.co.in"
+        }
+      ]
+    },
+    {
+      "id": "skoda-kushaq",
+      "name": "Kushaq",
+      "body_type": "Compact SUV",
+      "status": "on_sale",
+      "price_min": 1069000,
+      "price_max": 1919000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/2021_%C5%A0koda_Kushaq_%28India%29_front_view.png/960px-2021_%C5%A0koda_Kushaq_%28India%29_front_view.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "skoda-kushaq-candy-white",
+          "name": "Candy White",
+          "hex": "#F4F4F0",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "skoda-kushaq-classic",
+            "skoda-kushaq-monte-carlo"
+          ]
+        },
+        {
+          "colour_id": "skoda-kushaq-deep-black",
+          "name": "Deep Black",
+          "hex": "#17181C",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "skoda-kushaq-classic",
+            "skoda-kushaq-monte-carlo"
+          ]
+        },
+        {
+          "colour_id": "skoda-kushaq-tornado-red",
+          "name": "Tornado Red",
+          "hex": "#B11226",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "skoda-kushaq-classic",
+            "skoda-kushaq-monte-carlo"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "skoda-kushaq-classic",
+          "variant_name": "Classic 1.0 TSI MT",
+          "fuel_type": "Petrol",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 1069000,
+          "specs": {
+            "engine_cc": 999,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.skoda-auto.co.in"
+        },
+        {
+          "variant_id": "skoda-kushaq-monte-carlo",
+          "variant_name": "Monte Carlo 1.5 TSI DSG",
+          "fuel_type": "Petrol",
+          "transmission": "7-Speed DCT",
+          "ex_showroom_price_inr": 1919000,
+          "specs": {
+            "engine_cc": 1498,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.skoda-auto.co.in"
+        }
+      ]
+    },
+    {
+      "id": "skoda-kodiaq",
+      "name": "Kodiaq",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 3999000,
+      "price_max": 3999000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/%C5%A0koda_Kodiaq_II_IMG_9825.jpg/960px-%C5%A0koda_Kodiaq_II_IMG_9825.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "skoda-kodiaq-candy-white",
+          "name": "Candy White",
+          "hex": "#F4F4F0",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "skoda-kodiaq-lk"
+          ]
+        },
+        {
+          "colour_id": "skoda-kodiaq-deep-black",
+          "name": "Deep Black",
+          "hex": "#17181C",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "skoda-kodiaq-lk"
+          ]
+        },
+        {
+          "colour_id": "skoda-kodiaq-tornado-red",
+          "name": "Tornado Red",
+          "hex": "#B11226",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "skoda-kodiaq-lk"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "skoda-kodiaq-lk",
+          "variant_name": "L&K 2.0 TSI 4x4",
+          "fuel_type": "Petrol",
+          "transmission": "7-Speed DCT",
+          "ex_showroom_price_inr": 3999000,
+          "specs": {
+            "engine_cc": 1984,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 7,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.skoda-auto.co.in"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "brand_id": 30,
+  "brand": "Lamborghini",
+  "models": [
+    {
+      "id": "lamborghini-urus-se",
+      "name": "Urus SE",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 45700000,
+      "price_max": 45700000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Lamborghini_Urus_SE_DSC_8524.jpg/960px-Lamborghini_Urus_SE_DSC_8524.jpg",
+      "colours": [
+        {
+          "colour_id": "lamborghini-urus-se-giallo-orion",
+          "name": "Giallo Orion",
+          "hex": "#E5B71A",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "lamborghini-urus-se"
+          ]
+        },
+        {
+          "colour_id": "lamborghini-urus-se-nero-noctis",
+          "name": "Nero Noctis",
+          "hex": "#18191D",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "lamborghini-urus-se"
+          ]
+        },
+        {
+          "colour_id": "lamborghini-urus-se-arancio-borealis",
+          "name": "Arancio Borealis",
+          "hex": "#E85D1A",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "lamborghini-urus-se"
+          ]
+        },
+        {
+          "colour_id": "lamborghini-urus-se-verde-mantis-matte",
+          "name": "Verde Mantis Matte",
+          "hex": "#4E9F3D",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Ad Personam",
+          "available_in_variants": [
+            "lamborghini-urus-se"
+          ]
+        },
+        {
+          "colour_id": "lamborghini-urus-se-ad-personam-chameleon",
+          "name": "Blu Nethuns Color Shift",
+          "hex": "#28589B",
+          "finish": "special",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Ad Personam",
+          "available_in_variants": [
+            "lamborghini-urus-se"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "lamborghini-urus-se",
+          "variant_name": "4.0L V8 Plug-in Hybrid",
+          "fuel_type": "Plug-in Hybrid",
+          "transmission": "8-Speed Automatic AWD",
+          "ex_showroom_price_inr": 45700000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": 25.9,
+            "power_bhp": 789.0,
+            "torque_nm": 950.0,
+            "claimed_mileage_kmpl": 18.0,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 616,
+            "ground_clearance_mm": 200,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Reported / Estimated)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        }
+      ]
+    }
+  ]
+}

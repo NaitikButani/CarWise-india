@@ -1,0 +1,542 @@
+{
+  "brand_id": 11,
+  "brand": "Volkswagen",
+  "models": [
+    {
+      "id": "volkswagen-taigun",
+      "name": "Taigun",
+      "body_type": "Compact SUV",
+      "status": "on_sale",
+      "price_min": 1100000,
+      "price_max": 1947000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/VW_T-Cross_Style_%28Facelift%29_%E2%80%93_f_22022025.jpg/960px-VW_T-Cross_Style_%28Facelift%29_%E2%80%93_f_22022025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "volkswagen-taigun-candy-white",
+          "name": "Candy White",
+          "hex": "#F4F4F0",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "vw-taigun-comfortline",
+            "vw-taigun-gt-plus-edge"
+          ]
+        },
+        {
+          "colour_id": "volkswagen-taigun-deep-black",
+          "name": "Deep Black",
+          "hex": "#17181C",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "vw-taigun-comfortline",
+            "vw-taigun-gt-plus-edge"
+          ]
+        },
+        {
+          "colour_id": "volkswagen-taigun-tornado-red",
+          "name": "Tornado Red",
+          "hex": "#B11226",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "vw-taigun-comfortline",
+            "vw-taigun-gt-plus-edge"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "vw-taigun-comfortline",
+          "variant_name": "Comfortline 1.0 TSI MT",
+          "fuel_type": "Petrol",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 1100000,
+          "specs": {
+            "engine_cc": 999,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.volkswagen.co.in"
+        },
+        {
+          "variant_id": "vw-taigun-gt-plus-edge",
+          "variant_name": "GT Plus 1.5 TSI DSG",
+          "fuel_type": "Petrol",
+          "transmission": "7-Speed DCT",
+          "ex_showroom_price_inr": 1947000,
+          "specs": {
+            "engine_cc": 1498,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.volkswagen.co.in"
+        }
+      ]
+    },
+    {
+      "id": "volkswagen-tiguan-r-line",
+      "name": "Tiguan R-Line",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 4711000,
+      "price_max": 4711000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Volkswagen_Tiguan_III_IMG_8823_%28cropped%29.jpg/960px-Volkswagen_Tiguan_III_IMG_8823_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "volkswagen-tiguan-r-line-candy-white",
+          "name": "Candy White",
+          "hex": "#F4F4F0",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "vw-tiguan-r-line"
+          ]
+        },
+        {
+          "colour_id": "volkswagen-tiguan-r-line-deep-black",
+          "name": "Deep Black",
+          "hex": "#17181C",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "vw-tiguan-r-line"
+          ]
+        },
+        {
+          "colour_id": "volkswagen-tiguan-r-line-tornado-red",
+          "name": "Tornado Red",
+          "hex": "#B11226",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "vw-tiguan-r-line"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "vw-tiguan-r-line",
+          "variant_name": "2.0 TSI 4Motion DSG",
+          "fuel_type": "Petrol",
+          "transmission": "7-Speed DCT",
+          "ex_showroom_price_inr": 4711000,
+          "specs": {
+            "engine_cc": 1984,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.volkswagen.co.in"
+        }
+      ]
+    },
+    {
+      "id": "volkswagen-golf-gti",
+      "name": "Golf GTI",
+      "body_type": "Hatchback",
+      "status": "on_sale",
+      "price_min": 5091000,
+      "price_max": 5091000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/2020_Volkswagen_Golf_Style_1.5_Front.jpg/960px-2020_Volkswagen_Golf_Style_1.5_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "volkswagen-golf-gti-candy-white",
+          "name": "Candy White",
+          "hex": "#F4F4F0",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "vw-golf-gti"
+          ]
+        },
+        {
+          "colour_id": "volkswagen-golf-gti-deep-black",
+          "name": "Deep Black",
+          "hex": "#17181C",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "vw-golf-gti"
+          ]
+        },
+        {
+          "colour_id": "volkswagen-golf-gti-tornado-red",
+          "name": "Tornado Red",
+          "hex": "#B11226",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "vw-golf-gti"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "vw-golf-gti",
+          "variant_name": "GTI CBU DSG",
+          "fuel_type": "Petrol",
+          "transmission": "7-Speed DCT",
+          "ex_showroom_price_inr": 5091000,
+          "specs": {
+            "engine_cc": 1984,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.volkswagen.co.in"
+        }
+      ]
+    },
+    {
+      "id": "volkswagen-virtus",
+      "name": "Virtus",
+      "body_type": "Sedan",
+      "status": "on_sale",
+      "price_min": 1050000,
+      "price_max": 1900000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/2022_Volkswagen_Virtus_1.5_GT_%28India%29_front_view_02.png/960px-2022_Volkswagen_Virtus_1.5_GT_%28India%29_front_view_02.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "virtus-candy-white",
+          "name": "Candy White",
+          "hex": "#F4F4F0",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "vw-virtus-comfortline",
+            "vw-virtus-highline",
+            "vw-virtus-gt-plus-sport"
+          ]
+        },
+        {
+          "colour_id": "virtus-wild-cherry-red",
+          "name": "Wild Cherry Red",
+          "hex": "#9E1B24",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "vw-virtus-comfortline",
+            "vw-virtus-highline",
+            "vw-virtus-gt-plus-sport"
+          ]
+        },
+        {
+          "colour_id": "virtus-deep-black",
+          "name": "Deep Black Pearl",
+          "hex": "#17181C",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "vw-virtus-highline",
+            "vw-virtus-gt-plus-sport"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "vw-virtus-comfortline",
+          "variant_name": "Comfortline 1.0 TSI MT",
+          "fuel_type": "Petrol",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 1050000,
+          "specs": {
+            "engine_cc": 999,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.volkswagen.co.in"
+        },
+        {
+          "variant_id": "vw-virtus-highline",
+          "variant_name": "Highline 1.0 TSI AT",
+          "fuel_type": "Petrol",
+          "transmission": "Torque Converter",
+          "ex_showroom_price_inr": 1466000,
+          "specs": {
+            "engine_cc": 999,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.volkswagen.co.in"
+        },
+        {
+          "variant_id": "vw-virtus-gt-plus-sport",
+          "variant_name": "GT Plus Sport 1.5 TSI DSG",
+          "fuel_type": "Petrol",
+          "transmission": "7-Speed DCT",
+          "ex_showroom_price_inr": 1900000,
+          "specs": {
+            "engine_cc": 1498,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.volkswagen.co.in"
+        }
+      ]
+    }
+  ]
+}

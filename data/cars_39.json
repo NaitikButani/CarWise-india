@@ -1,0 +1,62 @@
+{
+  "brand_id": 39,
+  "brand": "PMV",
+  "models": [
+    {
+      "id": "pmv-eas-e",
+      "name": "EaS-E",
+      "body_type": "Hatchback",
+      "status": "on_sale",
+      "price_min": 479000,
+      "price_max": 479000,
+      "image_url": "",
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "pmv-ease-ev",
+          "variant_name": "10 kWh City Micro-EV",
+          "fuel_type": "Electric",
+          "transmission": "Single-Speed Automatic",
+          "ex_showroom_price_inr": 479000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": 10.0,
+            "power_bhp": 13.4,
+            "torque_nm": 50.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": 160.0,
+            "seating_capacity": 2,
+            "boot_space_litres": 30,
+            "ground_clearance_mm": 170,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 1,
+              "ncap_rating": "3.0★ (Reported / Estimated)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        }
+      ]
+    }
+  ]
+}

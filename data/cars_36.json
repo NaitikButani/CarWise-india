@@ -1,0 +1,118 @@
+{
+  "brand_id": 36,
+  "brand": "VinFast",
+  "models": [
+    {
+      "id": "vinfast-vf-6",
+      "name": "VF 6",
+      "body_type": "Compact SUV",
+      "status": "on_sale",
+      "price_min": 1729000,
+      "price_max": 1729000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/1_VinFast_VF_6_in_Hanoi_01.jpg/960px-1_VinFast_VF_6_in_Hanoi_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "vinfast-vf6-ev",
+          "variant_name": "Eco / Plus (59.6 kWh)",
+          "fuel_type": "Electric",
+          "transmission": "Single-Speed Automatic",
+          "ex_showroom_price_inr": 1729000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": 59.6,
+            "power_bhp": 201.0,
+            "torque_nm": 310.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": 468.0,
+            "seating_capacity": 5,
+            "boot_space_litres": 423,
+            "ground_clearance_mm": 190,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 7,
+              "ncap_rating": "5.0★ (Reported / Estimated)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        }
+      ]
+    },
+    {
+      "id": "vinfast-vf-7",
+      "name": "VF 7",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 2299000,
+      "price_max": 2299000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/VinFast_VF7%2C_front_NYIAS_2022.jpg/960px-VinFast_VF7%2C_front_NYIAS_2022.jpg",
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "vinfast-vf7-ev",
+          "variant_name": "Plus AWD (75.3 kWh)",
+          "fuel_type": "Electric",
+          "transmission": "Single-Speed AWD",
+          "ex_showroom_price_inr": 2299000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": 75.3,
+            "power_bhp": 349.0,
+            "torque_nm": 500.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": 450.0,
+            "seating_capacity": 5,
+            "boot_space_litres": 537,
+            "ground_clearance_mm": 190,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 7,
+              "ncap_rating": "5.0★ (Reported / Estimated)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        }
+      ]
+    }
+  ]
+}

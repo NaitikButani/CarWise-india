@@ -1,0 +1,1359 @@
+{
+  "brand_id": 3,
+  "brand": "Mahindra",
+  "models": [
+    {
+      "id": "mahindra-xuv-3xo",
+      "name": "XUV 3XO",
+      "body_type": "Compact SUV",
+      "status": "on_sale",
+      "price_min": 779000,
+      "price_max": 1504000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/2025_Mahindra_XUV_3XO_AX7L_front.jpg/960px-2025_Mahindra_XUV_3XO_AX7L_front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "mahindra-xuv-3xo-everest-white",
+          "name": "Everest White",
+          "hex": "#F4F5F1",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mahindra-xuv3xo-mx1",
+            "mahindra-xuv3xo-ax7-l-at"
+          ]
+        },
+        {
+          "colour_id": "mahindra-xuv-3xo-stealth-black",
+          "name": "Stealth Black",
+          "hex": "#17181C",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mahindra-xuv3xo-mx1",
+            "mahindra-xuv3xo-ax7-l-at"
+          ]
+        },
+        {
+          "colour_id": "mahindra-xuv-3xo-deep-forest",
+          "name": "Deep Forest",
+          "hex": "#223D32",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mahindra-xuv3xo-mx1",
+            "mahindra-xuv3xo-ax7-l-at"
+          ]
+        },
+        {
+          "colour_id": "mahindra-xuv-3xo-tango-red",
+          "name": "Tango Red",
+          "hex": "#A6192E",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mahindra-xuv3xo-mx1",
+            "mahindra-xuv3xo-ax7-l-at"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "mahindra-xuv3xo-mx1",
+          "variant_name": "MX1 Petrol MT",
+          "fuel_type": "Petrol",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 779000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://auto.mahindra.com"
+        },
+        {
+          "variant_id": "mahindra-xuv3xo-ax7-l-at",
+          "variant_name": "AX7L Turbo AT",
+          "fuel_type": "Petrol",
+          "transmission": "Torque Converter",
+          "ex_showroom_price_inr": 1504000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://auto.mahindra.com"
+        }
+      ]
+    },
+    {
+      "id": "mahindra-bolero-neo",
+      "name": "Bolero Neo",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 849000,
+      "price_max": 1256000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Mahindra_TUV_300_Chennai_2016_%282%29.JPG/960px-Mahindra_TUV_300_Chennai_2016_%282%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "mahindra-bolero-neo-everest-white",
+          "name": "Everest White",
+          "hex": "#F4F5F1",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mahindra-bolero-neo-n4",
+            "mahindra-bolero-neo-n10"
+          ]
+        },
+        {
+          "colour_id": "mahindra-bolero-neo-stealth-black",
+          "name": "Stealth Black",
+          "hex": "#17181C",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mahindra-bolero-neo-n4",
+            "mahindra-bolero-neo-n10"
+          ]
+        },
+        {
+          "colour_id": "mahindra-bolero-neo-deep-forest",
+          "name": "Deep Forest",
+          "hex": "#223D32",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mahindra-bolero-neo-n4",
+            "mahindra-bolero-neo-n10"
+          ]
+        },
+        {
+          "colour_id": "mahindra-bolero-neo-tango-red",
+          "name": "Tango Red",
+          "hex": "#A6192E",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mahindra-bolero-neo-n4",
+            "mahindra-bolero-neo-n10"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "mahindra-bolero-neo-n4",
+          "variant_name": "N4 Diesel MT",
+          "fuel_type": "Diesel",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 849000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 7,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://auto.mahindra.com"
+        },
+        {
+          "variant_id": "mahindra-bolero-neo-n10",
+          "variant_name": "N10 Diesel MT",
+          "fuel_type": "Diesel",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 1256000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 7,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://auto.mahindra.com"
+        }
+      ]
+    },
+    {
+      "id": "mahindra-thar",
+      "name": "Thar",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 1032000,
+      "price_max": 1899000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Mahindra_Thar_SUV_in_%22Red_Rage%22_color_at_Ashiana_Brahmanda%2C_East_Singbhum_India_%28Ank_Kumar%2C_Infosys_limited%29_02_%28cropped%29.jpg/960px-Mahindra_Thar_SUV_in_%22Red_Rage%22_color_at_Ashiana_Brahmanda%2C_East_Singbhum_India_%28Ank_Kumar%2C_Infosys_limited%29_02_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "mahindra-thar-everest-white",
+          "name": "Everest White",
+          "hex": "#F4F5F1",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mahindra-thar-ax-o-rwd",
+            "mahindra-thar-lx-4wd-at"
+          ]
+        },
+        {
+          "colour_id": "mahindra-thar-stealth-black",
+          "name": "Stealth Black",
+          "hex": "#17181C",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mahindra-thar-ax-o-rwd",
+            "mahindra-thar-lx-4wd-at"
+          ]
+        },
+        {
+          "colour_id": "mahindra-thar-deep-forest",
+          "name": "Deep Forest",
+          "hex": "#223D32",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mahindra-thar-ax-o-rwd",
+            "mahindra-thar-lx-4wd-at"
+          ]
+        },
+        {
+          "colour_id": "mahindra-thar-tango-red",
+          "name": "Tango Red",
+          "hex": "#A6192E",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mahindra-thar-ax-o-rwd",
+            "mahindra-thar-lx-4wd-at"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "mahindra-thar-ax-o-rwd",
+          "variant_name": "AX(O) RWD MT",
+          "fuel_type": "Diesel",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 1032000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 4,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://auto.mahindra.com"
+        },
+        {
+          "variant_id": "mahindra-thar-lx-4wd-at",
+          "variant_name": "LX 4WD AT",
+          "fuel_type": "Diesel",
+          "transmission": "Torque Converter",
+          "ex_showroom_price_inr": 1899000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 4,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://auto.mahindra.com"
+        }
+      ]
+    },
+    {
+      "id": "mahindra-thar-roxx",
+      "name": "Thar ROXX",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 1252000,
+      "price_max": 2352000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mahindra_Thar_ROXX_on_rocks_%28cropped%29.jpg/960px-Mahindra_Thar_ROXX_on_rocks_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "mahindra-thar-roxx-everest-white",
+          "name": "Everest White",
+          "hex": "#F4F5F1",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mahindra-thar-roxx-mx1",
+            "mahindra-thar-roxx-ax7l-4wd-at"
+          ]
+        },
+        {
+          "colour_id": "mahindra-thar-roxx-stealth-black",
+          "name": "Stealth Black",
+          "hex": "#17181C",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mahindra-thar-roxx-mx1",
+            "mahindra-thar-roxx-ax7l-4wd-at"
+          ]
+        },
+        {
+          "colour_id": "mahindra-thar-roxx-deep-forest",
+          "name": "Deep Forest",
+          "hex": "#223D32",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mahindra-thar-roxx-mx1",
+            "mahindra-thar-roxx-ax7l-4wd-at"
+          ]
+        },
+        {
+          "colour_id": "mahindra-thar-roxx-tango-red",
+          "name": "Tango Red",
+          "hex": "#A6192E",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mahindra-thar-roxx-mx1",
+            "mahindra-thar-roxx-ax7l-4wd-at"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "mahindra-thar-roxx-mx1",
+          "variant_name": "MX1 RWD MT",
+          "fuel_type": "Petrol",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 1252000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://auto.mahindra.com"
+        },
+        {
+          "variant_id": "mahindra-thar-roxx-ax7l-4wd-at",
+          "variant_name": "AX7L 4WD AT",
+          "fuel_type": "Diesel",
+          "transmission": "Torque Converter",
+          "ex_showroom_price_inr": 2352000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://auto.mahindra.com"
+        }
+      ]
+    },
+    {
+      "id": "mahindra-scorpio-classic",
+      "name": "Scorpio Classic",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 1343000,
+      "price_max": 1748000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Mahindra_Scorpio_GLX_2.6_m-Hawk_2011_%2836756517492%29.jpg/960px-Mahindra_Scorpio_GLX_2.6_m-Hawk_2011_%2836756517492%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "mahindra-scorpio-classic-everest-white",
+          "name": "Everest White",
+          "hex": "#F4F5F1",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mahindra-scorpio-classic-s",
+            "mahindra-scorpio-classic-s11"
+          ]
+        },
+        {
+          "colour_id": "mahindra-scorpio-classic-stealth-black",
+          "name": "Stealth Black",
+          "hex": "#17181C",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mahindra-scorpio-classic-s",
+            "mahindra-scorpio-classic-s11"
+          ]
+        },
+        {
+          "colour_id": "mahindra-scorpio-classic-deep-forest",
+          "name": "Deep Forest",
+          "hex": "#223D32",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mahindra-scorpio-classic-s",
+            "mahindra-scorpio-classic-s11"
+          ]
+        },
+        {
+          "colour_id": "mahindra-scorpio-classic-tango-red",
+          "name": "Tango Red",
+          "hex": "#A6192E",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mahindra-scorpio-classic-s",
+            "mahindra-scorpio-classic-s11"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "mahindra-scorpio-classic-s",
+          "variant_name": "S Diesel MT",
+          "fuel_type": "Diesel",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 1343000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 7,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://auto.mahindra.com"
+        },
+        {
+          "variant_id": "mahindra-scorpio-classic-s11",
+          "variant_name": "S11 Diesel MT",
+          "fuel_type": "Diesel",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 1748000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 7,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://auto.mahindra.com"
+        }
+      ]
+    },
+    {
+      "id": "mahindra-xuv700",
+      "name": "XUV700",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 1399000,
+      "price_max": 2579000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/2021_Mahindra_XUV700_2.2_AX7_%28India%29_front_view.png/960px-2021_Mahindra_XUV700_2.2_AX7_%28India%29_front_view.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "mahindra-xuv700-everest-white",
+          "name": "Everest White",
+          "hex": "#F4F5F1",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mahindra-xuv700-mx",
+            "mahindra-xuv700-ax7l-awd"
+          ]
+        },
+        {
+          "colour_id": "mahindra-xuv700-stealth-black",
+          "name": "Stealth Black",
+          "hex": "#17181C",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mahindra-xuv700-mx",
+            "mahindra-xuv700-ax7l-awd"
+          ]
+        },
+        {
+          "colour_id": "mahindra-xuv700-deep-forest",
+          "name": "Deep Forest",
+          "hex": "#223D32",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mahindra-xuv700-mx",
+            "mahindra-xuv700-ax7l-awd"
+          ]
+        },
+        {
+          "colour_id": "mahindra-xuv700-tango-red",
+          "name": "Tango Red",
+          "hex": "#A6192E",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mahindra-xuv700-mx",
+            "mahindra-xuv700-ax7l-awd"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "mahindra-xuv700-mx",
+          "variant_name": "MX Petrol MT",
+          "fuel_type": "Petrol",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 1399000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://auto.mahindra.com"
+        },
+        {
+          "variant_id": "mahindra-xuv700-ax7l-awd",
+          "variant_name": "AX7L Diesel AWD AT",
+          "fuel_type": "Diesel",
+          "transmission": "Torque Converter",
+          "ex_showroom_price_inr": 2579000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 7,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://auto.mahindra.com"
+        }
+      ]
+    },
+    {
+      "id": "mahindra-be-6",
+      "name": "BE 6",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 1890000,
+      "price_max": 1890000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Mahindra_BE6_pic_1_%28cropped%29.jpg/960px-Mahindra_BE6_pic_1_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "mahindra-be-6-everest-white",
+          "name": "Everest White",
+          "hex": "#F4F5F1",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mahindra-be6-pack-one"
+          ]
+        },
+        {
+          "colour_id": "mahindra-be-6-stealth-black",
+          "name": "Stealth Black",
+          "hex": "#17181C",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mahindra-be6-pack-one"
+          ]
+        },
+        {
+          "colour_id": "mahindra-be-6-deep-forest",
+          "name": "Deep Forest",
+          "hex": "#223D32",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mahindra-be6-pack-one"
+          ]
+        },
+        {
+          "colour_id": "mahindra-be-6-tango-red",
+          "name": "Tango Red",
+          "hex": "#A6192E",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mahindra-be6-pack-one"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "mahindra-be6-pack-one",
+          "variant_name": "Pack One EV",
+          "fuel_type": "Electric",
+          "transmission": "Single-speed",
+          "ex_showroom_price_inr": 1890000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://auto.mahindra.com"
+        }
+      ]
+    },
+    {
+      "id": "mahindra-xev-9e",
+      "name": "XEV 9e",
+      "body_type": "Coupe",
+      "status": "on_sale",
+      "price_min": 3045000,
+      "price_max": 3045000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Mahindra_XEV_9E.jpg/960px-Mahindra_XEV_9E.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "mahindra-xev-9e-everest-white",
+          "name": "Everest White",
+          "hex": "#F4F5F1",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mahindra-xev9e-pack-three"
+          ]
+        },
+        {
+          "colour_id": "mahindra-xev-9e-stealth-black",
+          "name": "Stealth Black",
+          "hex": "#17181C",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mahindra-xev9e-pack-three"
+          ]
+        },
+        {
+          "colour_id": "mahindra-xev-9e-deep-forest",
+          "name": "Deep Forest",
+          "hex": "#223D32",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mahindra-xev9e-pack-three"
+          ]
+        },
+        {
+          "colour_id": "mahindra-xev-9e-tango-red",
+          "name": "Tango Red",
+          "hex": "#A6192E",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mahindra-xev9e-pack-three"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "mahindra-xev9e-pack-three",
+          "variant_name": "Pack Three EV",
+          "fuel_type": "Electric",
+          "transmission": "Single-speed",
+          "ex_showroom_price_inr": 3045000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://auto.mahindra.com"
+        }
+      ]
+    },
+    {
+      "id": "mahindra-scorpio-n",
+      "name": "Scorpio-N",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 1369000,
+      "price_max": 2549000,
+      "image_url": "",
+      "colours": [
+        {
+          "colour_id": "scorpion-everest-white",
+          "name": "Everest White",
+          "hex": "#F4F5F1",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mahindra-scorpion-z2",
+            "mahindra-scorpion-z8l-4xplor"
+          ]
+        },
+        {
+          "colour_id": "scorpion-stealth-black",
+          "name": "Stealth Black",
+          "hex": "#17181C",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mahindra-scorpion-z2",
+            "mahindra-scorpion-z8l-4xplor"
+          ]
+        },
+        {
+          "colour_id": "scorpion-deep-forest",
+          "name": "Deep Forest",
+          "hex": "#223D32",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mahindra-scorpion-z2",
+            "mahindra-scorpion-z8l-4xplor"
+          ]
+        },
+        {
+          "colour_id": "scorpion-galaxy-grey",
+          "name": "Galaxy Grey",
+          "hex": "#5F6368",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mahindra-scorpion-z2",
+            "mahindra-scorpion-z8l-4xplor"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "mahindra-scorpion-z2",
+          "variant_name": "Z2 Petrol MT",
+          "fuel_type": "Petrol",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 1369000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 7,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://auto.mahindra.com"
+        },
+        {
+          "variant_id": "mahindra-scorpion-z8l-4xplor",
+          "variant_name": "Z8L Diesel 4XPLOR AT",
+          "fuel_type": "Diesel",
+          "transmission": "Torque Converter",
+          "ex_showroom_price_inr": 2549000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 7,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://auto.mahindra.com"
+        }
+      ]
+    }
+  ]
+}

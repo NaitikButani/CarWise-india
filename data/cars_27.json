@@ -1,0 +1,62 @@
+{
+  "brand_id": 27,
+  "brand": "Bentley",
+  "models": [
+    {
+      "id": "bentley-bentayga",
+      "name": "Bentayga",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 50000000,
+      "price_max": 50000000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Bentley_Bentayga_V8_%28FL%29_IMG_0005.jpg/960px-Bentley_Bentayga_V8_%28FL%29_IMG_0005.jpg",
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "bentley-bentayga-v8",
+          "variant_name": "V8 / EWB",
+          "fuel_type": "Petrol",
+          "transmission": "8-Speed Automatic AWD",
+          "ex_showroom_price_inr": 50000000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 542.0,
+            "torque_nm": 770.0,
+            "claimed_mileage_kmpl": 7.8,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 484,
+            "ground_clearance_mm": 210,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 8,
+              "ncap_rating": "5.0★ (Reported / Estimated)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        }
+      ]
+    }
+  ]
+}

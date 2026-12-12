@@ -1,0 +1,1239 @@
+{
+  "brand_id": 9,
+  "brand": "MG Motor",
+  "models": [
+    {
+      "id": "mg-comet-ev",
+      "name": "Comet EV",
+      "body_type": "Hatchback",
+      "status": "on_sale",
+      "price_min": 780000,
+      "price_max": 950000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/2023_Wuling_Air_EV_Standard_Range.jpg/960px-2023_Wuling_Air_EV_Standard_Range.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "mg-comet-ev-candy-white",
+          "name": "Candy White",
+          "hex": "#F5F5F2",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mg-comet-executive",
+            "mg-comet-exclusive-fc"
+          ]
+        },
+        {
+          "colour_id": "mg-comet-ev-starry-black",
+          "name": "Starry Black",
+          "hex": "#181A1F",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mg-comet-executive",
+            "mg-comet-exclusive-fc"
+          ]
+        },
+        {
+          "colour_id": "mg-comet-ev-glaze-red",
+          "name": "Glaze Red",
+          "hex": "#9E1B24",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mg-comet-executive",
+            "mg-comet-exclusive-fc"
+          ]
+        },
+        {
+          "colour_id": "mg-comet-ev-candy-white-dt",
+          "name": "Candy White",
+          "hex": "#F5F5F2",
+          "finish": "solid",
+          "dual_tone": true,
+          "roof_colour_name": "Starry Black",
+          "roof_hex": "#181A1F",
+          "extra_cost_inr": null,
+          "special_program": null,
+          "available_in_variants": [
+            "mg-comet-exclusive-fc"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "mg-comet-executive",
+          "variant_name": "Executive EV",
+          "fuel_type": "Electric",
+          "transmission": "Single-speed",
+          "ex_showroom_price_inr": 780000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 4,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.mgmotor.co.in"
+        },
+        {
+          "variant_id": "mg-comet-exclusive-fc",
+          "variant_name": "Exclusive Fast Charge",
+          "fuel_type": "Electric",
+          "transmission": "Single-speed",
+          "ex_showroom_price_inr": 950000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 4,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.mgmotor.co.in"
+        }
+      ]
+    },
+    {
+      "id": "mg-astor",
+      "name": "Astor",
+      "body_type": "Compact SUV",
+      "status": "on_sale",
+      "price_min": 979000,
+      "price_max": 1750000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/2018_SAIC-MG_ZS%2C_front_8.11.18.jpg/960px-2018_SAIC-MG_ZS%2C_front_8.11.18.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "mg-astor-candy-white",
+          "name": "Candy White",
+          "hex": "#F5F5F2",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mg-astor-sprint",
+            "mg-astor-savvy-pro"
+          ]
+        },
+        {
+          "colour_id": "mg-astor-starry-black",
+          "name": "Starry Black",
+          "hex": "#181A1F",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mg-astor-sprint",
+            "mg-astor-savvy-pro"
+          ]
+        },
+        {
+          "colour_id": "mg-astor-glaze-red",
+          "name": "Glaze Red",
+          "hex": "#9E1B24",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mg-astor-sprint",
+            "mg-astor-savvy-pro"
+          ]
+        },
+        {
+          "colour_id": "mg-astor-candy-white-dt",
+          "name": "Candy White",
+          "hex": "#F5F5F2",
+          "finish": "solid",
+          "dual_tone": true,
+          "roof_colour_name": "Starry Black",
+          "roof_hex": "#181A1F",
+          "extra_cost_inr": null,
+          "special_program": null,
+          "available_in_variants": [
+            "mg-astor-savvy-pro"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "mg-astor-sprint",
+          "variant_name": "Sprint Petrol MT",
+          "fuel_type": "Petrol",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 979000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.mgmotor.co.in"
+        },
+        {
+          "variant_id": "mg-astor-savvy-pro",
+          "variant_name": "Savvy Pro CVT",
+          "fuel_type": "Petrol",
+          "transmission": "CVT",
+          "ex_showroom_price_inr": 1750000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.mgmotor.co.in"
+        }
+      ]
+    },
+    {
+      "id": "mg-hector",
+      "name": "Hector",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 1199000,
+      "price_max": 2199000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/2018_Baojun_530.jpg/960px-2018_Baojun_530.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "mg-hector-candy-white",
+          "name": "Candy White",
+          "hex": "#F5F5F2",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mg-hector-style",
+            "mg-hector-sharp-pro-cvt"
+          ]
+        },
+        {
+          "colour_id": "mg-hector-starry-black",
+          "name": "Starry Black",
+          "hex": "#181A1F",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mg-hector-style",
+            "mg-hector-sharp-pro-cvt"
+          ]
+        },
+        {
+          "colour_id": "mg-hector-glaze-red",
+          "name": "Glaze Red",
+          "hex": "#9E1B24",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mg-hector-style",
+            "mg-hector-sharp-pro-cvt"
+          ]
+        },
+        {
+          "colour_id": "mg-hector-candy-white-dt",
+          "name": "Candy White",
+          "hex": "#F5F5F2",
+          "finish": "solid",
+          "dual_tone": true,
+          "roof_colour_name": "Starry Black",
+          "roof_hex": "#181A1F",
+          "extra_cost_inr": null,
+          "special_program": null,
+          "available_in_variants": [
+            "mg-hector-sharp-pro-cvt"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "mg-hector-style",
+          "variant_name": "Style Petrol MT",
+          "fuel_type": "Petrol",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 1199000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.mgmotor.co.in"
+        },
+        {
+          "variant_id": "mg-hector-sharp-pro-cvt",
+          "variant_name": "Sharp Pro CVT",
+          "fuel_type": "Petrol",
+          "transmission": "CVT",
+          "ex_showroom_price_inr": 2199000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.mgmotor.co.in"
+        }
+      ]
+    },
+    {
+      "id": "mg-windsor-ev",
+      "name": "Windsor EV",
+      "body_type": "Crossover",
+      "status": "on_sale",
+      "price_min": 1399000,
+      "price_max": 1550000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Baojun_Yunduo_010.jpg/960px-Baojun_Yunduo_010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "mg-windsor-ev-candy-white",
+          "name": "Candy White",
+          "hex": "#F5F5F2",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mg-windsor-excite",
+            "mg-windsor-essence"
+          ]
+        },
+        {
+          "colour_id": "mg-windsor-ev-starry-black",
+          "name": "Starry Black",
+          "hex": "#181A1F",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mg-windsor-excite",
+            "mg-windsor-essence"
+          ]
+        },
+        {
+          "colour_id": "mg-windsor-ev-glaze-red",
+          "name": "Glaze Red",
+          "hex": "#9E1B24",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mg-windsor-excite",
+            "mg-windsor-essence"
+          ]
+        },
+        {
+          "colour_id": "mg-windsor-ev-candy-white-dt",
+          "name": "Candy White",
+          "hex": "#F5F5F2",
+          "finish": "solid",
+          "dual_tone": true,
+          "roof_colour_name": "Starry Black",
+          "roof_hex": "#181A1F",
+          "extra_cost_inr": null,
+          "special_program": null,
+          "available_in_variants": [
+            "mg-windsor-essence"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "mg-windsor-excite",
+          "variant_name": "Excite EV",
+          "fuel_type": "Electric",
+          "transmission": "Single-speed",
+          "ex_showroom_price_inr": 1399000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.mgmotor.co.in"
+        },
+        {
+          "variant_id": "mg-windsor-essence",
+          "variant_name": "Essence EV",
+          "fuel_type": "Electric",
+          "transmission": "Single-speed",
+          "ex_showroom_price_inr": 1550000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.mgmotor.co.in"
+        }
+      ]
+    },
+    {
+      "id": "mg-hector-plus",
+      "name": "Hector Plus",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 1749000,
+      "price_max": 2350000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/2018_Baojun_530.jpg/960px-2018_Baojun_530.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "mg-hector-plus-candy-white",
+          "name": "Candy White",
+          "hex": "#F5F5F2",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mg-hector-plus-smart",
+            "mg-hector-plus-savvy-pro"
+          ]
+        },
+        {
+          "colour_id": "mg-hector-plus-starry-black",
+          "name": "Starry Black",
+          "hex": "#181A1F",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mg-hector-plus-smart",
+            "mg-hector-plus-savvy-pro"
+          ]
+        },
+        {
+          "colour_id": "mg-hector-plus-glaze-red",
+          "name": "Glaze Red",
+          "hex": "#9E1B24",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mg-hector-plus-smart",
+            "mg-hector-plus-savvy-pro"
+          ]
+        },
+        {
+          "colour_id": "mg-hector-plus-candy-white-dt",
+          "name": "Candy White",
+          "hex": "#F5F5F2",
+          "finish": "solid",
+          "dual_tone": true,
+          "roof_colour_name": "Starry Black",
+          "roof_hex": "#181A1F",
+          "extra_cost_inr": null,
+          "special_program": null,
+          "available_in_variants": [
+            "mg-hector-plus-savvy-pro"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "mg-hector-plus-smart",
+          "variant_name": "Smart 6/7-Seater",
+          "fuel_type": "Diesel",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 1749000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 7,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.mgmotor.co.in"
+        },
+        {
+          "variant_id": "mg-hector-plus-savvy-pro",
+          "variant_name": "Savvy Pro CVT",
+          "fuel_type": "Petrol",
+          "transmission": "CVT",
+          "ex_showroom_price_inr": 2350000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 6,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.mgmotor.co.in"
+        }
+      ]
+    },
+    {
+      "id": "mg-zs-ev",
+      "name": "ZS EV",
+      "body_type": "Compact SUV",
+      "status": "on_sale",
+      "price_min": 1799000,
+      "price_max": 2499000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/MG_ZS_%28crossover%2C_second_generation%29_DSC_8542.jpg/960px-MG_ZS_%28crossover%2C_second_generation%29_DSC_8542.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "mg-zs-ev-candy-white",
+          "name": "Candy White",
+          "hex": "#F5F5F2",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mg-zs-ev-excite-pro",
+            "mg-zs-ev-exclusive-plus"
+          ]
+        },
+        {
+          "colour_id": "mg-zs-ev-starry-black",
+          "name": "Starry Black",
+          "hex": "#181A1F",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mg-zs-ev-excite-pro",
+            "mg-zs-ev-exclusive-plus"
+          ]
+        },
+        {
+          "colour_id": "mg-zs-ev-glaze-red",
+          "name": "Glaze Red",
+          "hex": "#9E1B24",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mg-zs-ev-excite-pro",
+            "mg-zs-ev-exclusive-plus"
+          ]
+        },
+        {
+          "colour_id": "mg-zs-ev-candy-white-dt",
+          "name": "Candy White",
+          "hex": "#F5F5F2",
+          "finish": "solid",
+          "dual_tone": true,
+          "roof_colour_name": "Starry Black",
+          "roof_hex": "#181A1F",
+          "extra_cost_inr": null,
+          "special_program": null,
+          "available_in_variants": [
+            "mg-zs-ev-exclusive-plus"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "mg-zs-ev-excite-pro",
+          "variant_name": "Excite Pro",
+          "fuel_type": "Electric",
+          "transmission": "Single-speed",
+          "ex_showroom_price_inr": 1799000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.mgmotor.co.in"
+        },
+        {
+          "variant_id": "mg-zs-ev-exclusive-plus",
+          "variant_name": "Exclusive Plus",
+          "fuel_type": "Electric",
+          "transmission": "Single-speed",
+          "ex_showroom_price_inr": 2499000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.mgmotor.co.in"
+        }
+      ]
+    },
+    {
+      "id": "mg-gloster",
+      "name": "Gloster",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 3260000,
+      "price_max": 3880000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Maxus_D90_01_China_2018-03-28.jpg/960px-Maxus_D90_01_China_2018-03-28.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "mg-gloster-candy-white",
+          "name": "Candy White",
+          "hex": "#F5F5F2",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mg-gloster-sharp",
+            "mg-gloster-savvy-4wd"
+          ]
+        },
+        {
+          "colour_id": "mg-gloster-starry-black",
+          "name": "Starry Black",
+          "hex": "#181A1F",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mg-gloster-sharp",
+            "mg-gloster-savvy-4wd"
+          ]
+        },
+        {
+          "colour_id": "mg-gloster-glaze-red",
+          "name": "Glaze Red",
+          "hex": "#9E1B24",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mg-gloster-sharp",
+            "mg-gloster-savvy-4wd"
+          ]
+        },
+        {
+          "colour_id": "mg-gloster-candy-white-dt",
+          "name": "Candy White",
+          "hex": "#F5F5F2",
+          "finish": "solid",
+          "dual_tone": true,
+          "roof_colour_name": "Starry Black",
+          "roof_hex": "#181A1F",
+          "extra_cost_inr": null,
+          "special_program": null,
+          "available_in_variants": [
+            "mg-gloster-savvy-4wd"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "mg-gloster-sharp",
+          "variant_name": "Sharp 4x2 Diesel",
+          "fuel_type": "Diesel",
+          "transmission": "8-Speed AT",
+          "ex_showroom_price_inr": 3260000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 7,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.mgmotor.co.in"
+        },
+        {
+          "variant_id": "mg-gloster-savvy-4wd",
+          "variant_name": "Savvy 4x4 Diesel",
+          "fuel_type": "Diesel",
+          "transmission": "8-Speed AT",
+          "ex_showroom_price_inr": 3880000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 6,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.mgmotor.co.in"
+        }
+      ]
+    },
+    {
+      "id": "mg-cyberster",
+      "name": "Cyberster",
+      "body_type": "Convertible",
+      "status": "on_sale",
+      "price_min": 7500000,
+      "price_max": 7500000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/MG_Cyberster_XPower_%E2%80%93_f1_01112026.jpg/960px-MG_Cyberster_XPower_%E2%80%93_f1_01112026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "mg-cyberster-candy-white",
+          "name": "Candy White",
+          "hex": "#F5F5F2",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mg-cyberster-awd"
+          ]
+        },
+        {
+          "colour_id": "mg-cyberster-starry-black",
+          "name": "Starry Black",
+          "hex": "#181A1F",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mg-cyberster-awd"
+          ]
+        },
+        {
+          "colour_id": "mg-cyberster-glaze-red",
+          "name": "Glaze Red",
+          "hex": "#9E1B24",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "mg-cyberster-awd"
+          ]
+        },
+        {
+          "colour_id": "mg-cyberster-candy-white-dt",
+          "name": "Candy White",
+          "hex": "#F5F5F2",
+          "finish": "solid",
+          "dual_tone": true,
+          "roof_colour_name": "Starry Black",
+          "roof_hex": "#181A1F",
+          "extra_cost_inr": null,
+          "special_program": null,
+          "available_in_variants": [
+            "mg-cyberster-awd"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "mg-cyberster-awd",
+          "variant_name": "Dual Motor AWD Roadster",
+          "fuel_type": "Electric",
+          "transmission": "Single-speed",
+          "ex_showroom_price_inr": 7500000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 2,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.mgmotor.co.in"
+        }
+      ]
+    }
+  ]
+}

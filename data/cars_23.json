@@ -1,0 +1,862 @@
+{
+  "brand_id": 23,
+  "brand": "Land Rover",
+  "models": [
+    {
+      "id": "land-rover-range-rover-evoque",
+      "name": "Range Rover Evoque",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 6790000,
+      "price_max": 6790000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/2019_Land_Rover_Range_Rover_Evoque_R-Dynamic_2.0.jpg/960px-2019_Land_Rover_Range_Rover_Evoque_R-Dynamic_2.0.jpg",
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "landrover-evoque-hybrid",
+          "variant_name": "Dynamic SE (Mild Hybrid)",
+          "fuel_type": "Mild Hybrid",
+          "transmission": "9-Speed Automatic AWD",
+          "ex_showroom_price_inr": 6790000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 247.0,
+            "torque_nm": 365.0,
+            "claimed_mileage_kmpl": 11.5,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 591,
+            "ground_clearance_mm": 212,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 7,
+              "ncap_rating": "5.0★ (Euro NCAP 5-Star)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        }
+      ]
+    },
+    {
+      "id": "land-rover-discovery-sport",
+      "name": "Discovery Sport",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 6337000,
+      "price_max": 6337000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/2016_Land_Rover_Discovery_Sport_SE_Tech_T_2.0_Front.jpg/960px-2016_Land_Rover_Discovery_Sport_SE_Tech_T_2.0_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "lr-discovery-sport-fuji-white",
+          "name": "Fuji White",
+          "hex": "#F4F5F2",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "lr-discovery-sport-d200"
+          ]
+        },
+        {
+          "colour_id": "lr-discovery-sport-santorini-black",
+          "name": "Santorini Black",
+          "hex": "#16181C",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "lr-discovery-sport-d200"
+          ]
+        },
+        {
+          "colour_id": "lr-discovery-sport-eiger-grey",
+          "name": "Eiger Grey",
+          "hex": "#6D7278",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "lr-discovery-sport-d200"
+          ]
+        },
+        {
+          "colour_id": "lr-discovery-sport-carpathian-matte",
+          "name": "Carpathian Grey Satin",
+          "hex": "#4C5157",
+          "finish": "satin",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "SV Bespoke",
+          "available_in_variants": [
+            "lr-discovery-sport-d200"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "lr-discovery-sport-d200",
+          "variant_name": "Dynamic SE D200 Diesel",
+          "fuel_type": "Diesel",
+          "transmission": "9-Speed AT",
+          "ex_showroom_price_inr": 6337000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 201.0,
+            "torque_nm": 430.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 7,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.landrover.in"
+        }
+      ]
+    },
+    {
+      "id": "land-rover-range-rover-velar",
+      "name": "Range Rover Velar",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 8750000,
+      "price_max": 8850000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/2017_Land_Rover_Range_Rover_Velar_First_Edition_D3_3.0_Front.jpg/960px-2017_Land_Rover_Range_Rover_Velar_First_Edition_D3_3.0_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "lr-velar-fuji-white",
+          "name": "Fuji White",
+          "hex": "#F4F5F2",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "lr-velar-d200",
+            "lr-velar-p250"
+          ]
+        },
+        {
+          "colour_id": "lr-velar-santorini-black",
+          "name": "Santorini Black",
+          "hex": "#16181C",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "lr-velar-d200",
+            "lr-velar-p250"
+          ]
+        },
+        {
+          "colour_id": "lr-velar-eiger-grey",
+          "name": "Eiger Grey",
+          "hex": "#6D7278",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "lr-velar-d200",
+            "lr-velar-p250"
+          ]
+        },
+        {
+          "colour_id": "lr-velar-carpathian-matte",
+          "name": "Carpathian Grey Satin",
+          "hex": "#4C5157",
+          "finish": "satin",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "SV Bespoke",
+          "available_in_variants": [
+            "lr-velar-p250"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "lr-velar-d200",
+          "variant_name": "Dynamic HSE D200 Diesel",
+          "fuel_type": "Diesel",
+          "transmission": "8-Speed AT",
+          "ex_showroom_price_inr": 8750000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 201.0,
+            "torque_nm": 430.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.landrover.in"
+        },
+        {
+          "variant_id": "lr-velar-p250",
+          "variant_name": "Dynamic HSE P250 Petrol",
+          "fuel_type": "Petrol",
+          "transmission": "8-Speed AT",
+          "ex_showroom_price_inr": 8850000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 247.0,
+            "torque_nm": 365.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.landrover.in"
+        }
+      ]
+    },
+    {
+      "id": "land-rover-defender",
+      "name": "Defender",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 9900000,
+      "price_max": 26200000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/2015_Land_Rover_Defender_%28L316_MY15%29_90_3-door_wagon_%282015-10-24%29_01.jpg/960px-2015_Land_Rover_Defender_%28L316_MY15%29_90_3-door_wagon_%282015-10-24%29_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "lr-defender-fuji-white",
+          "name": "Fuji White",
+          "hex": "#F4F5F2",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "lr-defender-110-p300",
+            "lr-defender-110-d300",
+            "lr-defender-v8"
+          ]
+        },
+        {
+          "colour_id": "lr-defender-santorini-black",
+          "name": "Santorini Black",
+          "hex": "#16181C",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "lr-defender-110-p300",
+            "lr-defender-110-d300",
+            "lr-defender-v8"
+          ]
+        },
+        {
+          "colour_id": "lr-defender-eiger-grey",
+          "name": "Eiger Grey",
+          "hex": "#6D7278",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "lr-defender-110-p300",
+            "lr-defender-110-d300",
+            "lr-defender-v8"
+          ]
+        },
+        {
+          "colour_id": "lr-defender-carpathian-matte",
+          "name": "Carpathian Grey Satin",
+          "hex": "#4C5157",
+          "finish": "satin",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "SV Bespoke",
+          "available_in_variants": [
+            "lr-defender-v8"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "lr-defender-110-p300",
+          "variant_name": "Defender 110 P300",
+          "fuel_type": "Petrol",
+          "transmission": "8-Speed AT",
+          "ex_showroom_price_inr": 9900000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 296.0,
+            "torque_nm": 400.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.landrover.in"
+        },
+        {
+          "variant_id": "lr-defender-110-d300",
+          "variant_name": "Defender 110 D300 MHEV",
+          "fuel_type": "Diesel",
+          "transmission": "8-Speed AT",
+          "ex_showroom_price_inr": 12500000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 296.0,
+            "torque_nm": 650.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.landrover.in"
+        },
+        {
+          "variant_id": "lr-defender-v8",
+          "variant_name": "Defender 110 V8",
+          "fuel_type": "Petrol",
+          "transmission": "8-Speed AT",
+          "ex_showroom_price_inr": 26200000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 518.0,
+            "torque_nm": 625.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.landrover.in"
+        }
+      ]
+    },
+    {
+      "id": "land-rover-range-rover-sport",
+      "name": "Range Rover Sport",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 14300000,
+      "price_max": 23500000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/2015_Land_Rover_Range_Rover_Sport_HSE_3.0_Front.jpg/960px-2015_Land_Rover_Range_Rover_Sport_HSE_3.0_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "lr-rr-sport-fuji-white",
+          "name": "Fuji White",
+          "hex": "#F4F5F2",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "lr-rr-sport-d350",
+            "lr-rr-sport-sv"
+          ]
+        },
+        {
+          "colour_id": "lr-rr-sport-santorini-black",
+          "name": "Santorini Black",
+          "hex": "#16181C",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "lr-rr-sport-d350",
+            "lr-rr-sport-sv"
+          ]
+        },
+        {
+          "colour_id": "lr-rr-sport-eiger-grey",
+          "name": "Eiger Grey",
+          "hex": "#6D7278",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "lr-rr-sport-d350",
+            "lr-rr-sport-sv"
+          ]
+        },
+        {
+          "colour_id": "lr-rr-sport-carpathian-matte",
+          "name": "Carpathian Grey Satin",
+          "hex": "#4C5157",
+          "finish": "satin",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "SV Bespoke",
+          "available_in_variants": [
+            "lr-rr-sport-sv"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "lr-rr-sport-d350",
+          "variant_name": "Dynamic SE D350 Diesel",
+          "fuel_type": "Diesel",
+          "transmission": "8-Speed AT",
+          "ex_showroom_price_inr": 14300000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 346.0,
+            "torque_nm": 700.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.landrover.in"
+        },
+        {
+          "variant_id": "lr-rr-sport-sv",
+          "variant_name": "SV Edition V8 Petrol",
+          "fuel_type": "Petrol",
+          "transmission": "8-Speed AT",
+          "ex_showroom_price_inr": 23500000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 626.0,
+            "torque_nm": 750.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.landrover.in"
+        }
+      ]
+    },
+    {
+      "id": "land-rover-range-rover",
+      "name": "Range Rover",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 24000000,
+      "price_max": 49000000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/2022_Land_Rover_Range_Rover_SE_P440e_AWD_Automatic_3.0_Front.jpg/960px-2022_Land_Rover_Range_Rover_SE_P440e_AWD_Automatic_3.0_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "lr-range-rover-fuji-white",
+          "name": "Fuji White",
+          "hex": "#F4F5F2",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "lr-rr-d350-lwb",
+            "lr-rr-sv-v8"
+          ]
+        },
+        {
+          "colour_id": "lr-range-rover-santorini-black",
+          "name": "Santorini Black",
+          "hex": "#16181C",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "lr-rr-d350-lwb",
+            "lr-rr-sv-v8"
+          ]
+        },
+        {
+          "colour_id": "lr-range-rover-eiger-grey",
+          "name": "Eiger Grey",
+          "hex": "#6D7278",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "lr-rr-d350-lwb",
+            "lr-rr-sv-v8"
+          ]
+        },
+        {
+          "colour_id": "lr-range-rover-carpathian-matte",
+          "name": "Carpathian Grey Satin",
+          "hex": "#4C5157",
+          "finish": "satin",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "SV Bespoke",
+          "available_in_variants": [
+            "lr-rr-sv-v8"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "lr-rr-d350-lwb",
+          "variant_name": "Autobiography D350 LWB",
+          "fuel_type": "Diesel",
+          "transmission": "8-Speed AT",
+          "ex_showroom_price_inr": 24000000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 346.0,
+            "torque_nm": 700.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.landrover.in"
+        },
+        {
+          "variant_id": "lr-rr-sv-v8",
+          "variant_name": "SV LWB V8 Petrol",
+          "fuel_type": "Petrol",
+          "transmission": "8-Speed AT",
+          "ex_showroom_price_inr": 49000000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 606.0,
+            "torque_nm": 750.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.landrover.in"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "brand_id": 24,
+  "brand": "Lexus",
+  "models": [
+    {
+      "id": "lexus-es-300h",
+      "name": "ES 300h",
+      "body_type": "Sedan",
+      "status": "on_sale",
+      "price_min": 6400000,
+      "price_max": 6400000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Lexus_ES_350_%28GSZ10%29_IMG_4332.jpg/960px-Lexus_ES_350_%28GSZ10%29_IMG_4332.jpg",
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "lexus-es300h-hybrid",
+          "variant_name": "Exquisite / Luxury Strong Hybrid",
+          "fuel_type": "Strong Hybrid",
+          "transmission": "e-CVT Automatic",
+          "ex_showroom_price_inr": 6400000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": 1.6,
+            "power_bhp": 215.0,
+            "torque_nm": 221.0,
+            "claimed_mileage_kmpl": 22.5,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 454,
+            "ground_clearance_mm": 154,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 10,
+              "ncap_rating": "5.0★ (Euro NCAP 5-Star (10 Airbags))",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        }
+      ]
+    }
+  ]
+}

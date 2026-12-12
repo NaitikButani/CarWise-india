@@ -1,0 +1,1299 @@
+{
+  "brand_id": 2,
+  "brand": "Tata",
+  "models": [
+    {
+      "id": "tata-tiago-icng",
+      "name": "Tiago iCNG",
+      "body_type": "Hatchback",
+      "status": "on_sale",
+      "price_min": 500000,
+      "price_max": 875000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/2022_Tata_Tiago_XZA%2B_front_20230512.jpg/960px-2022_Tata_Tiago_XZA%2B_front_20230512.jpg",
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "tata-tiago-cng",
+          "variant_name": "XT / XZ+",
+          "fuel_type": "CNG",
+          "transmission": "5-Speed Manual / AMT",
+          "ex_showroom_price_inr": 699000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 72.4,
+            "torque_nm": 95.0,
+            "claimed_mileage_kmpl": 26.5,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 242,
+            "ground_clearance_mm": 168,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 2,
+              "ncap_rating": "4.0★ (Global NCAP)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        },
+        {
+          "variant_id": "tata-tiago-xe-petrol-mt",
+          "variant_name": "XE Petrol MT",
+          "fuel_type": "Petrol",
+          "transmission": "5-Speed Manual",
+          "ex_showroom_price_inr": 500000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 84.8,
+            "torque_nm": 113.0,
+            "claimed_mileage_kmpl": 19.0,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 242,
+            "ground_clearance_mm": 168,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 2,
+              "ncap_rating": "4.0★ (Global NCAP)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        },
+        {
+          "variant_id": "tata-tiago-xz-icng-amt",
+          "variant_name": "XZ+ iCNG AMT",
+          "fuel_type": "CNG",
+          "transmission": "5-Speed AMT",
+          "ex_showroom_price_inr": 875000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 72.4,
+            "torque_nm": 95.0,
+            "claimed_mileage_kmpl": 28.0,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 242,
+            "ground_clearance_mm": 168,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 2,
+              "ncap_rating": "4.0★ (Global NCAP)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        }
+      ]
+    },
+    {
+      "id": "tata-tiago-ev",
+      "name": "Tiago EV",
+      "body_type": "Hatchback",
+      "status": "on_sale",
+      "price_min": 799000,
+      "price_max": 1149000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/2022_Tata_Tiago_XZA%2B_front_20230512.jpg/960px-2022_Tata_Tiago_XZA%2B_front_20230512.jpg",
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "tata-tiago-ev",
+          "variant_name": "XT LR (24 kWh)",
+          "fuel_type": "Electric",
+          "transmission": "Single-Speed Automatic",
+          "ex_showroom_price_inr": 999000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": 24.0,
+            "power_bhp": 73.7,
+            "torque_nm": 114.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": 315.0,
+            "seating_capacity": 5,
+            "boot_space_litres": 240,
+            "ground_clearance_mm": 166,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 2,
+              "ncap_rating": "4.0★ (Global NCAP (ICE platform))",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        },
+        {
+          "variant_id": "tata-tiago-xe-mr-19-2-kwh",
+          "variant_name": "XE MR (19.2 kWh)",
+          "fuel_type": "Electric",
+          "transmission": "Single-Speed Automatic",
+          "ex_showroom_price_inr": 799000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": 19.2,
+            "power_bhp": 73.7,
+            "torque_nm": 114.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": 250.0,
+            "seating_capacity": 5,
+            "boot_space_litres": 240,
+            "ground_clearance_mm": 166,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 2,
+              "ncap_rating": "4.0★ (Global NCAP (ICE platform))",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        },
+        {
+          "variant_id": "tata-tiago-xz-tech-lux-lr-24-kwh",
+          "variant_name": "XZ+ Tech Lux LR (24 kWh)",
+          "fuel_type": "Electric",
+          "transmission": "Single-Speed Automatic",
+          "ex_showroom_price_inr": 1149000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": 24.0,
+            "power_bhp": 73.7,
+            "torque_nm": 114.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": 315.0,
+            "seating_capacity": 5,
+            "boot_space_litres": 240,
+            "ground_clearance_mm": 166,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 2,
+              "ncap_rating": "4.0★ (Global NCAP (ICE platform))",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        }
+      ]
+    },
+    {
+      "id": "tata-altroz",
+      "name": "Altroz",
+      "body_type": "Hatchback",
+      "status": "on_sale",
+      "price_min": 749000,
+      "price_max": 1030000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Tata_Altroz_front_20230617.jpg/960px-Tata_Altroz_front_20230617.jpg",
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "tata-altroz-diesel",
+          "variant_name": "XZ+ Diesel",
+          "fuel_type": "Diesel",
+          "transmission": "5-Speed Manual",
+          "ex_showroom_price_inr": 1030000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 88.8,
+            "torque_nm": 200.0,
+            "claimed_mileage_kmpl": 23.6,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 345,
+            "ground_clearance_mm": 165,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Global NCAP)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        },
+        {
+          "variant_id": "tata-altroz-xm-petrol-mt",
+          "variant_name": "XM+ Petrol MT",
+          "fuel_type": "Petrol",
+          "transmission": "5-Speed Manual",
+          "ex_showroom_price_inr": 749000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 86.8,
+            "torque_nm": 115.0,
+            "claimed_mileage_kmpl": 19.3,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 345,
+            "ground_clearance_mm": 165,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Global NCAP)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        },
+        {
+          "variant_id": "tata-altroz-xz-icng",
+          "variant_name": "XZ+ iCNG",
+          "fuel_type": "CNG",
+          "transmission": "5-Speed Manual",
+          "ex_showroom_price_inr": 965000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 72.4,
+            "torque_nm": 103.0,
+            "claimed_mileage_kmpl": 26.2,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 345,
+            "ground_clearance_mm": 165,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Global NCAP)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        },
+        {
+          "variant_id": "tata-altroz-xz-s-dca-petrol",
+          "variant_name": "XZ+ S DCA Petrol",
+          "fuel_type": "Petrol",
+          "transmission": "6-Speed Wet-Clutch DCA",
+          "ex_showroom_price_inr": 1015000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 86.8,
+            "torque_nm": 115.0,
+            "claimed_mileage_kmpl": 18.5,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 345,
+            "ground_clearance_mm": 165,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Global NCAP)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        }
+      ]
+    },
+    {
+      "id": "tata-punch",
+      "name": "Punch",
+      "body_type": "Compact SUV",
+      "status": "on_sale",
+      "price_min": 613000,
+      "price_max": 1015000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/2021_Tata_Punch_Creative_%28India%29_front_view_01.png/960px-2021_Tata_Punch_Creative_%28India%29_front_view_01.png",
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "tata-punch-petrol",
+          "variant_name": "Accomplished+ Petrol",
+          "fuel_type": "Petrol",
+          "transmission": "5-Speed Manual / AMT",
+          "ex_showroom_price_inr": 845000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 86.6,
+            "torque_nm": 115.0,
+            "claimed_mileage_kmpl": 19.0,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 366,
+            "ground_clearance_mm": 187,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 2,
+              "ncap_rating": "5.0★ (Global NCAP)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        },
+        {
+          "variant_id": "tata-punch-pure-petrol-mt",
+          "variant_name": "Pure Petrol MT",
+          "fuel_type": "Petrol",
+          "transmission": "5-Speed Manual",
+          "ex_showroom_price_inr": 613000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 86.6,
+            "torque_nm": 115.0,
+            "claimed_mileage_kmpl": 19.0,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 366,
+            "ground_clearance_mm": 187,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 2,
+              "ncap_rating": "5.0★ (Global NCAP)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        },
+        {
+          "variant_id": "tata-punch-adventure-icng",
+          "variant_name": "Adventure iCNG",
+          "fuel_type": "CNG",
+          "transmission": "5-Speed Manual",
+          "ex_showroom_price_inr": 795000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 72.4,
+            "torque_nm": 103.0,
+            "claimed_mileage_kmpl": 26.9,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 366,
+            "ground_clearance_mm": 187,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 2,
+              "ncap_rating": "5.0★ (Global NCAP)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        },
+        {
+          "variant_id": "tata-punch-creative-amt",
+          "variant_name": "Creative+ AMT",
+          "fuel_type": "Petrol",
+          "transmission": "5-Speed AMT",
+          "ex_showroom_price_inr": 1015000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 86.6,
+            "torque_nm": 115.0,
+            "claimed_mileage_kmpl": 18.8,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 366,
+            "ground_clearance_mm": 187,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 2,
+              "ncap_rating": "5.0★ (Global NCAP)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        }
+      ]
+    },
+    {
+      "id": "tata-punch-ev",
+      "name": "Punch EV",
+      "body_type": "Compact SUV",
+      "status": "on_sale",
+      "price_min": 999000,
+      "price_max": 1429000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/2021_Tata_Punch_Creative_%28India%29_front_view_01.png/960px-2021_Tata_Punch_Creative_%28India%29_front_view_01.png",
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "tata-punch-ev",
+          "variant_name": "Empowered 35 kWh LR",
+          "fuel_type": "Electric",
+          "transmission": "Single-Speed Automatic",
+          "ex_showroom_price_inr": 1279000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": 35.0,
+            "power_bhp": 120.7,
+            "torque_nm": 190.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": 421.0,
+            "seating_capacity": 5,
+            "boot_space_litres": 366,
+            "ground_clearance_mm": 190,
+            "tyre_size": "195/60 R16"
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Bharat NCAP)",
+              "adas": null,
+              "abs": true,
+              "esc": true,
+              "camera": "Yes"
+            },
+            "comfort": {
+              "ventilated_front_seats": true,
+              "ventilated_rear_seats": null,
+              "sunroof": "Single-Pane Electric",
+              "climate_control": "Single-Zone Auto",
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": 6,
+              "speaker_brand": "Harman"
+            }
+          },
+          "source_url": ""
+        },
+        {
+          "variant_id": "tata-punch-smart-mr-25-kwh",
+          "variant_name": "Smart MR (25 kWh)",
+          "fuel_type": "Electric",
+          "transmission": "Single-Speed Automatic",
+          "ex_showroom_price_inr": 999000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": 25.0,
+            "power_bhp": 80.5,
+            "torque_nm": 114.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": 315.0,
+            "seating_capacity": 5,
+            "boot_space_litres": 366,
+            "ground_clearance_mm": 190,
+            "tyre_size": "195/60 R16"
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Bharat NCAP)",
+              "adas": null,
+              "abs": true,
+              "esc": true,
+              "camera": "Yes"
+            },
+            "comfort": {
+              "ventilated_front_seats": true,
+              "ventilated_rear_seats": null,
+              "sunroof": "Single-Pane Electric",
+              "climate_control": "Single-Zone Auto",
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": 6,
+              "speaker_brand": "Harman"
+            }
+          },
+          "source_url": ""
+        },
+        {
+          "variant_id": "tata-punch-empowered-s-lr-35-kwh",
+          "variant_name": "Empowered+ S LR (35 kWh)",
+          "fuel_type": "Electric",
+          "transmission": "Single-Speed Automatic",
+          "ex_showroom_price_inr": 1429000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": 35.0,
+            "power_bhp": 120.7,
+            "torque_nm": 190.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": 421.0,
+            "seating_capacity": 5,
+            "boot_space_litres": 366,
+            "ground_clearance_mm": 190,
+            "tyre_size": "195/60 R16"
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Bharat NCAP)",
+              "adas": null,
+              "abs": true,
+              "esc": true,
+              "camera": "Yes"
+            },
+            "comfort": {
+              "ventilated_front_seats": true,
+              "ventilated_rear_seats": null,
+              "sunroof": "Single-Pane Electric",
+              "climate_control": "Single-Zone Auto",
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": 6,
+              "speaker_brand": "Harman"
+            }
+          },
+          "source_url": ""
+        }
+      ]
+    },
+    {
+      "id": "tata-nexon",
+      "name": "Nexon",
+      "body_type": "Compact SUV",
+      "status": "on_sale",
+      "price_min": 800000,
+      "price_max": 1499000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Tata_Nexon_Blue_Dual_Tone.jpg/960px-Tata_Nexon_Blue_Dual_Tone.jpg",
+      "colours": [
+        {
+          "colour_id": "nexon-pristine-white",
+          "name": "Pristine White",
+          "hex": "#F3F4F0",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "tata-nexon-petrol",
+            "tata-nexon-smart-petrol-mt",
+            "tata-nexon-creative-7-dca-petrol",
+            "tata-nexon-pure-1-5-diesel-mt",
+            "tata-nexon-fearless-icng",
+            "tata-nexon-ev-45-empowered-45-kwh"
+          ]
+        },
+        {
+          "colour_id": "nexon-daytona-grey",
+          "name": "Daytona Grey",
+          "hex": "#5A5D62",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "tata-nexon-petrol",
+            "tata-nexon-smart-petrol-mt",
+            "tata-nexon-creative-7-dca-petrol",
+            "tata-nexon-pure-1-5-diesel-mt",
+            "tata-nexon-fearless-icng",
+            "tata-nexon-ev-45-empowered-45-kwh"
+          ]
+        },
+        {
+          "colour_id": "nexon-pure-grey",
+          "name": "Pure Grey",
+          "hex": "#7D8287",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "tata-nexon-petrol",
+            "tata-nexon-smart-petrol-mt",
+            "tata-nexon-creative-7-dca-petrol",
+            "tata-nexon-pure-1-5-diesel-mt",
+            "tata-nexon-fearless-icng",
+            "tata-nexon-ev-45-empowered-45-kwh"
+          ]
+        },
+        {
+          "colour_id": "nexon-royal-blue",
+          "name": "Royal Blue",
+          "hex": "#1D428A",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "tata-nexon-petrol",
+            "tata-nexon-smart-petrol-mt",
+            "tata-nexon-creative-7-dca-petrol",
+            "tata-nexon-pure-1-5-diesel-mt",
+            "tata-nexon-fearless-icng",
+            "tata-nexon-ev-45-empowered-45-kwh"
+          ]
+        },
+        {
+          "colour_id": "nexon-carbon-black-matte",
+          "name": "Carbon Black Matte",
+          "hex": "#1E1F24",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": null,
+          "available_in_variants": [
+            "tata-nexon-petrol",
+            "tata-nexon-smart-petrol-mt",
+            "tata-nexon-creative-7-dca-petrol",
+            "tata-nexon-pure-1-5-diesel-mt",
+            "tata-nexon-fearless-icng",
+            "tata-nexon-ev-45-empowered-45-kwh"
+          ]
+        },
+        {
+          "colour_id": "nexon-daytona-grey-dt",
+          "name": "Daytona Grey",
+          "hex": "#5A5D62",
+          "finish": "metallic",
+          "dual_tone": true,
+          "roof_colour_name": "Black Roof",
+          "roof_hex": "#17181C",
+          "extra_cost_inr": null,
+          "special_program": null,
+          "available_in_variants": [
+            "tata-nexon-petrol",
+            "tata-nexon-smart-petrol-mt",
+            "tata-nexon-creative-7-dca-petrol",
+            "tata-nexon-pure-1-5-diesel-mt",
+            "tata-nexon-fearless-icng",
+            "tata-nexon-ev-45-empowered-45-kwh"
+          ]
+        },
+        {
+          "colour_id": "nexon-pristine-white-dt",
+          "name": "Pristine White",
+          "hex": "#F3F4F0",
+          "finish": "solid",
+          "dual_tone": true,
+          "roof_colour_name": "Black Roof",
+          "roof_hex": "#17181C",
+          "extra_cost_inr": null,
+          "special_program": null,
+          "available_in_variants": [
+            "tata-nexon-petrol",
+            "tata-nexon-smart-petrol-mt",
+            "tata-nexon-creative-7-dca-petrol",
+            "tata-nexon-pure-1-5-diesel-mt",
+            "tata-nexon-fearless-icng",
+            "tata-nexon-ev-45-empowered-45-kwh"
+          ]
+        },
+        {
+          "colour_id": "nexon-ocean-blue-dt",
+          "name": "Ocean Blue",
+          "hex": "#245C8F",
+          "finish": "metallic",
+          "dual_tone": true,
+          "roof_colour_name": "White Roof",
+          "roof_hex": "#F3F4F0",
+          "extra_cost_inr": null,
+          "special_program": null,
+          "available_in_variants": [
+            "tata-nexon-petrol",
+            "tata-nexon-smart-petrol-mt",
+            "tata-nexon-creative-7-dca-petrol",
+            "tata-nexon-pure-1-5-diesel-mt",
+            "tata-nexon-fearless-icng",
+            "tata-nexon-ev-45-empowered-45-kwh"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "tata-nexon-petrol",
+          "variant_name": "Pure+ / Creative",
+          "fuel_type": "Petrol",
+          "transmission": "6-Speed Manual / 7-Speed DCA",
+          "ex_showroom_price_inr": 1099000,
+          "specs": {
+            "engine_cc": 1199,
+            "battery_kwh": null,
+            "power_bhp": 118.2,
+            "torque_nm": 170.0,
+            "claimed_mileage_kmpl": 17.4,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 382,
+            "ground_clearance_mm": 208,
+            "tyre_size": "215/60 R16"
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Bharat NCAP & Global NCAP)",
+              "adas": null,
+              "abs": true,
+              "esc": true,
+              "camera": "Yes (Creative+)"
+            },
+            "comfort": {
+              "ventilated_front_seats": true,
+              "ventilated_rear_seats": null,
+              "sunroof": "Single-Pane Electric",
+              "climate_control": "Single-Zone Auto",
+              "rear_ac_vents": true,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": 8,
+              "speaker_brand": "JBL"
+            }
+          },
+          "source_url": ""
+        },
+        {
+          "variant_id": "tata-nexon-smart-petrol-mt",
+          "variant_name": "Smart+ Petrol MT",
+          "fuel_type": "Petrol",
+          "transmission": "5-Speed Manual",
+          "ex_showroom_price_inr": 800000,
+          "specs": {
+            "engine_cc": 1199,
+            "battery_kwh": null,
+            "power_bhp": 118.2,
+            "torque_nm": 170.0,
+            "claimed_mileage_kmpl": 17.4,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 382,
+            "ground_clearance_mm": 208,
+            "tyre_size": "215/60 R16"
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Bharat NCAP & Global NCAP)",
+              "adas": null,
+              "abs": true,
+              "esc": true,
+              "camera": "Yes (Creative+)"
+            },
+            "comfort": {
+              "ventilated_front_seats": true,
+              "ventilated_rear_seats": null,
+              "sunroof": "Single-Pane Electric",
+              "climate_control": "Single-Zone Auto",
+              "rear_ac_vents": true,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": 8,
+              "speaker_brand": "JBL"
+            }
+          },
+          "source_url": ""
+        },
+        {
+          "variant_id": "tata-nexon-creative-7-dca-petrol",
+          "variant_name": "Creative+ 7-DCA Petrol",
+          "fuel_type": "Petrol",
+          "transmission": "7-Speed DCA Dual-Clutch",
+          "ex_showroom_price_inr": 1280000,
+          "specs": {
+            "engine_cc": 1199,
+            "battery_kwh": null,
+            "power_bhp": 118.2,
+            "torque_nm": 170.0,
+            "claimed_mileage_kmpl": 17.0,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 382,
+            "ground_clearance_mm": 208,
+            "tyre_size": "215/60 R16"
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Bharat NCAP & Global NCAP)",
+              "adas": null,
+              "abs": true,
+              "esc": true,
+              "camera": "Yes (Creative+)"
+            },
+            "comfort": {
+              "ventilated_front_seats": true,
+              "ventilated_rear_seats": null,
+              "sunroof": "Single-Pane Electric",
+              "climate_control": "Single-Zone Auto",
+              "rear_ac_vents": true,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": 8,
+              "speaker_brand": "JBL"
+            }
+          },
+          "source_url": ""
+        },
+        {
+          "variant_id": "tata-nexon-pure-1-5-diesel-mt",
+          "variant_name": "Pure+ 1.5 Diesel MT",
+          "fuel_type": "Diesel",
+          "transmission": "6-Speed Manual",
+          "ex_showroom_price_inr": 1149000,
+          "specs": {
+            "engine_cc": 1199,
+            "battery_kwh": null,
+            "power_bhp": 113.3,
+            "torque_nm": 260.0,
+            "claimed_mileage_kmpl": 23.2,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 382,
+            "ground_clearance_mm": 208,
+            "tyre_size": "215/60 R16"
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Bharat NCAP & Global NCAP)",
+              "adas": null,
+              "abs": true,
+              "esc": true,
+              "camera": "Yes (Creative+)"
+            },
+            "comfort": {
+              "ventilated_front_seats": true,
+              "ventilated_rear_seats": null,
+              "sunroof": "Single-Pane Electric",
+              "climate_control": "Single-Zone Auto",
+              "rear_ac_vents": true,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": 8,
+              "speaker_brand": "JBL"
+            }
+          },
+          "source_url": ""
+        },
+        {
+          "variant_id": "tata-nexon-fearless-icng",
+          "variant_name": "Fearless+ iCNG",
+          "fuel_type": "CNG",
+          "transmission": "6-Speed Manual",
+          "ex_showroom_price_inr": 1349000,
+          "specs": {
+            "engine_cc": 1199,
+            "battery_kwh": null,
+            "power_bhp": 99.0,
+            "torque_nm": 170.0,
+            "claimed_mileage_kmpl": 24.0,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 382,
+            "ground_clearance_mm": 208,
+            "tyre_size": "215/60 R16"
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Bharat NCAP & Global NCAP)",
+              "adas": null,
+              "abs": true,
+              "esc": true,
+              "camera": "Yes (Creative+)"
+            },
+            "comfort": {
+              "ventilated_front_seats": true,
+              "ventilated_rear_seats": null,
+              "sunroof": "Single-Pane Electric",
+              "climate_control": "Single-Zone Auto",
+              "rear_ac_vents": true,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": 8,
+              "speaker_brand": "JBL"
+            }
+          },
+          "source_url": ""
+        },
+        {
+          "variant_id": "tata-nexon-ev-45-empowered-45-kwh",
+          "variant_name": "EV 45 Empowered+ (45 kWh)",
+          "fuel_type": "Electric",
+          "transmission": "Single-Speed Automatic",
+          "ex_showroom_price_inr": 1499000,
+          "specs": {
+            "engine_cc": 1199,
+            "battery_kwh": 45.0,
+            "power_bhp": 142.0,
+            "torque_nm": 215.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": 489.0,
+            "seating_capacity": 5,
+            "boot_space_litres": 382,
+            "ground_clearance_mm": 208,
+            "tyre_size": "215/60 R16"
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Bharat NCAP & Global NCAP)",
+              "adas": null,
+              "abs": true,
+              "esc": true,
+              "camera": "Yes (Creative+)"
+            },
+            "comfort": {
+              "ventilated_front_seats": true,
+              "ventilated_rear_seats": null,
+              "sunroof": "Single-Pane Electric",
+              "climate_control": "Single-Zone Auto",
+              "rear_ac_vents": true,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": 8,
+              "speaker_brand": "JBL"
+            }
+          },
+          "source_url": ""
+        }
+      ]
+    },
+    {
+      "id": "tata-sierra-ev",
+      "name": "Sierra EV",
+      "body_type": "SUV",
+      "status": "upcoming",
+      "price_min": 1499000,
+      "price_max": 1499000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Tata_Sierra_Turbo_GJ10DA0696_%28cropped%29.jpg/960px-Tata_Sierra_Turbo_GJ10DA0696_%28cropped%29.jpg",
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "tata-sierra-ev",
+          "variant_name": "Expected Base / Mid LR",
+          "fuel_type": "Electric",
+          "transmission": "Single-Speed Automatic",
+          "ex_showroom_price_inr": 1499000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": 55.0,
+            "power_bhp": 165.0,
+            "torque_nm": 250.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": 520.0,
+            "seating_capacity": 5,
+            "boot_space_litres": 450,
+            "ground_clearance_mm": 200,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Expected Bharat NCAP)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        }
+      ]
+    }
+  ]
+}

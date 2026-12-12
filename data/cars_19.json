@@ -1,0 +1,2041 @@
+{
+  "brand_id": 19,
+  "brand": "Audi",
+  "models": [
+    {
+      "id": "audi-a4",
+      "name": "A4",
+      "body_type": "Sedan",
+      "status": "on_sale",
+      "price_min": 4688000,
+      "price_max": 5583000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Audi_A4_B9_sedans_%28FL%29_1X7A2441.jpg/960px-Audi_A4_B9_sedans_%28FL%29_1X7A2441.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "audi-a4-ibis-white",
+          "name": "Glacier White",
+          "hex": "#F4F5F0",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-a4-premium",
+            "audi-a4-technology"
+          ]
+        },
+        {
+          "colour_id": "audi-a4-mythos-black",
+          "name": "Mythos Black",
+          "hex": "#16181D",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-a4-premium",
+            "audi-a4-technology"
+          ]
+        },
+        {
+          "colour_id": "audi-a4-navarra-blue",
+          "name": "Navarra Blue",
+          "hex": "#1A3764",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-a4-premium",
+            "audi-a4-technology"
+          ]
+        },
+        {
+          "colour_id": "audi-a4-chronos-grey",
+          "name": "Chronos Grey",
+          "hex": "#6E7378",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-a4-premium",
+            "audi-a4-technology"
+          ]
+        },
+        {
+          "colour_id": "audi-a4-daytona-grey-matte",
+          "name": "Daytona Grey Matte",
+          "hex": "#4E5258",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Audi Exclusive",
+          "available_in_variants": [
+            "audi-a4-technology"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "audi-a4-premium",
+          "variant_name": "Premium 40 TFSI",
+          "fuel_type": "Petrol",
+          "transmission": "7-Speed DCT",
+          "ex_showroom_price_inr": 4688000,
+          "specs": {
+            "engine_cc": 1984,
+            "battery_kwh": null,
+            "power_bhp": 201.0,
+            "torque_nm": 320.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.audi.in"
+        },
+        {
+          "variant_id": "audi-a4-technology",
+          "variant_name": "Technology 40 TFSI",
+          "fuel_type": "Petrol",
+          "transmission": "7-Speed DCT",
+          "ex_showroom_price_inr": 5583000,
+          "specs": {
+            "engine_cc": 1984,
+            "battery_kwh": null,
+            "power_bhp": 201.0,
+            "torque_nm": 320.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.audi.in"
+        }
+      ]
+    },
+    {
+      "id": "audi-q3",
+      "name": "Q3",
+      "body_type": "Compact SUV",
+      "status": "on_sale",
+      "price_min": 5199000,
+      "price_max": 5599000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Audi_Q3_F3_DSC_7494.jpg/960px-Audi_Q3_F3_DSC_7494.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "audi-q3-ibis-white",
+          "name": "Glacier White",
+          "hex": "#F4F5F0",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-q3-premium-plus",
+            "audi-q3-technology"
+          ]
+        },
+        {
+          "colour_id": "audi-q3-mythos-black",
+          "name": "Mythos Black",
+          "hex": "#16181D",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-q3-premium-plus",
+            "audi-q3-technology"
+          ]
+        },
+        {
+          "colour_id": "audi-q3-navarra-blue",
+          "name": "Navarra Blue",
+          "hex": "#1A3764",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-q3-premium-plus",
+            "audi-q3-technology"
+          ]
+        },
+        {
+          "colour_id": "audi-q3-chronos-grey",
+          "name": "Chronos Grey",
+          "hex": "#6E7378",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-q3-premium-plus",
+            "audi-q3-technology"
+          ]
+        },
+        {
+          "colour_id": "audi-q3-daytona-grey-matte",
+          "name": "Daytona Grey Matte",
+          "hex": "#4E5258",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Audi Exclusive",
+          "available_in_variants": [
+            "audi-q3-technology"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "audi-q3-premium-plus",
+          "variant_name": "Premium Plus",
+          "fuel_type": "Petrol",
+          "transmission": "7-Speed DCT",
+          "ex_showroom_price_inr": 5199000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 188.0,
+            "torque_nm": 320.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.audi.in"
+        },
+        {
+          "variant_id": "audi-q3-technology",
+          "variant_name": "Technology",
+          "fuel_type": "Petrol",
+          "transmission": "7-Speed DCT",
+          "ex_showroom_price_inr": 5599000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 201.0,
+            "torque_nm": 320.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.audi.in"
+        }
+      ]
+    },
+    {
+      "id": "audi-q3-sportback",
+      "name": "Q3 Sportback",
+      "body_type": "Coupe",
+      "status": "on_sale",
+      "price_min": 5355000,
+      "price_max": 5355000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Audi_Q3_F3_DSC_7494.jpg/960px-Audi_Q3_F3_DSC_7494.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "audi-q3-sportback-ibis-white",
+          "name": "Glacier White",
+          "hex": "#F4F5F0",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-q3-sportback-technology"
+          ]
+        },
+        {
+          "colour_id": "audi-q3-sportback-mythos-black",
+          "name": "Mythos Black",
+          "hex": "#16181D",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-q3-sportback-technology"
+          ]
+        },
+        {
+          "colour_id": "audi-q3-sportback-navarra-blue",
+          "name": "Navarra Blue",
+          "hex": "#1A3764",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-q3-sportback-technology"
+          ]
+        },
+        {
+          "colour_id": "audi-q3-sportback-chronos-grey",
+          "name": "Chronos Grey",
+          "hex": "#6E7378",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-q3-sportback-technology"
+          ]
+        },
+        {
+          "colour_id": "audi-q3-sportback-daytona-grey-matte",
+          "name": "Daytona Grey Matte",
+          "hex": "#4E5258",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Audi Exclusive",
+          "available_in_variants": [
+            "audi-q3-sportback-technology"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "audi-q3-sportback-technology",
+          "variant_name": "Technology",
+          "fuel_type": "Petrol",
+          "transmission": "7-Speed DCT",
+          "ex_showroom_price_inr": 5355000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 193.0,
+            "torque_nm": 320.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.audi.in"
+        }
+      ]
+    },
+    {
+      "id": "audi-a6",
+      "name": "A6",
+      "body_type": "Sedan",
+      "status": "on_sale",
+      "price_min": 6481000,
+      "price_max": 7166000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Audi_A6_C9_IAA_2025_DSC_1920.jpg/960px-Audi_A6_C9_IAA_2025_DSC_1920.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "audi-a6-ibis-white",
+          "name": "Glacier White",
+          "hex": "#F4F5F0",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-a6-premium-plus",
+            "audi-a6-technology"
+          ]
+        },
+        {
+          "colour_id": "audi-a6-mythos-black",
+          "name": "Mythos Black",
+          "hex": "#16181D",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-a6-premium-plus",
+            "audi-a6-technology"
+          ]
+        },
+        {
+          "colour_id": "audi-a6-navarra-blue",
+          "name": "Navarra Blue",
+          "hex": "#1A3764",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-a6-premium-plus",
+            "audi-a6-technology"
+          ]
+        },
+        {
+          "colour_id": "audi-a6-chronos-grey",
+          "name": "Chronos Grey",
+          "hex": "#6E7378",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-a6-premium-plus",
+            "audi-a6-technology"
+          ]
+        },
+        {
+          "colour_id": "audi-a6-daytona-grey-matte",
+          "name": "Daytona Grey Matte",
+          "hex": "#4E5258",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Audi Exclusive",
+          "available_in_variants": [
+            "audi-a6-technology"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "audi-a6-premium-plus",
+          "variant_name": "45 TFSI Premium Plus",
+          "fuel_type": "Petrol",
+          "transmission": "7-Speed DCT",
+          "ex_showroom_price_inr": 6481000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 261.0,
+            "torque_nm": 370.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.audi.in"
+        },
+        {
+          "variant_id": "audi-a6-technology",
+          "variant_name": "45 TFSI Technology",
+          "fuel_type": "Petrol",
+          "transmission": "7-Speed DCT",
+          "ex_showroom_price_inr": 7166000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 261.0,
+            "torque_nm": 370.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.audi.in"
+        }
+      ]
+    },
+    {
+      "id": "audi-q5",
+      "name": "Q5",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 6555000,
+      "price_max": 7073000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Audi_Q5_2.0_TDI_quattro_S_line_%28GU%29_%E2%80%93_f_13102025.jpg/960px-Audi_Q5_2.0_TDI_quattro_S_line_%28GU%29_%E2%80%93_f_13102025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "audi-q5-ibis-white",
+          "name": "Glacier White",
+          "hex": "#F4F5F0",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-q5-premium-plus",
+            "audi-q5-technology"
+          ]
+        },
+        {
+          "colour_id": "audi-q5-mythos-black",
+          "name": "Mythos Black",
+          "hex": "#16181D",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-q5-premium-plus",
+            "audi-q5-technology"
+          ]
+        },
+        {
+          "colour_id": "audi-q5-navarra-blue",
+          "name": "Navarra Blue",
+          "hex": "#1A3764",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-q5-premium-plus",
+            "audi-q5-technology"
+          ]
+        },
+        {
+          "colour_id": "audi-q5-chronos-grey",
+          "name": "Chronos Grey",
+          "hex": "#6E7378",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-q5-premium-plus",
+            "audi-q5-technology"
+          ]
+        },
+        {
+          "colour_id": "audi-q5-daytona-grey-matte",
+          "name": "Daytona Grey Matte",
+          "hex": "#4E5258",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Audi Exclusive",
+          "available_in_variants": [
+            "audi-q5-technology"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "audi-q5-premium-plus",
+          "variant_name": "45 TFSI Premium Plus",
+          "fuel_type": "Petrol",
+          "transmission": "7-Speed DCT",
+          "ex_showroom_price_inr": 6555000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 261.0,
+            "torque_nm": 370.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.audi.in"
+        },
+        {
+          "variant_id": "audi-q5-technology",
+          "variant_name": "45 TFSI Technology",
+          "fuel_type": "Petrol",
+          "transmission": "7-Speed DCT",
+          "ex_showroom_price_inr": 7073000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 261.0,
+            "torque_nm": 370.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.audi.in"
+        }
+      ]
+    },
+    {
+      "id": "audi-s5-sportback",
+      "name": "S5 Sportback",
+      "body_type": "Sedan",
+      "status": "on_sale",
+      "price_min": 7357000,
+      "price_max": 7357000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/2018_Audi_S5_sedan_front_4.11.18.jpg/960px-2018_Audi_S5_sedan_front_4.11.18.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "audi-s5-sportback-ibis-white",
+          "name": "Glacier White",
+          "hex": "#F4F5F0",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-s5-sportback-quattro"
+          ]
+        },
+        {
+          "colour_id": "audi-s5-sportback-mythos-black",
+          "name": "Mythos Black",
+          "hex": "#16181D",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-s5-sportback-quattro"
+          ]
+        },
+        {
+          "colour_id": "audi-s5-sportback-navarra-blue",
+          "name": "Navarra Blue",
+          "hex": "#1A3764",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-s5-sportback-quattro"
+          ]
+        },
+        {
+          "colour_id": "audi-s5-sportback-chronos-grey",
+          "name": "Chronos Grey",
+          "hex": "#6E7378",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-s5-sportback-quattro"
+          ]
+        },
+        {
+          "colour_id": "audi-s5-sportback-daytona-grey-matte",
+          "name": "Daytona Grey Matte",
+          "hex": "#4E5258",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Audi Exclusive",
+          "available_in_variants": [
+            "audi-s5-sportback-quattro"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "audi-s5-sportback-quattro",
+          "variant_name": "3.0L TFSI Quattro",
+          "fuel_type": "Petrol",
+          "transmission": "8-Speed AT",
+          "ex_showroom_price_inr": 7357000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 349.0,
+            "torque_nm": 500.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.audi.in"
+        }
+      ]
+    },
+    {
+      "id": "audi-q7",
+      "name": "Q7",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 8717000,
+      "price_max": 9615000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Audi_Q7_4M_FL2_3.0_V6_MHEV_quattro_Satellite_Silver_Metallic_01_%28cropped%29.jpg/960px-Audi_Q7_4M_FL2_3.0_V6_MHEV_quattro_Satellite_Silver_Metallic_01_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "audi-q7-ibis-white",
+          "name": "Glacier White",
+          "hex": "#F4F5F0",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-q7-premium-plus",
+            "audi-q7-technology"
+          ]
+        },
+        {
+          "colour_id": "audi-q7-mythos-black",
+          "name": "Mythos Black",
+          "hex": "#16181D",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-q7-premium-plus",
+            "audi-q7-technology"
+          ]
+        },
+        {
+          "colour_id": "audi-q7-navarra-blue",
+          "name": "Navarra Blue",
+          "hex": "#1A3764",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-q7-premium-plus",
+            "audi-q7-technology"
+          ]
+        },
+        {
+          "colour_id": "audi-q7-chronos-grey",
+          "name": "Chronos Grey",
+          "hex": "#6E7378",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-q7-premium-plus",
+            "audi-q7-technology"
+          ]
+        },
+        {
+          "colour_id": "audi-q7-daytona-grey-matte",
+          "name": "Daytona Grey Matte",
+          "hex": "#4E5258",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Audi Exclusive",
+          "available_in_variants": [
+            "audi-q7-technology"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "audi-q7-premium-plus",
+          "variant_name": "Premium Plus",
+          "fuel_type": "Petrol",
+          "transmission": "8-Speed AT",
+          "ex_showroom_price_inr": 8717000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 335.0,
+            "torque_nm": 500.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 7,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.audi.in"
+        },
+        {
+          "variant_id": "audi-q7-technology",
+          "variant_name": "Technology",
+          "fuel_type": "Petrol",
+          "transmission": "8-Speed AT",
+          "ex_showroom_price_inr": 9615000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 335.0,
+            "torque_nm": 500.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 7,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.audi.in"
+        }
+      ]
+    },
+    {
+      "id": "audi-rs5",
+      "name": "RS5 Sportback",
+      "body_type": "Sedan",
+      "status": "on_sale",
+      "price_min": 11300000,
+      "price_max": 11300000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Audi_A5_B10_DSC_7314.jpg/960px-Audi_A5_B10_DSC_7314.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "audi-rs5-ibis-white",
+          "name": "Glacier White",
+          "hex": "#F4F5F0",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-rs5-sportback"
+          ]
+        },
+        {
+          "colour_id": "audi-rs5-mythos-black",
+          "name": "Mythos Black",
+          "hex": "#16181D",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-rs5-sportback"
+          ]
+        },
+        {
+          "colour_id": "audi-rs5-navarra-blue",
+          "name": "Navarra Blue",
+          "hex": "#1A3764",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-rs5-sportback"
+          ]
+        },
+        {
+          "colour_id": "audi-rs5-chronos-grey",
+          "name": "Chronos Grey",
+          "hex": "#6E7378",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-rs5-sportback"
+          ]
+        },
+        {
+          "colour_id": "audi-rs5-daytona-grey-matte",
+          "name": "Daytona Grey Matte",
+          "hex": "#4E5258",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Audi Exclusive",
+          "available_in_variants": [
+            "audi-rs5-sportback"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "audi-rs5-sportback",
+          "variant_name": "2.9L Bi-Turbo V6",
+          "fuel_type": "Petrol",
+          "transmission": "8-Speed AT",
+          "ex_showroom_price_inr": 11300000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 444.0,
+            "torque_nm": 600.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.audi.in"
+        }
+      ]
+    },
+    {
+      "id": "audi-q8",
+      "name": "Q8",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 11300000,
+      "price_max": 11500000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/2018_Audi_Q8_S_Line_50_TDi_Quattro_3.0_Front.jpg/960px-2018_Audi_Q8_S_Line_50_TDi_Quattro_3.0_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "audi-q8-ibis-white",
+          "name": "Glacier White",
+          "hex": "#F4F5F0",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-q8-standard",
+            "audi-q8-bold-edition"
+          ]
+        },
+        {
+          "colour_id": "audi-q8-mythos-black",
+          "name": "Mythos Black",
+          "hex": "#16181D",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-q8-standard",
+            "audi-q8-bold-edition"
+          ]
+        },
+        {
+          "colour_id": "audi-q8-navarra-blue",
+          "name": "Navarra Blue",
+          "hex": "#1A3764",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-q8-standard",
+            "audi-q8-bold-edition"
+          ]
+        },
+        {
+          "colour_id": "audi-q8-chronos-grey",
+          "name": "Chronos Grey",
+          "hex": "#6E7378",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-q8-standard",
+            "audi-q8-bold-edition"
+          ]
+        },
+        {
+          "colour_id": "audi-q8-daytona-grey-matte",
+          "name": "Daytona Grey Matte",
+          "hex": "#4E5258",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Audi Exclusive",
+          "available_in_variants": [
+            "audi-q8-bold-edition"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "audi-q8-standard",
+          "variant_name": "Q8 TFSI Quattro",
+          "fuel_type": "Petrol",
+          "transmission": "8-Speed AT",
+          "ex_showroom_price_inr": 11300000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 335.0,
+            "torque_nm": 500.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.audi.in"
+        },
+        {
+          "variant_id": "audi-q8-bold-edition",
+          "variant_name": "Q8 Bold Edition",
+          "fuel_type": "Petrol",
+          "transmission": "8-Speed AT",
+          "ex_showroom_price_inr": 11500000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 335.0,
+            "torque_nm": 500.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.audi.in"
+        }
+      ]
+    },
+    {
+      "id": "audi-q8-etron",
+      "name": "Q8 e-tron",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 11500000,
+      "price_max": 12700000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/2020_Audi_e-Tron_Sport_50_Quattro.jpg/960px-2020_Audi_e-Tron_Sport_50_Quattro.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "audi-q8-etron-ibis-white",
+          "name": "Glacier White",
+          "hex": "#F4F5F0",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-q8-etron-50",
+            "audi-q8-etron-55"
+          ]
+        },
+        {
+          "colour_id": "audi-q8-etron-mythos-black",
+          "name": "Mythos Black",
+          "hex": "#16181D",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-q8-etron-50",
+            "audi-q8-etron-55"
+          ]
+        },
+        {
+          "colour_id": "audi-q8-etron-navarra-blue",
+          "name": "Navarra Blue",
+          "hex": "#1A3764",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-q8-etron-50",
+            "audi-q8-etron-55"
+          ]
+        },
+        {
+          "colour_id": "audi-q8-etron-chronos-grey",
+          "name": "Chronos Grey",
+          "hex": "#6E7378",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-q8-etron-50",
+            "audi-q8-etron-55"
+          ]
+        },
+        {
+          "colour_id": "audi-q8-etron-daytona-grey-matte",
+          "name": "Daytona Grey Matte",
+          "hex": "#4E5258",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Audi Exclusive",
+          "available_in_variants": [
+            "audi-q8-etron-55"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "audi-q8-etron-50",
+          "variant_name": "Q8 e-tron 50 Quattro",
+          "fuel_type": "Electric",
+          "transmission": "Single-speed",
+          "ex_showroom_price_inr": 11500000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": 95.0,
+            "power_bhp": 335.0,
+            "torque_nm": 664.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.audi.in"
+        },
+        {
+          "variant_id": "audi-q8-etron-55",
+          "variant_name": "Q8 e-tron 55 Quattro",
+          "fuel_type": "Electric",
+          "transmission": "Single-speed",
+          "ex_showroom_price_inr": 12700000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": 114.0,
+            "power_bhp": 402.0,
+            "torque_nm": 664.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": 582.0,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.audi.in"
+        }
+      ]
+    },
+    {
+      "id": "audi-q8-sportback-etron",
+      "name": "Q8 Sportback e-tron",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 11900000,
+      "price_max": 13200000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/2020_Audi_e-Tron_Sport_50_Quattro.jpg/960px-2020_Audi_e-Tron_Sport_50_Quattro.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "audi-q8-sportback-etron-ibis-white",
+          "name": "Glacier White",
+          "hex": "#F4F5F0",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-q8-sportback-etron-50",
+            "audi-q8-sportback-etron-55"
+          ]
+        },
+        {
+          "colour_id": "audi-q8-sportback-etron-mythos-black",
+          "name": "Mythos Black",
+          "hex": "#16181D",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-q8-sportback-etron-50",
+            "audi-q8-sportback-etron-55"
+          ]
+        },
+        {
+          "colour_id": "audi-q8-sportback-etron-navarra-blue",
+          "name": "Navarra Blue",
+          "hex": "#1A3764",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-q8-sportback-etron-50",
+            "audi-q8-sportback-etron-55"
+          ]
+        },
+        {
+          "colour_id": "audi-q8-sportback-etron-chronos-grey",
+          "name": "Chronos Grey",
+          "hex": "#6E7378",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-q8-sportback-etron-50",
+            "audi-q8-sportback-etron-55"
+          ]
+        },
+        {
+          "colour_id": "audi-q8-sportback-etron-daytona-grey-matte",
+          "name": "Daytona Grey Matte",
+          "hex": "#4E5258",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Audi Exclusive",
+          "available_in_variants": [
+            "audi-q8-sportback-etron-55"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "audi-q8-sportback-etron-50",
+          "variant_name": "50 Quattro",
+          "fuel_type": "Electric",
+          "transmission": "Single-speed",
+          "ex_showroom_price_inr": 11900000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": 95.0,
+            "power_bhp": 335.0,
+            "torque_nm": 664.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.audi.in"
+        },
+        {
+          "variant_id": "audi-q8-sportback-etron-55",
+          "variant_name": "55 Quattro",
+          "fuel_type": "Electric",
+          "transmission": "Single-speed",
+          "ex_showroom_price_inr": 13200000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": 114.0,
+            "power_bhp": 402.0,
+            "torque_nm": 664.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.audi.in"
+        }
+      ]
+    },
+    {
+      "id": "audi-sq8",
+      "name": "SQ8",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 18100000,
+      "price_max": 18100000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/2018_Audi_Q8_S_Line_50_TDi_Quattro_3.0_Front.jpg/960px-2018_Audi_Q8_S_Line_50_TDi_Quattro_3.0_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "audi-sq8-ibis-white",
+          "name": "Glacier White",
+          "hex": "#F4F5F0",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-sq8-performance"
+          ]
+        },
+        {
+          "colour_id": "audi-sq8-mythos-black",
+          "name": "Mythos Black",
+          "hex": "#16181D",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-sq8-performance"
+          ]
+        },
+        {
+          "colour_id": "audi-sq8-navarra-blue",
+          "name": "Navarra Blue",
+          "hex": "#1A3764",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-sq8-performance"
+          ]
+        },
+        {
+          "colour_id": "audi-sq8-chronos-grey",
+          "name": "Chronos Grey",
+          "hex": "#6E7378",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-sq8-performance"
+          ]
+        },
+        {
+          "colour_id": "audi-sq8-daytona-grey-matte",
+          "name": "Daytona Grey Matte",
+          "hex": "#4E5258",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Audi Exclusive",
+          "available_in_variants": [
+            "audi-sq8-performance"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "audi-sq8-performance",
+          "variant_name": "SQ8 V8 Quattro",
+          "fuel_type": "Petrol",
+          "transmission": "8-Speed AT",
+          "ex_showroom_price_inr": 18100000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": 770.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.audi.in"
+        }
+      ]
+    },
+    {
+      "id": "audi-rs-q8",
+      "name": "RS Q8 Performance",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 23400000,
+      "price_max": 23400000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/2018_Audi_Q8_S_Line_50_TDi_Quattro_3.0_Front.jpg/960px-2018_Audi_Q8_S_Line_50_TDi_Quattro_3.0_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "colours": [
+        {
+          "colour_id": "audi-rs-q8-ibis-white",
+          "name": "Glacier White",
+          "hex": "#F4F5F0",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-rs-q8-performance"
+          ]
+        },
+        {
+          "colour_id": "audi-rs-q8-mythos-black",
+          "name": "Mythos Black",
+          "hex": "#16181D",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-rs-q8-performance"
+          ]
+        },
+        {
+          "colour_id": "audi-rs-q8-navarra-blue",
+          "name": "Navarra Blue",
+          "hex": "#1A3764",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-rs-q8-performance"
+          ]
+        },
+        {
+          "colour_id": "audi-rs-q8-chronos-grey",
+          "name": "Chronos Grey",
+          "hex": "#6E7378",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-rs-q8-performance"
+          ]
+        },
+        {
+          "colour_id": "audi-rs-q8-daytona-grey-matte",
+          "name": "Daytona Grey Matte",
+          "hex": "#4E5258",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Audi Exclusive",
+          "available_in_variants": [
+            "audi-rs-q8-performance"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "audi-rs-q8-performance",
+          "variant_name": "RS Q8 V8 Turbo",
+          "fuel_type": "Petrol",
+          "transmission": "8-Speed AT",
+          "ex_showroom_price_inr": 23400000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 600.0,
+            "torque_nm": 800.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.audi.in"
+        }
+      ]
+    }
+  ]
+}

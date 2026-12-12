@@ -1,0 +1,106 @@
+{
+  "brand_id": 4,
+  "brand": "Force",
+  "models": [
+    {
+      "id": "force-gurkha",
+      "name": "Gurkha",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "price_min": 1675000,
+      "price_max": 1800000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Force_Gurkha_offroading_2_%28cropped%29.jpg/960px-Force_Gurkha_offroading_2_%28cropped%29.jpg",
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "force-gurkha-3d",
+          "variant_name": "3-Door 4x4",
+          "fuel_type": "Diesel",
+          "transmission": "5-Speed Manual 4WD",
+          "ex_showroom_price_inr": 1675000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 138.0,
+            "torque_nm": 320.0,
+            "claimed_mileage_kmpl": 12.0,
+            "claimed_range_km": null,
+            "seating_capacity": 4,
+            "boot_space_litres": 500,
+            "ground_clearance_mm": 233,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 2,
+              "ncap_rating": "3.0★ (Reported / Estimated)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        },
+        {
+          "variant_id": "force-gurkha-5d",
+          "variant_name": "5-Door 7-Seater 4x4",
+          "fuel_type": "Diesel",
+          "transmission": "5-Speed Manual 4WD",
+          "ex_showroom_price_inr": 1800000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 138.0,
+            "torque_nm": 320.0,
+            "claimed_mileage_kmpl": 11.5,
+            "claimed_range_km": null,
+            "seating_capacity": 7,
+            "boot_space_litres": 500,
+            "ground_clearance_mm": 233,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 2,
+              "ncap_rating": "3.0★ (Reported / Estimated)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        }
+      ]
+    }
+  ]
+}
