@@ -144,6 +144,16 @@
           },
           "source_url": ""
         }
+      ],
+      "gallery": [
+        {
+          "image_id": "7790de330549b900",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Tesla_Model_3_%282023%29_Autofr%C3%BChling_Ulm_IMG_9282.jpg/960px-Tesla_Model_3_%282023%29_Autofr%C3%BChling_Ulm_IMG_9282.jpg",
+          "category": "exterior",
+          "title": "Tesla Model 3 (Global) Exterior",
+          "source": "brand_json",
+          "verified": true
+        }
       ]
     }
   ]

@@ -10,6 +10,7 @@ import re
 from pathlib import Path
 from typing import Any, Optional
 
+from app.shared.external_apis import _make_image_id
 from app.shared.models import (
     BodyType,
     Car,
@@ -22,6 +23,7 @@ from app.shared.models import (
     DimensionsSpecs,
     EfficiencySpecs,
     FuelType,
+    GalleryPhoto,
     InfotainmentSpecs,
     PerformanceSpecs,
     SafetySpecs,
@@ -242,6 +244,41 @@ def _map_variant_to_car(
     img_raw = (model_doc.get("image_url") or "").strip() or None
     src_url = (variant_doc.get("source_url") or "").strip() or None
 
+    # Build deduplicated multi-photo gallery (exterior, interior, showroom, dealership)
+    raw_gallery = model_doc.get("gallery") or []
+    gallery_items: list[GalleryPhoto] = []
+    seen_gallery_urls: set[str] = set()
+    if img_raw:
+        seen_gallery_urls.add(img_raw.split("?")[0])
+        gallery_items.append(
+            GalleryPhoto(
+                image_id=_make_image_id(f"hero:{img_raw.split('?')[0]}"),
+                image_url=img_raw,
+                category="exterior",
+                title=f"{brand_name} {model_name} Exterior",
+                source="brand_json",
+                verified=True,
+            )
+        )
+    for item in raw_gallery:
+        g_url = str(item.get("image_url") or "").strip()
+        if not g_url:
+            continue
+        base_url = g_url.split("?")[0]
+        if base_url in seen_gallery_urls:
+            continue
+        seen_gallery_urls.add(base_url)
+        gallery_items.append(
+            GalleryPhoto(
+                image_id=str(item.get("image_id") or _make_image_id(base_url)),
+                image_url=g_url,
+                category=item.get("category") or "exterior",
+                title=str(item.get("title") or f"{brand_name} {model_name}"),
+                source=str(item.get("source") or "wikimedia"),
+                verified=bool(item.get("verified", True)),
+            )
+        )
+
     features_list = [
         x
         for x in [
@@ -269,6 +306,8 @@ def _map_variant_to_car(
         price_label="Ex-Showroom (India)",
         ex_showroom_inr=ex_inr,
         on_road_estimate_inr=on_road_inr,
+        price_min_inr=int(model_doc.get("price_min") or ex_inr or 0) or None,
+        price_max_inr=int(model_doc.get("price_max") or ex_inr or 0) or None,
         annual_insurance_inr=int(round(ex_inr * 0.022)) if ex_inr else 25000,
         annual_maintenance_inr=7000 if is_ev else 15000,
         resale_5yr_percent=54.0,
@@ -348,6 +387,7 @@ def _map_variant_to_car(
         colour_families=families,
         source_url=src_url,
         image_url=img_raw,
+        gallery=gallery_items,
         summary=f"{brand_name} {model_name} {variant_name} ({fuel} • {transmission}).",
         catalog_status=catalog_status,
         launch_note="Upcoming" if catalog_status == "upcoming" else None,

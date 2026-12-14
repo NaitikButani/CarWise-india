@@ -13,11 +13,14 @@ import { useEffect, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { Calculator } from 'lucide-react';
 import { api } from '../../shared/api';
+import { useCity } from '../../shared/CityContext';
+import { formatShortDate } from '../../shared/DisclaimerFooter';
 import { formatINR, formatLakhs } from '../../shared/format';
 
 export default function TCOCalculatorSection() {
   const [searchParams] = useSearchParams();
   const initialCarId = searchParams.get('carId') || '';
+  const { city, cityInfo, estimateOnRoad } = useCity();
 
   const [cars, setCars] = useState([]);
   const [form, setForm] = useState({
@@ -27,15 +30,31 @@ export default function TCOCalculatorSection() {
     loan_interest_rate: 9.0,
     loan_tenure_years: 5,
     annual_km: 12000,
-    petrol_price_inr: 105,
-    diesel_price_inr: 92,
-    cng_price_inr: 80,
-    electricity_rate_inr: 8,
+    petrol_price_inr: cityInfo?.petrol_inr || 105,
+    diesel_price_inr: cityInfo?.diesel_inr || 92,
+    cng_price_inr: cityInfo?.cng_inr || 80,
+    electricity_rate_inr: cityInfo?.electricity_inr || 8,
     ev_home_charge_percent: 80,
     ev_public_tariff_inr: 18,
   });
   const [tco, setTco] = useState(null);
   const [error, setError] = useState('');
+
+  // Auto-fill live city fuel prices & city on-road estimate whenever selected city changes
+  useEffect(() => {
+    if (!cityInfo) return;
+    setForm((prev) => {
+      const chosen = cars.find((c) => c.id === prev.car_id);
+      return {
+        ...prev,
+        petrol_price_inr: cityInfo.petrol_inr,
+        diesel_price_inr: cityInfo.diesel_inr,
+        cng_price_inr: cityInfo.cng_inr,
+        electricity_rate_inr: cityInfo.electricity_inr,
+        on_road_price_inr: chosen ? estimateOnRoad(chosen.ex_showroom_inr) : prev.on_road_price_inr,
+      };
+    });
+  }, [cityInfo, cars.length]);
 
   useEffect(() => {
     api
@@ -88,6 +107,11 @@ export default function TCOCalculatorSection() {
         <p className="mt-1 text-sm text-zinc-600 dark:text-zinc-400">
           Separates Capital Cost (On-Road + Loan Interest) from Running Cost (Fuel/EV + Insurance +
           Maintenance) across 5-year and 10-year horizons.
+          {formatShortDate(cityInfo?.updated_at) && (
+            <span className="ml-2 inline-block rounded-full bg-zinc-100 px-2.5 py-0.5 text-xs font-semibold text-zinc-700 dark:bg-zinc-800 dark:text-zinc-300">
+              {city} fuel prices updated on {formatShortDate(cityInfo.updated_at)}
+            </span>
+          )}
         </p>
 
         <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">

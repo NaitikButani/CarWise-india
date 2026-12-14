@@ -56,6 +56,40 @@
           },
           "source_url": ""
         }
+      ],
+      "gallery": [
+        {
+          "image_id": "8dfd9d040c4ac1bb",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Maserati_Grecale_GT_1X7A6371.jpg/960px-Maserati_Grecale_GT_1X7A6371.jpg",
+          "category": "exterior",
+          "title": "Maserati Grecale Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "010be8e463c0b022",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/2026_Maserati_Grecale_Modena_V6_Auto_Zuerich_2026_IMG_8678.jpg/960px-2026_Maserati_Grecale_Modena_V6_Auto_Zuerich_2026_IMG_8678.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2026 Maserati Grecale Modena V6 Auto Zuerich 2026 IMG 8678",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "66c09eae4f0d151d",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/2026_Maserati_Grecale_Modena_V6_Auto_Zuerich_2026_IMG_8681.jpg/960px-2026_Maserati_Grecale_Modena_V6_Auto_Zuerich_2026_IMG_8681.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2026 Maserati Grecale Modena V6 Auto Zuerich 2026 IMG 8681",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "39792c22e7b1b149",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/2026_Maserati_Grecale_Modena_V6_Auto_Zuerich_2026_IMG_9024.jpg/960px-2026_Maserati_Grecale_Modena_V6_Auto_Zuerich_2026_IMG_9024.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2026 Maserati Grecale Modena V6 Auto Zuerich 2026 IMG 9024",
+          "source": "wikimedia",
+          "verified": true
+        }
       ]
     }
   ]

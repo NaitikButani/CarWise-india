@@ -9,7 +9,7 @@ import { useEffect, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { Calculator, Scale, Search, ShieldCheck, SlidersHorizontal } from 'lucide-react';
 import { ColourSwatchCircle } from '../../shared/AvailableColoursSection';
-import CarImage from '../../shared/CarImage';
+import CarGalleryCarousel from '../../shared/CarGalleryCarousel';
 import { COLOUR_FAMILIES } from '../../shared/colourUtils';
 import { api } from '../../shared/api';
 import { useCompare } from '../../shared/CompareContext';
@@ -359,23 +359,18 @@ export default function BuyCarsSection() {
                   className="flex flex-col justify-between overflow-hidden rounded-2xl border border-zinc-200 bg-white shadow-sm transition hover:border-red-500/70 dark:border-zinc-800 dark:bg-zinc-900"
                 >
                   <div>
-                    <div className="relative h-44 bg-zinc-100 dark:bg-zinc-800">
-                      <CarImage
-                        src={car.image_url}
-                        alt={`${car.brand} ${car.model}`}
-                        className="h-full w-full object-cover"
-                      />
-                      {car.launch_note && (
-                        <span className="absolute left-3 top-3 rounded-full bg-amber-500 px-2.5 py-0.5 text-[11px] font-bold uppercase text-zinc-950">
-                          {car.launch_note}
-                        </span>
-                      )}
-                      {car.has_matte && (
-                        <span className="absolute right-3 top-3 rounded-full bg-zinc-950/85 px-2.5 py-0.5 text-[10px] font-bold uppercase text-white">
-                          Matte Option
-                        </span>
-                      )}
-                    </div>
+                    <CarGalleryCarousel
+                      car={car}
+                      variant="card"
+                      heightClass="h-44"
+                      topLeftBadge={
+                        car.launch_note ? (
+                          <span className="rounded-full bg-amber-500 px-2.5 py-0.5 text-[11px] font-bold uppercase text-zinc-950">
+                            {car.launch_note}
+                          </span>
+                        ) : null
+                      }
+                    />
 
                     <div className="p-4">
                       <div className="flex items-start justify-between gap-2">
@@ -407,6 +402,11 @@ export default function BuyCarsSection() {
                           <span className="text-[11px] font-medium text-zinc-500 dark:text-zinc-400">
                             {availColours.length} {availColours.length === 1 ? 'colour' : 'colours'}
                           </span>
+                          {car.has_matte && (
+                            <span className="rounded-full bg-zinc-900 px-2 py-0.5 text-[10px] font-bold uppercase text-white dark:bg-zinc-700">
+                              Matte
+                            </span>
+                          )}
                         </div>
                       )}
 

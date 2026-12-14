@@ -56,6 +56,48 @@
           },
           "source_url": ""
         }
+      ],
+      "gallery": [
+        {
+          "image_id": "e4f7f74806106a2a",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/%28CHN-Shanghai%29_Private_Xiaomi_SU7_%E6%B2%AAA7WE106_2024-11-24.jpg/960px-%28CHN-Shanghai%29_Private_Xiaomi_SU7_%E6%B2%AAA7WE106_2024-11-24.jpg",
+          "category": "exterior",
+          "title": "Xiaomi SU7 Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "3c5b3c3548a456c2",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Xiaomi_SU7_MY2026_IMG01.jpg/960px-Xiaomi_SU7_MY2026_IMG01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Xiaomi SU7 MY2026 IMG01",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "327db8216367c4c1",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Xiaomi_SU7_MY2026_IMG02.jpg/960px-Xiaomi_SU7_MY2026_IMG02.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Xiaomi SU7 MY2026 IMG02",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "b08c60c6f20e25ab",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Interior_of_of_Xiaomi_SU7_Max-20240413.jpg/960px-Interior_of_of_Xiaomi_SU7_Max-20240413.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "Interior of of Xiaomi SU7 Max-20240413",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "e3400d199cce6692",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Xiaomi_SU7_Max_grey_rear_view_%28August_16%2C_2025%29.jpg/960px-Xiaomi_SU7_Max_grey_rear_view_%28August_16%2C_2025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "Xiaomi SU7 Max grey rear view (August 16, 2025)",
+          "source": "wikimedia",
+          "verified": true
+        }
       ]
     }
   ]

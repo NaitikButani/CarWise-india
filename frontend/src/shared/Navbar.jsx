@@ -10,9 +10,10 @@
 
 import { useEffect, useRef, useState } from 'react';
 import { Link, NavLink, useNavigate } from 'react-router-dom';
-import { Building2, Gauge, Menu, Moon, Scale, Search, Shield, Sparkles, Sun, X } from 'lucide-react';
+import { Building2, Gauge, MapPin, Menu, Moon, Scale, Search, Shield, Sparkles, Sun, X } from 'lucide-react';
 import { api } from './api';
 import CarImage from './CarImage';
+import { useCity } from './CityContext';
 import { formatLakhs } from './format';
 import { useCompare } from './CompareContext';
 import { useTheme } from './ThemeContext';
@@ -36,6 +37,7 @@ export default function Navbar() {
   const searchBoxRef = useRef(null);
 
   const { selectedIds } = useCompare();
+  const { city, setCity, cities } = useCity();
   const { theme, toggleTheme } = useTheme();
   const navigate = useNavigate();
 
@@ -265,6 +267,26 @@ export default function Navbar() {
             })}
           </nav>
 
+          {/* City Selector (controls on-road estimate + fuel rates) */}
+          <label
+            className="ml-1 inline-flex items-center gap-1 rounded-xl border border-zinc-200 bg-zinc-100 px-2 py-1 text-xs font-semibold text-zinc-800 dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-200"
+            title="Pick Indian city for estimated on-road prices & fuel rates"
+          >
+            <MapPin className="h-3.5 w-3.5 text-red-500" />
+            <select
+              value={city}
+              onChange={(e) => setCity(e.target.value)}
+              className="bg-transparent text-xs font-semibold focus:outline-none"
+              aria-label="Select City"
+            >
+              {cities.map((c) => (
+                <option key={c.city} value={c.city} className="bg-white text-zinc-900 dark:bg-zinc-900 dark:text-white">
+                  {c.city}
+                </option>
+              ))}
+            </select>
+          </label>
+
           <button
             type="button"
             onClick={toggleTheme}
@@ -286,7 +308,19 @@ export default function Navbar() {
         </div>
 
         {/* Mobile / Tablet Controls */}
-        <div className="flex items-center gap-2 lg:hidden">
+        <div className="flex items-center gap-1.5 lg:hidden">
+          <select
+            value={city}
+            onChange={(e) => setCity(e.target.value)}
+            aria-label="Select City"
+            className="rounded-lg border border-zinc-200 bg-zinc-100 px-2 py-1.5 text-xs font-bold text-zinc-800 dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-200"
+          >
+            {cities.map((c) => (
+              <option key={c.city} value={c.city}>
+                {c.city}
+              </option>
+            ))}
+          </select>
           <button
             type="button"
             onClick={toggleTheme}

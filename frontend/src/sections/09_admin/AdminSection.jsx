@@ -7,10 +7,11 @@
  * 3. Delete cars from the catalog.
  */
 
-import { useEffect, useState } from 'react';
-import { FileJson, Pencil, Plus, Save, Shield, Trash2 } from 'lucide-react';
-import { api } from '../../shared/api';
+import { useEffect, useMemo, useState } from 'react';
+import { Camera, CheckCircle2, EyeOff, FileJson, Lock, LogOut, Pencil, Plus, RefreshCw, Save, Shield, Trash2 } from 'lucide-react';
+import { api, clearAdminPassword, getAdminPassword, resolveMediaUrl, setAdminPassword } from '../../shared/api';
 import { formatINR, formatLakhs } from '../../shared/format';
+import PriceReviewPanel from './PriceReviewPanel';
 
 const EMPTY_FORM = {
   id: '',
@@ -61,18 +62,85 @@ export default function AdminSection() {
   const [message, setMessage] = useState('');
   const [error, setError] = useState('');
 
+  // Admin Password Authentication State (never hardcode password in frontend bundle)
+  const [isAuthenticated, setIsAuthenticated] = useState(Boolean(getAdminPassword()));
+  const [passwordInput, setPasswordInput] = useState('');
+  const [authError, setAuthError] = useState('');
+  const [verifyingAuth, setVerifyingAuth] = useState(false);
+
+  const handleAuthError = (err) => {
+    const msg = typeof err === 'string' ? err : err?.message || 'Admin request failed.';
+    if (err?.status === 401 || msg.toLowerCase().includes('admin password')) {
+      clearAdminPassword();
+      setIsAuthenticated(false);
+      setAuthError('Session expired or invalid password. Please sign in again.');
+      return;
+    }
+    setError(msg);
+  };
+
+  // Showroom, Interior & Dealership Photo Moderation State
+  const [showroomMeta, setShowroomMeta] = useState({
+    youtube_configured: false,
+    places_configured: false,
+    default_city: 'Mumbai',
+    items: [],
+  });
+  const [photoFilterBrand, setPhotoFilterBrand] = useState('All');
+  const [photoFilterSource, setPhotoFilterSource] = useState('All');
+  const [syncConfig, setSyncConfig] = useState({
+    wikimedia: true,
+    youtube: true,
+    places: true,
+    city: 'Mumbai',
+    limit_models: 20,
+  });
+  const [syncingShowroom, setSyncingShowroom] = useState(false);
+  const [showAllPhotos, setShowAllPhotos] = useState(false);
+  const [newPhotoForm, setNewPhotoForm] = useState({
+    model_id: '',
+    category: 'interior',
+    title: '',
+    image_url: '',
+  });
+
+  const distinctModels = useMemo(() => {
+    const map = new Map();
+    cars.forEach((c) => {
+      const mId = c.model_id || `${c.brand}-${c.model}`.toLowerCase().replace(/\s+/g, '-');
+      if (!map.has(mId)) {
+        map.set(mId, { model_id: mId, brand: c.brand, model: c.model });
+      }
+    });
+    return [...map.values()].sort((a, b) => `${a.brand} ${a.model}`.localeCompare(`${b.brand} ${b.model}`));
+  }, [cars]);
+
+  const loadShowroomImages = async (brandVal = photoFilterBrand, sourceVal = photoFilterSource) => {
+    try {
+      const res = await api.getShowroomImages({
+        brand: brandVal === 'All' ? '' : brandVal,
+        source: sourceVal === 'All' ? '' : sourceVal,
+      });
+      setShowroomMeta(res);
+    } catch {
+      // Ignore quietly if offline
+    }
+  };
+
   const loadAll = async () => {
     try {
-      const [list, settings, dir] = await Promise.all([
+      const [list, settings, dir, showroom] = await Promise.all([
         api.listCars(),
         api.getAdminSettings(),
         api.getIndiaBrands().catch(() => ({ brands: [] })),
+        api.getShowroomImages().catch(() => ({ youtube_configured: false, places_configured: false, default_city: 'Mumbai', items: [] })),
       ]);
       setCars(list);
       setUsdRate(settings.usd_to_inr_rate);
       setIndiaBrands(dir.brands || []);
+      setShowroomMeta(showroom);
     } catch (err) {
-      setError(err.message);
+      handleAuthError(err);
     }
   };
 
@@ -95,7 +163,7 @@ export default function AdminSection() {
       setJsonInput('');
       loadAll();
     } catch (err) {
-      setError(err.message);
+      handleAuthError(err);
     } finally {
       setImportingJson(false);
     }
@@ -139,8 +207,10 @@ export default function AdminSection() {
   };
 
   useEffect(() => {
-    loadAll();
-  }, []);
+    if (isAuthenticated) {
+      loadAll();
+    }
+  }, [isAuthenticated]);
 
   const handleSaveRate = async () => {
     setError('');
@@ -150,7 +220,7 @@ export default function AdminSection() {
       setMessage(`Updated exchange rate to ₹${res.usd_to_inr_rate}/USD and re-converted global cars.`);
       loadAll();
     } catch (err) {
-      setError(err.message);
+      handleAuthError(err);
     }
   };
 
@@ -262,7 +332,7 @@ export default function AdminSection() {
       setForm(EMPTY_FORM);
       loadAll();
     } catch (err) {
-      setError(err.message);
+      handleAuthError(err);
     }
   };
 
@@ -274,9 +344,145 @@ export default function AdminSection() {
       setMessage(`Deleted ${carId}.`);
       loadAll();
     } catch (err) {
-      setError(err.message);
+      handleAuthError(err);
     }
   };
+
+  const handleSyncShowroomPhotos = async () => {
+    setError('');
+    setMessage('');
+    const sources = ['wikimedia', 'youtube', 'places'].filter((s) => syncConfig[s]);
+    if (sources.length === 0) {
+      setError('Select at least one photo source to sync.');
+      return;
+    }
+    setSyncingShowroom(true);
+    try {
+      const res = await api.syncShowroomImages({
+        sources,
+        city: syncConfig.city,
+        limit_models: Number(syncConfig.limit_models) || 20,
+        brand_filter: photoFilterBrand === 'All' ? null : photoFilterBrand,
+      });
+      setMessage(
+        `Photo Pipeline Sync: processed ${res.models_processed} models, cached ${res.photos_inserted} new photos.`
+      );
+      await loadShowroomImages();
+    } catch (err) {
+      setError(err.message);
+    } finally {
+      setSyncingShowroom(false);
+    }
+  };
+
+  const handleAddCustomPhoto = async (e) => {
+    e.preventDefault();
+    setError('');
+    setMessage('');
+    const chosen = distinctModels.find((m) => m.model_id === newPhotoForm.model_id);
+    if (!chosen) {
+      setError('Please select a car model first.');
+      return;
+    }
+    try {
+      await api.addShowroomImage({
+        brand: chosen.brand,
+        model: chosen.model,
+        model_id: chosen.model_id,
+        category: newPhotoForm.category,
+        title: newPhotoForm.title,
+        image_url: newPhotoForm.image_url,
+        source: 'admin',
+      });
+      setMessage(`Added ${newPhotoForm.category} photo for ${chosen.brand} ${chosen.model}.`);
+      setNewPhotoForm((p) => ({ ...p, title: '', image_url: '' }));
+      await loadShowroomImages();
+    } catch (err) {
+      handleAuthError(err);
+    }
+  };
+
+  const handleToggleVerifyPhoto = async (item) => {
+    try {
+      await api.moderateShowroomImage(item.image_id, { verified: !item.verified });
+      await loadShowroomImages();
+    } catch (err) {
+      handleAuthError(err);
+    }
+  };
+
+  const handleDeleteShowroomPhoto = async (imageId) => {
+    try {
+      await api.deleteShowroomImage(imageId);
+      setMessage('Removed distracting thumbnail from live car galleries.');
+      await loadShowroomImages();
+    } catch (err) {
+      handleAuthError(err);
+    }
+  };
+
+  const handleAdminLogin = async (e) => {
+    e.preventDefault();
+    setAuthError('');
+    setVerifyingAuth(true);
+    try {
+      await api.verifyAdminPassword(passwordInput);
+      setAdminPassword(passwordInput);
+      setPasswordInput('');
+      setIsAuthenticated(true);
+    } catch (err) {
+      setAuthError(err.message || 'Invalid Admin password.');
+    } finally {
+      setVerifyingAuth(false);
+    }
+  };
+
+  const handleAdminLogout = () => {
+    clearAdminPassword();
+    setIsAuthenticated(false);
+  };
+
+  if (!isAuthenticated) {
+    return (
+      <section className="mx-auto max-w-md py-10">
+        <form
+          onSubmit={handleAdminLogin}
+          className="space-y-4 rounded-3xl border border-zinc-200 bg-white p-6 shadow-sm dark:border-zinc-800 dark:bg-zinc-900"
+        >
+          <div className="flex items-center gap-2">
+            <Lock className="h-5 w-5 text-red-500" />
+            <h1 className="text-xl font-extrabold text-zinc-900 dark:text-white">
+              Admin Console Login
+            </h1>
+          </div>
+          <p className="text-xs text-zinc-500 dark:text-zinc-400">
+            Enter your server <code>ADMIN_PASSWORD</code> to review flagged prices, inspect unmatched
+            feeds, trigger updates, and manage the catalog.
+          </p>
+          {authError && (
+            <div className="rounded-xl border border-rose-500/40 bg-rose-500/10 p-3 text-xs text-rose-700 dark:text-rose-200">
+              {authError}
+            </div>
+          )}
+          <input
+            type="password"
+            required
+            value={passwordInput}
+            onChange={(e) => setPasswordInput(e.target.value)}
+            placeholder="Admin password"
+            className="w-full rounded-xl border border-zinc-200 bg-zinc-50 px-3.5 py-2.5 text-sm text-zinc-900 focus:border-red-500 focus:outline-none dark:border-zinc-700 dark:bg-zinc-950 dark:text-white"
+          />
+          <button
+            type="submit"
+            disabled={verifyingAuth}
+            className="w-full rounded-xl bg-red-600 px-4 py-2.5 text-xs font-bold uppercase tracking-wide text-white hover:bg-red-500 disabled:opacity-60"
+          >
+            {verifyingAuth ? 'Verifying...' : 'Unlock Admin Dashboard'}
+          </button>
+        </form>
+      </section>
+    );
+  }
 
   return (
     <section className="space-y-6">
@@ -287,30 +493,39 @@ export default function AdminSection() {
             <Shield className="h-6 w-6 text-red-500" />
             <div>
               <h1 className="text-2xl font-extrabold text-zinc-900 dark:text-white">
-                Admin Catalog &amp; Currency Manager
+                Admin Catalog, Price Review &amp; Currency Manager
               </h1>
               <p className="text-xs text-zinc-500 dark:text-zinc-400">
-                Add/update Indian or global car variants in MongoDB Atlas and configure the USD → INR
-                exchange rate.
+                Review flagged &gt;15% price changes, run Surepass/manual updates, moderate photos,
+                and configure USD → INR conversion.
               </p>
             </div>
           </div>
 
-          <div className="flex items-center gap-2 rounded-2xl border border-zinc-200 bg-zinc-50 p-2 dark:border-zinc-700 dark:bg-zinc-950">
-            <span className="text-xs font-bold text-zinc-600 dark:text-zinc-400">1 USD = ₹</span>
-            <input
-              type="number"
-              step="0.5"
-              value={usdRate}
-              onChange={(e) => setUsdRate(Number(e.target.value))}
-              className="w-20 rounded-lg border border-zinc-200 bg-white px-2 py-1 text-sm font-bold text-zinc-900 dark:border-zinc-700 dark:bg-zinc-900 dark:text-white"
-            />
+          <div className="flex flex-wrap items-center gap-2">
+            <div className="flex items-center gap-2 rounded-2xl border border-zinc-200 bg-zinc-50 p-2 dark:border-zinc-700 dark:bg-zinc-950">
+              <span className="text-xs font-bold text-zinc-600 dark:text-zinc-400">1 USD = ₹</span>
+              <input
+                type="number"
+                step="0.5"
+                value={usdRate}
+                onChange={(e) => setUsdRate(Number(e.target.value))}
+                className="w-20 rounded-lg border border-zinc-200 bg-white px-2 py-1 text-sm font-bold text-zinc-900 dark:border-zinc-700 dark:bg-zinc-900 dark:text-white"
+              />
+              <button
+                type="button"
+                onClick={handleSaveRate}
+                className="rounded-xl bg-red-600 px-3 py-1.5 text-xs font-bold text-white hover:bg-red-500"
+              >
+                Apply Rate
+              </button>
+            </div>
             <button
               type="button"
-              onClick={handleSaveRate}
-              className="rounded-xl bg-red-600 px-3 py-1.5 text-xs font-bold text-white hover:bg-red-500"
+              onClick={handleAdminLogout}
+              className="inline-flex items-center gap-1 rounded-xl border border-zinc-200 px-3 py-2 text-xs font-bold text-zinc-700 hover:border-red-500 dark:border-zinc-700 dark:text-zinc-300"
             >
-              Apply Rate
+              <LogOut className="h-3.5 w-3.5" /> Lock
             </button>
           </div>
         </div>
@@ -326,6 +541,16 @@ export default function AdminSection() {
           {error}
         </div>
       )}
+
+      {/* Automatic Price Update & Safety Review Panel */}
+      <PriceReviewPanel
+        onDataChanged={loadAll}
+        onNotify={(msg) => {
+          setError('');
+          setMessage(msg);
+        }}
+        onError={handleAuthError}
+      />
 
       {/* 50-Brand India Market Directory Tracker */}
       {indiaBrands.length > 0 && (
@@ -407,6 +632,246 @@ export default function AdminSection() {
             Sync Major Global Brands (World API)
           </button>
         </div>
+      </div>
+
+      {/* Showroom, Interior & Dealership Photo Pipeline & Moderation */}
+      <div className="space-y-4 rounded-3xl border border-zinc-200 bg-white p-5 shadow-sm dark:border-zinc-800 dark:bg-zinc-900 sm:p-6">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <div className="flex items-center gap-2">
+            <Camera className="h-5 w-5 text-red-500" />
+            <div>
+              <h2 className="text-base font-extrabold text-zinc-900 dark:text-white">
+                Showroom, Interior &amp; Dealership Photo Moderation ({showroomMeta.items?.length || 0} Cached)
+              </h2>
+              <p className="text-xs text-zinc-500 dark:text-zinc-400">
+                Caches YouTube Data API v3 walkaround thumbnails, Google Places dealership photos &amp; Wikimedia interior shots in MongoDB. Delete any thumbnail with distracting text overlays.
+              </p>
+            </div>
+          </div>
+
+          <div className="flex flex-wrap gap-2 text-[11px] font-bold">
+            <span
+              className={`rounded-full px-2.5 py-1 ${
+                showroomMeta.youtube_configured
+                  ? 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-300'
+                  : 'bg-amber-500/15 text-amber-700 dark:text-amber-300'
+              }`}
+            >
+              YouTube Data API v3: {showroomMeta.youtube_configured ? 'Connected' : 'Add YOUTUBE_API_KEY in .env'}
+            </span>
+            <span
+              className={`rounded-full px-2.5 py-1 ${
+                showroomMeta.places_configured
+                  ? 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-300'
+                  : 'bg-zinc-100 text-zinc-600 dark:bg-zinc-800 dark:text-zinc-400'
+              }`}
+            >
+              Google Places API: {showroomMeta.places_configured ? 'Connected' : 'Optional (GOOGLE_PLACES_API_KEY)'}
+            </span>
+          </div>
+        </div>
+
+        {/* Batch Pipeline Sync Controls */}
+        <div className="flex flex-wrap items-center gap-3 rounded-2xl border border-zinc-200 bg-zinc-50 p-3 text-xs dark:border-zinc-800 dark:bg-zinc-950">
+          <label className="flex items-center gap-1.5 font-semibold">
+            <input
+              type="checkbox"
+              checked={syncConfig.wikimedia}
+              onChange={(e) => setSyncConfig((p) => ({ ...p, wikimedia: e.target.checked }))}
+              className="accent-red-600"
+            />
+            Wikimedia (Ext + Int)
+          </label>
+          <label className="flex items-center gap-1.5 font-semibold">
+            <input
+              type="checkbox"
+              checked={syncConfig.youtube}
+              onChange={(e) => setSyncConfig((p) => ({ ...p, youtube: e.target.checked }))}
+              className="accent-red-600"
+            />
+            YouTube Walkaround
+          </label>
+          <label className="flex items-center gap-1.5 font-semibold">
+            <input
+              type="checkbox"
+              checked={syncConfig.places}
+              onChange={(e) => setSyncConfig((p) => ({ ...p, places: e.target.checked }))}
+              className="accent-red-600"
+            />
+            Places Showroom
+          </label>
+          <input
+            type="text"
+            value={syncConfig.city}
+            onChange={(e) => setSyncConfig((p) => ({ ...p, city: e.target.value }))}
+            placeholder="City (e.g. Mumbai)"
+            className="w-28 rounded-lg border border-zinc-200 bg-white px-2.5 py-1 text-xs dark:border-zinc-700 dark:bg-zinc-900"
+          />
+          <label className="flex items-center gap-1 text-zinc-500">
+            Batch:
+            <input
+              type="number"
+              min="1"
+              max="200"
+              value={syncConfig.limit_models}
+              onChange={(e) => setSyncConfig((p) => ({ ...p, limit_models: e.target.value }))}
+              className="w-16 rounded-lg border border-zinc-200 bg-white px-2 py-1 text-xs text-zinc-900 dark:border-zinc-700 dark:bg-zinc-900 dark:text-white"
+            />
+          </label>
+          <button
+            type="button"
+            disabled={syncingShowroom}
+            onClick={handleSyncShowroomPhotos}
+            className="inline-flex items-center gap-1.5 rounded-xl bg-red-600 px-3.5 py-1.5 font-bold uppercase tracking-wide text-white hover:bg-red-500 disabled:opacity-60"
+          >
+            <RefreshCw className={`h-3.5 w-3.5 ${syncingShowroom ? 'animate-spin' : ''}`} />
+            {syncingShowroom ? 'Syncing...' : 'Run Photo Sync'}
+          </button>
+        </div>
+
+        {/* Manual Attach Interior / Showroom Photo URL */}
+        <form onSubmit={handleAddCustomPhoto} className="grid gap-2 sm:grid-cols-2 lg:grid-cols-5">
+          <select
+            required
+            value={newPhotoForm.model_id}
+            onChange={(e) => setNewPhotoForm((p) => ({ ...p, model_id: e.target.value }))}
+            className="rounded-xl border border-zinc-200 bg-zinc-50 px-3 py-2 text-xs dark:border-zinc-700 dark:bg-zinc-950"
+          >
+            <option value="">Select Car Model...</option>
+            {distinctModels.map((m) => (
+              <option key={m.model_id} value={m.model_id}>
+                {m.brand} {m.model}
+              </option>
+            ))}
+          </select>
+          <select
+            value={newPhotoForm.category}
+            onChange={(e) => setNewPhotoForm((p) => ({ ...p, category: e.target.value }))}
+            className="rounded-xl border border-zinc-200 bg-zinc-50 px-3 py-2 text-xs dark:border-zinc-700 dark:bg-zinc-950"
+          >
+            <option value="interior">Interior</option>
+            <option value="showroom">Showroom</option>
+            <option value="exterior">Exterior</option>
+            <option value="dealership">Dealership</option>
+            <option value="details">Details</option>
+          </select>
+          <input
+            placeholder="Caption (e.g. Creta Dashboard)"
+            value={newPhotoForm.title}
+            onChange={(e) => setNewPhotoForm((p) => ({ ...p, title: e.target.value }))}
+            className="rounded-xl border border-zinc-200 bg-zinc-50 px-3 py-2 text-xs dark:border-zinc-700 dark:bg-zinc-950"
+          />
+          <input
+            required
+            placeholder="https://... photo URL"
+            value={newPhotoForm.image_url}
+            onChange={(e) => setNewPhotoForm((p) => ({ ...p, image_url: e.target.value }))}
+            className="rounded-xl border border-zinc-200 bg-zinc-50 px-3 py-2 text-xs dark:border-zinc-700 dark:bg-zinc-950"
+          />
+          <button
+            type="submit"
+            className="inline-flex items-center justify-center gap-1 rounded-xl bg-zinc-900 px-3 py-2 text-xs font-bold uppercase text-white hover:bg-red-600 dark:bg-zinc-100 dark:text-zinc-950"
+          >
+            <Plus className="h-3.5 w-3.5" /> Add Photo
+          </button>
+        </form>
+
+        {/* Filter & Moderation Grid */}
+        <div className="flex flex-wrap items-center gap-2">
+          <select
+            value={photoFilterBrand}
+            onChange={(e) => {
+              const val = e.target.value;
+              setPhotoFilterBrand(val);
+              loadShowroomImages(val, photoFilterSource);
+            }}
+            className="rounded-xl border border-zinc-200 bg-zinc-50 px-3 py-1.5 text-xs dark:border-zinc-700 dark:bg-zinc-950"
+          >
+            <option value="All">All Brands</option>
+            {[...new Set(distinctModels.map((m) => m.brand))].map((b) => (
+              <option key={b} value={b}>
+                {b}
+              </option>
+            ))}
+          </select>
+          <select
+            value={photoFilterSource}
+            onChange={(e) => {
+              const val = e.target.value;
+              setPhotoFilterSource(val);
+              loadShowroomImages(photoFilterBrand, val);
+            }}
+            className="rounded-xl border border-zinc-200 bg-zinc-50 px-3 py-1.5 text-xs dark:border-zinc-700 dark:bg-zinc-950"
+          >
+            <option value="All">All Sources</option>
+            <option value="youtube_walkaround">YouTube Walkaround</option>
+            <option value="youtube_interior">YouTube Interior</option>
+            <option value="google_places">Google Places Showroom</option>
+            <option value="wikimedia">Wikimedia Commons</option>
+            <option value="brand_json">Catalog Hero</option>
+            <option value="admin">Admin Added</option>
+          </select>
+        </div>
+
+        <div className="grid gap-3 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+          {(showAllPhotos ? showroomMeta.items : (showroomMeta.items || []).slice(0, 16)).map((item) => (
+            <div
+              key={item.image_id}
+              className={`overflow-hidden rounded-2xl border p-2 transition ${
+                item.verified
+                  ? 'border-zinc-200 bg-zinc-50 dark:border-zinc-800 dark:bg-zinc-950'
+                  : 'border-amber-500/40 bg-amber-500/5 opacity-70'
+              }`}
+            >
+              <div className="relative h-28 overflow-hidden rounded-xl bg-zinc-200 dark:bg-zinc-800">
+                <img
+                  src={resolveMediaUrl(item.image_url)}
+                  alt={item.title}
+                  loading="lazy"
+                  className="h-full w-full object-cover"
+                />
+                <span className="absolute left-2 top-2 rounded bg-zinc-950/80 px-1.5 py-0.5 text-[9px] font-bold uppercase text-white">
+                  {item.category} • {item.source}
+                </span>
+              </div>
+              <p className="mt-2 truncate text-xs font-bold text-zinc-900 dark:text-white">
+                {item.brand} {item.model}
+              </p>
+              <p className="truncate text-[10px] text-zinc-500">{item.title}</p>
+              <div className="mt-2 flex items-center gap-1.5">
+                <button
+                  type="button"
+                  onClick={() => handleToggleVerifyPhoto(item)}
+                  className={`inline-flex flex-1 items-center justify-center gap-1 rounded-lg px-2 py-1 text-[10px] font-bold ${
+                    item.verified
+                      ? 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-300'
+                      : 'bg-zinc-200 text-zinc-700 dark:bg-zinc-800 dark:text-zinc-300'
+                  }`}
+                >
+                  {item.verified ? <CheckCircle2 className="h-3 w-3" /> : <EyeOff className="h-3 w-3" />}
+                  {item.verified ? 'Verified' : 'Hidden'}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => handleDeleteShowroomPhoto(item.image_id)}
+                  className="inline-flex items-center justify-center rounded-lg border border-rose-500/40 p-1 text-rose-600 hover:bg-rose-500/10"
+                  title="Delete thumbnail (will stay hidden on future syncs)"
+                >
+                  <Trash2 className="h-3.5 w-3.5" />
+                </button>
+              </div>
+            </div>
+          ))}
+        </div>
+        {(showroomMeta.items?.length || 0) > 16 && (
+          <button
+            type="button"
+            onClick={() => setShowAllPhotos((prev) => !prev)}
+            className="text-xs font-bold text-red-600 hover:underline dark:text-red-400"
+          >
+            {showAllPhotos ? 'Show Fewer Photos' : `Show All ${showroomMeta.items.length} Cached Photos`}
+          </button>
+        )}
       </div>
 
       {/* Add / Edit Car Form */}

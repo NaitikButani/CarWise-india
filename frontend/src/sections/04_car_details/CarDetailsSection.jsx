@@ -8,17 +8,21 @@
 
 import { useEffect, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
-import { ArrowLeft, Calculator, CheckCircle2, Scale, ShieldCheck, ThumbsDown, ThumbsUp } from 'lucide-react';
+import { ArrowLeft, Calculator, CheckCircle2, Scale, ShieldCheck, ThumbsDown, ThumbsUp, TrendingDown, TrendingUp } from 'lucide-react';
 import AvailableColoursSection from '../../shared/AvailableColoursSection';
-import CarImage from '../../shared/CarImage';
+import CarGalleryCarousel from '../../shared/CarGalleryCarousel';
+import { useCity } from '../../shared/CityContext';
+import { formatShortDate } from '../../shared/DisclaimerFooter';
 import { api } from '../../shared/api';
 import { useCompare } from '../../shared/CompareContext';
 import { formatINR, formatLakhs, formatSpec } from '../../shared/format';
+import PriceHistoryChart from './PriceHistoryChart';
 
 export default function CarDetailsSection() {
   const { carId } = useParams();
   const navigate = useNavigate();
   const { selectedIds, toggleCompare } = useCompare();
+  const { city, cities, setCity, estimateOnRoad } = useCity();
   const [car, setCar] = useState(null);
   const [modelVariants, setModelVariants] = useState([]);
   const [loading, setLoading] = useState(true);
@@ -56,7 +60,10 @@ export default function CarDetailsSection() {
   }
 
   const isCompared = selectedIds.includes(car.id);
-  const onRoadChargesEstimate = car.on_road_estimate_inr - car.ex_showroom_inr;
+  const cityOnRoadEstimate = estimateOnRoad(car.ex_showroom_inr) || car.on_road_estimate_inr;
+  const onRoadChargesEstimate = Math.max(cityOnRoadEstimate - car.ex_showroom_inr, 0);
+  const priceUpdatedText = formatShortDate(car.price_updated_at);
+  const recentDelta = car.recent_price_change_inr;
   const ds = car.detailed_specs || {};
 
   const scoreBars = [
@@ -124,11 +131,11 @@ export default function CarDetailsSection() {
       </Link>
 
       <div className="grid gap-6 rounded-3xl border border-zinc-200 bg-white p-5 shadow-sm dark:border-zinc-800 dark:bg-zinc-900 lg:grid-cols-2 lg:p-8">
-        <div className="overflow-hidden rounded-2xl bg-zinc-100 dark:bg-zinc-800">
-          <CarImage
-            src={car.image_url}
-            alt={`${car.brand} ${car.model}`}
-            className="h-64 w-full object-cover sm:h-80"
+        <div>
+          <CarGalleryCarousel
+            car={car}
+            variant="detail"
+            heightClass="h-64 sm:h-80"
           />
         </div>
 
@@ -173,6 +180,50 @@ export default function CarDetailsSection() {
           </div>
 
           <div className="rounded-2xl border border-zinc-200 bg-zinc-50 p-4 dark:border-zinc-800 dark:bg-zinc-950">
+            <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
+              <div className="flex flex-wrap items-center gap-2">
+                {priceUpdatedText && (
+                  <span className="rounded-full bg-zinc-200 px-2.5 py-0.5 text-[10px] font-bold text-zinc-700 dark:bg-zinc-800 dark:text-zinc-300">
+                    Price updated on {priceUpdatedText}
+                  </span>
+                )}
+                {typeof recentDelta === 'number' && recentDelta !== 0 && (
+                  <span
+                    className={`inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-[10px] font-bold ${
+                      recentDelta < 0
+                        ? 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-300'
+                        : 'bg-rose-500/15 text-rose-700 dark:text-rose-300'
+                    }`}
+                  >
+                    {recentDelta < 0 ? (
+                      <>
+                        <TrendingDown className="h-3 w-3" />
+                        Price dropped {formatINR(Math.abs(recentDelta))}
+                      </>
+                    ) : (
+                      <>
+                        <TrendingUp className="h-3 w-3" />
+                        Price increased {formatINR(recentDelta)}
+                      </>
+                    )}
+                  </span>
+                )}
+              </div>
+
+              <select
+                value={city}
+                onChange={(e) => setCity(e.target.value)}
+                aria-label="Pick city for estimated on-road price"
+                className="rounded-lg border border-zinc-200 bg-white px-2 py-1 text-[11px] font-bold text-zinc-800 dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-200"
+              >
+                {cities.map((c) => (
+                  <option key={c.city} value={c.city}>
+                    City: {c.city}
+                  </option>
+                ))}
+              </select>
+            </div>
+
             <div className="flex items-baseline justify-between">
               <span className="text-sm text-zinc-600 dark:text-zinc-400">{car.price_label}</span>
               <span className="text-xl font-extrabold text-zinc-900 dark:text-white">
@@ -180,17 +231,20 @@ export default function CarDetailsSection() {
               </span>
             </div>
             <div className="mt-1 flex items-baseline justify-between text-xs text-zinc-500 dark:text-zinc-400">
-              <span>Est. RTO + Insurance + Charges</span>
+              <span>Est. {city} RTO + Insurance + Charges</span>
               <span>+ {formatINR(onRoadChargesEstimate)}</span>
             </div>
             <div className="mt-2 flex items-baseline justify-between border-t border-zinc-200 pt-2 dark:border-zinc-800">
               <span className="text-sm font-semibold text-zinc-800 dark:text-zinc-200">
-                Estimated On-Road Price
+                Estimated On-Road Price ({city})
               </span>
               <span className="text-lg font-extrabold text-red-600 dark:text-red-400">
-                {formatINR(car.on_road_estimate_inr)} ({formatLakhs(car.on_road_estimate_inr)})
+                {formatINR(cityOnRoadEstimate)} ({formatLakhs(cityOnRoadEstimate)})
               </span>
             </div>
+            <p className="mt-2 text-[11px] text-zinc-500 dark:text-zinc-400">
+              Prices are ex-showroom and may change. Please confirm with your dealer. On-road prices are estimates.
+            </p>
           </div>
 
           <div className="flex flex-wrap gap-3">
@@ -204,11 +258,10 @@ export default function CarDetailsSection() {
             <button
               type="button"
               onClick={() => toggleCompare(car.id)}
-              className={`inline-flex flex-1 items-center justify-center gap-2 rounded-xl border px-4 py-2.5 text-sm font-semibold transition ${
-                isCompared
-                  ? 'border-red-600 bg-red-600/10 text-red-600 dark:text-red-400'
-                  : 'border-zinc-200 bg-white text-zinc-800 hover:bg-zinc-50 dark:border-zinc-700 dark:bg-zinc-950 dark:text-zinc-200'
-              }`}
+              className={`inline-flex flex-1 items-center justify-center gap-2 rounded-xl border px-4 py-2.5 text-sm font-semibold transition ${isCompared
+                ? 'border-red-600 bg-red-600/10 text-red-600 dark:text-red-400'
+                : 'border-zinc-200 bg-white text-zinc-800 hover:bg-zinc-50 dark:border-zinc-700 dark:bg-zinc-950 dark:text-zinc-200'
+                }`}
             >
               <Scale className="h-4 w-4" />
               {isCompared ? 'Added to Compare' : 'Add to Compare'}
@@ -216,6 +269,9 @@ export default function CarDetailsSection() {
           </div>
         </div>
       </div>
+
+      {/* Ex-Showroom Price History Chart & 30-Day Tracker */}
+      <PriceHistoryChart car={car} />
 
       {/* Reliability Scorecard */}
       <div className="rounded-3xl border border-zinc-200 bg-white p-5 shadow-sm dark:border-zinc-800 dark:bg-zinc-900 sm:p-6">

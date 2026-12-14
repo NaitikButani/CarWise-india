@@ -56,6 +56,56 @@
           },
           "source_url": ""
         }
+      ],
+      "gallery": [
+        {
+          "image_id": "9c1e9ae01868e495",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/2021_Genesis_GV80_3.5T_Advanced%2C_front_left%2C_09-09-2023.jpg/960px-2021_Genesis_GV80_3.5T_Advanced%2C_front_left%2C_09-09-2023.jpg",
+          "category": "exterior",
+          "title": "Genesis GV80 Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "7d0964f9886ada6e",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Genesis_GV80_IAA_2021_1X7A0173.jpg/960px-Genesis_GV80_IAA_2021_1X7A0173.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Genesis GV80 IAA 2021 1X7A0173",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "df89ef3ff5e0bcd5",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Genesis_GV80_3.5T_AWD_JX1_PE_Storr_Green_%285%29.jpg/960px-Genesis_GV80_3.5T_AWD_JX1_PE_Storr_Green_%285%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Genesis GV80 3.5T AWD JX1 PE Storr Green (5)",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "c0e2c9337f752e2d",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/GENESIS_GV80_CHINA_VERSION_INTERIOR.jpg/960px-GENESIS_GV80_CHINA_VERSION_INTERIOR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "GENESIS GV80 CHINA VERSION INTERIOR",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "abd8a9c65d915326",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/GENESIS_GV80_CHINA_VERSION_INTERIOR_%282%29.jpg/960px-GENESIS_GV80_CHINA_VERSION_INTERIOR_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "GENESIS GV80 CHINA VERSION INTERIOR (2)",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "4e7e412be99521e3",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Genesis_GV80_JX1_Interior.jpg/960px-Genesis_GV80_JX1_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "Genesis GV80 JX1 Interior",
+          "source": "wikimedia",
+          "verified": true
+        }
       ]
     }
   ]

@@ -1,0 +1,41 @@
+# ==============================================================================
+# SCHEDULED DAILY CAR PRICE & CITY FUEL PRICE UPDATE (GITHUB ACTIONS)
+# Runs every day at 02:00 UTC (07:30 AM IST) and also supports manual dispatch.
+# Setup in GitHub Repo -> Settings -> Secrets and variables -> Actions:
+#   - `CRON_SECRET`: must match `CRON_SECRET` in Render Backend Environment
+#   - Optional `API_BASE_URL` variable (defaults to https://carwise-india-api.onrender.com)
+# ==============================================================================
+name: Daily Car & Fuel Price Update
+
+on:
+  schedule:
+    - cron: '0 2 * * *'
+  workflow_dispatch:
+
+jobs:
+  update-prices:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Wake Render API & Run Daily Price Update
+        env:
+          API_BASE: ${{ vars.API_BASE_URL || 'https://carwise-india-api.onrender.com' }}
+          CRON_SECRET: ${{ secrets.CRON_SECRET }}
+        run: |
+          if [ -z "$CRON_SECRET" ]; then
+            echo "CRON_SECRET is not set in GitHub Actions Secrets; skipping."
+            exit 1
+          fi
+          echo "Waking Render backend (free-tier cold start can take ~45s)..."
+          curl -fsS --retry 5 --retry-delay 10 "$API_BASE/api/health" > /dev/null
+
+          echo "Running daily automatic car price update..."
+          curl -fsS -X POST "$API_BASE/api/price-updates/run" \
+            -H "Content-Type: application/json" \
+            -H "X-Cron-Secret: $CRON_SECRET" \
+            -d '{}'
+
+          echo "Syncing daily Indian city fuel prices..."
+          curl -fsS -X POST "$API_BASE/api/fuel-prices/sync" \
+            -H "Content-Type: application/json" \
+            -H "X-Cron-Secret: $CRON_SECRET" \
+            -d '{}'

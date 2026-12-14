@@ -17,6 +17,20 @@ class Settings(BaseSettings):
     cors_origins: str = "http://localhost:5173,http://127.0.0.1:5173"
     carsxe_api_key: str = ""
     autodev_api_key: str = ""
+    youtube_api_key: str = ""
+    google_places_api_key: str = ""
+    showroom_city: str = "Mumbai"
+    # Automatic Price Update & Surepass Car Price Check API (kept strictly on server)
+    admin_password: str = "CarWise@Admin2026"
+    cron_secret: str = "CarWise@Cron2026"
+    price_provider: str = "surepass"
+    surepass_api_token: str = ""
+    surepass_car_price_url: str = "https://kyc-api.surepass.io/api/v1/car-price-check"
+    surepass_batch_limit: int = 25
+    price_provider_url: str = ""
+    price_provider_api_key: str = ""
+    fuel_api_url: str = ""
+    fuel_api_key: str = ""
     gemini_api_key: str = ""
     # Configurable exchange rate used to convert international car prices to INR
     usd_to_inr_rate: float = 84.5

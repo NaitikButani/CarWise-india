@@ -56,6 +56,80 @@
           },
           "source_url": ""
         }
+      ],
+      "gallery": [
+        {
+          "image_id": "48f59c8c4c13c456",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Citro%C3%ABn_C3_Hybrid_110_%C3%AB-DSC6_Max_%28IV%29_%E2%80%93_f_05042026.jpg/960px-Citro%C3%ABn_C3_Hybrid_110_%C3%AB-DSC6_Max_%28IV%29_%E2%80%93_f_05042026.jpg",
+          "category": "exterior",
+          "title": "Citroen C3 Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "2146534ca6bdae1e",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Citroen_C3_CC21_front_20230524_%28cropped%29.jpg/960px-Citroen_C3_CC21_front_20230524_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Citroen C3 CC21 front 20230524 (cropped)",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "5127d1b5dec996a5",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/2005_Citro%C3%ABn_C3_XTR_SensoDrive_-_1360cc_1.4i_16V_%2890PS%29_Petrol_-_Rainforest_Green_-_12-05-2024%2C_Front_Right.jpg/960px-2005_Citro%C3%ABn_C3_XTR_SensoDrive_-_1360cc_1.4i_16V_%2890PS%29_Petrol_-_Rainforest_Green_-_12-05-2024%2C_Front_Right.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2005 Citroën C3 XTR SensoDrive - 1360cc 1.4i 16V (90PS) Petrol - Rainforest Green - 12-05-2024, Front Right",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "fc9aa2dcf8f6525b",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/2016_Citro%C3%ABn_C3_VT_-_1560cc_75PS_BlueHDi_Diesel_-_Polar_White_-_05-07-2023%2C_Front_Right.jpg/960px-2016_Citro%C3%ABn_C3_VT_-_1560cc_75PS_BlueHDi_Diesel_-_Polar_White_-_05-07-2023%2C_Front_Right.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2016 Citroën C3 VT - 1560cc 75PS BlueHDi Diesel - Polar White - 05-07-2023, Front Right",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "b40eb2468ed6d0d3",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/2022_Citroen_C3_Aircross_SUV_red_interior_view_in_Brunei.jpg/960px-2022_Citroen_C3_Aircross_SUV_red_interior_view_in_Brunei.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "2022 Citroen C3 Aircross SUV red interior view in Brunei",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "4c5a6116e32b2a42",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/2022_Citroen_C3_Aircross_SUV_silver_interior_view_in_Brunei.jpg/960px-2022_Citroen_C3_Aircross_SUV_silver_interior_view_in_Brunei.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "2022 Citroen C3 Aircross SUV silver interior view in Brunei",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "30f49e8029fc4475",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/2022_Citro%C3%ABn_C3_Feel_Puretech_110_%28India%29_interior.png/960px-2022_Citro%C3%ABn_C3_Feel_Puretech_110_%28India%29_interior.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "2022 Citroën C3 Feel Puretech 110 (India) interior",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "d55f30d3ce884b9b",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Citroen_C3_CC21_rear_20230524.jpg/960px-Citroen_C3_CC21_rear_20230524.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "Citroen C3 CC21 rear 20230524",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "3c46a99af417ccf6",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/2016_Citro%C3%ABn_C3_VT_-_1560cc_75PS_BlueHDi_Diesel_-_Polar_White_-_05-07-2023%2C_Rear_Right.jpg/960px-2016_Citro%C3%ABn_C3_VT_-_1560cc_75PS_BlueHDi_Diesel_-_Polar_White_-_05-07-2023%2C_Rear_Right.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "2016 Citroën C3 VT - 1560cc 75PS BlueHDi Diesel - Polar White - 05-07-2023, Rear Right",
+          "source": "wikimedia",
+          "verified": true
+        }
       ]
     }
   ]

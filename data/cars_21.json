@@ -100,6 +100,48 @@
           },
           "source_url": ""
         }
+      ],
+      "gallery": [
+        {
+          "image_id": "61ea89d61a7b3df5",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/2019_Volvo_XC40_T5_Momentum_in_Bright_Silver_Metallic%2C_front_left%2C_2025-09-22.jpg/960px-2019_Volvo_XC40_T5_Momentum_in_Bright_Silver_Metallic%2C_front_left%2C_2025-09-22.jpg",
+          "category": "exterior",
+          "title": "Volvo EX40 (XC40 Recharge) Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "94383d88402e79c7",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/2027_Volvo_EX40_Auto_Zuerich_2026_IMG_9069.jpg/960px-2027_Volvo_EX40_Auto_Zuerich_2026_IMG_9069.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2027 Volvo EX40 Auto Zuerich 2026 IMG 9069",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "0633da5dad90fb5e",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/2027_Volvo_EX40_Auto_Zuerich_2026_IMG_9071.jpg/960px-2027_Volvo_EX40_Auto_Zuerich_2026_IMG_9071.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2027 Volvo EX40 Auto Zuerich 2026 IMG 9071",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "9598ff016ad8593f",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/2027_Volvo_EX40_Auto_Zuerich_2026_IMG_9072.jpg/960px-2027_Volvo_EX40_Auto_Zuerich_2026_IMG_9072.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2027 Volvo EX40 Auto Zuerich 2026 IMG 9072",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "3d63c18c012905eb",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Volvo_EX40_Ultra_Twin_Motor_%28ZAA-XE400AXCE2%29_rear.jpg/960px-Volvo_EX40_Ultra_Twin_Motor_%28ZAA-XE400AXCE2%29_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "Volvo EX40 Ultra Twin Motor (ZAA-XE400AXCE2) rear",
+          "source": "wikimedia",
+          "verified": true
+        }
       ]
     },
     {
@@ -184,6 +226,56 @@
             }
           },
           "source_url": "https://www.volvocars.com"
+        }
+      ],
+      "gallery": [
+        {
+          "image_id": "9ef8a3b65b33be39",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Volvo_EX30_IMG_8923.jpg/960px-Volvo_EX30_IMG_8923.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Volvo EX30 Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "5bc4acde858d6634",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Volvo_EX30_Cross_Country_IAA_2025_DSC_1356.jpg/960px-Volvo_EX30_Cross_Country_IAA_2025_DSC_1356.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Volvo EX30 Cross Country IAA 2025 DSC 1356",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "096e05340b7a0f56",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Volvo_EX30_Cross_Country_autoMOBIL_T%C3%BCbingen_2025_DSC_2773.jpg/960px-Volvo_EX30_Cross_Country_autoMOBIL_T%C3%BCbingen_2025_DSC_2773.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Volvo EX30 Cross Country autoMOBIL Tübingen 2025 DSC 2773",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "611b7563b01592d5",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Volvo_EX30_IMG_8920.jpg/960px-Volvo_EX30_IMG_8920.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Volvo EX30 IMG 8920",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "c2e33c1c85f06c16",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Volvo_EX30_Extended_Range_Cloud_Blue_interior_view.jpg/960px-Volvo_EX30_Extended_Range_Cloud_Blue_interior_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "Volvo EX30 Extended Range Cloud Blue interior view",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "ce03cf5a8b5b2adb",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Volvo_EX30_Extended_Range_interior.jpg/960px-Volvo_EX30_Extended_Range_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "Volvo EX30 Extended Range interior",
+          "source": "wikimedia",
+          "verified": true
         }
       ]
     },
@@ -270,6 +362,72 @@
           },
           "source_url": "https://www.volvocars.com"
         }
+      ],
+      "gallery": [
+        {
+          "image_id": "6ecf4fa9aaada4b5",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/2018_Volvo_XC60_R-Design_D5_P-Pulse_2.0_Front.jpg/960px-2018_Volvo_XC60_R-Design_D5_P-Pulse_2.0_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Volvo XC60 Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "bd42d40ab43443f3",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/2022.5_Volvo_XC60_Recharge_Extended_Range_Inscription_Expression.png/960px-2022.5_Volvo_XC60_Recharge_Extended_Range_Inscription_Expression.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2022.5 Volvo XC60 Recharge Extended Range Inscription Expression",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "8c7fde0bfd8a17d7",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Volvo_XC60_%282027%29_Auto_Zuerich_2026_IMG_9009.jpg/960px-Volvo_XC60_%282027%29_Auto_Zuerich_2026_IMG_9009.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Volvo XC60 (2027) Auto Zuerich 2026 IMG 9009",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "125ba5e873c80725",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Volvo_XC60_%282027%29_Auto_Zuerich_2026_IMG_9021.jpg/960px-Volvo_XC60_%282027%29_Auto_Zuerich_2026_IMG_9021.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Volvo XC60 (2027) Auto Zuerich 2026 IMG 9021",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "b01faf60f2195489",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Volvo_XC60_T5_SE_interior.jpg/960px-Volvo_XC60_T5_SE_interior.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "Volvo XC60 T5 SE interior",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "1b23d49c1b0ca66d",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Volvo_XC60_T8_Ultra_%28MY25%29_interior.jpg/960px-Volvo_XC60_T8_Ultra_%28MY25%29_interior.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "Volvo XC60 T8 Ultra (MY25) interior",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "c6539bd4f3816c08",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Driver%27s_Side_Interior_-_2013_Volvo_XC60_%288379986213%29.jpg/960px-Driver%27s_Side_Interior_-_2013_Volvo_XC60_%288379986213%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "Driver's Side Interior - 2013 Volvo XC60 (8379986213)",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "44714ae4055094a1",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/2017_Volvo_XC60_R-Design_NAV_D4_Automatic_2.0_Rear.jpg/960px-2017_Volvo_XC60_R-Design_NAV_D4_Automatic_2.0_Rear.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "2017 Volvo XC60 R-Design NAV D4 Automatic 2.0 Rear",
+          "source": "wikimedia",
+          "verified": true
+        }
       ]
     },
     {
@@ -354,6 +512,72 @@
             }
           },
           "source_url": "https://www.volvocars.com"
+        }
+      ],
+      "gallery": [
+        {
+          "image_id": "96991158c6328ca7",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Volvo_XC90_T8_AWD_Plug-in_Hybrid_Plus_%28II%2C_2._Facelift%29_%E2%80%93_f_03102025.jpg/960px-Volvo_XC90_T8_AWD_Plug-in_Hybrid_Plus_%28II%2C_2._Facelift%29_%E2%80%93_f_03102025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Volvo XC90 Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "b82d2c591673c468",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/2025_Volvo_XC90_II_Auto_Zuerich_2024_DSC_6714.jpg/960px-2025_Volvo_XC90_II_Auto_Zuerich_2024_DSC_6714.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2025 Volvo XC90 II Auto Zuerich 2024 DSC 6714",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "f373dafc365e009b",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/2025_Volvo_XC90_II_DSC_7420.jpg/960px-2025_Volvo_XC90_II_DSC_7420.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2025 Volvo XC90 II DSC 7420",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "198bc9dea874ef59",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/2025_Volvo_XC90_II_DSC_7423.jpg/960px-2025_Volvo_XC90_II_DSC_7423.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2025 Volvo XC90 II DSC 7423",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "673cdd015201b583",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/2024_Volvo_XC90_B6_Inscription_AWD_MHEV_dashboard%2C_06-21-2024.jpg/960px-2024_Volvo_XC90_B6_Inscription_AWD_MHEV_dashboard%2C_06-21-2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "2024 Volvo XC90 B6 Inscription AWD MHEV dashboard, 06-21-2024",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "beafbdc7526c74d3",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/2018_Volvo_XC90_D5_AWD_Interior.jpg/960px-2018_Volvo_XC90_D5_AWD_Interior.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "2018 Volvo XC90 D5 AWD Interior",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "0e2e0f4a7ffa0608",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Volvo_XC90_II_%282017%29_interior.jpg/960px-Volvo_XC90_II_%282017%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "Volvo XC90 II (2017) interior",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "9af45d00b90f8a22",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/2017_Volvo_XC90_Momentum%2C_rear_left_in_Silver_%28Astoria%29.jpg/960px-2017_Volvo_XC90_Momentum%2C_rear_left_in_Silver_%28Astoria%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "2017 Volvo XC90 Momentum, rear left in Silver (Astoria)",
+          "source": "wikimedia",
+          "verified": true
         }
       ]
     }

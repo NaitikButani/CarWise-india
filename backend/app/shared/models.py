@@ -25,6 +25,37 @@ CatalogStatus = Literal["available", "new_model", "upcoming", "on_sale"]
 ColourFinish = Literal["solid", "metallic", "pearl", "matte", "satin", "special"]
 
 
+PhotoCategory = Literal["exterior", "interior", "showroom", "dealership", "details"]
+
+
+class GalleryPhoto(BaseModel):
+    """Single gallery photo attached to a car model (exterior, interior, showroom walkaround, or dealership)."""
+    image_id: str
+    image_url: str
+    category: PhotoCategory = "exterior"
+    title: str = ""
+    source: str = "wikimedia"
+    verified: bool = True
+
+
+class ShowroomImageRecord(BaseModel):
+    """
+    MongoDB `car_showroom_images` document schema:
+    Caches YouTube Data API v3 walkaround thumbnails, Google Places dealership photos,
+    and Wikimedia exterior/interior photos per car model with admin moderation flags.
+    """
+    image_id: str
+    brand: str
+    model: str
+    model_id: str
+    category: PhotoCategory = "showroom"
+    title: str = ""
+    image_url: str
+    source: str = "youtube_walkaround"
+    verified: bool = True
+    deleted: bool = False
+
+
 class CarColour(BaseModel):
     """Paint option attached to a model and linked to specific variant IDs."""
     colour_id: str
@@ -180,11 +211,19 @@ class Car(BaseModel):
     colour_families: list[str] = Field(default_factory=list)
     source_url: Optional[str] = None
     image_url: Optional[str] = None
+    gallery: list[GalleryPhoto] = Field(default_factory=list)
     summary: str = ""
     catalog_status: CatalogStatus = "available"
     launch_note: Optional[str] = None
     wikipedia_title: Optional[str] = None
     photo_source: str = "brand_json"
+    # Automatic Price Update & 30-Day Change Tracking Metadata
+    price_min_inr: Optional[int] = None
+    price_max_inr: Optional[int] = None
+    price_updated_at: Optional[str] = None
+    price_source: Optional[str] = None
+    recent_price_change_inr: Optional[int] = None
+    recent_price_change_percent: Optional[float] = None
 
 
 # --- Section 5: 5-Year & 10-Year TCO + Loan EMI Calculator ---
@@ -294,3 +333,92 @@ class PetrolVsEVResponse(BaseModel):
 # --- Section 9: Admin Settings & Car Management ---
 class AdminSettingsPayload(BaseModel):
     usd_to_inr_rate: float = Field(default=84.5, ge=50.0, le=150.0)
+
+
+# --- Section 12 & 13: Automatic Price Updates, History, Safety Review & City Fuel Prices ---
+class IncomingPriceRecord(BaseModel):
+    """Standardized output contract returned by every swappable Price Provider adapter."""
+    variant_id: Optional[str] = None
+    brand: str = ""
+    model: str = ""
+    variant_name: str = ""
+    ex_showroom_price_inr: Optional[float] = None
+    city: Optional[str] = None
+    fetched_at: str
+    source: str = "manual"
+
+
+class PriceHistoryRecord(BaseModel):
+    """Immutable audit record of every applied price change (never overwritten)."""
+    history_id: str
+    variant_id: str
+    model_id: Optional[str] = None
+    brand: str
+    model: str
+    variant_name: str
+    old_price: int
+    new_price: int
+    change_amount: int
+    change_percent: float
+    changed_at: str
+    source: str
+
+
+class PriceReviewItem(BaseModel):
+    """Flagged price (>15% variance or invalid/non-positive value) held for Admin review."""
+    review_id: str
+    run_id: str
+    variant_id: str
+    model_id: Optional[str] = None
+    brand: str
+    model: str
+    variant_name: str
+    current_price: int
+    proposed_price: Optional[float] = None
+    diff_percent: Optional[float] = None
+    reason: str
+    source: str
+    city: Optional[str] = None
+    fetched_at: str
+    status: Literal["pending", "approved", "rejected"] = "pending"
+    resolved_at: Optional[str] = None
+
+
+class PriceUnmatchedRecord(BaseModel):
+    """Incoming price row that could not be confidently matched to any variant."""
+    unmatched_id: str
+    run_id: str
+    raw_variant_id: Optional[str] = None
+    raw_brand: str = ""
+    raw_model: str = ""
+    raw_variant: str = ""
+    incoming_price: Optional[float] = None
+    city: Optional[str] = None
+    source: str
+    fetched_at: str
+
+
+class PriceUpdateRunLog(BaseModel):
+    """Summary log recorded for every automated or manual price update run."""
+    run_id: str
+    ran_at: str
+    provider: str
+    status: Literal["success", "partial", "failed", "empty"] = "success"
+    checked_count: int = 0
+    updated_count: int = 0
+    skipped_count: int = 0
+    flagged_count: int = 0
+    unmatched_count: int = 0
+    error_message: Optional[str] = None
+
+
+class FuelPriceRecord(BaseModel):
+    """City-wise fuel & electricity rates + state RTO multiplier used across calculators."""
+    city: str
+    rto_multiplier: float = 1.15
+    petrol_inr: float
+    diesel_inr: float
+    cng_inr: float
+    electricity_inr: float = 8.0
+    source: str = "curated_fallback"
+    updated_at: str

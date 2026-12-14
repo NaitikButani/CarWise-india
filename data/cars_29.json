@@ -56,6 +56,40 @@
           },
           "source_url": ""
         }
+      ],
+      "gallery": [
+        {
+          "image_id": "eb4b546041e7099f",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/2022_Ferrari_296_%28cropped%29.jpg/960px-2022_Ferrari_296_%28cropped%29.jpg",
+          "category": "exterior",
+          "title": "Ferrari 296 GTB Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "870f9daf458feb9f",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/2023_Ferrari_296_GT3_Daytona_%28cropped%29.jpg/960px-2023_Ferrari_296_GT3_Daytona_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2023 Ferrari 296 GT3 Daytona (cropped)",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "49bab7962b5ec505",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/2024_6_Hours_of_Spa-Francorchamps_Vista_AF_Corse_Ferrari_296_GT3_No.54_%28DSC05257%29.jpg/960px-2024_6_Hours_of_Spa-Francorchamps_Vista_AF_Corse_Ferrari_296_GT3_No.54_%28DSC05257%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2024 6 Hours of Spa-Francorchamps Vista AF Corse Ferrari 296 GT3 No.54 (DSC05257)",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "a36771c749b29ecb",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Ferrari_296_GTB_Assetto_Fiorano_rear.png/960px-Ferrari_296_GTB_Assetto_Fiorano_rear.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "Ferrari 296 GTB Assetto Fiorano rear",
+          "source": "wikimedia",
+          "verified": true
+        }
       ]
     }
   ]

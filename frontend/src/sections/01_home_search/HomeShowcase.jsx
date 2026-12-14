@@ -8,7 +8,7 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { CalendarClock, Flame, RefreshCw, Scale } from 'lucide-react';
-import CarImage from '../../shared/CarImage';
+import CarGalleryCarousel from '../../shared/CarGalleryCarousel';
 import { formatLakhs } from '../../shared/format';
 import { useCompare } from '../../shared/CompareContext';
 
@@ -19,21 +19,23 @@ function ShowcaseCard({ car, badgeText, badgeClass }) {
   return (
     <article className="group flex flex-col justify-between overflow-hidden rounded-2xl border border-zinc-200 bg-white shadow-sm transition hover:-translate-y-0.5 hover:border-red-500/60 dark:border-zinc-800 dark:bg-zinc-900">
       <div>
-        <div className="relative h-40 overflow-hidden bg-zinc-100 dark:bg-zinc-800">
-          <CarImage
-            src={car.image_url}
-            alt={`${car.brand} ${car.model}`}
-            className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
-          />
-          <span
-            className={`absolute left-3 top-3 rounded-full px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wide shadow ${badgeClass}`}
-          >
-            {badgeText}
-          </span>
-          <span className="absolute bottom-2 right-2 rounded-lg bg-zinc-950/80 px-2 py-0.5 text-[11px] font-semibold text-white backdrop-blur">
-            {car.fuel_type} • {car.specs.mileage_display}
-          </span>
-        </div>
+        <CarGalleryCarousel
+          car={car}
+          variant="card"
+          heightClass="h-44"
+          topLeftBadge={
+            <span
+              className={`rounded-full px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wide shadow ${badgeClass}`}
+            >
+              {badgeText}
+            </span>
+          }
+          bottomRightBadge={
+            <span className="rounded-lg bg-zinc-950/80 px-2 py-0.5 text-[11px] font-semibold text-white backdrop-blur">
+              {car.fuel_type} • {car.specs.mileage_display}
+            </span>
+          }
+        />
 
         <div className="p-4">
           <div className="flex items-start justify-between gap-2">

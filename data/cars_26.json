@@ -56,6 +56,72 @@
           },
           "source_url": ""
         }
+      ],
+      "gallery": [
+        {
+          "image_id": "224c412fb3a87262",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/2022_Rolls-Royce_Ghost_Black_Badge_in_Arctic_White%2C_front_left.jpg/960px-2022_Rolls-Royce_Ghost_Black_Badge_in_Arctic_White%2C_front_left.jpg",
+          "category": "exterior",
+          "title": "Rolls-Royce Ghost Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "9f79cd2de0b7f08b",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Rolls-Royce_Ghost_II_IAA_2021_1X7A0005.jpg/960px-Rolls-Royce_Ghost_II_IAA_2021_1X7A0005.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Rolls-Royce Ghost II IAA 2021 1X7A0005",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "9fdacfcbd5cb15b0",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Rolls-Royce_Ghost_II_IAA_2023_1X7A0748.jpg/960px-Rolls-Royce_Ghost_II_IAA_2023_1X7A0748.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Rolls-Royce Ghost II IAA 2023 1X7A0748",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "9ceb80e9856bbcd4",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/2019_Rolls-Royce_Ghost_Zenith_%281%29.jpg/960px-2019_Rolls-Royce_Ghost_Zenith_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2019 Rolls-Royce Ghost Zenith (1)",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "868959702a46719b",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Rolls-Royce_Silver-Ghost-Torpedo_Interiors-view.JPG/960px-Rolls-Royce_Silver-Ghost-Torpedo_Interiors-view.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "Rolls-Royce Silver-Ghost-Torpedo Interiors-view",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "ac09be9d7d7ba942",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Rolls-Royce_Silver_Ghost_dashboard.jpg/960px-Rolls-Royce_Silver_Ghost_dashboard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "Rolls-Royce Silver Ghost dashboard",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "4fef80408474f83d",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/1912_Rolls_Royce_Silver_Ghost_%22The_Englefield_Ghost%22_Interior_%284791629902%29.jpg/960px-1912_Rolls_Royce_Silver_Ghost_%22The_Englefield_Ghost%22_Interior_%284791629902%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "1912 Rolls Royce Silver Ghost \"The Englefield Ghost\" Interior (4791629902)",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "b83c35aa711cdf8b",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Rolls_Royce_Ghost_2015_rear.jpg/960px-Rolls_Royce_Ghost_2015_rear.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "Rolls Royce Ghost 2015 rear",
+          "source": "wikimedia",
+          "verified": true
+        }
       ]
     }
   ]

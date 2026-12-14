@@ -144,6 +144,56 @@
           },
           "source_url": ""
         }
+      ],
+      "gallery": [
+        {
+          "image_id": "927cc9080734bd97",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/BYD_Atto_3_1X7A6491.jpg/960px-BYD_Atto_3_1X7A6491.jpg",
+          "category": "exterior",
+          "title": "BYD Atto 3 Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "df65b40dbc90b3eb",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/2025_BYD_Atto_3_Extended.jpg/960px-2025_BYD_Atto_3_Extended.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2025 BYD Atto 3 Extended",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "2da7ab6c5953d5df",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/BYD_Atto_3_Evo_Rutesheimer_Autoschau_2026_IMG_6772.jpg/960px-BYD_Atto_3_Evo_Rutesheimer_Autoschau_2026_IMG_6772.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "BYD Atto 3 Evo Rutesheimer Autoschau 2026 IMG 6772",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "b73a968bdce067fe",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/BYD_Atto_3_Evo_Rutesheimer_Autoschau_2026_IMG_6773.jpg/960px-BYD_Atto_3_Evo_Rutesheimer_Autoschau_2026_IMG_6773.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "BYD Atto 3 Evo Rutesheimer Autoschau 2026 IMG 6773",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "357f734e6a676931",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/BYD_Atto_2_DM-i_Premium_interior.jpg/960px-BYD_Atto_2_DM-i_Premium_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "BYD Atto 2 DM-i Premium interior",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "ebf84591599453c9",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/BYD_Atto_3_Premium_interior.jpg/960px-BYD_Atto_3_Premium_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "BYD Atto 3 Premium interior",
+          "source": "wikimedia",
+          "verified": true
+        }
       ]
     },
     {
@@ -336,6 +386,56 @@
             }
           },
           "source_url": "https://bydautoindia.com"
+        }
+      ],
+      "gallery": [
+        {
+          "image_id": "14e03b61df6d9e4f",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/2025_BYD_Sealion_7_Performance_front.jpg/960px-2025_BYD_Sealion_7_Performance_front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "BYD Sealion 7 Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "dbcb6d2548cc639c",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/BYD_Sealion_7_Performance_%E2%80%93_f_09012026.jpg/960px-BYD_Sealion_7_Performance_%E2%80%93_f_09012026.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "BYD Sealion 7 Performance – f 09012026",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "6f0a2b0c62c8f740",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/BYD_Sealion_7_Performance_%E2%80%93_h_09012026.jpg/960px-BYD_Sealion_7_Performance_%E2%80%93_h_09012026.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "BYD Sealion 7 Performance – h 09012026",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "bf06da257915d3ef",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/BYD_Sealion_7%2C_RWD%2C_Japan%2C_2025%2C_interior.jpg/960px-BYD_Sealion_7%2C_RWD%2C_Japan%2C_2025%2C_interior.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "BYD Sealion 7, RWD, Japan, 2025, interior",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "7f4b929e29d7f2a1",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/BYD_Sealion_07_EV_interior_at_Grand_Idonesia.jpg/960px-BYD_Sealion_07_EV_interior_at_Grand_Idonesia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "BYD Sealion 07 EV interior at Grand Idonesia",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "b3057f43e13750a7",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/BYD_Sealion_7_Performance_AWD_interior.jpg/960px-BYD_Sealion_7_Performance_AWD_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "BYD Sealion 7 Performance AWD interior",
+          "source": "wikimedia",
+          "verified": true
         }
       ]
     }

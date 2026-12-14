@@ -161,6 +161,24 @@
           },
           "source_url": "https://auto.mahindra.com"
         }
+      ],
+      "gallery": [
+        {
+          "image_id": "8bd7f1b015d4f491",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/2025_Mahindra_XUV_3XO_AX7L_front.jpg/960px-2025_Mahindra_XUV_3XO_AX7L_front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Mahindra XUV 3XO Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "524dd5b62fa3d05a",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/2025_Mahindra_XUV_3XO_AX7L_rear.jpg/960px-2025_Mahindra_XUV_3XO_AX7L_rear.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "2025 Mahindra XUV 3XO AX7L rear",
+          "source": "wikimedia",
+          "verified": true
+        }
       ]
     },
     {
@@ -321,6 +339,16 @@
             }
           },
           "source_url": "https://auto.mahindra.com"
+        }
+      ],
+      "gallery": [
+        {
+          "image_id": "15cf2e4ac14e203c",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Mahindra_TUV_300_Chennai_2016_%282%29.JPG/960px-Mahindra_TUV_300_Chennai_2016_%282%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Mahindra Bolero Neo Exterior",
+          "source": "brand_json",
+          "verified": true
         }
       ]
     },
@@ -483,6 +511,40 @@
           },
           "source_url": "https://auto.mahindra.com"
         }
+      ],
+      "gallery": [
+        {
+          "image_id": "303976101f29009a",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Mahindra_Thar_SUV_in_%22Red_Rage%22_color_at_Ashiana_Brahmanda%2C_East_Singbhum_India_%28Ank_Kumar%2C_Infosys_limited%29_02_%28cropped%29.jpg/960px-Mahindra_Thar_SUV_in_%22Red_Rage%22_color_at_Ashiana_Brahmanda%2C_East_Singbhum_India_%28Ank_Kumar%2C_Infosys_limited%29_02_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Mahindra Thar Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "4a16845a901b9604",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Mahindra_Thar_ROXX_on_dirt.jpg/960px-Mahindra_Thar_ROXX_on_dirt.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Mahindra Thar ROXX on dirt",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "107a2fdc2683ab83",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Mahindra_Thar_SUV_in_%22Red_Rage%22_color_at_Ashiana_Brahmanda%2C_East_Singbhum_India_%28Ank_Kumar%2C_Infosys_limited%29_02.jpg/960px-Mahindra_Thar_SUV_in_%22Red_Rage%22_color_at_Ashiana_Brahmanda%2C_East_Singbhum_India_%28Ank_Kumar%2C_Infosys_limited%29_02.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Mahindra Thar SUV in \"Red Rage\" color at Ashiana Brahmanda, East Singbhum India (Ank Kumar, Infosys limited) 02",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "fa5c76eac953535d",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Mahindra_Thar_in_maroon%2C_rear_right.jpg/960px-Mahindra_Thar_in_maroon%2C_rear_right.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "Mahindra Thar in maroon, rear right",
+          "source": "wikimedia",
+          "verified": true
+        }
       ]
     },
     {
@@ -643,6 +705,16 @@
             }
           },
           "source_url": "https://auto.mahindra.com"
+        }
+      ],
+      "gallery": [
+        {
+          "image_id": "ef64946ced010908",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mahindra_Thar_ROXX_on_rocks_%28cropped%29.jpg/960px-Mahindra_Thar_ROXX_on_rocks_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Mahindra Thar ROXX Exterior",
+          "source": "brand_json",
+          "verified": true
         }
       ]
     },
@@ -805,6 +877,16 @@
           },
           "source_url": "https://auto.mahindra.com"
         }
+      ],
+      "gallery": [
+        {
+          "image_id": "a6c448eb0878a590",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Mahindra_Scorpio_GLX_2.6_m-Hawk_2011_%2836756517492%29.jpg/960px-Mahindra_Scorpio_GLX_2.6_m-Hawk_2011_%2836756517492%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Mahindra Scorpio Classic Exterior",
+          "source": "brand_json",
+          "verified": true
+        }
       ]
     },
     {
@@ -966,6 +1048,32 @@
           },
           "source_url": "https://auto.mahindra.com"
         }
+      ],
+      "gallery": [
+        {
+          "image_id": "2234fa448a3dd6b7",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/2021_Mahindra_XUV700_2.2_AX7_%28India%29_front_view.png/960px-2021_Mahindra_XUV700_2.2_AX7_%28India%29_front_view.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Mahindra XUV700 Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "450ccbfdcd7c319e",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/2021_Mahindra_XUV700_2.2_AX7_%28India%29_interior.png/960px-2021_Mahindra_XUV700_2.2_AX7_%28India%29_interior.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "2021 Mahindra XUV700 2.2 AX7 (India) interior",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "72816a0f505f811e",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/2021_Mahindra_XUV700_2.2_AX7_%28India%29_rear_view.png/960px-2021_Mahindra_XUV700_2.2_AX7_%28India%29_rear_view.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "2021 Mahindra XUV700 2.2 AX7 (India) rear view",
+          "source": "wikimedia",
+          "verified": true
+        }
       ]
     },
     {
@@ -1078,6 +1186,32 @@
             }
           },
           "source_url": "https://auto.mahindra.com"
+        }
+      ],
+      "gallery": [
+        {
+          "image_id": "83cde67b660cb114",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Mahindra_BE6_pic_1_%28cropped%29.jpg/960px-Mahindra_BE6_pic_1_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Mahindra BE 6 Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "c43bf5cd4ff5b228",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Mahindra_BE6_pic_2.jpg/960px-Mahindra_BE6_pic_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Mahindra BE6 pic 2",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "46bd08c983efa702",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Mahindra_BE_6_Batman_Edition.jpg/960px-Mahindra_BE_6_Batman_Edition.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Mahindra BE 6 Batman Edition",
+          "source": "wikimedia",
+          "verified": true
         }
       ]
     },
@@ -1192,6 +1326,16 @@
           },
           "source_url": "https://auto.mahindra.com"
         }
+      ],
+      "gallery": [
+        {
+          "image_id": "18b9b5ea9ebe1feb",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Mahindra_XEV_9E.jpg/960px-Mahindra_XEV_9E.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Mahindra XEV 9e Exterior",
+          "source": "brand_json",
+          "verified": true
+        }
       ]
     },
     {
@@ -1201,7 +1345,7 @@
       "status": "on_sale",
       "price_min": 1369000,
       "price_max": 2549000,
-      "image_url": "",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/2024_Mahindra_Scorpio_Z8L_front.jpg/960px-2024_Mahindra_Scorpio_Z8L_front.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "colours": [
         {
           "colour_id": "scorpion-everest-white",
@@ -1352,6 +1496,24 @@
             }
           },
           "source_url": "https://auto.mahindra.com"
+        }
+      ],
+      "gallery": [
+        {
+          "image_id": "7d6a232717c59411",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/2024_Mahindra_Scorpio_Z8L_front.jpg/960px-2024_Mahindra_Scorpio_Z8L_front.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2024 Mahindra Scorpio Z8L front",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "4f8d9ca3a5851e8d",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/2024_Mahindra_Scorpio_Z8L_rear.jpg/960px-2024_Mahindra_Scorpio_Z8L_rear.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "2024 Mahindra Scorpio Z8L rear",
+          "source": "wikimedia",
+          "verified": true
         }
       ]
     }

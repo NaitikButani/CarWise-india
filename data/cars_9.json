@@ -160,6 +160,40 @@
           },
           "source_url": "https://www.mgmotor.co.in"
         }
+      ],
+      "gallery": [
+        {
+          "image_id": "5c392bf171cd07f5",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/2023_Wuling_Air_EV_Standard_Range.jpg/960px-2023_Wuling_Air_EV_Standard_Range.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "MG Motor Comet EV Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "6497dbaa5055eca2",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/2023_MG_Comet_EV_Plush_%28India%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "category": "exterior",
+          "title": "2023 MG Comet EV Plush (India)",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "95aa83735af09f0d",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/2024_Wuling_Air_EV_Lite_in_Avocado_Green_04.jpg/960px-2024_Wuling_Air_EV_Lite_in_Avocado_Green_04.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2024 Wuling Air EV Lite in Avocado Green 04",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "5526ee28b56e748d",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/MG_Comet_EV_Plush_Interior.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "category": "interior",
+          "title": "MG Comet EV Plush Interior",
+          "source": "wikimedia",
+          "verified": true
+        }
       ]
     },
     {
@@ -319,6 +353,24 @@
             }
           },
           "source_url": "https://www.mgmotor.co.in"
+        }
+      ],
+      "gallery": [
+        {
+          "image_id": "ebdfce4b78d5c076",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/2018_SAIC-MG_ZS%2C_front_8.11.18.jpg/960px-2018_SAIC-MG_ZS%2C_front_8.11.18.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "MG Motor Astor Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "2f00b6672bac3a50",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/2021_MG_Astor_Sharp_220_Turbo_%28India%29_front_view.png/960px-2021_MG_Astor_Sharp_220_Turbo_%28India%29_front_view.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2021 MG Astor Sharp 220 Turbo (India) front view",
+          "source": "wikimedia",
+          "verified": true
         }
       ]
     },
@@ -480,6 +532,48 @@
           },
           "source_url": "https://www.mgmotor.co.in"
         }
+      ],
+      "gallery": [
+        {
+          "image_id": "62a6b21662001c63",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/2018_Baojun_530.jpg/960px-2018_Baojun_530.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "MG Motor Hector Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "cc9fc9f4793983c7",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/MG%28Morris_Garages%29_Hector_SUV_in_Jamshedpur%2C_Jharkhand%2C_India_%28Ank_Kumar%2C_Infosys_Limited%29%29_02.jpg/960px-MG%28Morris_Garages%29_Hector_SUV_in_Jamshedpur%2C_Jharkhand%2C_India_%28Ank_Kumar%2C_Infosys_Limited%29%29_02.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "MG(Morris Garages) Hector SUV in Jamshedpur, Jharkhand, India (Ank Kumar, Infosys Limited)) 02",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "75a89db951ce6f87",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/MG_Hector_Plus_%28India%29_front_view_%282%29.png/960px-MG_Hector_Plus_%28India%29_front_view_%282%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "MG Hector Plus (India) front view (2)",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "33fb98ede1ca8b75",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/MG_Hector_Plus_%28India%29_interior_view.png/960px-MG_Hector_Plus_%28India%29_interior_view.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "MG Hector Plus (India) interior view",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "3a5f55502255716c",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/MG_Hector_Plus_%28India%29_rear_view_%282%29.png/960px-MG_Hector_Plus_%28India%29_rear_view_%282%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "MG Hector Plus (India) rear view (2)",
+          "source": "wikimedia",
+          "verified": true
+        }
       ]
     },
     {
@@ -639,6 +733,40 @@
             }
           },
           "source_url": "https://www.mgmotor.co.in"
+        }
+      ],
+      "gallery": [
+        {
+          "image_id": "cf69f426c44c1a44",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Baojun_Yunduo_010.jpg/960px-Baojun_Yunduo_010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "MG Motor Windsor EV Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "dda6e2a1d6172851",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/2024_Wuling_Cloud_EV_in_Pristine_White_taken_in_Bandung%2C_West_Java_40173_01.jpg/960px-2024_Wuling_Cloud_EV_in_Pristine_White_taken_in_Bandung%2C_West_Java_40173_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2024 Wuling Cloud EV in Pristine White taken in Bandung, West Java 40173 01",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "299d9375c593ad2c",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/2024_Wuling_Cloud_EV_in_Pristine_White_taken_in_Bandung%2C_West_Java_40173_02.jpg/960px-2024_Wuling_Cloud_EV_in_Pristine_White_taken_in_Bandung%2C_West_Java_40173_02.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2024 Wuling Cloud EV in Pristine White taken in Bandung, West Java 40173 02",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "2dc54309fe10d1ba",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/2024_Wuling_Cloud_EV_Interior.jpg/960px-2024_Wuling_Cloud_EV_Interior.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "2024 Wuling Cloud EV Interior",
+          "source": "wikimedia",
+          "verified": true
         }
       ]
     },
@@ -800,6 +928,24 @@
           },
           "source_url": "https://www.mgmotor.co.in"
         }
+      ],
+      "gallery": [
+        {
+          "image_id": "62a6b21662001c63",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/2018_Baojun_530.jpg/960px-2018_Baojun_530.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "MG Motor Hector Plus Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "33fb98ede1ca8b75",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/MG_Hector_Plus_%28India%29_interior_view.png/960px-MG_Hector_Plus_%28India%29_interior_view.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "MG Hector Plus (India) interior view",
+          "source": "wikimedia",
+          "verified": true
+        }
       ]
     },
     {
@@ -959,6 +1105,80 @@
             }
           },
           "source_url": "https://www.mgmotor.co.in"
+        }
+      ],
+      "gallery": [
+        {
+          "image_id": "2c415ed6bce50ec1",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/MG_ZS_%28crossover%2C_second_generation%29_DSC_8542.jpg/960px-MG_ZS_%28crossover%2C_second_generation%29_DSC_8542.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "MG Motor ZS EV Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "5684fec942ab1bfe",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/2022_MG_VS_HEV_X.png/960px-2022_MG_VS_HEV_X.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2022 MG VS HEV X",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "c668a400bd876687",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/2024_MG_VS_HEV_in_TSM_Bandung_03.jpg/960px-2024_MG_VS_HEV_in_TSM_Bandung_03.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2024 MG VS HEV in TSM Bandung 03",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "cd04e0a87da20e2c",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/MG_ZS_%28crossover%2C_second_generation%29_Auto_Zuerich_2024_DSC_6684.jpg/960px-MG_ZS_%28crossover%2C_second_generation%29_Auto_Zuerich_2024_DSC_6684.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "MG ZS (crossover, second generation) Auto Zuerich 2024 DSC 6684",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "2bc7f3a7a06b1eaa",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/2021_MG_ZS_EV_%28Indonesia%29_interior.jpg/960px-2021_MG_ZS_EV_%28Indonesia%29_interior.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "2021 MG ZS EV (Indonesia) interior",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "f73474c843707cc0",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/2021_MG_ZS_Magnify_%28Indonesia%29_interior.jpg/960px-2021_MG_ZS_Magnify_%28Indonesia%29_interior.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "2021 MG ZS Magnify (Indonesia) interior",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "04737c6c6a8dfc1a",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/MG_ZS_1.0AT_DEL_SUV_bodykit_red_interior_view_in_Brunei.jpg/960px-MG_ZS_1.0AT_DEL_SUV_bodykit_red_interior_view_in_Brunei.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "MG ZS 1.0AT DEL SUV bodykit red interior view in Brunei",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "1f8b2adcec51448c",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/2022_MG_VS_HEV_X_%28Rear%29.png/960px-2022_MG_VS_HEV_X_%28Rear%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "2022 MG VS HEV X (Rear)",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "2bc30f2c2b5e94e3",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/2023_MG_ZS_EV_AZS1_Essence_rear.jpg/960px-2023_MG_ZS_EV_AZS1_Essence_rear.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "2023 MG ZS EV AZS1 Essence rear",
+          "source": "wikimedia",
+          "verified": true
         }
       ]
     },
@@ -1120,6 +1340,24 @@
           },
           "source_url": "https://www.mgmotor.co.in"
         }
+      ],
+      "gallery": [
+        {
+          "image_id": "c31ecd7759dd5457",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Maxus_D90_01_China_2018-03-28.jpg/960px-Maxus_D90_01_China_2018-03-28.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "MG Motor Gloster Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "69f84863f5c3a303",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/2020_MG_Gloster_2.0_Savvy_%28India%29_front_view.png/960px-2020_MG_Gloster_2.0_Savvy_%28India%29_front_view.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2020 MG Gloster 2.0 Savvy (India) front view",
+          "source": "wikimedia",
+          "verified": true
+        }
       ]
     },
     {
@@ -1232,6 +1470,40 @@
             }
           },
           "source_url": "https://www.mgmotor.co.in"
+        }
+      ],
+      "gallery": [
+        {
+          "image_id": "7b2b37c7eba75e14",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/MG_Cyberster_XPower_%E2%80%93_f1_01112026.jpg/960px-MG_Cyberster_XPower_%E2%80%93_f1_01112026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "MG Motor Cyberster Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "9f0ebad0ec921bb3",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/2024_MG_Cyberster_GTS_Concept.jpg/960px-2024_MG_Cyberster_GTS_Concept.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2024 MG Cyberster GTS Concept",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "582770df2231bf11",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/2024_MG_Cyberster_GTS_Concept_5.jpg/960px-2024_MG_Cyberster_GTS_Concept_5.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2024 MG Cyberster GTS Concept 5",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "7f739514cc1a6628",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/MIAS_2024_-_2024_MG_Cyberster_%28interior%29.jpg/960px-MIAS_2024_-_2024_MG_Cyberster_%28interior%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "MIAS 2024 - 2024 MG Cyberster (interior)",
+          "source": "wikimedia",
+          "verified": true
         }
       ]
     }

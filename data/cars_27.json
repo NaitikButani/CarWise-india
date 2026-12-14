@@ -56,6 +56,56 @@
           },
           "source_url": ""
         }
+      ],
+      "gallery": [
+        {
+          "image_id": "5f652a19b51c58fa",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Bentley_Bentayga_V8_%28FL%29_IMG_0005.jpg/960px-Bentley_Bentayga_V8_%28FL%29_IMG_0005.jpg",
+          "category": "exterior",
+          "title": "Bentley Bentayga Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "22e4a6e30a5ed2df",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/2022_Bentley_Bentayga_EWB_Azure.jpg/960px-2022_Bentley_Bentayga_EWB_Azure.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2022 Bentley Bentayga EWB Azure",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "b5213db2b6ddb54f",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Bentley_Bentayga_Diesel_%E2%80%93_Heckansicht%2C_24._Juni_2017%2C_D%C3%BCsseldorf.jpg/960px-Bentley_Bentayga_Diesel_%E2%80%93_Heckansicht%2C_24._Juni_2017%2C_D%C3%BCsseldorf.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Bentley Bentayga Diesel – Heckansicht, 24. Juni 2017, Düsseldorf",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "7c06813bc978b5db",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Bentley_Bentayga_Hybrid_IMG_2981.jpg/960px-Bentley_Bentayga_Hybrid_IMG_2981.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Bentley Bentayga Hybrid IMG 2981",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "c6a5fa3f88f9992b",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Bentley_Bentayga_-_Interior.jpg/960px-Bentley_Bentayga_-_Interior.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "Bentley Bentayga - Interior",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "d6f8ce72d4f9aa5d",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/2022_Bentley_Bentayga_EWB_Azure_rear.jpg/960px-2022_Bentley_Bentayga_EWB_Azure_rear.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "2022 Bentley Bentayga EWB Azure rear",
+          "source": "wikimedia",
+          "verified": true
+        }
       ]
     }
   ]

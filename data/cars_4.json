@@ -100,6 +100,24 @@
           },
           "source_url": ""
         }
+      ],
+      "gallery": [
+        {
+          "image_id": "26fe59213cf38bf8",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Force_Gurkha_offroading_2_%28cropped%29.jpg/960px-Force_Gurkha_offroading_2_%28cropped%29.jpg",
+          "category": "exterior",
+          "title": "Force Gurkha Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "21455aed71ae9cf8",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Force_Gurkha_at_service_station_%28cropped%29.jpg/960px-Force_Gurkha_at_service_station_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Force Gurkha at service station (cropped)",
+          "source": "wikimedia",
+          "verified": true
+        }
       ]
     }
   ]

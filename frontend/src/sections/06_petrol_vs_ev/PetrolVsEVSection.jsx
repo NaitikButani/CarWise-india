@@ -6,20 +6,32 @@
 import { useEffect, useState } from 'react';
 import { BatteryCharging, Fuel, Zap } from 'lucide-react';
 import { api } from '../../shared/api';
+import { useCity } from '../../shared/CityContext';
+import { formatShortDate } from '../../shared/DisclaimerFooter';
 import { formatINR, formatLakhs } from '../../shared/format';
 
 export default function PetrolVsEVSection() {
+  const { city, cityInfo } = useCity();
   const [petrolCars, setPetrolCars] = useState([]);
   const [evCars, setEvCars] = useState([]);
   const [form, setForm] = useState({
     daily_running_km: 40,
     petrol_car_id: '',
     ev_car_id: '',
-    petrol_price_inr: 105,
-    electricity_rate_inr: 8,
+    petrol_price_inr: cityInfo?.petrol_inr || 105,
+    electricity_rate_inr: cityInfo?.electricity_inr || 8,
   });
   const [result, setResult] = useState(null);
   const [error, setError] = useState('');
+
+  useEffect(() => {
+    if (!cityInfo) return;
+    setForm((prev) => ({
+      ...prev,
+      petrol_price_inr: cityInfo.petrol_inr,
+      electricity_rate_inr: cityInfo.electricity_inr,
+    }));
+  }, [cityInfo]);
 
   useEffect(() => {
     api
@@ -65,6 +77,11 @@ export default function PetrolVsEVSection() {
         <p className="mt-1 text-sm text-zinc-600 dark:text-zinc-400">
           See how much you save monthly, yearly, and over 10 years with an EV based on your daily
           commute.
+          {formatShortDate(cityInfo?.updated_at) && (
+            <span className="ml-2 inline-block rounded-full bg-zinc-100 px-2.5 py-0.5 text-xs font-semibold text-zinc-700 dark:bg-zinc-800 dark:text-zinc-300">
+              {city} fuel prices updated on {formatShortDate(cityInfo.updated_at)}
+            </span>
+          )}
         </p>
 
         <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -90,11 +107,10 @@ export default function PetrolVsEVSection() {
                   key={km}
                   type="button"
                   onClick={() => setForm((prev) => ({ ...prev, daily_running_km: km }))}
-                  className={`rounded-md px-2 py-0.5 text-xs font-semibold ${
-                    form.daily_running_km === km
-                      ? 'bg-red-600 text-white'
-                      : 'bg-zinc-100 text-zinc-600 dark:bg-zinc-800 dark:text-zinc-300'
-                  }`}
+                  className={`rounded-md px-2 py-0.5 text-xs font-semibold ${form.daily_running_km === km
+                    ? 'bg-red-600 text-white'
+                    : 'bg-zinc-100 text-zinc-600 dark:bg-zinc-800 dark:text-zinc-300'
+                    }`}
                 >
                   {km} km
                 </button>

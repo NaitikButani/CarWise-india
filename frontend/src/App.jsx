@@ -11,7 +11,9 @@
 
 import { useEffect, useState } from 'react';
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
+import { CityProvider } from './shared/CityContext';
 import { CompareProvider } from './shared/CompareContext';
+import DisclaimerFooter from './shared/DisclaimerFooter';
 import { ThemeProvider } from './shared/ThemeContext';
 import Navbar from './shared/Navbar';
 import { api } from './shared/api';
@@ -33,7 +35,7 @@ function HomeCatalogPage() {
     api
       .getShowcase()
       .then((data) => setShowcase(data))
-      .catch(() => {});
+      .catch(() => { });
   };
 
   const handleSyncPhotos = async () => {
@@ -65,25 +67,28 @@ function HomeCatalogPage() {
 export default function App() {
   return (
     <ThemeProvider>
-      <CompareProvider>
-        <BrowserRouter>
-          <div className="min-h-screen bg-zinc-50 pb-20 text-zinc-900 transition-colors duration-200 dark:bg-zinc-950 dark:text-zinc-100">
-            <Navbar />
-            <main className="mx-auto max-w-7xl px-4 py-6 sm:py-8">
-              <Routes>
-                <Route path="/" element={<HomeCatalogPage />} />
-                <Route path="/buy" element={<BuyCarsSection />} />
-                <Route path="/compare" element={<CompareSection />} />
-                <Route path="/cars/:carId" element={<CarDetailsSection />} />
-                <Route path="/tco" element={<TCOCalculatorSection />} />
-                <Route path="/petrol-vs-ev" element={<PetrolVsEVSection />} />
-                <Route path="/admin" element={<AdminSection />} />
-              </Routes>
-            </main>
-            <CompareTray />
-          </div>
-        </BrowserRouter>
-      </CompareProvider>
+      <CityProvider>
+        <CompareProvider>
+          <BrowserRouter>
+            <div className="flex min-h-screen flex-col bg-zinc-50 pb-14 text-zinc-900 transition-colors duration-200 dark:bg-zinc-950 dark:text-zinc-100">
+              <Navbar />
+              <main className="mx-auto w-full max-w-7xl flex-1 px-4 py-6 sm:py-8">
+                <Routes>
+                  <Route path="/" element={<HomeCatalogPage />} />
+                  <Route path="/buy" element={<BuyCarsSection />} />
+                  <Route path="/compare" element={<CompareSection />} />
+                  <Route path="/cars/:carId" element={<CarDetailsSection />} />
+                  <Route path="/tco" element={<TCOCalculatorSection />} />
+                  <Route path="/petrol-vs-ev" element={<PetrolVsEVSection />} />
+                  <Route path="/admin" element={<AdminSection />} />
+                </Routes>
+              </main>
+              <DisclaimerFooter />
+              <CompareTray />
+            </div>
+          </BrowserRouter>
+        </CompareProvider>
+      </CityProvider>
     </ThemeProvider>
   );
 }

@@ -14,7 +14,9 @@ import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Check, Plus, Trash2 } from 'lucide-react';
 import AvailableColoursSection, { ColourSwatchCircle } from '../../shared/AvailableColoursSection';
-import CarImage from '../../shared/CarImage';
+import CarGalleryCarousel from '../../shared/CarGalleryCarousel';
+import { useCity } from '../../shared/CityContext';
+import { formatShortDate } from '../../shared/DisclaimerFooter';
 import { api } from '../../shared/api';
 import { useCompare } from '../../shared/CompareContext';
 import { formatINR, formatLakhs, formatSpec } from '../../shared/format';
@@ -111,17 +113,29 @@ const SPEC_GROUPS = [
 
 export default function CompareSection() {
   const { selectedIds, setSelectedIds, toggleCompare } = useCompare();
+  const { city, cityInfo } = useCity();
   const [allCars, setAllCars] = useState([]);
   const [horizon, setHorizon] = useState('10yr');
   const [params, setParams] = useState({
     annual_km: 12000,
-    petrol_price_inr: 105,
-    diesel_price_inr: 92,
-    cng_price_inr: 80,
-    electricity_rate_inr: 8,
+    petrol_price_inr: cityInfo?.petrol_inr || 105,
+    diesel_price_inr: cityInfo?.diesel_inr || 92,
+    cng_price_inr: cityInfo?.cng_inr || 80,
+    electricity_rate_inr: cityInfo?.electricity_inr || 8,
     ev_home_charge_percent: 80,
     ev_public_tariff_inr: 18,
   });
+
+  useEffect(() => {
+    if (!cityInfo) return;
+    setParams((prev) => ({
+      ...prev,
+      petrol_price_inr: cityInfo.petrol_inr,
+      diesel_price_inr: cityInfo.diesel_inr,
+      cng_price_inr: cityInfo.cng_inr,
+      electricity_rate_inr: cityInfo.electricity_inr,
+    }));
+  }, [cityInfo]);
   const [comparison, setComparison] = useState(null);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
@@ -166,12 +180,12 @@ export default function CompareSection() {
 
   const maxChartCost = comparison
     ? Math.max(
-        ...comparison.cars.map((c) => {
-          const tco = comparison.tco_by_id[c.id];
-          return horizon === '5yr' ? tco.final_net_cost_5yr_inr : tco.final_net_cost_10yr_inr;
-        }),
-        1
-      )
+      ...comparison.cars.map((c) => {
+        const tco = comparison.tco_by_id[c.id];
+        return horizon === '5yr' ? tco.final_net_cost_5yr_inr : tco.final_net_cost_10yr_inr;
+      }),
+      1
+    )
     : 1;
 
   return (
@@ -186,6 +200,11 @@ export default function CompareSection() {
             <p className="text-sm text-zinc-600 dark:text-zinc-400">
               Compare 2–4 cars across 8 grouped spec sections, differences highlighted, plus 5-year
               &amp; 10-year ownership cost charts.
+              {formatShortDate(cityInfo?.updated_at) && (
+                <span className="ml-2 inline-block rounded-full bg-zinc-100 px-2.5 py-0.5 text-xs font-semibold text-zinc-700 dark:bg-zinc-800 dark:text-zinc-300">
+                  {city} fuel prices updated on {formatShortDate(cityInfo.updated_at)}
+                </span>
+              )}
             </p>
           </div>
 
@@ -321,11 +340,10 @@ export default function CompareSection() {
                     key={h}
                     type="button"
                     onClick={() => setHorizon(h)}
-                    className={`rounded-lg px-3 py-1 text-xs font-bold uppercase ${
-                      horizon === h
-                        ? 'bg-red-600 text-white'
-                        : 'text-zinc-600 dark:text-zinc-300'
-                    }`}
+                    className={`rounded-lg px-3 py-1 text-xs font-bold uppercase ${horizon === h
+                      ? 'bg-red-600 text-white'
+                      : 'text-zinc-600 dark:text-zinc-300'
+                      }`}
                   >
                     {h === '5yr' ? '5 Years' : '10 Years'}
                   </button>
@@ -366,11 +384,10 @@ export default function CompareSection() {
                     </div>
                     <div className="h-4 overflow-hidden rounded-full bg-zinc-100 dark:bg-zinc-800">
                       <div
-                        className={`h-full rounded-full transition-all duration-300 ${
-                          isLowest
-                            ? 'bg-gradient-to-r from-emerald-500 to-teal-400'
-                            : 'bg-gradient-to-r from-red-600 to-orange-500'
-                        }`}
+                        className={`h-full rounded-full transition-all duration-300 ${isLowest
+                          ? 'bg-gradient-to-r from-emerald-500 to-teal-400'
+                          : 'bg-gradient-to-r from-red-600 to-orange-500'
+                          }`}
                         style={{ width: `${widthPct}%` }}
                       />
                     </div>
@@ -391,11 +408,11 @@ export default function CompareSection() {
                   {comparison.cars.map((car) => (
                     <th key={car.id} className="p-4 align-top">
                       <div className="space-y-2">
-                        <div className="h-24 overflow-hidden rounded-xl bg-zinc-100 dark:bg-zinc-800">
-                          <CarImage
-                            src={car.image_url}
-                            alt={`${car.brand} ${car.model}`}
-                            className="h-full w-full object-cover"
+                        <div className="overflow-hidden rounded-xl">
+                          <CarGalleryCarousel
+                            car={car}
+                            variant="card"
+                            heightClass="h-28"
                           />
                         </div>
                         <div className="flex items-start justify-between gap-2">
@@ -443,9 +460,8 @@ export default function CompareSection() {
                     return (
                       <td
                         key={car.id}
-                        className={`p-4 align-top ${
-                          offersMatte ? 'bg-emerald-500/15' : ''
-                        }`}
+                        className={`p-4 align-top ${offersMatte ? 'bg-emerald-500/15' : ''
+                          }`}
                       >
                         <div className="space-y-1.5">
                           <div className="flex flex-wrap items-center gap-1.5 text-xs font-bold text-zinc-900 dark:text-white">
@@ -481,9 +497,8 @@ export default function CompareSection() {
                     return (
                       <td
                         key={car.id}
-                        className={`p-4 ${
-                          isBest ? 'bg-emerald-500/15 font-bold text-emerald-700 dark:text-emerald-400' : ''
-                        }`}
+                        className={`p-4 ${isBest ? 'bg-emerald-500/15 font-bold text-emerald-700 dark:text-emerald-400' : ''
+                          }`}
                       >
                         {formatINR(car.ex_showroom_inr)} ({formatLakhs(car.ex_showroom_inr)})
                         {isBest && (
@@ -515,9 +530,8 @@ export default function CompareSection() {
                     return (
                       <td
                         key={car.id}
-                        className={`p-4 ${
-                          isBest ? 'bg-emerald-500/15 font-bold text-emerald-700 dark:text-emerald-400' : ''
-                        }`}
+                        className={`p-4 ${isBest ? 'bg-emerald-500/15 font-bold text-emerald-700 dark:text-emerald-400' : ''
+                          }`}
                       >
                         <div>{formatINR(tco.final_net_cost_5yr_inr)}</div>
                         <div className="text-xs font-normal text-zinc-500">
@@ -537,9 +551,8 @@ export default function CompareSection() {
                     return (
                       <td
                         key={car.id}
-                        className={`p-4 ${
-                          isBest ? 'bg-emerald-500/15 font-bold text-emerald-700 dark:text-emerald-400' : ''
-                        }`}
+                        className={`p-4 ${isBest ? 'bg-emerald-500/15 font-bold text-emerald-700 dark:text-emerald-400' : ''
+                          }`}
                       >
                         <div>{formatINR(tco.final_net_cost_10yr_inr)}</div>
                         <div className="text-xs font-normal text-zinc-500">
@@ -583,13 +596,12 @@ export default function CompareSection() {
                             return (
                               <td
                                 key={car.id}
-                                className={`p-3.5 text-xs ${
-                                  isBest
-                                    ? 'bg-emerald-500/15 font-bold text-emerald-700 dark:text-emerald-400'
-                                    : val === 'N/A'
+                                className={`p-3.5 text-xs ${isBest
+                                  ? 'bg-emerald-500/15 font-bold text-emerald-700 dark:text-emerald-400'
+                                  : val === 'N/A'
                                     ? 'text-zinc-400 dark:text-zinc-500'
                                     : 'text-zinc-800 dark:text-zinc-200'
-                                }`}
+                                  }`}
                               >
                                 {val}
                               </td>

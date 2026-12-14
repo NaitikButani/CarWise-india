@@ -56,6 +56,72 @@
           },
           "source_url": ""
         }
+      ],
+      "gallery": [
+        {
+          "image_id": "00578cf49b2df59c",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Jeep_Compass_e_%28J4U%29_IMG_6588.jpg/960px-Jeep_Compass_e_%28J4U%29_IMG_6588.jpg",
+          "category": "exterior",
+          "title": "Jeep Compass Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "8be262d266180883",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Jeep_Compass_4xe_%28J4U%29_Auto_Zuerich_2026_IMG_8713.jpg/960px-Jeep_Compass_4xe_%28J4U%29_Auto_Zuerich_2026_IMG_8713.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Jeep Compass 4xe (J4U) Auto Zuerich 2026 IMG 8713",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "fc6b6f601fa88225",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Jeep_Compass_e_%28J4U%29_Auto_Zuerich_2025_DSC_3531.jpg/960px-Jeep_Compass_e_%28J4U%29_Auto_Zuerich_2025_DSC_3531.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Jeep Compass e (J4U) Auto Zuerich 2025 DSC 3531",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "1432aca32a957518",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Jeep_Compass_e_%28J4U%29_Leonberg_2026_IMG_8758.jpg/960px-Jeep_Compass_e_%28J4U%29_Leonberg_2026_IMG_8758.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Jeep Compass e (J4U) Leonberg 2026 IMG 8758",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "148d495f43a56465",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/2022_Jeep_Compass_interior.jpg/960px-2022_Jeep_Compass_interior.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "2022 Jeep Compass interior",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "2a0ad6d883770f8f",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Jeep-compass-2018-petrol-at-limited-india-dashboard.jpg/960px-Jeep-compass-2018-petrol-at-limited-india-dashboard.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "Jeep-compass-2018-petrol-at-limited-india-dashboard",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "2ee0026893166f58",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Jeep_Compass_2017_CUV_Interior.jpg/960px-Jeep_Compass_2017_CUV_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "Jeep Compass 2017 CUV Interior",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "dc6c8c6f2fc1f77a",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/2019_Jeep_Compass_Limited%2C_rear_7.7.19.jpg/960px-2019_Jeep_Compass_Limited%2C_rear_7.7.19.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "2019 Jeep Compass Limited, rear 7.7.19",
+          "source": "wikimedia",
+          "verified": true
+        }
       ]
     }
   ]

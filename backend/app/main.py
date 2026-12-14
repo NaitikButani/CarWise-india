@@ -20,6 +20,9 @@ from app.sections.tco_calculator.router import router as tco_router
 from app.sections.petrol_vs_ev.router import router as ev_router
 from app.sections.admin.router import router as admin_router
 from app.sections.global_directory.router import router as global_directory_router
+from app.sections.showroom_photos.router import router as showroom_photos_router
+from app.sections.price_updates.router import router as price_updates_router
+from app.sections.fuel_prices.router import router as fuel_prices_router
 
 
 @asynccontextmanager
@@ -51,6 +54,9 @@ app.include_router(tco_router)
 app.include_router(ev_router)
 app.include_router(admin_router)
 app.include_router(global_directory_router)
+app.include_router(showroom_photos_router)
+app.include_router(price_updates_router)
+app.include_router(fuel_prices_router)
 
 
 @app.get("/api/health")

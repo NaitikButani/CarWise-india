@@ -56,6 +56,40 @@
           },
           "source_url": ""
         }
+      ],
+      "gallery": [
+        {
+          "image_id": "ab293eb4477518f4",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/2021_Aston_Martin_DBX_in_Midnight_Blue%2C_front_left.jpg/960px-2021_Aston_Martin_DBX_in_Midnight_Blue%2C_front_left.jpg",
+          "category": "exterior",
+          "title": "Aston Martin DBX707 Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "bb2428aa22cf83e2",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Aston_Martin_DBX707_1X7A0360.jpg/960px-Aston_Martin_DBX707_1X7A0360.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Aston Martin DBX707 1X7A0360",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "2a6bb4ac81999090",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Interior_of_Aston_Martin_DBX707_at_Japan_Mobility_Show_Kansai_2025.jpg/960px-Interior_of_Aston_Martin_DBX707_at_Japan_Mobility_Show_Kansai_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "Interior of Aston Martin DBX707 at Japan Mobility Show Kansai 2025",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "a664cc994791424d",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Aston_Martin_DBX707_%28Rear_view%29_at_Japan_Mobility_Show_Kansai_2025.jpg/960px-Aston_Martin_DBX707_%28Rear_view%29_at_Japan_Mobility_Show_Kansai_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "Aston Martin DBX707 (Rear view) at Japan Mobility Show Kansai 2025",
+          "source": "wikimedia",
+          "verified": true
+        }
       ]
     }
   ]

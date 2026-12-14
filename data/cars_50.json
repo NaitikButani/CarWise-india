@@ -56,6 +56,24 @@
           },
           "source_url": ""
         }
+      ],
+      "gallery": [
+        {
+          "image_id": "38dcf7df711e5ca4",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Koenigsegg_Gemera.jpg/960px-Koenigsegg_Gemera.jpg",
+          "category": "exterior",
+          "title": "Koenigsegg Gemera Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "1f2b38debfa68f6b",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Koenigsegg_Gemera_Auto_Zuerich_2023_1X7A1379.jpg/960px-Koenigsegg_Gemera_Auto_Zuerich_2023_1X7A1379.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Koenigsegg Gemera Auto Zuerich 2023 1X7A1379",
+          "source": "wikimedia",
+          "verified": true
+        }
       ]
     }
   ]

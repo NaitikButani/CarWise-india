@@ -144,6 +144,24 @@
           },
           "source_url": ""
         }
+      ],
+      "gallery": [
+        {
+          "image_id": "cebfa328f904e719",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/2021_Renault_Triber_RXZ_%28Indonesia%29_front_view.jpg/960px-2021_Renault_Triber_RXZ_%28Indonesia%29_front_view.jpg",
+          "category": "exterior",
+          "title": "Renault Triber Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "d87be65d111603a9",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Renault_Triber_%284%29.jpg/960px-Renault_Triber_%284%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Renault Triber (4)",
+          "source": "wikimedia",
+          "verified": true
+        }
       ]
     },
     {
@@ -199,6 +217,16 @@
             }
           },
           "source_url": ""
+        }
+      ],
+      "gallery": [
+        {
+          "image_id": "d3df07b3cef8613d",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Dacia_Duster_TCe_130_Extreme_%28III%29_%E2%80%93_f_13102024.jpg/960px-Dacia_Duster_TCe_130_Extreme_%28III%29_%E2%80%93_f_13102024.jpg",
+          "category": "exterior",
+          "title": "Renault Duster (New Gen) Exterior",
+          "source": "brand_json",
+          "verified": true
         }
       ]
     }

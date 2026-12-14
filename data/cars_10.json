@@ -144,6 +144,16 @@
           },
           "source_url": ""
         }
+      ],
+      "gallery": [
+        {
+          "image_id": "9f988bfd180c1be6",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/2025_Skoda_Kylaq.png/960px-2025_Skoda_Kylaq.png",
+          "category": "exterior",
+          "title": "Skoda Kylaq Exterior",
+          "source": "brand_json",
+          "verified": true
+        }
       ]
     },
     {
@@ -289,6 +299,24 @@
             }
           },
           "source_url": "https://www.skoda-auto.co.in"
+        }
+      ],
+      "gallery": [
+        {
+          "image_id": "593dd64d6ac7ecf2",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/2021_%C5%A0koda_Slavia_1.5_TSI_Style_%28India%29_front_view.png/960px-2021_%C5%A0koda_Slavia_1.5_TSI_Style_%28India%29_front_view.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Skoda Slavia Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "799acf77e9e67fe4",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Skoda_Slavia_Side_view.jpg/960px-Skoda_Slavia_Side_view.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Skoda Slavia Side view",
+          "source": "wikimedia",
+          "verified": true
         }
       ]
     },
@@ -436,6 +464,16 @@
           },
           "source_url": "https://www.skoda-auto.co.in"
         }
+      ],
+      "gallery": [
+        {
+          "image_id": "349053dd796fcc9f",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/2021_%C5%A0koda_Kushaq_%28India%29_front_view.png/960px-2021_%C5%A0koda_Kushaq_%28India%29_front_view.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Skoda Kushaq Exterior",
+          "source": "brand_json",
+          "verified": true
+        }
       ]
     },
     {
@@ -534,6 +572,56 @@
             }
           },
           "source_url": "https://www.skoda-auto.co.in"
+        }
+      ],
+      "gallery": [
+        {
+          "image_id": "701e1fde112261cb",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/%C5%A0koda_Kodiaq_II_IMG_9825.jpg/960px-%C5%A0koda_Kodiaq_II_IMG_9825.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Skoda Kodiaq Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "afdb47cfcd494ad2",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Skoda_Kodiaq_2.0_TDI_4x4_Clever_%E2%80%93_h_30012021.jpg/960px-Skoda_Kodiaq_2.0_TDI_4x4_Clever_%E2%80%93_h_30012021.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Skoda Kodiaq 2.0 TDI 4x4 Clever – h 30012021",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "ecaab3fbf5c6a764",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Skoda_Kodiaq_RS_Facelift_Auto_Zuerich_2021_IMG_0187.jpg/960px-Skoda_Kodiaq_RS_Facelift_Auto_Zuerich_2021_IMG_0187.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Skoda Kodiaq RS Facelift Auto Zuerich 2021 IMG 0187",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "56f511569c9728f0",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Skoda_Kodiaq_RS_Facelift_Auto_Zuerich_2021_IMG_0191.jpg/960px-Skoda_Kodiaq_RS_Facelift_Auto_Zuerich_2021_IMG_0191.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Skoda Kodiaq RS Facelift Auto Zuerich 2021 IMG 0191",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "2d2ea137edb1f01f",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/2021_SKODA_Kodiaq_1.4_Ambition_silver_interior_view_in_Brunei.jpg/960px-2021_SKODA_Kodiaq_1.4_Ambition_silver_interior_view_in_Brunei.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "2021 SKODA Kodiaq 1.4 Ambition silver interior view in Brunei",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "18794ce632911c85",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/2018_Skoda_Kodiaq_Scout_TDi_SCR_4X4_2.0_Rear.jpg/960px-2018_Skoda_Kodiaq_Scout_TDi_SCR_4X4_2.0_Rear.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "2018 Skoda Kodiaq Scout TDi SCR 4X4 2.0 Rear",
+          "source": "wikimedia",
+          "verified": true
         }
       ]
     }

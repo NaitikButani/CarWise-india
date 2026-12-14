@@ -14,9 +14,10 @@ import json
 import re
 from pathlib import Path
 from typing import Any, Optional
-from fastapi import APIRouter, HTTPException
+from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel, Field
 
+from app.shared.auth import require_admin
 from app.shared.brand_loader import load_all_brand_cars, load_india_brands
 from app.shared.db import car_repo
 from app.shared.external_apis import fetch_wikipedia_car_image
@@ -35,7 +36,17 @@ from app.shared.models import (
     WheelsSpecs,
 )
 
-router = APIRouter(prefix="/api/admin", tags=["9. Admin Panel & Bulk Importer"])
+router = APIRouter(
+    prefix="/api/admin",
+    tags=["9. Admin Panel & Bulk Importer"],
+    dependencies=[Depends(require_admin)],
+)
+
+
+@router.post("/verify")
+def verify_admin_login() -> dict:
+    """Password check endpoint: succeeds only if X-Admin-Password matches backend ADMIN_PASSWORD."""
+    return {"authenticated": True}
 
 ROOT_DATA_DIR = Path(__file__).resolve().parents[3] / "data"
 INDIA_BRANDS_PATH = ROOT_DATA_DIR / "india_car_brands.json"
