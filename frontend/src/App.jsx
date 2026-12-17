@@ -14,7 +14,7 @@ import {
   Settings2, Share2, LayoutGrid, ListFilter
 } from "lucide-react";
 import { previewCars } from "./data/cars.js";
-import { getCars } from "./lib/api.js";
+import { getCars, getCarDetails } from "./lib/api.js";
 
 const money = value => value ? new Intl.NumberFormat("en-IN", { style: "currency", currency: "INR", maximumFractionDigits: 0 }).format(Number(value)) : "Price unavailable";
 const compactMoney = value => value ? new Intl.NumberFormat("en-IN", { notation: "compact", maximumFractionDigits: 1 }).format(Number(value)) : "—";
@@ -62,6 +62,16 @@ function CarCard({ car, index, saved, compared, onSave, onCompare, onDetails }) 
 }
 
 function DetailPanel({ car, onClose, onSave, saved, onCompare, compared }) {
+  const [details, setDetails] = useState(null);
+  const [detailsStatus, setDetailsStatus] = useState("loading");
+  useEffect(() => {
+    let cancelled = false;
+    setDetails(null);
+    setDetailsStatus("loading");
+    getCarDetails(car).then(value => { if (!cancelled) { setDetails(value); setDetailsStatus("loaded"); } })
+      .catch(() => { if (!cancelled) setDetailsStatus("unavailable"); });
+    return () => { cancelled = true; };
+  }, [car]);
   if (!car) return null;
   return <div className="overlay" role="presentation" onMouseDown={event => event.target === event.currentTarget && onClose()}>
     <section className="detail-panel" role="dialog" aria-modal="true" aria-label={car.brand + " " + car.model + " details"}>
@@ -75,6 +85,11 @@ function DetailPanel({ car, onClose, onSave, saved, onCompare, compared }) {
         <div><Gauge/><small>Mileage / range</small><b>{car.mileage || "Not listed"}</b></div>
         <div><CarFront/><small>Body type</small><b>{car.bodyType || "Not listed"}</b></div>
       </div>
+      {detailsStatus === "loading" && <p className="detail-loading">Loading detailed specifications…</p>}
+      {detailsStatus === "unavailable" && <p className="detail-loading">Additional specifications are not available for this preview record.</p>}
+      {details && Object.keys(details.specifications || {}).length > 0 && <section className="detail-data-section"><h3>Technical specifications</h3><div className="detail-data-grid">{Object.entries(details.specifications).map(([key, value]) => <div key={key}><small>{key.replace(/_/g, " ")}</small><b>{typeof value === "object" ? JSON.stringify(value) : String(value)}</b></div>)}</div></section>}
+      {details && Object.keys(details.features || {}).length > 0 && <section className="detail-data-section"><h3>Features</h3>{Object.entries(details.features).map(([group, values]) => <div className="feature-group" key={group}><b>{group.replace(/_/g, " ")}</b><p>{Array.isArray(values) ? values.join(" · ") : typeof values === "object" ? Object.entries(values).map(([key, value]) => `${key}: ${value}`).join(" · ") : String(values)}</p></div>)}</section>}
+      {details?.colours?.length > 0 && <section className="detail-data-section"><h3>Available colours</h3><div className="colour-list">{details.colours.map((colour, index) => <span key={index}><i style={{background: colour.hex || "#777"}}/>{colour.name || "Colour option"}</span>)}</div></section>}
       <div className="detail-note"><ShieldCheck size={18}/><p>CarWise displays catalogue information for discovery. Prices, specifications and availability can change by city, variant and date.</p></div>
       <div className="detail-actions"><button className="primary-action" onClick={() => onCompare(car)}><GitCompareArrows size={17}/>{compared ? "In comparison" : "Add to compare"}</button><button className="secondary-action" onClick={() => onSave(car)}><Heart size={17} fill={saved ? "currentColor" : "none"}/>{saved ? "Saved" : "Save car"}</button></div>
     </section>
