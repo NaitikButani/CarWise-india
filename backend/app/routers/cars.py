@@ -91,16 +91,29 @@ def list_normalized_catalogue(
         {"$lookup": {"from": "variants", "localField": "model_id", "foreignField": "model_id", "as": "variant_record"}},
         {"$unwind": "$variant_record"},
         {"$lookup": {"from": "prices", "localField": "variant_record.variant_id", "foreignField": "variant_id", "as": "price_records"}},
-        {"$lookup": {"from": "media", "localField": "model_id", "foreignField": "model_id", "as": "media_records"}},
+        # MongoDB does not promise lookup array order. Put the model's primary image first
+        # so the card never accidentally displays an unrelated gallery photo.
+        {"$lookup": {
+            "from": "media",
+            "localField": "model_id",
+            "foreignField": "model_id",
+            "pipeline": [
+                {"$addFields": {"_display_priority": {"$cond": [{"$eq": ["$category", "primary"]}, 0, 1]}}},
+                {"$sort": {"_display_priority": 1, "_id": 1}},
+            ],
+            "as": "media_records",
+        }},
         {"$addFields": {
             "brand_label": {"$ifNull": [
                 {"$arrayElemAt": ["$brand_record.name", 0]},
                 {"$ifNull": [{"$arrayElemAt": ["$brand_record.brand_name", 0]}, "Unknown brand"]},
             ]},
             "price_value": {"$ifNull": [{"$arrayElemAt": ["$price_records.amount", 0]}, "$price_min_inr"]},
+            # Prefer the image URL stored directly on this model; use its sorted primary
+            # media record only as a fallback, then the first available gallery image.
             "image_value": {"$ifNull": [
-                {"$arrayElemAt": ["$media_records.url", 0]},
                 "$image_url",
+                {"$arrayElemAt": ["$media_records.url", 0]},
             ]},
         }},
     ]
