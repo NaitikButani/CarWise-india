@@ -381,6 +381,9 @@ export default function BuyCarsSection() {
                           <p className="text-xs text-zinc-500 dark:text-zinc-400">
                             {car.variant} • {car.fuel_type} • {car.specs.transmission_type}
                           </p>
+                          <p className="mt-0.5 text-[11px] font-medium text-zinc-400 dark:text-zinc-500">
+                            MY {car.model_year || 2026} • {car.launch_date || car.availability_status || 'On Sale'} • {car.verification_status?.includes('Seed') ? 'Verify Live' : 'Verified'}
+                          </p>
                         </div>
                         <div className="text-right">
                           <p className="text-base font-extrabold text-red-600 dark:text-red-400">

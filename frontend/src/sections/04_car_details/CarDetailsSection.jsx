@@ -16,6 +16,7 @@ import { formatShortDate } from '../../shared/DisclaimerFooter';
 import { api } from '../../shared/api';
 import { useCompare } from '../../shared/CompareContext';
 import { formatINR, formatLakhs, formatSpec } from '../../shared/format';
+import CarFlowchartView from './CarFlowchartView';
 import PriceHistoryChart from './PriceHistoryChart';
 
 export default function CarDetailsSection() {
@@ -25,19 +26,23 @@ export default function CarDetailsSection() {
   const { city, cities, setCity, estimateOnRoad } = useCity();
   const [car, setCar] = useState(null);
   const [modelVariants, setModelVariants] = useState([]);
+  const [flowchart, setFlowchart] = useState(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
 
   useEffect(() => {
     setLoading(true);
     setError('');
+    setFlowchart(null);
     Promise.all([
       api.getCarDetails(carId),
       api.getModelVariants(carId).catch(() => []),
+      api.getCarFlowchart(carId).catch(() => null),
     ])
-      .then(([carData, variantsData]) => {
+      .then(([carData, variantsData, flowchartData]) => {
         setCar(carData);
         setModelVariants(variantsData);
+        setFlowchart(flowchartData);
       })
       .catch((err) => setError(err.message))
       .finally(() => setLoading(false));
@@ -60,8 +65,11 @@ export default function CarDetailsSection() {
   }
 
   const isCompared = selectedIds.includes(car.id);
-  const cityOnRoadEstimate = estimateOnRoad(car.ex_showroom_inr) || car.on_road_estimate_inr;
-  const onRoadChargesEstimate = Math.max(cityOnRoadEstimate - car.ex_showroom_inr, 0);
+  const hasPrice = Number(car.ex_showroom_inr) > 0;
+  const cityOnRoadEstimate = hasPrice
+    ? (estimateOnRoad(car.ex_showroom_inr) || car.on_road_estimate_inr)
+    : 0;
+  const onRoadChargesEstimate = hasPrice ? Math.max(cityOnRoadEstimate - car.ex_showroom_inr, 0) : 0;
   const priceUpdatedText = formatShortDate(car.price_updated_at);
   const recentDelta = car.recent_price_change_inr;
   const ds = car.detailed_specs || {};
@@ -114,7 +122,7 @@ export default function CarDetailsSection() {
         ['Screen & CarPlay', `${formatSpec(ds.infotainment?.screen_size)} (${formatSpec(ds.infotainment?.android_auto_apple_carplay)})`],
         ['Audio System', ds.infotainment?.speaker_count ? `${ds.infotainment.speaker_count} Speakers (${formatSpec(ds.infotainment.audio_brand)})` : 'N/A'],
         ['Tyre & Wheels', `${formatSpec(ds.wheels?.tyre_size)} (${formatSpec(ds.wheels?.wheel_type)})`],
-        ['NCAP Safety & ADAS', `${car.specs.ncap_rating}★ (${car.specs.ncap_body}) • ADAS: ${formatSpec(ds.safety?.adas_features)}`],
+        ['NCAP Safety & ADAS', `${car.specs.ncap_rating > 0 ? `${car.specs.ncap_rating}★ (${car.specs.ncap_body})` : 'N/A'} • ADAS: ${formatSpec(ds.safety?.adas_features)}`],
         ['Warranty & Service', `${formatSpec(ds.warranty?.warranty)} • ${formatSpec(ds.warranty?.service_interval)}`],
       ],
     },
@@ -143,8 +151,24 @@ export default function CarDetailsSection() {
           <div>
             <div className="flex flex-wrap gap-2">
               <span className="rounded-full bg-red-600/15 px-3 py-1 text-xs font-bold uppercase text-red-600 dark:text-red-400">
-                {car.body_type} • {car.fuel_type} • {car.seating} Seater
+                {car.body_type} • {car.fuel_type} • {car.seating > 0 ? `${car.seating} Seater` : 'Seating TBA'}
               </span>
+              {car.model_year && (
+                <span className="rounded-full bg-zinc-900 px-3 py-1 text-xs font-bold text-white dark:bg-zinc-100 dark:text-zinc-950">
+                  MY {car.model_year}
+                </span>
+              )}
+              {car.availability_status && (
+                <span
+                  className={`rounded-full px-3 py-1 text-xs font-bold ${
+                    car.availability_status === 'Upcoming'
+                      ? 'bg-amber-500/20 text-amber-700 dark:text-amber-300'
+                      : 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-300'
+                  }`}
+                >
+                  {car.availability_status}{car.launch_date ? ` • ${car.launch_date}` : ''}
+                </span>
+              )}
               {!car.sold_in_india && (
                 <span className="rounded-full bg-amber-500/20 px-3 py-1 text-xs font-bold text-amber-700 dark:text-amber-300">
                   Not sold in India – converted price
@@ -225,21 +249,21 @@ export default function CarDetailsSection() {
             </div>
 
             <div className="flex items-baseline justify-between">
-              <span className="text-sm text-zinc-600 dark:text-zinc-400">{car.price_label}</span>
+              <span className="text-sm text-zinc-600 dark:text-zinc-400">{car.price_label || 'Ex-Showroom Price'}</span>
               <span className="text-xl font-extrabold text-zinc-900 dark:text-white">
-                {formatINR(car.ex_showroom_inr)} ({formatLakhs(car.ex_showroom_inr)})
+                {hasPrice ? `${formatINR(car.ex_showroom_inr)} (${formatLakhs(car.ex_showroom_inr)})` : 'Price TBA'}
               </span>
             </div>
             <div className="mt-1 flex items-baseline justify-between text-xs text-zinc-500 dark:text-zinc-400">
               <span>Est. {city} RTO + Insurance + Charges</span>
-              <span>+ {formatINR(onRoadChargesEstimate)}</span>
+              <span>{hasPrice ? `+ ${formatINR(onRoadChargesEstimate)}` : 'TBA'}</span>
             </div>
             <div className="mt-2 flex items-baseline justify-between border-t border-zinc-200 pt-2 dark:border-zinc-800">
               <span className="text-sm font-semibold text-zinc-800 dark:text-zinc-200">
                 Estimated On-Road Price ({city})
               </span>
               <span className="text-lg font-extrabold text-red-600 dark:text-red-400">
-                {formatINR(cityOnRoadEstimate)} ({formatLakhs(cityOnRoadEstimate)})
+                {hasPrice ? `${formatINR(cityOnRoadEstimate)} (${formatLakhs(cityOnRoadEstimate)})` : 'Price TBA'}
               </span>
             </div>
             <p className="mt-2 text-[11px] text-zinc-500 dark:text-zinc-400">
@@ -269,6 +293,9 @@ export default function CarDetailsSection() {
           </div>
         </div>
       </div>
+
+      {/* Complete Car Flowchart Architecture View */}
+      <CarFlowchartView flowchart={flowchart} car={car} />
 
       {/* Ex-Showroom Price History Chart & 30-Day Tracker */}
       <PriceHistoryChart car={car} />

@@ -12,10 +12,12 @@ Exposes:
 
 from typing import Optional
 from fastapi import APIRouter, HTTPException, Query
+from app.shared.brand_loader import load_india_brands
 from app.shared.db import car_repo
 from app.shared.external_apis import fetch_wikipedia_car_image
-from app.shared.models import Car
+from app.shared.models import Car, TCORequest
 from app.sections.car_details.search_engine import filter_cars_by_search, suggest_brands_and_cars
+from app.sections.tco_calculator.algorithm import calculate_tco
 
 router = APIRouter(prefix="/api", tags=["4. Car Details & Catalog"])
 
@@ -49,8 +51,9 @@ def get_home_showcase() -> dict:
     if not on_sale:
         on_sale = dedupe_models([c for c in all_cars if c.catalog_status != "upcoming"])
     return {
-        "new_models": on_sale[:8],
-        "upcoming_cars": upcoming[:8],
+        "new_models": on_sale[:12],
+        "upcoming_cars": upcoming[:12],
+        "upcoming_launches": car_repo.get_upcoming_launches(),
     }
 
 
@@ -75,7 +78,7 @@ def list_cars(
     if search and search.strip():
         cars = filter_cars_by_search(cars, search)
     if max_budget is not None:
-        cars = [c for c in cars if c.ex_showroom_inr <= max_budget]
+        cars = [c for c in cars if 0 < c.ex_showroom_inr <= max_budget]
     cars = [c for c in cars if _fuel_matches(c.fuel_type, fuel_type)]
     if body_type and body_type != "Any":
         cars = [c for c in cars if c.body_type == body_type]
@@ -99,7 +102,7 @@ def list_cars(
         cars = [c for c in cars if c.has_dual_tone]
     if colour_family and colour_family != "Any":
         cars = [c for c in cars if colour_family in c.colour_families]
-    return sorted(cars, key=lambda c: c.ex_showroom_inr)
+    return sorted(cars, key=lambda c: (0 if c.ex_showroom_inr > 0 else 1, c.ex_showroom_inr))
 
 
 @router.get("/cars/suggest")
@@ -153,4 +156,95 @@ def get_model_variants(car_id: str) -> list[Car]:
         if (target_car.model_id and c.model_id == target_car.model_id)
         or (c.brand.lower() == target_car.brand.lower() and c.model.lower() == target_car.model.lower())
     ]
-    return sorted(siblings, key=lambda c: c.ex_showroom_inr)
+    return sorted(siblings, key=lambda c: (0 if c.ex_showroom_inr > 0 else 1, c.ex_showroom_inr))
+
+
+@router.get("/cars/{car_id}/flowchart")
+def get_car_flowchart_view(car_id: str) -> dict:
+    """
+    FLOWCHART PRESENTATION ENDPOINT
+    Returns one car variant strictly organized by the target Flowchart architecture:
+    `brands -> models -> [model_year, availability_status, launch_date, variants -> (...), galleries, official_sources]`
+    paired with `price_history`, `city_on_road_prices`, `fuel_prices`, `ownership_costs`,
+    `upcoming_launches`, and `data_verification_logs`.
+    """
+    car = car_repo.get_car_by_id(car_id)
+    if car is None:
+        raise HTTPException(status_code=404, detail=f"Car '{car_id}' not found.")
+
+    brands = load_india_brands()
+    brand_meta = next((b for b in brands if b.get("id") == car.brand_id), None) or {
+        "id": car.brand_id,
+        "name": car.brand,
+        "category": "india_market",
+    }
+
+    city_prices = car_repo.get_city_on_road_prices(car)
+    fuel_prices = car_repo.get_fuel_prices()
+    price_history = car_repo.get_price_history(car.id)
+    ownership_costs = calculate_tco(TCORequest(car_id=car.id), car=car) if car.ex_showroom_inr > 0 else None
+    brand_upcoming = [
+        u for u in car_repo.get_upcoming_launches() if u.brand.lower() == car.brand.lower()
+    ]
+    verif_logs = car_repo.get_verification_logs(brand=car.brand, model_id=car.model_id)
+
+    return {
+        "brands": brand_meta,
+        "models": {
+            "model_id": car.model_id,
+            "name": car.model,
+            "body_type": car.body_type,
+            "model_year": car.model_year,
+            "availability_status": car.availability_status,
+            "launch_date": car.launch_date,
+            "price_min_inr": car.price_min_inr,
+            "price_max_inr": car.price_max_inr,
+            "variants": {
+                "selected_variant_id": car.id,
+                "variant_name": car.variant,
+                "engine_motor": {
+                    "fuel_type": car.fuel_type,
+                    "engine": car.specs.engine,
+                    "displacement_cc": car.detailed_specs.performance.displacement_cc,
+                    "battery_kwh": car.specs.battery_kwh,
+                    "power_bhp": car.specs.power_bhp,
+                    "torque_nm": car.specs.torque_nm,
+                },
+                "transmission": {
+                    "transmission": car.specs.transmission,
+                    "transmission_type": car.specs.transmission_type,
+                },
+                "price": {
+                    "ex_showroom_inr": car.ex_showroom_inr,
+                    "price_label": car.price_label,
+                    "price_status": car.price_status,
+                    "price_updated_at": car.price_updated_at,
+                    "recent_price_change_inr": car.recent_price_change_inr,
+                    "recent_price_change_percent": car.recent_price_change_percent,
+                },
+                "specifications": car.detailed_specs,
+                "features": car.features_list,
+                "compatible_colours": car.available_colours or car.colours,
+            },
+            "galleries": car.gallery,
+            "official_sources": car.official_sources,
+        },
+        "price_history": price_history,
+        "city_on_road_prices": city_prices,
+        "fuel_prices": fuel_prices,
+        "ownership_costs": ownership_costs,
+        "upcoming_launches": brand_upcoming,
+        "data_verification_logs": verif_logs,
+    }
+
+
+@router.get("/upcoming-launches")
+def list_upcoming_launches() -> list[dict]:
+    """Return all Upcoming / Watchlist models separating confirmed launches from reported estimates."""
+    return [u.model_dump() for u in car_repo.get_upcoming_launches()]
+
+
+@router.get("/verification-logs")
+def list_verification_logs(brand: Optional[str] = Query(default=None)) -> list[dict]:
+    """Return `data_verification_logs` audit entries across all models."""
+    return [v.model_dump() for v in car_repo.get_verification_logs(brand=brand)]

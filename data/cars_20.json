@@ -1,39 +1,63 @@
 {
   "brand_id": 20,
-  "brand": "Mini",
+  "brand": "MINI",
+  "model_year": 2026,
+  "data_collected_on": "2026-12-17",
   "models": [
     {
-      "id": "mini-cooper-s",
-      "name": "Cooper S",
+      "id": "mini-cooper-3-door",
+      "name": "Cooper 3-Door",
       "body_type": "Hatchback",
       "status": "on_sale",
-      "price_min": 4490000,
-      "price_max": 4490000,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Mini_Hatch_%28J01%29_Ditzingen_Mobil_IMG_9772_%28cropped%29.jpg/960px-Mini_Hatch_%28J01%29_Ditzingen_Mobil_IMG_9772_%28cropped%29.jpg",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 4445000,
+      "price_max": 5890000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/2021_MINI_Cooper_S_3-door_British_Racing_Green_interior_view_in_Brunei.jpg/960px-2021_MINI_Cooper_S_3-door_British_Racing_Green_interior_view_in_Brunei.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "galleries": [
+        {
+          "image_id": "855dcf3b24b9aac7",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/2021_MINI_Cooper_S_3-door_British_Racing_Green_interior_view_in_Brunei.jpg/960px-2021_MINI_Cooper_S_3-door_British_Racing_Green_interior_view_in_Brunei.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "2021 MINI Cooper S 3-door British Racing Green interior view in Brunei",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "381b6d823e654f3f",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/2018_Mini_Cooper_3-Door_Hatch_1.5_Interior.jpg/960px-2018_Mini_Cooper_3-Door_Hatch_1.5_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "2018 Mini Cooper 3-Door Hatch 1.5 Interior",
+          "source": "wikimedia",
+          "verified": true
+        }
+      ],
       "colours": [],
       "variants": [
         {
-          "variant_id": "mini-cooper-s",
-          "variant_name": "2.0L Turbo Essential / Classic",
+          "variant_id": "mini-cooper-3-door-base",
+          "variant_name": "Cooper S 3-Door (₹44.45L–₹58.90L)",
           "fuel_type": "Petrol",
-          "transmission": "7-Speed DCT",
-          "ex_showroom_price_inr": 4490000,
+          "transmission": "DCT",
+          "ex_showroom_price_inr": 4445000,
           "specs": {
             "engine_cc": null,
             "battery_kwh": null,
-            "power_bhp": 201.0,
-            "torque_nm": 300.0,
-            "claimed_mileage_kmpl": 14.8,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
             "claimed_range_km": null,
-            "seating_capacity": 4,
-            "boot_space_litres": 210,
-            "ground_clearance_mm": 140,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
             "tyre_size": ""
           },
           "features": {
             "safety": {
-              "airbags": 6,
-              "ncap_rating": "5.0★ (Reported / Estimated)",
+              "airbags": null,
+              "ncap_rating": "",
               "adas": null,
               "abs": null,
               "esc": null,
@@ -54,10 +78,99 @@
               "speaker_brand": ""
             }
           },
-          "source_url": ""
+          "source_url": "https://www.carwale.com/new-cars/"
+        },
+        {
+          "variant_id": "mini-cooper-3-door-top",
+          "variant_name": "Top Spec / Range High",
+          "fuel_type": "Petrol",
+          "transmission": "DCT",
+          "ex_showroom_price_inr": 5890000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
         }
       ],
-      "gallery": [
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        },
+        {
+          "source_id": "WEB",
+          "source_name": "CarWale",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Verified price range ₹4,445,000–₹5,890,000"
+        }
+      ],
+      "verification": {
+        "verification_status": "Price verified via CarWale; verify full trim sheet with OEM",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Workbook + CarWale",
+        "notes": "Engine/Motor: 2.0L TwinPower Turbo Petrol"
+      }
+    },
+    {
+      "id": "mini-cooper-s",
+      "name": "Cooper S",
+      "body_type": "Hatchback",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 4490000,
+      "price_max": 4490000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Mini_Hatch_%28J01%29_Ditzingen_Mobil_IMG_9772_%28cropped%29.jpg/960px-Mini_Hatch_%28J01%29_Ditzingen_Mobil_IMG_9772_%28cropped%29.jpg",
+      "galleries": [
         {
           "image_id": "bc9e5c032e26d266",
           "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Mini_Hatch_%28J01%29_Ditzingen_Mobil_IMG_9772_%28cropped%29.jpg/960px-Mini_Hatch_%28J01%29_Ditzingen_Mobil_IMG_9772_%28cropped%29.jpg",
@@ -122,7 +235,562 @@
           "source": "wikimedia",
           "verified": true
         }
-      ]
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "mini-cooper-s-2-0l-turbo-essential-classic",
+          "variant_name": "2.0L Turbo Essential / Classic",
+          "fuel_type": "Petrol",
+          "transmission": "7-Speed DCT",
+          "ex_showroom_price_inr": 4490000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 201.0,
+            "torque_nm": 300.0,
+            "claimed_mileage_kmpl": 14.8,
+            "claimed_range_km": null,
+            "seating_capacity": 4,
+            "boot_space_litres": 210,
+            "ground_clearance_mm": 140,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Reported / Estimated)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        }
+      ],
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
+    },
+    {
+      "id": "mini-cooper-convertible",
+      "name": "Cooper Convertible",
+      "body_type": "Convertible",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 5850000,
+      "price_max": 6150000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/D%C3%BClmen%2C_Dernekamp%2C_Mini_Hatch_Cooper_--_2018_--_1545-51.jpg/960px-D%C3%BClmen%2C_Dernekamp%2C_Mini_Hatch_Cooper_--_2018_--_1545-51.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "galleries": [
+        {
+          "image_id": "2266ad0089f33729",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/D%C3%BClmen%2C_Dernekamp%2C_Mini_Hatch_Cooper_--_2018_--_1545-51.jpg/960px-D%C3%BClmen%2C_Dernekamp%2C_Mini_Hatch_Cooper_--_2018_--_1545-51.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Dülmen, Dernekamp, Mini Hatch Cooper -- 2018 -- 1545-51",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "cbfffcf1d8a0a24a",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Mini_Cooper_%27Sidewalk%27_Convertible_-_Flickr_-_The_Car_Spy_%283%29.jpg/960px-Mini_Cooper_%27Sidewalk%27_Convertible_-_Flickr_-_The_Car_Spy_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Mini Cooper 'Sidewalk' Convertible - Flickr - The Car Spy (3)",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "ff033d752f317d92",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/2007-06-16_Austin_Mini_Cooper_%2804_-_Motor%29%2C_1293_cm%C2%B3%2C_Bj._1973.jpg/960px-2007-06-16_Austin_Mini_Cooper_%2804_-_Motor%29%2C_1293_cm%C2%B3%2C_Bj._1973.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2007-06-16 Austin Mini Cooper (04 - Motor), 1293 cm³, Bj. 1973",
+          "source": "wikimedia",
+          "verified": true
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "mini-cooper-convertible-base",
+          "variant_name": "Cooper S Convertible (₹58.50L–₹61.50L)",
+          "fuel_type": "Petrol",
+          "transmission": "DCT",
+          "ex_showroom_price_inr": 5850000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        },
+        {
+          "variant_id": "mini-cooper-convertible-top",
+          "variant_name": "Top Spec / Range High",
+          "fuel_type": "Petrol",
+          "transmission": "DCT",
+          "ex_showroom_price_inr": 6150000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        },
+        {
+          "source_id": "WEB",
+          "source_name": "CarWale",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Verified price range ₹5,850,000–₹6,150,000"
+        }
+      ],
+      "verification": {
+        "verification_status": "Price verified via CarWale; verify full trim sheet with OEM",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Workbook + CarWale",
+        "notes": "Engine/Motor: 2.0L TwinPower Turbo Petrol"
+      }
+    },
+    {
+      "id": "mini-countryman",
+      "name": "Countryman",
+      "body_type": "Crossover",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 5565000,
+      "price_max": 6740000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Mini_Countryman_%28U25%29_Auto_Zuerich_2023_1X7A1388.jpg/960px-Mini_Countryman_%28U25%29_Auto_Zuerich_2023_1X7A1388.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "galleries": [
+        {
+          "image_id": "e3a9f78090380128",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Mini_Countryman_%28U25%29_Auto_Zuerich_2023_1X7A1388.jpg/960px-Mini_Countryman_%28U25%29_Auto_Zuerich_2023_1X7A1388.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Mini Countryman (U25) Auto Zuerich 2023 1X7A1388",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "e78d80666cffcb29",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/2016_Mini_Countryman_%28R60_LCI%29_Cooper_hatchback_%282018-09-03%29_01.jpg/960px-2016_Mini_Countryman_%28R60_LCI%29_Cooper_hatchback_%282018-09-03%29_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2016 Mini Countryman (R60 LCI) Cooper hatchback (2018-09-03) 01",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "7772f343feae228f",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/2016_Mini_Countryman_%28R60_LCI%29_Cooper_hatchback_%282018-09-03%29_02.jpg/960px-2016_Mini_Countryman_%28R60_LCI%29_Cooper_hatchback_%282018-09-03%29_02.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2016 Mini Countryman (R60 LCI) Cooper hatchback (2018-09-03) 02",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "da1acdaa263be3f7",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/2018_Mini_Countryman_ALL4_1.5_Interior.jpg/960px-2018_Mini_Countryman_ALL4_1.5_Interior.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "2018 Mini Countryman ALL4 1.5 Interior",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "2fc74cce0076f851",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/BMW_MINI_COUNTRYMAN_E_%28U25%29_interior.jpg/960px-BMW_MINI_COUNTRYMAN_E_%28U25%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "BMW MINI COUNTRYMAN E (U25) interior",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "ce7d113eab6d822f",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/BMW_MINI_COUNTRYMAN_E_%28ZAA-42GA33%29_interior.jpg/960px-BMW_MINI_COUNTRYMAN_E_%28ZAA-42GA33%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "BMW MINI COUNTRYMAN E (ZAA-42GA33) interior",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "7c2e547d571de24a",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/2018_Mini_Countryman_Cooper_S_2.0_Rear.jpg/960px-2018_Mini_Countryman_Cooper_S_2.0_Rear.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "2018 Mini Countryman Cooper S 2.0 Rear",
+          "source": "wikimedia",
+          "verified": true
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "mini-countryman-base",
+          "variant_name": "Countryman Electric E / SE All4",
+          "fuel_type": "EV",
+          "transmission": "Single-Speed EV",
+          "ex_showroom_price_inr": 5565000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        },
+        {
+          "variant_id": "mini-countryman-top",
+          "variant_name": "Top Spec / Range High",
+          "fuel_type": "EV",
+          "transmission": "Single-Speed EV",
+          "ex_showroom_price_inr": 6740000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        },
+        {
+          "source_id": "WEB",
+          "source_name": "CarDekho / CarWale",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Verified price range ₹5,565,000–₹6,740,000"
+        }
+      ],
+      "verification": {
+        "verification_status": "Price verified via CarDekho / CarWale; verify full trim sheet with OEM",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Workbook + CarDekho / CarWale",
+        "notes": "Engine/Motor: 66.45 kWh Electric Motor"
+      }
+    },
+    {
+      "id": "mini-cooper-electric",
+      "name": "Cooper Electric",
+      "body_type": "Hatchback",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 5390000,
+      "price_max": 5390000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/2021_Mini_Hatch_%28F56%29_Electric_IMG_6080.jpg/960px-2021_Mini_Hatch_%28F56%29_Electric_IMG_6080.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "galleries": [
+        {
+          "image_id": "307d40e1858abf3e",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/2021_Mini_Hatch_%28F56%29_Electric_IMG_6080.jpg/960px-2021_Mini_Hatch_%28F56%29_Electric_IMG_6080.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2021 Mini Hatch (F56) Electric IMG 6080",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "8a798aeba165b058",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/2023_Mini_Electric_Convertible_Cooper_S.jpg/960px-2023_Mini_Electric_Convertible_Cooper_S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2023 Mini Electric Convertible Cooper S",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "34353acdc53f21f3",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Mini_Cabrio_%28F57%29_Electric_IAA_2023_1X7A0732.jpg/960px-Mini_Cabrio_%28F57%29_Electric_IAA_2023_1X7A0732.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Mini Cabrio (F57) Electric IAA 2023 1X7A0732",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "0f0a0955e94d6f1c",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/2025_Mini_Cooper_S_Electric_Favoured_interior.jpg/960px-2025_Mini_Cooper_S_Electric_Favoured_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "2025 Mini Cooper S Electric Favoured interior",
+          "source": "wikimedia",
+          "verified": true
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "mini-cooper-electric-base",
+          "variant_name": "Cooper SE Electric (₹53.90L+)",
+          "fuel_type": "EV",
+          "transmission": "Single-Speed EV",
+          "ex_showroom_price_inr": 5390000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        },
+        {
+          "source_id": "WEB",
+          "source_name": "CarWale",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Verified price range ₹5,390,000–₹5,390,000"
+        }
+      ],
+      "verification": {
+        "verification_status": "Price verified via CarWale; verify full trim sheet with OEM",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Workbook + CarWale",
+        "notes": "Engine/Motor: 54.2 kWh Electric Motor"
+      }
     }
   ]
 }

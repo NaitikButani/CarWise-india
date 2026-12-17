@@ -1,39 +1,150 @@
 {
   "brand_id": 23,
   "brand": "Land Rover",
+  "model_year": 2026,
+  "data_collected_on": "2026-12-17",
   "models": [
     {
-      "id": "land-rover-range-rover-evoque",
-      "name": "Range Rover Evoque",
+      "id": "land-rover-defender",
+      "name": "Defender",
       "body_type": "SUV",
       "status": "on_sale",
-      "price_min": 6790000,
-      "price_max": 6790000,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/2019_Land_Rover_Range_Rover_Evoque_R-Dynamic_2.0.jpg/960px-2019_Land_Rover_Range_Rover_Evoque_R-Dynamic_2.0.jpg",
-      "colours": [],
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 9900000,
+      "price_max": 26200000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/2015_Land_Rover_Defender_%28L316_MY15%29_90_3-door_wagon_%282015-10-24%29_01.jpg/960px-2015_Land_Rover_Defender_%28L316_MY15%29_90_3-door_wagon_%282015-10-24%29_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "galleries": [
+        {
+          "image_id": "65cb75ad9cf30c78",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/2015_Land_Rover_Defender_%28L316_MY15%29_90_3-door_wagon_%282015-10-24%29_01.jpg/960px-2015_Land_Rover_Defender_%28L316_MY15%29_90_3-door_wagon_%282015-10-24%29_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Land Rover Defender Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "8bef7439558e4a65",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/2020_Land_Rover_Defender_SE_D240_Automatic_2.0_Front.jpg/960px-2020_Land_Rover_Defender_SE_D240_Automatic_2.0_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2020 Land Rover Defender SE D240 Automatic 2.0 Front",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "b56c92f0e57bfc03",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Land_Rover_Defender_%28L316%29_Works_V8_Retro_Classics_2026_IMG_4923.jpg/960px-Land_Rover_Defender_%28L316%29_Works_V8_Retro_Classics_2026_IMG_4923.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Land Rover Defender (L316) Works V8 Retro Classics 2026 IMG 4923",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "5cb4d94e3cd424a6",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/2023_Land_Rover_Defender_interior.jpg/960px-2023_Land_Rover_Defender_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "2023 Land Rover Defender interior",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "3b4cae055579d724",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Land_Rover_Defender_2.8i_engine.jpg/960px-Land_Rover_Defender_2.8i_engine.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "Land Rover Defender 2.8i engine",
+          "source": "wikimedia",
+          "verified": true
+        }
+      ],
+      "colours": [
+        {
+          "colour_id": "lr-defender-fuji-white",
+          "name": "Fuji White",
+          "hex": "#F4F5F2",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "land-rover-defender-defender-110-p300",
+            "land-rover-defender-defender-110-d300-mhev",
+            "land-rover-defender-defender-110-v8"
+          ]
+        },
+        {
+          "colour_id": "lr-defender-santorini-black",
+          "name": "Santorini Black",
+          "hex": "#16181C",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "land-rover-defender-defender-110-p300",
+            "land-rover-defender-defender-110-d300-mhev",
+            "land-rover-defender-defender-110-v8"
+          ]
+        },
+        {
+          "colour_id": "lr-defender-eiger-grey",
+          "name": "Eiger Grey",
+          "hex": "#6D7278",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "land-rover-defender-defender-110-p300",
+            "land-rover-defender-defender-110-d300-mhev",
+            "land-rover-defender-defender-110-v8"
+          ]
+        },
+        {
+          "colour_id": "lr-defender-carpathian-matte",
+          "name": "Carpathian Grey Satin",
+          "hex": "#4C5157",
+          "finish": "satin",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "SV Bespoke",
+          "available_in_variants": [
+            "land-rover-defender-defender-110-v8"
+          ]
+        }
+      ],
       "variants": [
         {
-          "variant_id": "landrover-evoque-hybrid",
-          "variant_name": "Dynamic SE (Mild Hybrid)",
-          "fuel_type": "Mild Hybrid",
-          "transmission": "9-Speed Automatic AWD",
-          "ex_showroom_price_inr": 6790000,
+          "variant_id": "land-rover-defender-defender-110-p300",
+          "variant_name": "Defender 110 P300",
+          "fuel_type": "Petrol",
+          "transmission": "8-Speed AT",
+          "ex_showroom_price_inr": 9900000,
           "specs": {
             "engine_cc": null,
             "battery_kwh": null,
-            "power_bhp": 247.0,
-            "torque_nm": 365.0,
-            "claimed_mileage_kmpl": 11.5,
+            "power_bhp": 296.0,
+            "torque_nm": 400.0,
+            "claimed_mileage_kmpl": null,
             "claimed_range_km": null,
             "seating_capacity": 5,
-            "boot_space_litres": 591,
-            "ground_clearance_mm": 212,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
             "tyre_size": ""
           },
           "features": {
             "safety": {
-              "airbags": 7,
-              "ncap_rating": "5.0★ (Euro NCAP 5-Star)",
+              "airbags": null,
+              "ncap_rating": "",
               "adas": null,
               "abs": null,
               "esc": null,
@@ -54,10 +165,532 @@
               "speaker_brand": ""
             }
           },
-          "source_url": ""
+          "source_url": "https://www.landrover.in"
+        },
+        {
+          "variant_id": "land-rover-defender-defender-110-d300-mhev",
+          "variant_name": "Defender 110 D300 MHEV",
+          "fuel_type": "Diesel",
+          "transmission": "8-Speed AT",
+          "ex_showroom_price_inr": 12500000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 296.0,
+            "torque_nm": 650.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.landrover.in"
+        },
+        {
+          "variant_id": "land-rover-defender-defender-110-v8",
+          "variant_name": "Defender 110 V8",
+          "fuel_type": "Petrol",
+          "transmission": "8-Speed AT",
+          "ex_showroom_price_inr": 26200000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 518.0,
+            "torque_nm": 625.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.landrover.in"
         }
       ],
-      "gallery": [
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        }
+      ],
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
+    },
+    {
+      "id": "land-rover-discovery-sport",
+      "name": "Discovery Sport",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 6337000,
+      "price_max": 6337000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/2016_Land_Rover_Discovery_Sport_SE_Tech_T_2.0_Front.jpg/960px-2016_Land_Rover_Discovery_Sport_SE_Tech_T_2.0_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "galleries": [
+        {
+          "image_id": "c989d585c9fcdf67",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/2016_Land_Rover_Discovery_Sport_SE_Tech_T_2.0_Front.jpg/960px-2016_Land_Rover_Discovery_Sport_SE_Tech_T_2.0_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Land Rover Discovery Sport Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "73d45fa793de44f0",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/2019_Land_Rover_Discovery_Sport_R-Dynamic_SE_2.0_Front.jpg/960px-2019_Land_Rover_Discovery_Sport_R-Dynamic_SE_2.0_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2019 Land Rover Discovery Sport R-Dynamic SE 2.0 Front",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "067d8086d70c8428",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Land_Rover_Discovery_Sport_-_Interior_%2814916361129%29.jpg/960px-Land_Rover_Discovery_Sport_-_Interior_%2814916361129%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "Land Rover Discovery Sport - Interior (14916361129)",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "5b906cb95e808fff",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Land_Rover_Discovery_Sport_-_Interior_%2814916407768%29.jpg/960px-Land_Rover_Discovery_Sport_-_Interior_%2814916407768%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "Land Rover Discovery Sport - Interior (14916407768)",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "f8be329eb8678ddb",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/2016_Land_Rover_Discovery_Sport_SE_Tech_T_2.0_Rear.jpg/960px-2016_Land_Rover_Discovery_Sport_SE_Tech_T_2.0_Rear.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "2016 Land Rover Discovery Sport SE Tech T 2.0 Rear",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "eaa1a7b8a3304941",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/2019_Land_Rover_Discovery_Sport_R-Dynamic_SE_2.0_Rear.jpg/960px-2019_Land_Rover_Discovery_Sport_R-Dynamic_SE_2.0_Rear.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "2019 Land Rover Discovery Sport R-Dynamic SE 2.0 Rear",
+          "source": "wikimedia",
+          "verified": true
+        }
+      ],
+      "colours": [
+        {
+          "colour_id": "lr-discovery-sport-fuji-white",
+          "name": "Fuji White",
+          "hex": "#F4F5F2",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "land-rover-discovery-sport-dynamic-se-d200-diesel"
+          ]
+        },
+        {
+          "colour_id": "lr-discovery-sport-santorini-black",
+          "name": "Santorini Black",
+          "hex": "#16181C",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "land-rover-discovery-sport-dynamic-se-d200-diesel"
+          ]
+        },
+        {
+          "colour_id": "lr-discovery-sport-eiger-grey",
+          "name": "Eiger Grey",
+          "hex": "#6D7278",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "land-rover-discovery-sport-dynamic-se-d200-diesel"
+          ]
+        },
+        {
+          "colour_id": "lr-discovery-sport-carpathian-matte",
+          "name": "Carpathian Grey Satin",
+          "hex": "#4C5157",
+          "finish": "satin",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "SV Bespoke",
+          "available_in_variants": [
+            "land-rover-discovery-sport-dynamic-se-d200-diesel"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "land-rover-discovery-sport-dynamic-se-d200-diesel",
+          "variant_name": "Dynamic SE D200 Diesel",
+          "fuel_type": "Diesel",
+          "transmission": "9-Speed AT",
+          "ex_showroom_price_inr": 6337000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 201.0,
+            "torque_nm": 430.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 7,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.landrover.in"
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        }
+      ],
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
+    },
+    {
+      "id": "land-rover-discovery",
+      "name": "Discovery",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 12600000,
+      "price_max": 13900000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/1996_Land_Rover_Discovery_V8i_5-door_wagon_%282015-12-07%29_01.jpg/960px-1996_Land_Rover_Discovery_V8i_5-door_wagon_%282015-12-07%29_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "galleries": [
+        {
+          "image_id": "0c293d04c78741e5",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/1996_Land_Rover_Discovery_V8i_5-door_wagon_%282015-12-07%29_01.jpg/960px-1996_Land_Rover_Discovery_V8i_5-door_wagon_%282015-12-07%29_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "1996 Land Rover Discovery V8i 5-door wagon (2015-12-07) 01",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "f93876c78c34dcdc",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/1996_Land_Rover_Discovery_V8i_5-door_wagon_%282015-12-07%29_02.jpg/960px-1996_Land_Rover_Discovery_V8i_5-door_wagon_%282015-12-07%29_02.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "1996 Land Rover Discovery V8i 5-door wagon (2015-12-07) 02",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "d93aeb59e5a93e4b",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/2012_Land_Rover_Discovery_4_%28L319_MY12%29_TDV6_wagon_%282015-08-07%29_01.jpg/960px-2012_Land_Rover_Discovery_4_%28L319_MY12%29_TDV6_wagon_%282015-08-07%29_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2012 Land Rover Discovery 4 (L319 MY12) TDV6 wagon (2015-08-07) 01",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "5f8e80344d19032c",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/L462_Land_Rover_Discovery_Interior.jpg/960px-L462_Land_Rover_Discovery_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "L462 Land Rover Discovery Interior",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "1e9c6b714f234aec",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Land_Rover_Discovery_Sport_-_Interior_%2814916426390%29.jpg/960px-Land_Rover_Discovery_Sport_-_Interior_%2814916426390%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "Land Rover Discovery Sport - Interior (14916426390)",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "2f5e1ba6851e6080",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Land_Rover_Discovery_Sport_-_Interior_%2814916532357%29.jpg/960px-Land_Rover_Discovery_Sport_-_Interior_%2814916532357%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "Land Rover Discovery Sport - Interior (14916532357)",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "7d992ba94dfd830d",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/2017_Land_Rover_Discovery_HSE_TD6_Automatic_3.0_Rear.jpg/960px-2017_Land_Rover_Discovery_HSE_TD6_Automatic_3.0_Rear.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "2017 Land Rover Discovery HSE TD6 Automatic 3.0 Rear",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "059d50afcb69c35e",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/1992_Land_Rover_Discovery_tdi_3-door_%28Portugal%29%2C_rear_left.jpg/960px-1992_Land_Rover_Discovery_tdi_3-door_%28Portugal%29%2C_rear_left.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "1992 Land Rover Discovery tdi 3-door (Portugal), rear left",
+          "source": "wikimedia",
+          "verified": true
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "land-rover-discovery-base",
+          "variant_name": "Dynamic HSE (₹1.26Cr–₹1.39Cr)",
+          "fuel_type": "Diesel",
+          "transmission": "AT",
+          "ex_showroom_price_inr": 12600000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        },
+        {
+          "variant_id": "land-rover-discovery-top",
+          "variant_name": "Top Spec / Range High",
+          "fuel_type": "Diesel",
+          "transmission": "AT",
+          "ex_showroom_price_inr": 13900000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        },
+        {
+          "source_id": "WEB",
+          "source_name": "CarWale",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Verified price range ₹12,600,000–₹13,900,000"
+        }
+      ],
+      "verification": {
+        "verification_status": "Price verified via CarWale; verify full trim sheet with OEM",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Workbook + CarWale",
+        "notes": "Engine/Motor: 3.0L Ingenium Diesel/Petrol"
+      }
+    },
+    {
+      "id": "land-rover-range-rover-evoque",
+      "name": "Range Rover Evoque",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 6790000,
+      "price_max": 6790000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/2019_Land_Rover_Range_Rover_Evoque_R-Dynamic_2.0.jpg/960px-2019_Land_Rover_Range_Rover_Evoque_R-Dynamic_2.0.jpg",
+      "galleries": [
         {
           "image_id": "b1c1213c30976b1a",
           "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/2019_Land_Rover_Range_Rover_Evoque_R-Dynamic_2.0.jpg/960px-2019_Land_Rover_Range_Rover_Evoque_R-Dynamic_2.0.jpg",
@@ -130,97 +763,31 @@
           "source": "wikimedia",
           "verified": true
         }
-      ]
-    },
-    {
-      "id": "land-rover-discovery-sport",
-      "name": "Discovery Sport",
-      "body_type": "SUV",
-      "status": "on_sale",
-      "price_min": 6337000,
-      "price_max": 6337000,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/2016_Land_Rover_Discovery_Sport_SE_Tech_T_2.0_Front.jpg/960px-2016_Land_Rover_Discovery_Sport_SE_Tech_T_2.0_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "colours": [
-        {
-          "colour_id": "lr-discovery-sport-fuji-white",
-          "name": "Fuji White",
-          "hex": "#F4F5F2",
-          "finish": "solid",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "lr-discovery-sport-d200"
-          ]
-        },
-        {
-          "colour_id": "lr-discovery-sport-santorini-black",
-          "name": "Santorini Black",
-          "hex": "#16181C",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "lr-discovery-sport-d200"
-          ]
-        },
-        {
-          "colour_id": "lr-discovery-sport-eiger-grey",
-          "name": "Eiger Grey",
-          "hex": "#6D7278",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "lr-discovery-sport-d200"
-          ]
-        },
-        {
-          "colour_id": "lr-discovery-sport-carpathian-matte",
-          "name": "Carpathian Grey Satin",
-          "hex": "#4C5157",
-          "finish": "satin",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": null,
-          "special_program": "SV Bespoke",
-          "available_in_variants": [
-            "lr-discovery-sport-d200"
-          ]
-        }
       ],
+      "colours": [],
       "variants": [
         {
-          "variant_id": "lr-discovery-sport-d200",
-          "variant_name": "Dynamic SE D200 Diesel",
-          "fuel_type": "Diesel",
-          "transmission": "9-Speed AT",
-          "ex_showroom_price_inr": 6337000,
+          "variant_id": "land-rover-range-rover-evoque-dynamic-se-mild-hybrid",
+          "variant_name": "Dynamic SE (Mild Hybrid)",
+          "fuel_type": "Mild Hybrid",
+          "transmission": "9-Speed Automatic AWD",
+          "ex_showroom_price_inr": 6790000,
           "specs": {
             "engine_cc": null,
             "battery_kwh": null,
-            "power_bhp": 201.0,
-            "torque_nm": 430.0,
-            "claimed_mileage_kmpl": null,
+            "power_bhp": 247.0,
+            "torque_nm": 365.0,
+            "claimed_mileage_kmpl": 11.5,
             "claimed_range_km": null,
-            "seating_capacity": 7,
-            "boot_space_litres": null,
-            "ground_clearance_mm": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 591,
+            "ground_clearance_mm": 212,
             "tyre_size": ""
           },
           "features": {
             "safety": {
-              "airbags": null,
-              "ncap_rating": "",
+              "airbags": 7,
+              "ncap_rating": "5.0★ (Euro NCAP 5-Star)",
               "adas": null,
               "abs": null,
               "esc": null,
@@ -241,68 +808,90 @@
               "speaker_brand": ""
             }
           },
-          "source_url": "https://www.landrover.in"
+          "source_url": ""
         }
       ],
-      "gallery": [
+      "official_sources": [
         {
-          "image_id": "c989d585c9fcdf67",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/2016_Land_Rover_Discovery_Sport_SE_Tech_T_2.0_Front.jpg/960px-2016_Land_Rover_Discovery_Sport_SE_Tech_T_2.0_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "Land Rover Discovery Sport Exterior",
-          "source": "brand_json",
-          "verified": true
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
         },
         {
-          "image_id": "73d45fa793de44f0",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/2019_Land_Rover_Discovery_Sport_R-Dynamic_SE_2.0_Front.jpg/960px-2019_Land_Rover_Discovery_Sport_R-Dynamic_SE_2.0_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "2019 Land Rover Discovery Sport R-Dynamic SE 2.0 Front",
-          "source": "wikimedia",
-          "verified": true
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
         },
         {
-          "image_id": "067d8086d70c8428",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Land_Rover_Discovery_Sport_-_Interior_%2814916361129%29.jpg/960px-Land_Rover_Discovery_Sport_-_Interior_%2814916361129%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "interior",
-          "title": "Land Rover Discovery Sport - Interior (14916361129)",
-          "source": "wikimedia",
-          "verified": true
-        },
-        {
-          "image_id": "5b906cb95e808fff",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Land_Rover_Discovery_Sport_-_Interior_%2814916407768%29.jpg/960px-Land_Rover_Discovery_Sport_-_Interior_%2814916407768%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "interior",
-          "title": "Land Rover Discovery Sport - Interior (14916407768)",
-          "source": "wikimedia",
-          "verified": true
-        },
-        {
-          "image_id": "f8be329eb8678ddb",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/2016_Land_Rover_Discovery_Sport_SE_Tech_T_2.0_Rear.jpg/960px-2016_Land_Rover_Discovery_Sport_SE_Tech_T_2.0_Rear.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "details",
-          "title": "2016 Land Rover Discovery Sport SE Tech T 2.0 Rear",
-          "source": "wikimedia",
-          "verified": true
-        },
-        {
-          "image_id": "eaa1a7b8a3304941",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/2019_Land_Rover_Discovery_Sport_R-Dynamic_SE_2.0_Rear.jpg/960px-2019_Land_Rover_Discovery_Sport_R-Dynamic_SE_2.0_Rear.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "details",
-          "title": "2019 Land Rover Discovery Sport R-Dynamic SE 2.0 Rear",
-          "source": "wikimedia",
-          "verified": true
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
         }
-      ]
+      ],
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
     },
     {
       "id": "land-rover-range-rover-velar",
       "name": "Range Rover Velar",
       "body_type": "SUV",
       "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
       "price_min": 8750000,
       "price_max": 8850000,
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/2017_Land_Rover_Range_Rover_Velar_First_Edition_D3_3.0_Front.jpg/960px-2017_Land_Rover_Range_Rover_Velar_First_Edition_D3_3.0_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "galleries": [
+        {
+          "image_id": "19fa575d1c52367c",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/2017_Land_Rover_Range_Rover_Velar_First_Edition_D3_3.0_Front.jpg/960px-2017_Land_Rover_Range_Rover_Velar_First_Edition_D3_3.0_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Land Rover Range Rover Velar Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "e852d359d182d7fb",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Range_Rover_Velar_P400e_Auto_Zuerich_2021_IMG_0513.jpg/960px-Range_Rover_Velar_P400e_Auto_Zuerich_2021_IMG_0513.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Range Rover Velar P400e Auto Zuerich 2021 IMG 0513",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "1cea86176fa64967",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Range_Rover_Velar_P400e_Auto_Zuerich_2021_IMG_0514.jpg/960px-Range_Rover_Velar_P400e_Auto_Zuerich_2021_IMG_0514.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Range Rover Velar P400e Auto Zuerich 2021 IMG 0514",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "d20c679f7a6f767a",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/2018_Land_Rover_Range_Rover_Velar_D180_HSE_Interior.jpg/960px-2018_Land_Rover_Range_Rover_Velar_D180_HSE_Interior.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "2018 Land Rover Range Rover Velar D180 HSE Interior",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "23abd69288d5e03b",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/2017_Land_Rover_Range_Rover_Velar_First_Edition_D3_3.0_Rear.jpg/960px-2017_Land_Rover_Range_Rover_Velar_First_Edition_D3_3.0_Rear.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "2017 Land Rover Range Rover Velar First Edition D3 3.0 Rear",
+          "source": "wikimedia",
+          "verified": true
+        }
+      ],
       "colours": [
         {
           "colour_id": "lr-velar-fuji-white",
@@ -315,8 +904,8 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "lr-velar-d200",
-            "lr-velar-p250"
+            "land-rover-range-rover-velar-dynamic-hse-d200-diesel",
+            "land-rover-range-rover-velar-dynamic-hse-p250-petrol"
           ]
         },
         {
@@ -330,8 +919,8 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "lr-velar-d200",
-            "lr-velar-p250"
+            "land-rover-range-rover-velar-dynamic-hse-d200-diesel",
+            "land-rover-range-rover-velar-dynamic-hse-p250-petrol"
           ]
         },
         {
@@ -345,8 +934,8 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "lr-velar-d200",
-            "lr-velar-p250"
+            "land-rover-range-rover-velar-dynamic-hse-d200-diesel",
+            "land-rover-range-rover-velar-dynamic-hse-p250-petrol"
           ]
         },
         {
@@ -360,13 +949,13 @@
           "extra_cost_inr": null,
           "special_program": "SV Bespoke",
           "available_in_variants": [
-            "lr-velar-p250"
+            "land-rover-range-rover-velar-dynamic-hse-p250-petrol"
           ]
         }
       ],
       "variants": [
         {
-          "variant_id": "lr-velar-d200",
+          "variant_id": "land-rover-range-rover-velar-dynamic-hse-d200-diesel",
           "variant_name": "Dynamic HSE D200 Diesel",
           "fuel_type": "Diesel",
           "transmission": "8-Speed AT",
@@ -410,7 +999,7 @@
           "source_url": "https://www.landrover.in"
         },
         {
-          "variant_id": "lr-velar-p250",
+          "variant_id": "land-rover-range-rover-velar-dynamic-hse-p250-petrol",
           "variant_name": "Dynamic HSE P250 Petrol",
           "fuel_type": "Petrol",
           "transmission": "8-Speed AT",
@@ -454,458 +1043,46 @@
           "source_url": "https://www.landrover.in"
         }
       ],
-      "gallery": [
+      "official_sources": [
         {
-          "image_id": "19fa575d1c52367c",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/2017_Land_Rover_Range_Rover_Velar_First_Edition_D3_3.0_Front.jpg/960px-2017_Land_Rover_Range_Rover_Velar_First_Edition_D3_3.0_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "Land Rover Range Rover Velar Exterior",
-          "source": "brand_json",
-          "verified": true
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
         },
         {
-          "image_id": "e852d359d182d7fb",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Range_Rover_Velar_P400e_Auto_Zuerich_2021_IMG_0513.jpg/960px-Range_Rover_Velar_P400e_Auto_Zuerich_2021_IMG_0513.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "Range Rover Velar P400e Auto Zuerich 2021 IMG 0513",
-          "source": "wikimedia",
-          "verified": true
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
         },
         {
-          "image_id": "1cea86176fa64967",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Range_Rover_Velar_P400e_Auto_Zuerich_2021_IMG_0514.jpg/960px-Range_Rover_Velar_P400e_Auto_Zuerich_2021_IMG_0514.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "Range Rover Velar P400e Auto Zuerich 2021 IMG 0514",
-          "source": "wikimedia",
-          "verified": true
-        },
-        {
-          "image_id": "d20c679f7a6f767a",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/2018_Land_Rover_Range_Rover_Velar_D180_HSE_Interior.jpg/960px-2018_Land_Rover_Range_Rover_Velar_D180_HSE_Interior.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "interior",
-          "title": "2018 Land Rover Range Rover Velar D180 HSE Interior",
-          "source": "wikimedia",
-          "verified": true
-        },
-        {
-          "image_id": "23abd69288d5e03b",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/2017_Land_Rover_Range_Rover_Velar_First_Edition_D3_3.0_Rear.jpg/960px-2017_Land_Rover_Range_Rover_Velar_First_Edition_D3_3.0_Rear.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "details",
-          "title": "2017 Land Rover Range Rover Velar First Edition D3 3.0 Rear",
-          "source": "wikimedia",
-          "verified": true
-        }
-      ]
-    },
-    {
-      "id": "land-rover-defender",
-      "name": "Defender",
-      "body_type": "SUV",
-      "status": "on_sale",
-      "price_min": 9900000,
-      "price_max": 26200000,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/2015_Land_Rover_Defender_%28L316_MY15%29_90_3-door_wagon_%282015-10-24%29_01.jpg/960px-2015_Land_Rover_Defender_%28L316_MY15%29_90_3-door_wagon_%282015-10-24%29_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "colours": [
-        {
-          "colour_id": "lr-defender-fuji-white",
-          "name": "Fuji White",
-          "hex": "#F4F5F2",
-          "finish": "solid",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "lr-defender-110-p300",
-            "lr-defender-110-d300",
-            "lr-defender-v8"
-          ]
-        },
-        {
-          "colour_id": "lr-defender-santorini-black",
-          "name": "Santorini Black",
-          "hex": "#16181C",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "lr-defender-110-p300",
-            "lr-defender-110-d300",
-            "lr-defender-v8"
-          ]
-        },
-        {
-          "colour_id": "lr-defender-eiger-grey",
-          "name": "Eiger Grey",
-          "hex": "#6D7278",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "lr-defender-110-p300",
-            "lr-defender-110-d300",
-            "lr-defender-v8"
-          ]
-        },
-        {
-          "colour_id": "lr-defender-carpathian-matte",
-          "name": "Carpathian Grey Satin",
-          "hex": "#4C5157",
-          "finish": "satin",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": null,
-          "special_program": "SV Bespoke",
-          "available_in_variants": [
-            "lr-defender-v8"
-          ]
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
         }
       ],
-      "variants": [
-        {
-          "variant_id": "lr-defender-110-p300",
-          "variant_name": "Defender 110 P300",
-          "fuel_type": "Petrol",
-          "transmission": "8-Speed AT",
-          "ex_showroom_price_inr": 9900000,
-          "specs": {
-            "engine_cc": null,
-            "battery_kwh": null,
-            "power_bhp": 296.0,
-            "torque_nm": 400.0,
-            "claimed_mileage_kmpl": null,
-            "claimed_range_km": null,
-            "seating_capacity": 5,
-            "boot_space_litres": null,
-            "ground_clearance_mm": null,
-            "tyre_size": ""
-          },
-          "features": {
-            "safety": {
-              "airbags": null,
-              "ncap_rating": "",
-              "adas": null,
-              "abs": null,
-              "esc": null,
-              "camera": ""
-            },
-            "comfort": {
-              "ventilated_front_seats": null,
-              "ventilated_rear_seats": null,
-              "sunroof": "",
-              "climate_control": null,
-              "rear_ac_vents": null,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": null,
-              "speaker_count": null,
-              "speaker_brand": ""
-            }
-          },
-          "source_url": "https://www.landrover.in"
-        },
-        {
-          "variant_id": "lr-defender-110-d300",
-          "variant_name": "Defender 110 D300 MHEV",
-          "fuel_type": "Diesel",
-          "transmission": "8-Speed AT",
-          "ex_showroom_price_inr": 12500000,
-          "specs": {
-            "engine_cc": null,
-            "battery_kwh": null,
-            "power_bhp": 296.0,
-            "torque_nm": 650.0,
-            "claimed_mileage_kmpl": null,
-            "claimed_range_km": null,
-            "seating_capacity": 5,
-            "boot_space_litres": null,
-            "ground_clearance_mm": null,
-            "tyre_size": ""
-          },
-          "features": {
-            "safety": {
-              "airbags": null,
-              "ncap_rating": "",
-              "adas": null,
-              "abs": null,
-              "esc": null,
-              "camera": ""
-            },
-            "comfort": {
-              "ventilated_front_seats": null,
-              "ventilated_rear_seats": null,
-              "sunroof": "",
-              "climate_control": null,
-              "rear_ac_vents": null,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": null,
-              "speaker_count": null,
-              "speaker_brand": ""
-            }
-          },
-          "source_url": "https://www.landrover.in"
-        },
-        {
-          "variant_id": "lr-defender-v8",
-          "variant_name": "Defender 110 V8",
-          "fuel_type": "Petrol",
-          "transmission": "8-Speed AT",
-          "ex_showroom_price_inr": 26200000,
-          "specs": {
-            "engine_cc": null,
-            "battery_kwh": null,
-            "power_bhp": 518.0,
-            "torque_nm": 625.0,
-            "claimed_mileage_kmpl": null,
-            "claimed_range_km": null,
-            "seating_capacity": 5,
-            "boot_space_litres": null,
-            "ground_clearance_mm": null,
-            "tyre_size": ""
-          },
-          "features": {
-            "safety": {
-              "airbags": null,
-              "ncap_rating": "",
-              "adas": null,
-              "abs": null,
-              "esc": null,
-              "camera": ""
-            },
-            "comfort": {
-              "ventilated_front_seats": null,
-              "ventilated_rear_seats": null,
-              "sunroof": "",
-              "climate_control": null,
-              "rear_ac_vents": null,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": null,
-              "speaker_count": null,
-              "speaker_brand": ""
-            }
-          },
-          "source_url": "https://www.landrover.in"
-        }
-      ],
-      "gallery": [
-        {
-          "image_id": "65cb75ad9cf30c78",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/2015_Land_Rover_Defender_%28L316_MY15%29_90_3-door_wagon_%282015-10-24%29_01.jpg/960px-2015_Land_Rover_Defender_%28L316_MY15%29_90_3-door_wagon_%282015-10-24%29_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "Land Rover Defender Exterior",
-          "source": "brand_json",
-          "verified": true
-        },
-        {
-          "image_id": "8bef7439558e4a65",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/2020_Land_Rover_Defender_SE_D240_Automatic_2.0_Front.jpg/960px-2020_Land_Rover_Defender_SE_D240_Automatic_2.0_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "2020 Land Rover Defender SE D240 Automatic 2.0 Front",
-          "source": "wikimedia",
-          "verified": true
-        },
-        {
-          "image_id": "b56c92f0e57bfc03",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Land_Rover_Defender_%28L316%29_Works_V8_Retro_Classics_2026_IMG_4923.jpg/960px-Land_Rover_Defender_%28L316%29_Works_V8_Retro_Classics_2026_IMG_4923.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "Land Rover Defender (L316) Works V8 Retro Classics 2026 IMG 4923",
-          "source": "wikimedia",
-          "verified": true
-        },
-        {
-          "image_id": "5cb4d94e3cd424a6",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/2023_Land_Rover_Defender_interior.jpg/960px-2023_Land_Rover_Defender_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "interior",
-          "title": "2023 Land Rover Defender interior",
-          "source": "wikimedia",
-          "verified": true
-        },
-        {
-          "image_id": "3b4cae055579d724",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Land_Rover_Defender_2.8i_engine.jpg/960px-Land_Rover_Defender_2.8i_engine.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "details",
-          "title": "Land Rover Defender 2.8i engine",
-          "source": "wikimedia",
-          "verified": true
-        }
-      ]
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
     },
     {
       "id": "land-rover-range-rover-sport",
       "name": "Range Rover Sport",
       "body_type": "SUV",
       "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
       "price_min": 14300000,
       "price_max": 23500000,
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/2015_Land_Rover_Range_Rover_Sport_HSE_3.0_Front.jpg/960px-2015_Land_Rover_Range_Rover_Sport_HSE_3.0_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "colours": [
-        {
-          "colour_id": "lr-rr-sport-fuji-white",
-          "name": "Fuji White",
-          "hex": "#F4F5F2",
-          "finish": "solid",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "lr-rr-sport-d350",
-            "lr-rr-sport-sv"
-          ]
-        },
-        {
-          "colour_id": "lr-rr-sport-santorini-black",
-          "name": "Santorini Black",
-          "hex": "#16181C",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "lr-rr-sport-d350",
-            "lr-rr-sport-sv"
-          ]
-        },
-        {
-          "colour_id": "lr-rr-sport-eiger-grey",
-          "name": "Eiger Grey",
-          "hex": "#6D7278",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "lr-rr-sport-d350",
-            "lr-rr-sport-sv"
-          ]
-        },
-        {
-          "colour_id": "lr-rr-sport-carpathian-matte",
-          "name": "Carpathian Grey Satin",
-          "hex": "#4C5157",
-          "finish": "satin",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": null,
-          "special_program": "SV Bespoke",
-          "available_in_variants": [
-            "lr-rr-sport-sv"
-          ]
-        }
-      ],
-      "variants": [
-        {
-          "variant_id": "lr-rr-sport-d350",
-          "variant_name": "Dynamic SE D350 Diesel",
-          "fuel_type": "Diesel",
-          "transmission": "8-Speed AT",
-          "ex_showroom_price_inr": 14300000,
-          "specs": {
-            "engine_cc": null,
-            "battery_kwh": null,
-            "power_bhp": 346.0,
-            "torque_nm": 700.0,
-            "claimed_mileage_kmpl": null,
-            "claimed_range_km": null,
-            "seating_capacity": 5,
-            "boot_space_litres": null,
-            "ground_clearance_mm": null,
-            "tyre_size": ""
-          },
-          "features": {
-            "safety": {
-              "airbags": null,
-              "ncap_rating": "",
-              "adas": null,
-              "abs": null,
-              "esc": null,
-              "camera": ""
-            },
-            "comfort": {
-              "ventilated_front_seats": null,
-              "ventilated_rear_seats": null,
-              "sunroof": "",
-              "climate_control": null,
-              "rear_ac_vents": null,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": null,
-              "speaker_count": null,
-              "speaker_brand": ""
-            }
-          },
-          "source_url": "https://www.landrover.in"
-        },
-        {
-          "variant_id": "lr-rr-sport-sv",
-          "variant_name": "SV Edition V8 Petrol",
-          "fuel_type": "Petrol",
-          "transmission": "8-Speed AT",
-          "ex_showroom_price_inr": 23500000,
-          "specs": {
-            "engine_cc": null,
-            "battery_kwh": null,
-            "power_bhp": 626.0,
-            "torque_nm": 750.0,
-            "claimed_mileage_kmpl": null,
-            "claimed_range_km": null,
-            "seating_capacity": 5,
-            "boot_space_litres": null,
-            "ground_clearance_mm": null,
-            "tyre_size": ""
-          },
-          "features": {
-            "safety": {
-              "airbags": null,
-              "ncap_rating": "",
-              "adas": null,
-              "abs": null,
-              "esc": null,
-              "camera": ""
-            },
-            "comfort": {
-              "ventilated_front_seats": null,
-              "ventilated_rear_seats": null,
-              "sunroof": "",
-              "climate_control": null,
-              "rear_ac_vents": null,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": null,
-              "speaker_count": null,
-              "speaker_brand": ""
-            }
-          },
-          "source_url": "https://www.landrover.in"
-        }
-      ],
-      "gallery": [
+      "galleries": [
         {
           "image_id": "40a0283c4f0cbf57",
           "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/2015_Land_Rover_Range_Rover_Sport_HSE_3.0_Front.jpg/960px-2015_Land_Rover_Range_Rover_Sport_HSE_3.0_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -978,19 +1155,10 @@
           "source": "wikimedia",
           "verified": true
         }
-      ]
-    },
-    {
-      "id": "land-rover-range-rover",
-      "name": "Range Rover",
-      "body_type": "SUV",
-      "status": "on_sale",
-      "price_min": 24000000,
-      "price_max": 49000000,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/2022_Land_Rover_Range_Rover_SE_P440e_AWD_Automatic_3.0_Front.jpg/960px-2022_Land_Rover_Range_Rover_SE_P440e_AWD_Automatic_3.0_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      ],
       "colours": [
         {
-          "colour_id": "lr-range-rover-fuji-white",
+          "colour_id": "lr-rr-sport-fuji-white",
           "name": "Fuji White",
           "hex": "#F4F5F2",
           "finish": "solid",
@@ -1000,12 +1168,12 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "lr-rr-d350-lwb",
-            "lr-rr-sv-v8"
+            "land-rover-range-rover-sport-dynamic-se-d350-diesel",
+            "land-rover-range-rover-sport-sv-edition-v8-petrol"
           ]
         },
         {
-          "colour_id": "lr-range-rover-santorini-black",
+          "colour_id": "lr-rr-sport-santorini-black",
           "name": "Santorini Black",
           "hex": "#16181C",
           "finish": "metallic",
@@ -1015,12 +1183,12 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "lr-rr-d350-lwb",
-            "lr-rr-sv-v8"
+            "land-rover-range-rover-sport-dynamic-se-d350-diesel",
+            "land-rover-range-rover-sport-sv-edition-v8-petrol"
           ]
         },
         {
-          "colour_id": "lr-range-rover-eiger-grey",
+          "colour_id": "lr-rr-sport-eiger-grey",
           "name": "Eiger Grey",
           "hex": "#6D7278",
           "finish": "metallic",
@@ -1030,12 +1198,12 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "lr-rr-d350-lwb",
-            "lr-rr-sv-v8"
+            "land-rover-range-rover-sport-dynamic-se-d350-diesel",
+            "land-rover-range-rover-sport-sv-edition-v8-petrol"
           ]
         },
         {
-          "colour_id": "lr-range-rover-carpathian-matte",
+          "colour_id": "lr-rr-sport-carpathian-matte",
           "name": "Carpathian Grey Satin",
           "hex": "#4C5157",
           "finish": "satin",
@@ -1045,17 +1213,17 @@
           "extra_cost_inr": null,
           "special_program": "SV Bespoke",
           "available_in_variants": [
-            "lr-rr-sv-v8"
+            "land-rover-range-rover-sport-sv-edition-v8-petrol"
           ]
         }
       ],
       "variants": [
         {
-          "variant_id": "lr-rr-d350-lwb",
-          "variant_name": "Autobiography D350 LWB",
+          "variant_id": "land-rover-range-rover-sport-dynamic-se-d350-diesel",
+          "variant_name": "Dynamic SE D350 Diesel",
           "fuel_type": "Diesel",
           "transmission": "8-Speed AT",
-          "ex_showroom_price_inr": 24000000,
+          "ex_showroom_price_inr": 14300000,
           "specs": {
             "engine_cc": null,
             "battery_kwh": null,
@@ -1095,15 +1263,15 @@
           "source_url": "https://www.landrover.in"
         },
         {
-          "variant_id": "lr-rr-sv-v8",
-          "variant_name": "SV LWB V8 Petrol",
+          "variant_id": "land-rover-range-rover-sport-sv-edition-v8-petrol",
+          "variant_name": "SV Edition V8 Petrol",
           "fuel_type": "Petrol",
           "transmission": "8-Speed AT",
-          "ex_showroom_price_inr": 49000000,
+          "ex_showroom_price_inr": 23500000,
           "specs": {
             "engine_cc": null,
             "battery_kwh": null,
-            "power_bhp": 606.0,
+            "power_bhp": 626.0,
             "torque_nm": 750.0,
             "claimed_mileage_kmpl": null,
             "claimed_range_km": null,
@@ -1139,7 +1307,46 @@
           "source_url": "https://www.landrover.in"
         }
       ],
-      "gallery": [
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        }
+      ],
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
+    },
+    {
+      "id": "land-rover-range-rover",
+      "name": "Range Rover",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 24000000,
+      "price_max": 49000000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/2022_Land_Rover_Range_Rover_SE_P440e_AWD_Automatic_3.0_Front.jpg/960px-2022_Land_Rover_Range_Rover_SE_P440e_AWD_Automatic_3.0_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "galleries": [
         {
           "image_id": "712676ad84dd3cc2",
           "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/2022_Land_Rover_Range_Rover_SE_P440e_AWD_Automatic_3.0_Front.jpg/960px-2022_Land_Rover_Range_Rover_SE_P440e_AWD_Automatic_3.0_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -1188,7 +1395,336 @@
           "source": "wikimedia",
           "verified": true
         }
-      ]
+      ],
+      "colours": [
+        {
+          "colour_id": "lr-range-rover-fuji-white",
+          "name": "Fuji White",
+          "hex": "#F4F5F2",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "land-rover-range-rover-autobiography-d350-lwb",
+            "land-rover-range-rover-sv-lwb-v8-petrol"
+          ]
+        },
+        {
+          "colour_id": "lr-range-rover-santorini-black",
+          "name": "Santorini Black",
+          "hex": "#16181C",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "land-rover-range-rover-autobiography-d350-lwb",
+            "land-rover-range-rover-sv-lwb-v8-petrol"
+          ]
+        },
+        {
+          "colour_id": "lr-range-rover-eiger-grey",
+          "name": "Eiger Grey",
+          "hex": "#6D7278",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "land-rover-range-rover-autobiography-d350-lwb",
+            "land-rover-range-rover-sv-lwb-v8-petrol"
+          ]
+        },
+        {
+          "colour_id": "lr-range-rover-carpathian-matte",
+          "name": "Carpathian Grey Satin",
+          "hex": "#4C5157",
+          "finish": "satin",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "SV Bespoke",
+          "available_in_variants": [
+            "land-rover-range-rover-sv-lwb-v8-petrol"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "land-rover-range-rover-autobiography-d350-lwb",
+          "variant_name": "Autobiography D350 LWB",
+          "fuel_type": "Diesel",
+          "transmission": "8-Speed AT",
+          "ex_showroom_price_inr": 24000000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 346.0,
+            "torque_nm": 700.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.landrover.in"
+        },
+        {
+          "variant_id": "land-rover-range-rover-sv-lwb-v8-petrol",
+          "variant_name": "SV LWB V8 Petrol",
+          "fuel_type": "Petrol",
+          "transmission": "8-Speed AT",
+          "ex_showroom_price_inr": 49000000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 606.0,
+            "torque_nm": 750.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.landrover.in"
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        }
+      ],
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
+    },
+    {
+      "id": "land-rover-range-rover-electric",
+      "name": "Range Rover Electric",
+      "body_type": "SUV",
+      "status": "upcoming",
+      "model_year": 2027,
+      "availability_status": "Confirmed Launch Window (H2 2027)",
+      "launch_date": "H2 2027",
+      "launch_note": "Confirmed Launch Window",
+      "price_status": "tba_seed",
+      "price_min": 0,
+      "price_max": 0,
+      "image_url": "",
+      "galleries": [],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "land-rover-range-rover-electric-expected",
+          "variant_name": "H2 2027 (Confirmed Launch Window)",
+          "fuel_type": "EV",
+          "transmission": "Single-Speed EV",
+          "ex_showroom_price_inr": 0,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://thatsmyev.com/blogs/upcoming-electric-cars-india-2027-launch-dates-confirmed"
+        }
+      ],
+      "official_sources": [
+        {
+          "source_id": "UPCOMING",
+          "source_name": "Manufacturer-confirmed window reported",
+          "url": "https://thatsmyev.com/blogs/upcoming-electric-cars-india-2027-launch-dates-confirmed",
+          "notes": "JLR India has indicated second-half 2027 arrival."
+        }
+      ],
+      "verification": {
+        "verification_status": "Manufacturer-confirmed window reported",
+        "last_checked": "2026-12-17",
+        "discovery_source": "https://thatsmyev.com/blogs/upcoming-electric-cars-india-2027-launch-dates-confirmed",
+        "notes": "JLR India has indicated second-half 2027 arrival."
+      }
+    },
+    {
+      "id": "land-rover-range-rover-sport-electric",
+      "name": "Range Rover Sport Electric",
+      "body_type": "SUV",
+      "status": "upcoming",
+      "model_year": 2027,
+      "availability_status": "Confirmed Launch Window (H2 2027)",
+      "launch_date": "H2 2027",
+      "launch_note": "Confirmed Launch Window",
+      "price_status": "tba_seed",
+      "price_min": 0,
+      "price_max": 0,
+      "image_url": "",
+      "galleries": [],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "land-rover-range-rover-sport-electric-expected",
+          "variant_name": "H2 2027 (Confirmed Launch Window)",
+          "fuel_type": "EV",
+          "transmission": "Single-Speed EV",
+          "ex_showroom_price_inr": 0,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://thatsmyev.com/blogs/upcoming-electric-cars-india-2027-launch-dates-confirmed"
+        }
+      ],
+      "official_sources": [
+        {
+          "source_id": "UPCOMING",
+          "source_name": "Manufacturer-confirmed window reported",
+          "url": "https://thatsmyev.com/blogs/upcoming-electric-cars-india-2027-launch-dates-confirmed",
+          "notes": "JLR India has indicated second-half 2027 arrival."
+        }
+      ],
+      "verification": {
+        "verification_status": "Manufacturer-confirmed window reported",
+        "last_checked": "2026-12-17",
+        "discovery_source": "https://thatsmyev.com/blogs/upcoming-electric-cars-india-2027-launch-dates-confirmed",
+        "notes": "JLR India has indicated second-half 2027 arrival."
+      }
     }
   ]
 }

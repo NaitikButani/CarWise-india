@@ -1,19 +1,59 @@
 {
   "brand_id": 8,
   "brand": "Honda",
+  "model_year": 2026,
+  "data_collected_on": "2026-12-17",
   "models": [
     {
       "id": "honda-amaze",
       "name": "Amaze",
       "body_type": "Sedan",
       "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
       "price_min": 799000,
       "price_max": 1090000,
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Honda_Amaze_%28front%29.png/960px-Honda_Amaze_%28front%29.png",
+      "galleries": [
+        {
+          "image_id": "0d9cfa7c281a5b01",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Honda_Amaze_%28front%29.png/960px-Honda_Amaze_%28front%29.png",
+          "category": "exterior",
+          "title": "Honda Amaze Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "3eeb81287ee1abaf",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/2024_Honda_Amaze_ZX.png/960px-2024_Honda_Amaze_ZX.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2024 Honda Amaze ZX",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "69978658569567d7",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Honda_Amaze_2018_%28front%29_in_Uttar_Pradesh.jpg/960px-Honda_Amaze_2018_%28front%29_in_Uttar_Pradesh.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Honda Amaze 2018 (front) in Uttar Pradesh",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "6c1219dfffa9b5b6",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Honda_Amaze_2018_%28rear%29_in_Uttar_Pradesh.jpg/960px-Honda_Amaze_2018_%28rear%29_in_Uttar_Pradesh.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "Honda Amaze 2018 (rear) in Uttar Pradesh",
+          "source": "wikimedia",
+          "verified": true
+        }
+      ],
       "colours": [],
       "variants": [
         {
-          "variant_id": "honda-amaze-petrol",
+          "variant_id": "honda-amaze-vx-cvt",
           "variant_name": "VX CVT",
           "fuel_type": "Petrol",
           "transmission": "5-Speed Manual / Smooth CVT",
@@ -145,53 +185,253 @@
           "source_url": ""
         }
       ],
-      "gallery": [
+      "official_sources": [
         {
-          "image_id": "0d9cfa7c281a5b01",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Honda_Amaze_%28front%29.png/960px-Honda_Amaze_%28front%29.png",
-          "category": "exterior",
-          "title": "Honda Amaze Exterior",
-          "source": "brand_json",
-          "verified": true
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
         },
         {
-          "image_id": "3eeb81287ee1abaf",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/2024_Honda_Amaze_ZX.png/960px-2024_Honda_Amaze_ZX.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        }
+      ],
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
+    },
+    {
+      "id": "honda-city",
+      "name": "City",
+      "body_type": "Sedan",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 1200000,
+      "price_max": 2136000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/2020_Honda_City_e_HEV_RS_front_view_%28Malaysia%29_02.png/960px-2020_Honda_City_e_HEV_RS_front_view_%28Malaysia%29_02.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "galleries": [
+        {
+          "image_id": "ed0c78d015a94179",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/2020_Honda_City_e_HEV_RS_front_view_%28Malaysia%29_02.png/960px-2020_Honda_City_e_HEV_RS_front_view_%28Malaysia%29_02.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
           "category": "exterior",
-          "title": "2024 Honda Amaze ZX",
+          "title": "2020 Honda City e HEV RS front view (Malaysia) 02",
           "source": "wikimedia",
           "verified": true
         },
         {
-          "image_id": "69978658569567d7",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Honda_Amaze_2018_%28front%29_in_Uttar_Pradesh.jpg/960px-Honda_Amaze_2018_%28front%29_in_Uttar_Pradesh.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "image_id": "6eeda9dd54211ad1",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/2022_Honda_City_1.5_GN2_%2820220317%29_01.jpg/960px-2022_Honda_City_1.5_GN2_%2820220317%29_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
           "category": "exterior",
-          "title": "Honda Amaze 2018 (front) in Uttar Pradesh",
+          "title": "2022 Honda City 1.5 GN2 (20220317) 01",
           "source": "wikimedia",
           "verified": true
         },
         {
-          "image_id": "6c1219dfffa9b5b6",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Honda_Amaze_2018_%28rear%29_in_Uttar_Pradesh.jpg/960px-Honda_Amaze_2018_%28rear%29_in_Uttar_Pradesh.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "image_id": "49a77bd1c5bbabad",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/2025_Honda_City_Hatchback_1.5_RS_Facelift_taken_in_Paris_Van_Java_05.jpg/960px-2025_Honda_City_Hatchback_1.5_RS_Facelift_taken_in_Paris_Van_Java_05.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2025 Honda City Hatchback 1.5 RS Facelift taken in Paris Van Java 05",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "02092621b4b20452",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/2020_Honda_City_V_interior_%28Malaysia%29_02.png/960px-2020_Honda_City_V_interior_%28Malaysia%29_02.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "2020 Honda City V interior (Malaysia) 02",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "3b92ce27ca205c48",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/2020_Honda_City_e_HEV_RS_rear_view_%28Malaysia%29_01.png/960px-2020_Honda_City_e_HEV_RS_rear_view_%28Malaysia%29_01.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
           "category": "details",
-          "title": "Honda Amaze 2018 (rear) in Uttar Pradesh",
+          "title": "2020 Honda City e HEV RS rear view (Malaysia) 01",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "3d3cd442ef74e1c1",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/2026_Honda_City_Hatchback_e-HEV_SV_%28Rear%29.jpg/960px-2026_Honda_City_Hatchback_e-HEV_SV_%28Rear%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "2026 Honda City Hatchback e-HEV SV (Rear)",
           "source": "wikimedia",
           "verified": true
         }
-      ]
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "honda-city-base",
+          "variant_name": "SV Petrol MT (Lineup ₹12.00L–₹21.36L)",
+          "fuel_type": "Petrol",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 1200000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        },
+        {
+          "variant_id": "honda-city-top",
+          "variant_name": "Top Spec / Range High",
+          "fuel_type": "Petrol",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 2136000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        },
+        {
+          "source_id": "WEB",
+          "source_name": "CarDekho",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Verified price range ₹1,200,000–₹2,136,000"
+        }
+      ],
+      "verification": {
+        "verification_status": "Price verified via CarDekho; verify full trim sheet with OEM",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Workbook + CarDekho",
+        "notes": "Engine/Motor: 1.5L i-VTEC Petrol / e:HEV Hybrid"
+      }
     },
     {
       "id": "honda-city-e-hev",
       "name": "City e:HEV",
       "body_type": "Sedan",
       "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
       "price_min": 1182000,
       "price_max": 1900000,
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Honda_City_1.5_i-VTEC_V_%28VIII%2C_Facelift%29_%E2%80%93_f_22032025.jpg/960px-Honda_City_1.5_i-VTEC_V_%28VIII%2C_Facelift%29_%E2%80%93_f_22032025.jpg",
+      "galleries": [
+        {
+          "image_id": "9de10d345e2f2a87",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Honda_City_1.5_i-VTEC_V_%28VIII%2C_Facelift%29_%E2%80%93_f_22032025.jpg/960px-Honda_City_1.5_i-VTEC_V_%28VIII%2C_Facelift%29_%E2%80%93_f_22032025.jpg",
+          "category": "exterior",
+          "title": "Honda City e:HEV Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "1c3095cef4d99345",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/2020_Honda_City_e_HEV_RS_interior_%28Malaysia%29.png/960px-2020_Honda_City_e_HEV_RS_interior_%28Malaysia%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "2020 Honda City e HEV RS interior (Malaysia)",
+          "source": "wikimedia",
+          "verified": true
+        }
+      ],
       "colours": [],
       "variants": [
         {
-          "variant_id": "honda-city-ehev",
+          "variant_id": "honda-city-e-hev-v-zx-strong-hybrid",
           "variant_name": "V / ZX Strong Hybrid",
           "fuel_type": "Strong Hybrid",
           "transmission": "e-CVT Automatic",
@@ -235,7 +475,7 @@
           "source_url": ""
         },
         {
-          "variant_id": "honda-city-v-i-vtec-petrol-mt",
+          "variant_id": "honda-city-e-hev-v-i-vtec-petrol-mt",
           "variant_name": "V i-VTEC Petrol MT",
           "fuel_type": "Petrol",
           "transmission": "6-Speed Manual",
@@ -279,7 +519,7 @@
           "source_url": ""
         },
         {
-          "variant_id": "honda-city-zx-i-vtec-cvt",
+          "variant_id": "honda-city-e-hev-zx-i-vtec-cvt",
           "variant_name": "ZX i-VTEC CVT",
           "fuel_type": "Petrol",
           "transmission": "7-Step CVT Automatic",
@@ -323,33 +563,55 @@
           "source_url": ""
         }
       ],
-      "gallery": [
+      "official_sources": [
         {
-          "image_id": "9de10d345e2f2a87",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Honda_City_1.5_i-VTEC_V_%28VIII%2C_Facelift%29_%E2%80%93_f_22032025.jpg/960px-Honda_City_1.5_i-VTEC_V_%28VIII%2C_Facelift%29_%E2%80%93_f_22032025.jpg",
-          "category": "exterior",
-          "title": "Honda City e:HEV Exterior",
-          "source": "brand_json",
-          "verified": true
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
         },
         {
-          "image_id": "1c3095cef4d99345",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/2020_Honda_City_e_HEV_RS_interior_%28Malaysia%29.png/960px-2020_Honda_City_e_HEV_RS_interior_%28Malaysia%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "interior",
-          "title": "2020 Honda City e HEV RS interior (Malaysia)",
-          "source": "wikimedia",
-          "verified": true
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
         }
-      ]
+      ],
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
     },
     {
       "id": "honda-elevate",
       "name": "Elevate",
       "body_type": "Compact SUV",
       "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
       "price_min": 1180000,
       "price_max": 1840000,
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/2026_Honda_WR-V_Prestige_%28Colombia%29_front_view.jpg/960px-2026_Honda_WR-V_Prestige_%28Colombia%29_front_view.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "galleries": [
+        {
+          "image_id": "a259f4b69e1c7002",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/2026_Honda_WR-V_Prestige_%28Colombia%29_front_view.jpg/960px-2026_Honda_WR-V_Prestige_%28Colombia%29_front_view.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Honda Elevate Exterior",
+          "source": "brand_json",
+          "verified": true
+        }
+      ],
       "colours": [
         {
           "colour_id": "elevate-platinum-white",
@@ -362,9 +624,9 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "honda-elevate-sv",
-            "honda-elevate-vx-cvt",
-            "honda-elevate-zx-black"
+            "honda-elevate-sv-petrol-mt",
+            "honda-elevate-vx-petrol-cvt",
+            "honda-elevate-zx-plus-black-edition-cvt"
           ]
         },
         {
@@ -378,8 +640,8 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "honda-elevate-sv",
-            "honda-elevate-vx-cvt"
+            "honda-elevate-sv-petrol-mt",
+            "honda-elevate-vx-petrol-cvt"
           ]
         },
         {
@@ -393,13 +655,13 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "honda-elevate-zx-black"
+            "honda-elevate-zx-plus-black-edition-cvt"
           ]
         }
       ],
       "variants": [
         {
-          "variant_id": "honda-elevate-sv",
+          "variant_id": "honda-elevate-sv-petrol-mt",
           "variant_name": "SV Petrol MT",
           "fuel_type": "Petrol",
           "transmission": "Manual",
@@ -443,7 +705,7 @@
           "source_url": "https://www.hondacarindia.com"
         },
         {
-          "variant_id": "honda-elevate-vx-cvt",
+          "variant_id": "honda-elevate-vx-petrol-cvt",
           "variant_name": "VX Petrol CVT",
           "fuel_type": "Petrol",
           "transmission": "CVT",
@@ -487,7 +749,7 @@
           "source_url": "https://www.hondacarindia.com"
         },
         {
-          "variant_id": "honda-elevate-zx-black",
+          "variant_id": "honda-elevate-zx-plus-black-edition-cvt",
           "variant_name": "ZX+ Black Edition CVT",
           "fuel_type": "Petrol",
           "transmission": "CVT",
@@ -531,16 +793,178 @@
           "source_url": "https://www.hondacarindia.com"
         }
       ],
-      "gallery": [
+      "official_sources": [
         {
-          "image_id": "a259f4b69e1c7002",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/2026_Honda_WR-V_Prestige_%28Colombia%29_front_view.jpg/960px-2026_Honda_WR-V_Prestige_%28Colombia%29_front_view.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "Honda Elevate Exterior",
-          "source": "brand_json",
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        }
+      ],
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
+    },
+    {
+      "id": "honda-alpha",
+      "name": "Alpha",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 1899000,
+      "price_max": 2099000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/2020_AlphaTauri_AT01_Cockpit_View_Honda_RACING_Gallery.jpg/960px-2020_AlphaTauri_AT01_Cockpit_View_Honda_RACING_Gallery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "galleries": [
+        {
+          "image_id": "3a4953da227950a8",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/2020_AlphaTauri_AT01_Cockpit_View_Honda_RACING_Gallery.jpg/960px-2020_AlphaTauri_AT01_Cockpit_View_Honda_RACING_Gallery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "2020 AlphaTauri AT01 Cockpit View Honda RACING Gallery",
+          "source": "wikimedia",
           "verified": true
         }
-      ]
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "honda-alpha-base",
+          "variant_name": "Core 51.3 kWh EV (BaaS ₹10.89L)",
+          "fuel_type": "EV",
+          "transmission": "Single-Speed EV",
+          "ex_showroom_price_inr": 1899000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        },
+        {
+          "variant_id": "honda-alpha-top",
+          "variant_name": "Top Spec / Range High",
+          "fuel_type": "EV",
+          "transmission": "Single-Speed EV",
+          "ex_showroom_price_inr": 2099000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        },
+        {
+          "source_id": "WEB",
+          "source_name": "CarWale / Autocar India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Verified price range ₹1,899,000–₹2,099,000"
+        }
+      ],
+      "verification": {
+        "verification_status": "Price verified via CarWale / Autocar India; verify full trim sheet with OEM",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Workbook + CarWale / Autocar India",
+        "notes": "Engine/Motor: 51.3 kWh Electric Motor"
+      }
     }
   ]
 }

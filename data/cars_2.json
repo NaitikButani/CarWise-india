@@ -1,83 +1,46 @@
 {
   "brand_id": 2,
-  "brand": "Tata",
+  "brand": "Tata Motors",
+  "model_year": 2026,
+  "data_collected_on": "2026-12-17",
   "models": [
     {
-      "id": "tata-tiago-icng",
-      "name": "Tiago iCNG",
+      "id": "tata-motors-tiago",
+      "name": "Tiago",
       "body_type": "Hatchback",
       "status": "on_sale",
-      "price_min": 500000,
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 550000,
       "price_max": 875000,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/2022_Tata_Tiago_XZA%2B_front_20230512.jpg/960px-2022_Tata_Tiago_XZA%2B_front_20230512.jpg",
+      "image_url": "",
+      "galleries": [],
       "colours": [],
       "variants": [
         {
-          "variant_id": "tata-tiago-cng",
-          "variant_name": "XT / XZ+",
-          "fuel_type": "CNG",
-          "transmission": "5-Speed Manual / AMT",
-          "ex_showroom_price_inr": 699000,
-          "specs": {
-            "engine_cc": null,
-            "battery_kwh": null,
-            "power_bhp": 72.4,
-            "torque_nm": 95.0,
-            "claimed_mileage_kmpl": 26.5,
-            "claimed_range_km": null,
-            "seating_capacity": 5,
-            "boot_space_litres": 242,
-            "ground_clearance_mm": 168,
-            "tyre_size": ""
-          },
-          "features": {
-            "safety": {
-              "airbags": 2,
-              "ncap_rating": "4.0★ (Global NCAP)",
-              "adas": null,
-              "abs": null,
-              "esc": null,
-              "camera": ""
-            },
-            "comfort": {
-              "ventilated_front_seats": null,
-              "ventilated_rear_seats": null,
-              "sunroof": "",
-              "climate_control": null,
-              "rear_ac_vents": null,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": null,
-              "speaker_count": null,
-              "speaker_brand": ""
-            }
-          },
-          "source_url": ""
-        },
-        {
-          "variant_id": "tata-tiago-xe-petrol-mt",
-          "variant_name": "XE Petrol MT",
+          "variant_id": "tata-motors-tiago-base",
+          "variant_name": "XE / iCNG Lineup",
           "fuel_type": "Petrol",
-          "transmission": "5-Speed Manual",
-          "ex_showroom_price_inr": 500000,
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 550000,
           "specs": {
             "engine_cc": null,
             "battery_kwh": null,
-            "power_bhp": 84.8,
-            "torque_nm": 113.0,
-            "claimed_mileage_kmpl": 19.0,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
             "claimed_range_km": null,
             "seating_capacity": 5,
-            "boot_space_litres": 242,
-            "ground_clearance_mm": 168,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
             "tyre_size": ""
           },
           "features": {
             "safety": {
-              "airbags": 2,
-              "ncap_rating": "4.0★ (Global NCAP)",
+              "airbags": null,
+              "ncap_rating": "",
               "adas": null,
               "abs": null,
               "esc": null,
@@ -98,30 +61,30 @@
               "speaker_brand": ""
             }
           },
-          "source_url": ""
+          "source_url": "https://www.carwale.com/new-cars/"
         },
         {
-          "variant_id": "tata-tiago-xz-icng-amt",
-          "variant_name": "XZ+ iCNG AMT",
-          "fuel_type": "CNG",
-          "transmission": "5-Speed AMT",
+          "variant_id": "tata-motors-tiago-top",
+          "variant_name": "Top Spec / Range High",
+          "fuel_type": "Petrol",
+          "transmission": "Manual",
           "ex_showroom_price_inr": 875000,
           "specs": {
             "engine_cc": null,
             "battery_kwh": null,
-            "power_bhp": 72.4,
-            "torque_nm": 95.0,
-            "claimed_mileage_kmpl": 28.0,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
             "claimed_range_km": null,
             "seating_capacity": 5,
-            "boot_space_litres": 242,
-            "ground_clearance_mm": 168,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
             "tyre_size": ""
           },
           "features": {
             "safety": {
-              "airbags": 2,
-              "ncap_rating": "4.0★ (Global NCAP)",
+              "airbags": null,
+              "ncap_rating": "",
               "adas": null,
               "abs": null,
               "esc": null,
@@ -142,52 +105,79 @@
               "speaker_brand": ""
             }
           },
-          "source_url": ""
+          "source_url": "https://www.carwale.com/new-cars/"
         }
       ],
-      "gallery": [
+      "official_sources": [
         {
-          "image_id": "325014a124c6e13d",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/2022_Tata_Tiago_XZA%2B_front_20230512.jpg/960px-2022_Tata_Tiago_XZA%2B_front_20230512.jpg",
-          "category": "exterior",
-          "title": "Tata Tiago iCNG Exterior",
-          "source": "brand_json",
-          "verified": true
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        },
+        {
+          "source_id": "WEB",
+          "source_name": "CarWale / CarandBike",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Verified price range ₹550,000–₹875,000"
         }
-      ]
+      ],
+      "verification": {
+        "verification_status": "Price verified via CarWale / CarandBike; verify full trim sheet with OEM",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Workbook + CarWale / CarandBike",
+        "notes": "Engine/Motor: 1.2L Revotron Petrol / CNG"
+      }
     },
     {
-      "id": "tata-tiago-ev",
-      "name": "Tiago EV",
-      "body_type": "Hatchback",
+      "id": "tata-motors-tigor",
+      "name": "Tigor",
+      "body_type": "Sedan",
       "status": "on_sale",
-      "price_min": 799000,
-      "price_max": 1149000,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/2022_Tata_Tiago_XZA%2B_front_20230512.jpg/960px-2022_Tata_Tiago_XZA%2B_front_20230512.jpg",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 550000,
+      "price_max": 950000,
+      "image_url": "",
+      "galleries": [],
       "colours": [],
       "variants": [
         {
-          "variant_id": "tata-tiago-ev",
-          "variant_name": "XT LR (24 kWh)",
-          "fuel_type": "Electric",
-          "transmission": "Single-Speed Automatic",
-          "ex_showroom_price_inr": 999000,
+          "variant_id": "tata-motors-tigor-base",
+          "variant_name": "XE Petrol (Lineup + EV)",
+          "fuel_type": "Petrol",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 550000,
           "specs": {
             "engine_cc": null,
-            "battery_kwh": 24.0,
-            "power_bhp": 73.7,
-            "torque_nm": 114.0,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
             "claimed_mileage_kmpl": null,
-            "claimed_range_km": 315.0,
+            "claimed_range_km": null,
             "seating_capacity": 5,
-            "boot_space_litres": 240,
-            "ground_clearance_mm": 166,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
             "tyre_size": ""
           },
           "features": {
             "safety": {
-              "airbags": 2,
-              "ncap_rating": "4.0★ (Global NCAP (ICE platform))",
+              "airbags": null,
+              "ncap_rating": "",
               "adas": null,
               "abs": null,
               "esc": null,
@@ -208,30 +198,30 @@
               "speaker_brand": ""
             }
           },
-          "source_url": ""
+          "source_url": "https://www.carwale.com/new-cars/"
         },
         {
-          "variant_id": "tata-tiago-xe-mr-19-2-kwh",
-          "variant_name": "XE MR (19.2 kWh)",
-          "fuel_type": "Electric",
-          "transmission": "Single-Speed Automatic",
-          "ex_showroom_price_inr": 799000,
+          "variant_id": "tata-motors-tigor-top",
+          "variant_name": "Top Spec / Range High",
+          "fuel_type": "Petrol",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 950000,
           "specs": {
             "engine_cc": null,
-            "battery_kwh": 19.2,
-            "power_bhp": 73.7,
-            "torque_nm": 114.0,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
             "claimed_mileage_kmpl": null,
-            "claimed_range_km": 250.0,
+            "claimed_range_km": null,
             "seating_capacity": 5,
-            "boot_space_litres": 240,
-            "ground_clearance_mm": 166,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
             "tyre_size": ""
           },
           "features": {
             "safety": {
-              "airbags": 2,
-              "ncap_rating": "4.0★ (Global NCAP (ICE platform))",
+              "airbags": null,
+              "ncap_rating": "",
               "adas": null,
               "abs": null,
               "esc": null,
@@ -252,84 +242,84 @@
               "speaker_brand": ""
             }
           },
-          "source_url": ""
-        },
-        {
-          "variant_id": "tata-tiago-xz-tech-lux-lr-24-kwh",
-          "variant_name": "XZ+ Tech Lux LR (24 kWh)",
-          "fuel_type": "Electric",
-          "transmission": "Single-Speed Automatic",
-          "ex_showroom_price_inr": 1149000,
-          "specs": {
-            "engine_cc": null,
-            "battery_kwh": 24.0,
-            "power_bhp": 73.7,
-            "torque_nm": 114.0,
-            "claimed_mileage_kmpl": null,
-            "claimed_range_km": 315.0,
-            "seating_capacity": 5,
-            "boot_space_litres": 240,
-            "ground_clearance_mm": 166,
-            "tyre_size": ""
-          },
-          "features": {
-            "safety": {
-              "airbags": 2,
-              "ncap_rating": "4.0★ (Global NCAP (ICE platform))",
-              "adas": null,
-              "abs": null,
-              "esc": null,
-              "camera": ""
-            },
-            "comfort": {
-              "ventilated_front_seats": null,
-              "ventilated_rear_seats": null,
-              "sunroof": "",
-              "climate_control": null,
-              "rear_ac_vents": null,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": null,
-              "speaker_count": null,
-              "speaker_brand": ""
-            }
-          },
-          "source_url": ""
+          "source_url": "https://www.carwale.com/new-cars/"
         }
       ],
-      "gallery": [
+      "official_sources": [
         {
-          "image_id": "325014a124c6e13d",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/2022_Tata_Tiago_XZA%2B_front_20230512.jpg/960px-2022_Tata_Tiago_XZA%2B_front_20230512.jpg",
-          "category": "exterior",
-          "title": "Tata Tiago EV Exterior",
-          "source": "brand_json",
-          "verified": true
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
         },
         {
-          "image_id": "8457eed12c49ee7d",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/2022_Tata_Tiago_EV_IB_XZ%2B_Tech_LR_front_view.png/960px-2022_Tata_Tiago_EV_IB_XZ%2B_Tech_LR_front_view.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "2022 Tata Tiago EV IB XZ+ Tech LR front view",
-          "source": "wikimedia",
-          "verified": true
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        },
+        {
+          "source_id": "WEB",
+          "source_name": "CarandBike / CarDekho",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Verified price range ₹550,000–₹950,000"
         }
-      ]
+      ],
+      "verification": {
+        "verification_status": "Price verified via CarandBike / CarDekho; verify full trim sheet with OEM",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Workbook + CarandBike / CarDekho",
+        "notes": "Engine/Motor: 1.2L Revotron Petrol / EV"
+      }
     },
     {
-      "id": "tata-altroz",
+      "id": "tata-motors-altroz",
       "name": "Altroz",
       "body_type": "Hatchback",
       "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
       "price_min": 749000,
       "price_max": 1030000,
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Tata_Altroz_front_20230617.jpg/960px-Tata_Altroz_front_20230617.jpg",
+      "galleries": [
+        {
+          "image_id": "bc2b3947cffaf8ab",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Tata_Altroz_front_20230617.jpg/960px-Tata_Altroz_front_20230617.jpg",
+          "category": "exterior",
+          "title": "Tata Altroz Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "b086067053565595",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Tata_Altroz_Genf_2019_1Y7A5776.jpg/960px-Tata_Altroz_Genf_2019_1Y7A5776.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Tata Altroz Genf 2019 1Y7A5776",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "5613f995655de7da",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Tata_Altroz_rear_20230617.jpg/960px-Tata_Altroz_rear_20230617.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "Tata Altroz rear 20230617",
+          "source": "wikimedia",
+          "verified": true
+        }
+      ],
       "colours": [],
       "variants": [
         {
-          "variant_id": "tata-altroz-diesel",
+          "variant_id": "tata-motors-altroz-xz-plus-diesel",
           "variant_name": "XZ+ Diesel",
           "fuel_type": "Diesel",
           "transmission": "5-Speed Manual",
@@ -373,7 +363,7 @@
           "source_url": ""
         },
         {
-          "variant_id": "tata-altroz-xm-petrol-mt",
+          "variant_id": "tata-motors-altroz-xm-plus-petrol-mt",
           "variant_name": "XM+ Petrol MT",
           "fuel_type": "Petrol",
           "transmission": "5-Speed Manual",
@@ -417,7 +407,7 @@
           "source_url": ""
         },
         {
-          "variant_id": "tata-altroz-xz-icng",
+          "variant_id": "tata-motors-altroz-xz-plus-icng",
           "variant_name": "XZ+ iCNG",
           "fuel_type": "CNG",
           "transmission": "5-Speed Manual",
@@ -461,7 +451,7 @@
           "source_url": ""
         },
         {
-          "variant_id": "tata-altroz-xz-s-dca-petrol",
+          "variant_id": "tata-motors-altroz-xz-plus-s-dca-petrol",
           "variant_name": "XZ+ S DCA Petrol",
           "fuel_type": "Petrol",
           "transmission": "6-Speed Wet-Clutch DCA",
@@ -505,45 +495,67 @@
           "source_url": ""
         }
       ],
-      "gallery": [
+      "official_sources": [
         {
-          "image_id": "bc2b3947cffaf8ab",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Tata_Altroz_front_20230617.jpg/960px-Tata_Altroz_front_20230617.jpg",
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        }
+      ],
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
+    },
+    {
+      "id": "tata-motors-punch",
+      "name": "Punch",
+      "body_type": "Compact SUV",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 613000,
+      "price_max": 1015000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/2021_Tata_Punch_Creative_%28India%29_front_view_01.png/960px-2021_Tata_Punch_Creative_%28India%29_front_view_01.png",
+      "galleries": [
+        {
+          "image_id": "3d0e0843b6fddb39",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/2021_Tata_Punch_Creative_%28India%29_front_view_01.png/960px-2021_Tata_Punch_Creative_%28India%29_front_view_01.png",
           "category": "exterior",
-          "title": "Tata Altroz Exterior",
+          "title": "Tata Punch Exterior",
           "source": "brand_json",
           "verified": true
         },
         {
-          "image_id": "b086067053565595",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Tata_Altroz_Genf_2019_1Y7A5776.jpg/960px-Tata_Altroz_Genf_2019_1Y7A5776.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "image_id": "b908e7f009ea3543",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Tata_punch.ev.jpg/960px-Tata_punch.ev.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
           "category": "exterior",
-          "title": "Tata Altroz Genf 2019 1Y7A5776",
-          "source": "wikimedia",
-          "verified": true
-        },
-        {
-          "image_id": "5613f995655de7da",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Tata_Altroz_rear_20230617.jpg/960px-Tata_Altroz_rear_20230617.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "details",
-          "title": "Tata Altroz rear 20230617",
+          "title": "Tata punch.ev",
           "source": "wikimedia",
           "verified": true
         }
-      ]
-    },
-    {
-      "id": "tata-punch",
-      "name": "Punch",
-      "body_type": "Compact SUV",
-      "status": "on_sale",
-      "price_min": 613000,
-      "price_max": 1015000,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/2021_Tata_Punch_Creative_%28India%29_front_view_01.png/960px-2021_Tata_Punch_Creative_%28India%29_front_view_01.png",
+      ],
       "colours": [],
       "variants": [
         {
-          "variant_id": "tata-punch-petrol",
+          "variant_id": "tata-motors-punch-accomplished-plus-petrol",
           "variant_name": "Accomplished+ Petrol",
           "fuel_type": "Petrol",
           "transmission": "5-Speed Manual / AMT",
@@ -587,7 +599,7 @@
           "source_url": ""
         },
         {
-          "variant_id": "tata-punch-pure-petrol-mt",
+          "variant_id": "tata-motors-punch-pure-petrol-mt",
           "variant_name": "Pure Petrol MT",
           "fuel_type": "Petrol",
           "transmission": "5-Speed Manual",
@@ -631,7 +643,7 @@
           "source_url": ""
         },
         {
-          "variant_id": "tata-punch-adventure-icng",
+          "variant_id": "tata-motors-punch-adventure-icng",
           "variant_name": "Adventure iCNG",
           "fuel_type": "CNG",
           "transmission": "5-Speed Manual",
@@ -675,7 +687,7 @@
           "source_url": ""
         },
         {
-          "variant_id": "tata-punch-creative-amt",
+          "variant_id": "tata-motors-punch-creative-plus-amt",
           "variant_name": "Creative+ AMT",
           "fuel_type": "Petrol",
           "transmission": "5-Speed AMT",
@@ -719,616 +731,46 @@
           "source_url": ""
         }
       ],
-      "gallery": [
+      "official_sources": [
         {
-          "image_id": "3d0e0843b6fddb39",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/2021_Tata_Punch_Creative_%28India%29_front_view_01.png/960px-2021_Tata_Punch_Creative_%28India%29_front_view_01.png",
-          "category": "exterior",
-          "title": "Tata Punch Exterior",
-          "source": "brand_json",
-          "verified": true
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
         },
         {
-          "image_id": "b908e7f009ea3543",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Tata_punch.ev.jpg/960px-Tata_punch.ev.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "Tata punch.ev",
-          "source": "wikimedia",
-          "verified": true
-        }
-      ]
-    },
-    {
-      "id": "tata-punch-ev",
-      "name": "Punch EV",
-      "body_type": "Compact SUV",
-      "status": "on_sale",
-      "price_min": 999000,
-      "price_max": 1429000,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/2021_Tata_Punch_Creative_%28India%29_front_view_01.png/960px-2021_Tata_Punch_Creative_%28India%29_front_view_01.png",
-      "colours": [],
-      "variants": [
-        {
-          "variant_id": "tata-punch-ev",
-          "variant_name": "Empowered 35 kWh LR",
-          "fuel_type": "Electric",
-          "transmission": "Single-Speed Automatic",
-          "ex_showroom_price_inr": 1279000,
-          "specs": {
-            "engine_cc": null,
-            "battery_kwh": 35.0,
-            "power_bhp": 120.7,
-            "torque_nm": 190.0,
-            "claimed_mileage_kmpl": null,
-            "claimed_range_km": 421.0,
-            "seating_capacity": 5,
-            "boot_space_litres": 366,
-            "ground_clearance_mm": 190,
-            "tyre_size": "195/60 R16"
-          },
-          "features": {
-            "safety": {
-              "airbags": 6,
-              "ncap_rating": "5.0★ (Bharat NCAP)",
-              "adas": null,
-              "abs": true,
-              "esc": true,
-              "camera": "Yes"
-            },
-            "comfort": {
-              "ventilated_front_seats": true,
-              "ventilated_rear_seats": null,
-              "sunroof": "Single-Pane Electric",
-              "climate_control": "Single-Zone Auto",
-              "rear_ac_vents": null,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": true,
-              "speaker_count": 6,
-              "speaker_brand": "Harman"
-            }
-          },
-          "source_url": ""
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
         },
         {
-          "variant_id": "tata-punch-smart-mr-25-kwh",
-          "variant_name": "Smart MR (25 kWh)",
-          "fuel_type": "Electric",
-          "transmission": "Single-Speed Automatic",
-          "ex_showroom_price_inr": 999000,
-          "specs": {
-            "engine_cc": null,
-            "battery_kwh": 25.0,
-            "power_bhp": 80.5,
-            "torque_nm": 114.0,
-            "claimed_mileage_kmpl": null,
-            "claimed_range_km": 315.0,
-            "seating_capacity": 5,
-            "boot_space_litres": 366,
-            "ground_clearance_mm": 190,
-            "tyre_size": "195/60 R16"
-          },
-          "features": {
-            "safety": {
-              "airbags": 6,
-              "ncap_rating": "5.0★ (Bharat NCAP)",
-              "adas": null,
-              "abs": true,
-              "esc": true,
-              "camera": "Yes"
-            },
-            "comfort": {
-              "ventilated_front_seats": true,
-              "ventilated_rear_seats": null,
-              "sunroof": "Single-Pane Electric",
-              "climate_control": "Single-Zone Auto",
-              "rear_ac_vents": null,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": true,
-              "speaker_count": 6,
-              "speaker_brand": "Harman"
-            }
-          },
-          "source_url": ""
-        },
-        {
-          "variant_id": "tata-punch-empowered-s-lr-35-kwh",
-          "variant_name": "Empowered+ S LR (35 kWh)",
-          "fuel_type": "Electric",
-          "transmission": "Single-Speed Automatic",
-          "ex_showroom_price_inr": 1429000,
-          "specs": {
-            "engine_cc": null,
-            "battery_kwh": 35.0,
-            "power_bhp": 120.7,
-            "torque_nm": 190.0,
-            "claimed_mileage_kmpl": null,
-            "claimed_range_km": 421.0,
-            "seating_capacity": 5,
-            "boot_space_litres": 366,
-            "ground_clearance_mm": 190,
-            "tyre_size": "195/60 R16"
-          },
-          "features": {
-            "safety": {
-              "airbags": 6,
-              "ncap_rating": "5.0★ (Bharat NCAP)",
-              "adas": null,
-              "abs": true,
-              "esc": true,
-              "camera": "Yes"
-            },
-            "comfort": {
-              "ventilated_front_seats": true,
-              "ventilated_rear_seats": null,
-              "sunroof": "Single-Pane Electric",
-              "climate_control": "Single-Zone Auto",
-              "rear_ac_vents": null,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": true,
-              "speaker_count": 6,
-              "speaker_brand": "Harman"
-            }
-          },
-          "source_url": ""
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
         }
       ],
-      "gallery": [
-        {
-          "image_id": "3d0e0843b6fddb39",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/2021_Tata_Punch_Creative_%28India%29_front_view_01.png/960px-2021_Tata_Punch_Creative_%28India%29_front_view_01.png",
-          "category": "exterior",
-          "title": "Tata Punch EV Exterior",
-          "source": "brand_json",
-          "verified": true
-        },
-        {
-          "image_id": "b908e7f009ea3543",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Tata_punch.ev.jpg/960px-Tata_punch.ev.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "Tata punch.ev",
-          "source": "wikimedia",
-          "verified": true
-        }
-      ]
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
     },
     {
-      "id": "tata-nexon",
+      "id": "tata-motors-nexon",
       "name": "Nexon",
       "body_type": "Compact SUV",
       "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
       "price_min": 800000,
       "price_max": 1499000,
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Tata_Nexon_Blue_Dual_Tone.jpg/960px-Tata_Nexon_Blue_Dual_Tone.jpg",
-      "colours": [
-        {
-          "colour_id": "nexon-pristine-white",
-          "name": "Pristine White",
-          "hex": "#F3F4F0",
-          "finish": "solid",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "tata-nexon-petrol",
-            "tata-nexon-smart-petrol-mt",
-            "tata-nexon-creative-7-dca-petrol",
-            "tata-nexon-pure-1-5-diesel-mt",
-            "tata-nexon-fearless-icng",
-            "tata-nexon-ev-45-empowered-45-kwh"
-          ]
-        },
-        {
-          "colour_id": "nexon-daytona-grey",
-          "name": "Daytona Grey",
-          "hex": "#5A5D62",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "tata-nexon-petrol",
-            "tata-nexon-smart-petrol-mt",
-            "tata-nexon-creative-7-dca-petrol",
-            "tata-nexon-pure-1-5-diesel-mt",
-            "tata-nexon-fearless-icng",
-            "tata-nexon-ev-45-empowered-45-kwh"
-          ]
-        },
-        {
-          "colour_id": "nexon-pure-grey",
-          "name": "Pure Grey",
-          "hex": "#7D8287",
-          "finish": "solid",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "tata-nexon-petrol",
-            "tata-nexon-smart-petrol-mt",
-            "tata-nexon-creative-7-dca-petrol",
-            "tata-nexon-pure-1-5-diesel-mt",
-            "tata-nexon-fearless-icng",
-            "tata-nexon-ev-45-empowered-45-kwh"
-          ]
-        },
-        {
-          "colour_id": "nexon-royal-blue",
-          "name": "Royal Blue",
-          "hex": "#1D428A",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "tata-nexon-petrol",
-            "tata-nexon-smart-petrol-mt",
-            "tata-nexon-creative-7-dca-petrol",
-            "tata-nexon-pure-1-5-diesel-mt",
-            "tata-nexon-fearless-icng",
-            "tata-nexon-ev-45-empowered-45-kwh"
-          ]
-        },
-        {
-          "colour_id": "nexon-carbon-black-matte",
-          "name": "Carbon Black Matte",
-          "hex": "#1E1F24",
-          "finish": "matte",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": null,
-          "special_program": null,
-          "available_in_variants": [
-            "tata-nexon-petrol",
-            "tata-nexon-smart-petrol-mt",
-            "tata-nexon-creative-7-dca-petrol",
-            "tata-nexon-pure-1-5-diesel-mt",
-            "tata-nexon-fearless-icng",
-            "tata-nexon-ev-45-empowered-45-kwh"
-          ]
-        },
-        {
-          "colour_id": "nexon-daytona-grey-dt",
-          "name": "Daytona Grey",
-          "hex": "#5A5D62",
-          "finish": "metallic",
-          "dual_tone": true,
-          "roof_colour_name": "Black Roof",
-          "roof_hex": "#17181C",
-          "extra_cost_inr": null,
-          "special_program": null,
-          "available_in_variants": [
-            "tata-nexon-petrol",
-            "tata-nexon-smart-petrol-mt",
-            "tata-nexon-creative-7-dca-petrol",
-            "tata-nexon-pure-1-5-diesel-mt",
-            "tata-nexon-fearless-icng",
-            "tata-nexon-ev-45-empowered-45-kwh"
-          ]
-        },
-        {
-          "colour_id": "nexon-pristine-white-dt",
-          "name": "Pristine White",
-          "hex": "#F3F4F0",
-          "finish": "solid",
-          "dual_tone": true,
-          "roof_colour_name": "Black Roof",
-          "roof_hex": "#17181C",
-          "extra_cost_inr": null,
-          "special_program": null,
-          "available_in_variants": [
-            "tata-nexon-petrol",
-            "tata-nexon-smart-petrol-mt",
-            "tata-nexon-creative-7-dca-petrol",
-            "tata-nexon-pure-1-5-diesel-mt",
-            "tata-nexon-fearless-icng",
-            "tata-nexon-ev-45-empowered-45-kwh"
-          ]
-        },
-        {
-          "colour_id": "nexon-ocean-blue-dt",
-          "name": "Ocean Blue",
-          "hex": "#245C8F",
-          "finish": "metallic",
-          "dual_tone": true,
-          "roof_colour_name": "White Roof",
-          "roof_hex": "#F3F4F0",
-          "extra_cost_inr": null,
-          "special_program": null,
-          "available_in_variants": [
-            "tata-nexon-petrol",
-            "tata-nexon-smart-petrol-mt",
-            "tata-nexon-creative-7-dca-petrol",
-            "tata-nexon-pure-1-5-diesel-mt",
-            "tata-nexon-fearless-icng",
-            "tata-nexon-ev-45-empowered-45-kwh"
-          ]
-        }
-      ],
-      "variants": [
-        {
-          "variant_id": "tata-nexon-petrol",
-          "variant_name": "Pure+ / Creative",
-          "fuel_type": "Petrol",
-          "transmission": "6-Speed Manual / 7-Speed DCA",
-          "ex_showroom_price_inr": 1099000,
-          "specs": {
-            "engine_cc": 1199,
-            "battery_kwh": null,
-            "power_bhp": 118.2,
-            "torque_nm": 170.0,
-            "claimed_mileage_kmpl": 17.4,
-            "claimed_range_km": null,
-            "seating_capacity": 5,
-            "boot_space_litres": 382,
-            "ground_clearance_mm": 208,
-            "tyre_size": "215/60 R16"
-          },
-          "features": {
-            "safety": {
-              "airbags": 6,
-              "ncap_rating": "5.0★ (Bharat NCAP & Global NCAP)",
-              "adas": null,
-              "abs": true,
-              "esc": true,
-              "camera": "Yes (Creative+)"
-            },
-            "comfort": {
-              "ventilated_front_seats": true,
-              "ventilated_rear_seats": null,
-              "sunroof": "Single-Pane Electric",
-              "climate_control": "Single-Zone Auto",
-              "rear_ac_vents": true,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": true,
-              "speaker_count": 8,
-              "speaker_brand": "JBL"
-            }
-          },
-          "source_url": ""
-        },
-        {
-          "variant_id": "tata-nexon-smart-petrol-mt",
-          "variant_name": "Smart+ Petrol MT",
-          "fuel_type": "Petrol",
-          "transmission": "5-Speed Manual",
-          "ex_showroom_price_inr": 800000,
-          "specs": {
-            "engine_cc": 1199,
-            "battery_kwh": null,
-            "power_bhp": 118.2,
-            "torque_nm": 170.0,
-            "claimed_mileage_kmpl": 17.4,
-            "claimed_range_km": null,
-            "seating_capacity": 5,
-            "boot_space_litres": 382,
-            "ground_clearance_mm": 208,
-            "tyre_size": "215/60 R16"
-          },
-          "features": {
-            "safety": {
-              "airbags": 6,
-              "ncap_rating": "5.0★ (Bharat NCAP & Global NCAP)",
-              "adas": null,
-              "abs": true,
-              "esc": true,
-              "camera": "Yes (Creative+)"
-            },
-            "comfort": {
-              "ventilated_front_seats": true,
-              "ventilated_rear_seats": null,
-              "sunroof": "Single-Pane Electric",
-              "climate_control": "Single-Zone Auto",
-              "rear_ac_vents": true,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": true,
-              "speaker_count": 8,
-              "speaker_brand": "JBL"
-            }
-          },
-          "source_url": ""
-        },
-        {
-          "variant_id": "tata-nexon-creative-7-dca-petrol",
-          "variant_name": "Creative+ 7-DCA Petrol",
-          "fuel_type": "Petrol",
-          "transmission": "7-Speed DCA Dual-Clutch",
-          "ex_showroom_price_inr": 1280000,
-          "specs": {
-            "engine_cc": 1199,
-            "battery_kwh": null,
-            "power_bhp": 118.2,
-            "torque_nm": 170.0,
-            "claimed_mileage_kmpl": 17.0,
-            "claimed_range_km": null,
-            "seating_capacity": 5,
-            "boot_space_litres": 382,
-            "ground_clearance_mm": 208,
-            "tyre_size": "215/60 R16"
-          },
-          "features": {
-            "safety": {
-              "airbags": 6,
-              "ncap_rating": "5.0★ (Bharat NCAP & Global NCAP)",
-              "adas": null,
-              "abs": true,
-              "esc": true,
-              "camera": "Yes (Creative+)"
-            },
-            "comfort": {
-              "ventilated_front_seats": true,
-              "ventilated_rear_seats": null,
-              "sunroof": "Single-Pane Electric",
-              "climate_control": "Single-Zone Auto",
-              "rear_ac_vents": true,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": true,
-              "speaker_count": 8,
-              "speaker_brand": "JBL"
-            }
-          },
-          "source_url": ""
-        },
-        {
-          "variant_id": "tata-nexon-pure-1-5-diesel-mt",
-          "variant_name": "Pure+ 1.5 Diesel MT",
-          "fuel_type": "Diesel",
-          "transmission": "6-Speed Manual",
-          "ex_showroom_price_inr": 1149000,
-          "specs": {
-            "engine_cc": 1199,
-            "battery_kwh": null,
-            "power_bhp": 113.3,
-            "torque_nm": 260.0,
-            "claimed_mileage_kmpl": 23.2,
-            "claimed_range_km": null,
-            "seating_capacity": 5,
-            "boot_space_litres": 382,
-            "ground_clearance_mm": 208,
-            "tyre_size": "215/60 R16"
-          },
-          "features": {
-            "safety": {
-              "airbags": 6,
-              "ncap_rating": "5.0★ (Bharat NCAP & Global NCAP)",
-              "adas": null,
-              "abs": true,
-              "esc": true,
-              "camera": "Yes (Creative+)"
-            },
-            "comfort": {
-              "ventilated_front_seats": true,
-              "ventilated_rear_seats": null,
-              "sunroof": "Single-Pane Electric",
-              "climate_control": "Single-Zone Auto",
-              "rear_ac_vents": true,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": true,
-              "speaker_count": 8,
-              "speaker_brand": "JBL"
-            }
-          },
-          "source_url": ""
-        },
-        {
-          "variant_id": "tata-nexon-fearless-icng",
-          "variant_name": "Fearless+ iCNG",
-          "fuel_type": "CNG",
-          "transmission": "6-Speed Manual",
-          "ex_showroom_price_inr": 1349000,
-          "specs": {
-            "engine_cc": 1199,
-            "battery_kwh": null,
-            "power_bhp": 99.0,
-            "torque_nm": 170.0,
-            "claimed_mileage_kmpl": 24.0,
-            "claimed_range_km": null,
-            "seating_capacity": 5,
-            "boot_space_litres": 382,
-            "ground_clearance_mm": 208,
-            "tyre_size": "215/60 R16"
-          },
-          "features": {
-            "safety": {
-              "airbags": 6,
-              "ncap_rating": "5.0★ (Bharat NCAP & Global NCAP)",
-              "adas": null,
-              "abs": true,
-              "esc": true,
-              "camera": "Yes (Creative+)"
-            },
-            "comfort": {
-              "ventilated_front_seats": true,
-              "ventilated_rear_seats": null,
-              "sunroof": "Single-Pane Electric",
-              "climate_control": "Single-Zone Auto",
-              "rear_ac_vents": true,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": true,
-              "speaker_count": 8,
-              "speaker_brand": "JBL"
-            }
-          },
-          "source_url": ""
-        },
-        {
-          "variant_id": "tata-nexon-ev-45-empowered-45-kwh",
-          "variant_name": "EV 45 Empowered+ (45 kWh)",
-          "fuel_type": "Electric",
-          "transmission": "Single-Speed Automatic",
-          "ex_showroom_price_inr": 1499000,
-          "specs": {
-            "engine_cc": 1199,
-            "battery_kwh": 45.0,
-            "power_bhp": 142.0,
-            "torque_nm": 215.0,
-            "claimed_mileage_kmpl": null,
-            "claimed_range_km": 489.0,
-            "seating_capacity": 5,
-            "boot_space_litres": 382,
-            "ground_clearance_mm": 208,
-            "tyre_size": "215/60 R16"
-          },
-          "features": {
-            "safety": {
-              "airbags": 6,
-              "ncap_rating": "5.0★ (Bharat NCAP & Global NCAP)",
-              "adas": null,
-              "abs": true,
-              "esc": true,
-              "camera": "Yes (Creative+)"
-            },
-            "comfort": {
-              "ventilated_front_seats": true,
-              "ventilated_rear_seats": null,
-              "sunroof": "Single-Pane Electric",
-              "climate_control": "Single-Zone Auto",
-              "rear_ac_vents": true,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": true,
-              "speaker_count": 8,
-              "speaker_brand": "JBL"
-            }
-          },
-          "source_url": ""
-        }
-      ],
-      "gallery": [
+      "galleries": [
         {
           "image_id": "20cd39c6d4701f88",
           "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Tata_Nexon_Blue_Dual_Tone.jpg/960px-Tata_Nexon_Blue_Dual_Tone.jpg",
@@ -1377,40 +819,1169 @@
           "source": "wikimedia",
           "verified": true
         }
-      ]
-    },
-    {
-      "id": "tata-sierra-ev",
-      "name": "Sierra EV",
-      "body_type": "SUV",
-      "status": "upcoming",
-      "price_min": 1499000,
-      "price_max": 1499000,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Tata_Sierra_Turbo_GJ10DA0696_%28cropped%29.jpg/960px-Tata_Sierra_Turbo_GJ10DA0696_%28cropped%29.jpg",
-      "colours": [],
+      ],
+      "colours": [
+        {
+          "colour_id": "nexon-pristine-white",
+          "name": "Pristine White",
+          "hex": "#F3F4F0",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "tata-motors-nexon-pure-plus-creative",
+            "tata-motors-nexon-smart-plus-petrol-mt",
+            "tata-motors-nexon-creative-plus-7-dca-petrol",
+            "tata-motors-nexon-pure-plus-1-5-diesel-mt",
+            "tata-motors-nexon-fearless-plus-icng",
+            "tata-motors-nexon-ev-45-empowered-plus-45-kwh"
+          ]
+        },
+        {
+          "colour_id": "nexon-daytona-grey",
+          "name": "Daytona Grey",
+          "hex": "#5A5D62",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "tata-motors-nexon-pure-plus-creative",
+            "tata-motors-nexon-smart-plus-petrol-mt",
+            "tata-motors-nexon-creative-plus-7-dca-petrol",
+            "tata-motors-nexon-pure-plus-1-5-diesel-mt",
+            "tata-motors-nexon-fearless-plus-icng",
+            "tata-motors-nexon-ev-45-empowered-plus-45-kwh"
+          ]
+        },
+        {
+          "colour_id": "nexon-pure-grey",
+          "name": "Pure Grey",
+          "hex": "#7D8287",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "tata-motors-nexon-pure-plus-creative",
+            "tata-motors-nexon-smart-plus-petrol-mt",
+            "tata-motors-nexon-creative-plus-7-dca-petrol",
+            "tata-motors-nexon-pure-plus-1-5-diesel-mt",
+            "tata-motors-nexon-fearless-plus-icng",
+            "tata-motors-nexon-ev-45-empowered-plus-45-kwh"
+          ]
+        },
+        {
+          "colour_id": "nexon-royal-blue",
+          "name": "Royal Blue",
+          "hex": "#1D428A",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "tata-motors-nexon-pure-plus-creative",
+            "tata-motors-nexon-smart-plus-petrol-mt",
+            "tata-motors-nexon-creative-plus-7-dca-petrol",
+            "tata-motors-nexon-pure-plus-1-5-diesel-mt",
+            "tata-motors-nexon-fearless-plus-icng",
+            "tata-motors-nexon-ev-45-empowered-plus-45-kwh"
+          ]
+        },
+        {
+          "colour_id": "nexon-carbon-black-matte",
+          "name": "Carbon Black Matte",
+          "hex": "#1E1F24",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": null,
+          "available_in_variants": [
+            "tata-motors-nexon-pure-plus-creative",
+            "tata-motors-nexon-smart-plus-petrol-mt",
+            "tata-motors-nexon-creative-plus-7-dca-petrol",
+            "tata-motors-nexon-pure-plus-1-5-diesel-mt",
+            "tata-motors-nexon-fearless-plus-icng",
+            "tata-motors-nexon-ev-45-empowered-plus-45-kwh"
+          ]
+        },
+        {
+          "colour_id": "nexon-daytona-grey-dt",
+          "name": "Daytona Grey",
+          "hex": "#5A5D62",
+          "finish": "metallic",
+          "dual_tone": true,
+          "roof_colour_name": "Black Roof",
+          "roof_hex": "#17181C",
+          "extra_cost_inr": null,
+          "special_program": null,
+          "available_in_variants": [
+            "tata-motors-nexon-pure-plus-creative",
+            "tata-motors-nexon-smart-plus-petrol-mt",
+            "tata-motors-nexon-creative-plus-7-dca-petrol",
+            "tata-motors-nexon-pure-plus-1-5-diesel-mt",
+            "tata-motors-nexon-fearless-plus-icng",
+            "tata-motors-nexon-ev-45-empowered-plus-45-kwh"
+          ]
+        },
+        {
+          "colour_id": "nexon-pristine-white-dt",
+          "name": "Pristine White",
+          "hex": "#F3F4F0",
+          "finish": "solid",
+          "dual_tone": true,
+          "roof_colour_name": "Black Roof",
+          "roof_hex": "#17181C",
+          "extra_cost_inr": null,
+          "special_program": null,
+          "available_in_variants": [
+            "tata-motors-nexon-pure-plus-creative",
+            "tata-motors-nexon-smart-plus-petrol-mt",
+            "tata-motors-nexon-creative-plus-7-dca-petrol",
+            "tata-motors-nexon-pure-plus-1-5-diesel-mt",
+            "tata-motors-nexon-fearless-plus-icng",
+            "tata-motors-nexon-ev-45-empowered-plus-45-kwh"
+          ]
+        },
+        {
+          "colour_id": "nexon-ocean-blue-dt",
+          "name": "Ocean Blue",
+          "hex": "#245C8F",
+          "finish": "metallic",
+          "dual_tone": true,
+          "roof_colour_name": "White Roof",
+          "roof_hex": "#F3F4F0",
+          "extra_cost_inr": null,
+          "special_program": null,
+          "available_in_variants": [
+            "tata-motors-nexon-pure-plus-creative",
+            "tata-motors-nexon-smart-plus-petrol-mt",
+            "tata-motors-nexon-creative-plus-7-dca-petrol",
+            "tata-motors-nexon-pure-plus-1-5-diesel-mt",
+            "tata-motors-nexon-fearless-plus-icng",
+            "tata-motors-nexon-ev-45-empowered-plus-45-kwh"
+          ]
+        }
+      ],
       "variants": [
         {
-          "variant_id": "tata-sierra-ev",
-          "variant_name": "Expected Base / Mid LR",
-          "fuel_type": "Electric",
-          "transmission": "Single-Speed Automatic",
-          "ex_showroom_price_inr": 1499000,
+          "variant_id": "tata-motors-nexon-pure-plus-creative",
+          "variant_name": "Pure+ / Creative",
+          "fuel_type": "Petrol",
+          "transmission": "6-Speed Manual / 7-Speed DCA",
+          "ex_showroom_price_inr": 1099000,
           "specs": {
-            "engine_cc": null,
-            "battery_kwh": 55.0,
-            "power_bhp": 165.0,
-            "torque_nm": 250.0,
-            "claimed_mileage_kmpl": null,
-            "claimed_range_km": 520.0,
+            "engine_cc": 1199,
+            "battery_kwh": null,
+            "power_bhp": 118.2,
+            "torque_nm": 170.0,
+            "claimed_mileage_kmpl": 17.4,
+            "claimed_range_km": null,
             "seating_capacity": 5,
-            "boot_space_litres": 450,
-            "ground_clearance_mm": 200,
-            "tyre_size": ""
+            "boot_space_litres": 382,
+            "ground_clearance_mm": 208,
+            "tyre_size": "215/60 R16"
           },
           "features": {
             "safety": {
               "airbags": 6,
-              "ncap_rating": "5.0★ (Expected Bharat NCAP)",
+              "ncap_rating": "5.0★ (Bharat NCAP & Global NCAP)",
+              "adas": null,
+              "abs": true,
+              "esc": true,
+              "camera": "Yes (Creative+)"
+            },
+            "comfort": {
+              "ventilated_front_seats": true,
+              "ventilated_rear_seats": null,
+              "sunroof": "Single-Pane Electric",
+              "climate_control": "Single-Zone Auto",
+              "rear_ac_vents": true,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": 8,
+              "speaker_brand": "JBL"
+            }
+          },
+          "source_url": ""
+        },
+        {
+          "variant_id": "tata-motors-nexon-smart-plus-petrol-mt",
+          "variant_name": "Smart+ Petrol MT",
+          "fuel_type": "Petrol",
+          "transmission": "5-Speed Manual",
+          "ex_showroom_price_inr": 800000,
+          "specs": {
+            "engine_cc": 1199,
+            "battery_kwh": null,
+            "power_bhp": 118.2,
+            "torque_nm": 170.0,
+            "claimed_mileage_kmpl": 17.4,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 382,
+            "ground_clearance_mm": 208,
+            "tyre_size": "215/60 R16"
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Bharat NCAP & Global NCAP)",
+              "adas": null,
+              "abs": true,
+              "esc": true,
+              "camera": "Yes (Creative+)"
+            },
+            "comfort": {
+              "ventilated_front_seats": true,
+              "ventilated_rear_seats": null,
+              "sunroof": "Single-Pane Electric",
+              "climate_control": "Single-Zone Auto",
+              "rear_ac_vents": true,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": 8,
+              "speaker_brand": "JBL"
+            }
+          },
+          "source_url": ""
+        },
+        {
+          "variant_id": "tata-motors-nexon-creative-plus-7-dca-petrol",
+          "variant_name": "Creative+ 7-DCA Petrol",
+          "fuel_type": "Petrol",
+          "transmission": "7-Speed DCA Dual-Clutch",
+          "ex_showroom_price_inr": 1280000,
+          "specs": {
+            "engine_cc": 1199,
+            "battery_kwh": null,
+            "power_bhp": 118.2,
+            "torque_nm": 170.0,
+            "claimed_mileage_kmpl": 17.0,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 382,
+            "ground_clearance_mm": 208,
+            "tyre_size": "215/60 R16"
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Bharat NCAP & Global NCAP)",
+              "adas": null,
+              "abs": true,
+              "esc": true,
+              "camera": "Yes (Creative+)"
+            },
+            "comfort": {
+              "ventilated_front_seats": true,
+              "ventilated_rear_seats": null,
+              "sunroof": "Single-Pane Electric",
+              "climate_control": "Single-Zone Auto",
+              "rear_ac_vents": true,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": 8,
+              "speaker_brand": "JBL"
+            }
+          },
+          "source_url": ""
+        },
+        {
+          "variant_id": "tata-motors-nexon-pure-plus-1-5-diesel-mt",
+          "variant_name": "Pure+ 1.5 Diesel MT",
+          "fuel_type": "Diesel",
+          "transmission": "6-Speed Manual",
+          "ex_showroom_price_inr": 1149000,
+          "specs": {
+            "engine_cc": 1199,
+            "battery_kwh": null,
+            "power_bhp": 113.3,
+            "torque_nm": 260.0,
+            "claimed_mileage_kmpl": 23.2,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 382,
+            "ground_clearance_mm": 208,
+            "tyre_size": "215/60 R16"
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Bharat NCAP & Global NCAP)",
+              "adas": null,
+              "abs": true,
+              "esc": true,
+              "camera": "Yes (Creative+)"
+            },
+            "comfort": {
+              "ventilated_front_seats": true,
+              "ventilated_rear_seats": null,
+              "sunroof": "Single-Pane Electric",
+              "climate_control": "Single-Zone Auto",
+              "rear_ac_vents": true,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": 8,
+              "speaker_brand": "JBL"
+            }
+          },
+          "source_url": ""
+        },
+        {
+          "variant_id": "tata-motors-nexon-fearless-plus-icng",
+          "variant_name": "Fearless+ iCNG",
+          "fuel_type": "CNG",
+          "transmission": "6-Speed Manual",
+          "ex_showroom_price_inr": 1349000,
+          "specs": {
+            "engine_cc": 1199,
+            "battery_kwh": null,
+            "power_bhp": 99.0,
+            "torque_nm": 170.0,
+            "claimed_mileage_kmpl": 24.0,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 382,
+            "ground_clearance_mm": 208,
+            "tyre_size": "215/60 R16"
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Bharat NCAP & Global NCAP)",
+              "adas": null,
+              "abs": true,
+              "esc": true,
+              "camera": "Yes (Creative+)"
+            },
+            "comfort": {
+              "ventilated_front_seats": true,
+              "ventilated_rear_seats": null,
+              "sunroof": "Single-Pane Electric",
+              "climate_control": "Single-Zone Auto",
+              "rear_ac_vents": true,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": 8,
+              "speaker_brand": "JBL"
+            }
+          },
+          "source_url": ""
+        },
+        {
+          "variant_id": "tata-motors-nexon-ev-45-empowered-plus-45-kwh",
+          "variant_name": "EV 45 Empowered+ (45 kWh)",
+          "fuel_type": "Electric",
+          "transmission": "Single-Speed Automatic",
+          "ex_showroom_price_inr": 1499000,
+          "specs": {
+            "engine_cc": 1199,
+            "battery_kwh": 45.0,
+            "power_bhp": 142.0,
+            "torque_nm": 215.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": 489.0,
+            "seating_capacity": 5,
+            "boot_space_litres": 382,
+            "ground_clearance_mm": 208,
+            "tyre_size": "215/60 R16"
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Bharat NCAP & Global NCAP)",
+              "adas": null,
+              "abs": true,
+              "esc": true,
+              "camera": "Yes (Creative+)"
+            },
+            "comfort": {
+              "ventilated_front_seats": true,
+              "ventilated_rear_seats": null,
+              "sunroof": "Single-Pane Electric",
+              "climate_control": "Single-Zone Auto",
+              "rear_ac_vents": true,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": 8,
+              "speaker_brand": "JBL"
+            }
+          },
+          "source_url": ""
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        }
+      ],
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
+    },
+    {
+      "id": "tata-motors-curvv",
+      "name": "Curvv",
+      "body_type": "Coupe",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 1000000,
+      "price_max": 1910000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/2025_Tata_Curvv_Creative%2B_S_Petrol_%28India%29_front_view.png/960px-2025_Tata_Curvv_Creative%2B_S_Petrol_%28India%29_front_view.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "galleries": [
+        {
+          "image_id": "2d26424462ceb68b",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/2025_Tata_Curvv_Creative%2B_S_Petrol_%28India%29_front_view.png/960px-2025_Tata_Curvv_Creative%2B_S_Petrol_%28India%29_front_view.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2025 Tata Curvv Creative+ S Petrol (India) front view",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "328bc224c71db924",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Tata_Curvv.EV.jpg/960px-Tata_Curvv.EV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Tata Curvv.EV",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "520ffc3400f829f0",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/2025_Tata_Curvv_Creative%2B_S_Petrol_%28India%29_rear_view.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "category": "details",
+          "title": "2025 Tata Curvv Creative+ S Petrol (India) rear view",
+          "source": "wikimedia",
+          "verified": true
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "tata-motors-curvv-base",
+          "variant_name": "Smart Petrol MT (Lineup ₹10.00L–₹19.10L)",
+          "fuel_type": "Petrol",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 1000000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        },
+        {
+          "variant_id": "tata-motors-curvv-top",
+          "variant_name": "Top Spec / Range High",
+          "fuel_type": "Petrol",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 1910000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        },
+        {
+          "source_id": "WEB",
+          "source_name": "CarDekho",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Verified price range ₹1,000,000–₹1,910,000"
+        }
+      ],
+      "verification": {
+        "verification_status": "Price verified via CarDekho; verify full trim sheet with OEM",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Workbook + CarDekho",
+        "notes": "Engine/Motor: 1.2L Turbo Petrol / 1.5L Diesel"
+      }
+    },
+    {
+      "id": "tata-motors-sierra",
+      "name": "Sierra",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 1149000,
+      "price_max": 2159000,
+      "image_url": "",
+      "galleries": [],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "tata-motors-sierra-base",
+          "variant_name": "Smart Petrol MT (Lineup ₹11.49L–₹21.59L)",
+          "fuel_type": "Petrol",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 1149000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        },
+        {
+          "variant_id": "tata-motors-sierra-top",
+          "variant_name": "Top Spec / Range High",
+          "fuel_type": "Petrol",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 2159000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        },
+        {
+          "source_id": "WEB",
+          "source_name": "CarWale / Autocar India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Verified price range ₹1,149,000–₹2,159,000"
+        }
+      ],
+      "verification": {
+        "verification_status": "Price verified via CarWale / Autocar India; verify full trim sheet with OEM",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Workbook + CarWale / Autocar India",
+        "notes": "Engine/Motor: 1.5L Petrol / Diesel"
+      }
+    },
+    {
+      "id": "tata-motors-harrier",
+      "name": "Harrier",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 1508000,
+      "price_max": 3127000,
+      "image_url": "",
+      "galleries": [],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "tata-motors-harrier-base",
+          "variant_name": "Smart Diesel MT (Lineup ₹15.08L–₹31.27L)",
+          "fuel_type": "Diesel",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 1508000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        },
+        {
+          "variant_id": "tata-motors-harrier-top",
+          "variant_name": "Top Spec / Range High",
+          "fuel_type": "Diesel",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 3127000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        },
+        {
+          "source_id": "WEB",
+          "source_name": "CarDekho",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Verified price range ₹1,508,000–₹3,127,000"
+        }
+      ],
+      "verification": {
+        "verification_status": "Price verified via CarDekho; verify full trim sheet with OEM",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Workbook + CarDekho",
+        "notes": "Engine/Motor: 2.0L Kryotec Diesel"
+      }
+    },
+    {
+      "id": "tata-motors-safari",
+      "name": "Safari",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 1340000,
+      "price_max": 3200000,
+      "image_url": "",
+      "galleries": [],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "tata-motors-safari-base",
+          "variant_name": "Smart 7-Seater (Lineup ₹13.40L–₹32.00L)",
+          "fuel_type": "Diesel",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 1340000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        },
+        {
+          "variant_id": "tata-motors-safari-top",
+          "variant_name": "Top Spec / Range High",
+          "fuel_type": "Diesel",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 3200000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        },
+        {
+          "source_id": "WEB",
+          "source_name": "CarDekho",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Verified price range ₹1,340,000–₹3,200,000"
+        }
+      ],
+      "verification": {
+        "verification_status": "Price verified via CarDekho; verify full trim sheet with OEM",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Workbook + CarDekho",
+        "notes": "Engine/Motor: 2.0L Kryotec Diesel"
+      }
+    },
+    {
+      "id": "tata-motors-tiago-ev",
+      "name": "Tiago EV",
+      "body_type": "Hatchback",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 799000,
+      "price_max": 1149000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/2022_Tata_Tiago_XZA%2B_front_20230512.jpg/960px-2022_Tata_Tiago_XZA%2B_front_20230512.jpg",
+      "galleries": [
+        {
+          "image_id": "325014a124c6e13d",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/2022_Tata_Tiago_XZA%2B_front_20230512.jpg/960px-2022_Tata_Tiago_XZA%2B_front_20230512.jpg",
+          "category": "exterior",
+          "title": "Tata Tiago EV Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "8457eed12c49ee7d",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/2022_Tata_Tiago_EV_IB_XZ%2B_Tech_LR_front_view.png/960px-2022_Tata_Tiago_EV_IB_XZ%2B_Tech_LR_front_view.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2022 Tata Tiago EV IB XZ+ Tech LR front view",
+          "source": "wikimedia",
+          "verified": true
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "tata-motors-tiago-ev-xt-lr-24-kwh",
+          "variant_name": "XT LR (24 kWh)",
+          "fuel_type": "Electric",
+          "transmission": "Single-Speed Automatic",
+          "ex_showroom_price_inr": 999000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": 24.0,
+            "power_bhp": 73.7,
+            "torque_nm": 114.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": 315.0,
+            "seating_capacity": 5,
+            "boot_space_litres": 240,
+            "ground_clearance_mm": 166,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 2,
+              "ncap_rating": "4.0★ (Global NCAP (ICE platform))",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        },
+        {
+          "variant_id": "tata-motors-tiago-ev-xe-mr-19-2-kwh",
+          "variant_name": "XE MR (19.2 kWh)",
+          "fuel_type": "Electric",
+          "transmission": "Single-Speed Automatic",
+          "ex_showroom_price_inr": 799000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": 19.2,
+            "power_bhp": 73.7,
+            "torque_nm": 114.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": 250.0,
+            "seating_capacity": 5,
+            "boot_space_litres": 240,
+            "ground_clearance_mm": 166,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 2,
+              "ncap_rating": "4.0★ (Global NCAP (ICE platform))",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        },
+        {
+          "variant_id": "tata-motors-tiago-ev-xz-plus-tech-lux-lr-24-kwh",
+          "variant_name": "XZ+ Tech Lux LR (24 kWh)",
+          "fuel_type": "Electric",
+          "transmission": "Single-Speed Automatic",
+          "ex_showroom_price_inr": 1149000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": 24.0,
+            "power_bhp": 73.7,
+            "torque_nm": 114.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": 315.0,
+            "seating_capacity": 5,
+            "boot_space_litres": 240,
+            "ground_clearance_mm": 166,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 2,
+              "ncap_rating": "4.0★ (Global NCAP (ICE platform))",
               "adas": null,
               "abs": null,
               "esc": null,
@@ -1434,32 +2005,836 @@
           "source_url": ""
         }
       ],
-      "gallery": [
+      "official_sources": [
         {
-          "image_id": "4667a1d9815a9c35",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Tata_Sierra_Turbo_GJ10DA0696_%28cropped%29.jpg/960px-Tata_Sierra_Turbo_GJ10DA0696_%28cropped%29.jpg",
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        }
+      ],
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
+    },
+    {
+      "id": "tata-motors-punch-ev",
+      "name": "Punch EV",
+      "body_type": "Compact SUV",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 999000,
+      "price_max": 1429000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/2021_Tata_Punch_Creative_%28India%29_front_view_01.png/960px-2021_Tata_Punch_Creative_%28India%29_front_view_01.png",
+      "galleries": [
+        {
+          "image_id": "3d0e0843b6fddb39",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/2021_Tata_Punch_Creative_%28India%29_front_view_01.png/960px-2021_Tata_Punch_Creative_%28India%29_front_view_01.png",
           "category": "exterior",
-          "title": "Tata Sierra EV Exterior",
+          "title": "Tata Punch EV Exterior",
           "source": "brand_json",
           "verified": true
         },
         {
-          "image_id": "77c2e70d6b84cc80",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Tata_Sierra_%28Yellow%29%2C_Bengaluru_%282026%29.jpg/960px-Tata_Sierra_%28Yellow%29%2C_Bengaluru_%282026%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "image_id": "b908e7f009ea3543",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Tata_punch.ev.jpg/960px-Tata_punch.ev.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
           "category": "exterior",
-          "title": "Tata Sierra (Yellow), Bengaluru (2026)",
+          "title": "Tata punch.ev",
+          "source": "wikimedia",
+          "verified": true
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "tata-motors-punch-ev-empowered-35-kwh-lr",
+          "variant_name": "Empowered 35 kWh LR",
+          "fuel_type": "Electric",
+          "transmission": "Single-Speed Automatic",
+          "ex_showroom_price_inr": 1279000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": 35.0,
+            "power_bhp": 120.7,
+            "torque_nm": 190.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": 421.0,
+            "seating_capacity": 5,
+            "boot_space_litres": 366,
+            "ground_clearance_mm": 190,
+            "tyre_size": "195/60 R16"
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Bharat NCAP)",
+              "adas": null,
+              "abs": true,
+              "esc": true,
+              "camera": "Yes"
+            },
+            "comfort": {
+              "ventilated_front_seats": true,
+              "ventilated_rear_seats": null,
+              "sunroof": "Single-Pane Electric",
+              "climate_control": "Single-Zone Auto",
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": 6,
+              "speaker_brand": "Harman"
+            }
+          },
+          "source_url": ""
+        },
+        {
+          "variant_id": "tata-motors-punch-ev-smart-mr-25-kwh",
+          "variant_name": "Smart MR (25 kWh)",
+          "fuel_type": "Electric",
+          "transmission": "Single-Speed Automatic",
+          "ex_showroom_price_inr": 999000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": 25.0,
+            "power_bhp": 80.5,
+            "torque_nm": 114.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": 315.0,
+            "seating_capacity": 5,
+            "boot_space_litres": 366,
+            "ground_clearance_mm": 190,
+            "tyre_size": "195/60 R16"
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Bharat NCAP)",
+              "adas": null,
+              "abs": true,
+              "esc": true,
+              "camera": "Yes"
+            },
+            "comfort": {
+              "ventilated_front_seats": true,
+              "ventilated_rear_seats": null,
+              "sunroof": "Single-Pane Electric",
+              "climate_control": "Single-Zone Auto",
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": 6,
+              "speaker_brand": "Harman"
+            }
+          },
+          "source_url": ""
+        },
+        {
+          "variant_id": "tata-motors-punch-ev-empowered-plus-s-lr-35-kwh",
+          "variant_name": "Empowered+ S LR (35 kWh)",
+          "fuel_type": "Electric",
+          "transmission": "Single-Speed Automatic",
+          "ex_showroom_price_inr": 1429000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": 35.0,
+            "power_bhp": 120.7,
+            "torque_nm": 190.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": 421.0,
+            "seating_capacity": 5,
+            "boot_space_litres": 366,
+            "ground_clearance_mm": 190,
+            "tyre_size": "195/60 R16"
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Bharat NCAP)",
+              "adas": null,
+              "abs": true,
+              "esc": true,
+              "camera": "Yes"
+            },
+            "comfort": {
+              "ventilated_front_seats": true,
+              "ventilated_rear_seats": null,
+              "sunroof": "Single-Pane Electric",
+              "climate_control": "Single-Zone Auto",
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": true,
+              "speaker_count": 6,
+              "speaker_brand": "Harman"
+            }
+          },
+          "source_url": ""
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        }
+      ],
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
+    },
+    {
+      "id": "tata-motors-nexon-ev",
+      "name": "Nexon EV",
+      "body_type": "Compact SUV",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 1249000,
+      "price_max": 1799000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/2023_Tata_Nexon_XZA%2B_front_view.jpg/960px-2023_Tata_Nexon_XZA%2B_front_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "galleries": [
+        {
+          "image_id": "3e69e11943cbea6d",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/2023_Tata_Nexon_XZA%2B_front_view.jpg/960px-2023_Tata_Nexon_XZA%2B_front_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2023 Tata Nexon XZA+ front view",
           "source": "wikimedia",
           "verified": true
         },
         {
-          "image_id": "d72f95428fa34004",
-          "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Tata_Sierra.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "image_id": "d68923b2a83c527a",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/2018_Tata_Nexon_XM.jpg/960px-2018_Tata_Nexon_XM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
           "category": "exterior",
-          "title": "Tata Sierra",
+          "title": "2018 Tata Nexon XM",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "c25c07cd0eb727d4",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Tata_Nexon_Blue_Dual_Tone.jpg/960px-Tata_Nexon_Blue_Dual_Tone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Tata Nexon Blue Dual Tone",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "156ad6b2c3d6cd73",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Tata_Nexon_aero_at_2018_Delhi_auto_expo..jpg/960px-Tata_Nexon_aero_at_2018_Delhi_auto_expo..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "showroom",
+          "title": "Tata Nexon aero at 2018 Delhi auto expo.",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "4a4cba62523117dc",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/2023_Tata_Nexon_XZA%2B_rear_view.jpg/960px-2023_Tata_Nexon_XZA%2B_rear_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "2023 Tata Nexon XZA+ rear view",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "0c77280a38b73544",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Tata_Nexon_2023_Rear_View_2.jpg/960px-Tata_Nexon_2023_Rear_View_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "Tata Nexon 2023 Rear View 2",
           "source": "wikimedia",
           "verified": true
         }
-      ]
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "tata-motors-nexon-ev-base",
+          "variant_name": "Creative MR (Lineup ₹12.49L–₹17.99L)",
+          "fuel_type": "EV",
+          "transmission": "Single-Speed EV",
+          "ex_showroom_price_inr": 1249000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        },
+        {
+          "variant_id": "tata-motors-nexon-ev-top",
+          "variant_name": "Top Spec / Range High",
+          "fuel_type": "EV",
+          "transmission": "Single-Speed EV",
+          "ex_showroom_price_inr": 1799000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        },
+        {
+          "source_id": "WEB",
+          "source_name": "CarWale",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Verified price range ₹1,249,000–₹1,799,000"
+        }
+      ],
+      "verification": {
+        "verification_status": "Price verified via CarWale; verify full trim sheet with OEM",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Workbook + CarWale",
+        "notes": "Engine/Motor: 30–45 kWh Electric Motor"
+      }
+    },
+    {
+      "id": "tata-motors-curvv-ev",
+      "name": "Curvv EV",
+      "body_type": "Coupe",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 1729000,
+      "price_max": 1979000,
+      "image_url": "",
+      "galleries": [],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "tata-motors-curvv-ev-base",
+          "variant_name": "Creative 45 (Lineup ₹17.29L–₹19.79L)",
+          "fuel_type": "EV",
+          "transmission": "Single-Speed EV",
+          "ex_showroom_price_inr": 1729000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        },
+        {
+          "variant_id": "tata-motors-curvv-ev-top",
+          "variant_name": "Top Spec / Range High",
+          "fuel_type": "EV",
+          "transmission": "Single-Speed EV",
+          "ex_showroom_price_inr": 1979000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        },
+        {
+          "source_id": "WEB",
+          "source_name": "CarDekho",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Verified price range ₹1,729,000–₹1,979,000"
+        }
+      ],
+      "verification": {
+        "verification_status": "Price verified via CarDekho; verify full trim sheet with OEM",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Workbook + CarDekho",
+        "notes": "Engine/Motor: 45–55 kWh Electric Motor"
+      }
+    },
+    {
+      "id": "tata-motors-harrier-ev",
+      "name": "Harrier EV",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 2189000,
+      "price_max": 3000000,
+      "image_url": "",
+      "galleries": [],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "tata-motors-harrier-ev-base",
+          "variant_name": "Standard AWD/RWD (Lineup ₹21.89L–₹30.00L)",
+          "fuel_type": "EV",
+          "transmission": "Single-Speed EV",
+          "ex_showroom_price_inr": 2189000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        },
+        {
+          "variant_id": "tata-motors-harrier-ev-top",
+          "variant_name": "Top Spec / Range High",
+          "fuel_type": "EV",
+          "transmission": "Single-Speed EV",
+          "ex_showroom_price_inr": 3000000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        },
+        {
+          "source_id": "WEB",
+          "source_name": "CarDekho",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Verified price range ₹2,189,000–₹3,000,000"
+        }
+      ],
+      "verification": {
+        "verification_status": "Price verified via CarDekho; verify full trim sheet with OEM",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Workbook + CarDekho",
+        "notes": "Engine/Motor: High-Capacity Dual/Single Motor EV"
+      }
+    },
+    {
+      "id": "tata-motors-safari-ev",
+      "name": "Safari EV",
+      "body_type": "SUV",
+      "status": "upcoming",
+      "model_year": 2027,
+      "availability_status": "Expected / Reported (2027 (reported Q1))",
+      "launch_date": "2027 (reported Q1)",
+      "launch_note": "Expected / Reported",
+      "price_status": "tba_seed",
+      "price_min": 0,
+      "price_max": 0,
+      "image_url": "",
+      "galleries": [],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "tata-motors-safari-ev-expected",
+          "variant_name": "2027 (reported Q1) (Expected / Reported)",
+          "fuel_type": "EV",
+          "transmission": "Single-Speed EV",
+          "ex_showroom_price_inr": 0,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.autocarindia.com/car-news/upcoming-3-row-suv-mpv-launches-and-debuts-in-2027-441570"
+        }
+      ],
+      "official_sources": [
+        {
+          "source_id": "UPCOMING",
+          "source_name": "Reported / not a firm public launch date",
+          "url": "https://www.autocarindia.com/car-news/upcoming-3-row-suv-mpv-launches-and-debuts-in-2027-441570",
+          "notes": "Tata product plan and industry reporting; exact launch date remains unconfirmed."
+        }
+      ],
+      "verification": {
+        "verification_status": "Reported / not a firm public launch date",
+        "last_checked": "2026-12-17",
+        "discovery_source": "https://www.autocarindia.com/car-news/upcoming-3-row-suv-mpv-launches-and-debuts-in-2027-441570",
+        "notes": "Tata product plan and industry reporting; exact launch date remains unconfirmed."
+      }
+    },
+    {
+      "id": "tata-motors-avinya-x-first-avinya-production-ev",
+      "name": "Avinya X / first Avinya production EV",
+      "body_type": "SUV",
+      "status": "upcoming",
+      "model_year": 2027,
+      "availability_status": "Expected / Reported (2027)",
+      "launch_date": "2027",
+      "launch_note": "Expected / Reported",
+      "price_status": "tba_seed",
+      "price_min": 0,
+      "price_max": 0,
+      "image_url": "",
+      "galleries": [],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "tata-motors-avinya-x-first-avinya-production-ev-expected",
+          "variant_name": "2027 (Expected / Reported)",
+          "fuel_type": "EV",
+          "transmission": "Single-Speed EV",
+          "ex_showroom_price_inr": 0,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.autocarindia.com/car-news/upcoming-premium-car-and-suv-launches-in-2027-441573"
+        }
+      ],
+      "official_sources": [
+        {
+          "source_id": "UPCOMING",
+          "source_name": "Announced programme; exact model/date subject to change",
+          "url": "https://www.autocarindia.com/car-news/upcoming-premium-car-and-suv-launches-in-2027-441573",
+          "notes": "Tata has discussed an Avinya production model; Avinya X naming and timing are reported."
+        }
+      ],
+      "verification": {
+        "verification_status": "Announced programme; exact model/date subject to change",
+        "last_checked": "2026-12-17",
+        "discovery_source": "https://www.autocarindia.com/car-news/upcoming-premium-car-and-suv-launches-in-2027-441573",
+        "notes": "Tata has discussed an Avinya production model; Avinya X naming and timing are reported."
+      }
     }
   ]
 }

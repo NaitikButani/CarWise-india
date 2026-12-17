@@ -5,8 +5,8 @@
  */
 
 export function formatINR(amount) {
-  if (amount === null || amount === undefined || Number.isNaN(Number(amount))) {
-    return '₹0';
+  if (amount === null || amount === undefined || Number.isNaN(Number(amount)) || Number(amount) <= 0) {
+    return 'Price TBA';
   }
   return new Intl.NumberFormat('en-IN', {
     style: 'currency',
@@ -16,8 +16,8 @@ export function formatINR(amount) {
 }
 
 export function formatLakhs(amount) {
-  if (amount === null || amount === undefined || Number.isNaN(Number(amount))) {
-    return '₹0 Lakh';
+  if (amount === null || amount === undefined || Number.isNaN(Number(amount)) || Number(amount) <= 0) {
+    return 'Price TBA';
   }
   const num = Number(amount);
   if (num >= 10000000) {

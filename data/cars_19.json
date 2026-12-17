@@ -1,182 +1,22 @@
 {
   "brand_id": 19,
   "brand": "Audi",
+  "model_year": 2026,
+  "data_collected_on": "2026-12-17",
   "models": [
     {
       "id": "audi-a4",
       "name": "A4",
       "body_type": "Sedan",
       "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
       "price_min": 4688000,
       "price_max": 5583000,
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Audi_A4_B9_sedans_%28FL%29_1X7A2441.jpg/960px-Audi_A4_B9_sedans_%28FL%29_1X7A2441.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "colours": [
-        {
-          "colour_id": "audi-a4-ibis-white",
-          "name": "Glacier White",
-          "hex": "#F4F5F0",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "audi-a4-premium",
-            "audi-a4-technology"
-          ]
-        },
-        {
-          "colour_id": "audi-a4-mythos-black",
-          "name": "Mythos Black",
-          "hex": "#16181D",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "audi-a4-premium",
-            "audi-a4-technology"
-          ]
-        },
-        {
-          "colour_id": "audi-a4-navarra-blue",
-          "name": "Navarra Blue",
-          "hex": "#1A3764",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "audi-a4-premium",
-            "audi-a4-technology"
-          ]
-        },
-        {
-          "colour_id": "audi-a4-chronos-grey",
-          "name": "Chronos Grey",
-          "hex": "#6E7378",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "audi-a4-premium",
-            "audi-a4-technology"
-          ]
-        },
-        {
-          "colour_id": "audi-a4-daytona-grey-matte",
-          "name": "Daytona Grey Matte",
-          "hex": "#4E5258",
-          "finish": "matte",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": null,
-          "special_program": "Audi Exclusive",
-          "available_in_variants": [
-            "audi-a4-technology"
-          ]
-        }
-      ],
-      "variants": [
-        {
-          "variant_id": "audi-a4-premium",
-          "variant_name": "Premium 40 TFSI",
-          "fuel_type": "Petrol",
-          "transmission": "7-Speed DCT",
-          "ex_showroom_price_inr": 4688000,
-          "specs": {
-            "engine_cc": 1984,
-            "battery_kwh": null,
-            "power_bhp": 201.0,
-            "torque_nm": 320.0,
-            "claimed_mileage_kmpl": null,
-            "claimed_range_km": null,
-            "seating_capacity": 5,
-            "boot_space_litres": null,
-            "ground_clearance_mm": null,
-            "tyre_size": ""
-          },
-          "features": {
-            "safety": {
-              "airbags": null,
-              "ncap_rating": "",
-              "adas": null,
-              "abs": null,
-              "esc": null,
-              "camera": ""
-            },
-            "comfort": {
-              "ventilated_front_seats": null,
-              "ventilated_rear_seats": null,
-              "sunroof": "",
-              "climate_control": null,
-              "rear_ac_vents": null,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": null,
-              "speaker_count": null,
-              "speaker_brand": ""
-            }
-          },
-          "source_url": "https://www.audi.in"
-        },
-        {
-          "variant_id": "audi-a4-technology",
-          "variant_name": "Technology 40 TFSI",
-          "fuel_type": "Petrol",
-          "transmission": "7-Speed DCT",
-          "ex_showroom_price_inr": 5583000,
-          "specs": {
-            "engine_cc": 1984,
-            "battery_kwh": null,
-            "power_bhp": 201.0,
-            "torque_nm": 320.0,
-            "claimed_mileage_kmpl": null,
-            "claimed_range_km": null,
-            "seating_capacity": 5,
-            "boot_space_litres": null,
-            "ground_clearance_mm": null,
-            "tyre_size": ""
-          },
-          "features": {
-            "safety": {
-              "airbags": null,
-              "ncap_rating": "",
-              "adas": null,
-              "abs": null,
-              "esc": null,
-              "camera": ""
-            },
-            "comfort": {
-              "ventilated_front_seats": null,
-              "ventilated_rear_seats": null,
-              "sunroof": "",
-              "climate_control": null,
-              "rear_ac_vents": null,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": null,
-              "speaker_count": null,
-              "speaker_brand": ""
-            }
-          },
-          "source_url": "https://www.audi.in"
-        }
-      ],
-      "gallery": [
+      "galleries": [
         {
           "image_id": "c85a1cfc6d2e270d",
           "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Audi_A4_B9_sedans_%28FL%29_1X7A2441.jpg/960px-Audi_A4_B9_sedans_%28FL%29_1X7A2441.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -249,16 +89,541 @@
           "source": "wikimedia",
           "verified": true
         }
-      ]
+      ],
+      "colours": [
+        {
+          "colour_id": "audi-a4-ibis-white",
+          "name": "Glacier White",
+          "hex": "#F4F5F0",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-a4-premium-40-tfsi",
+            "audi-a4-technology-40-tfsi"
+          ]
+        },
+        {
+          "colour_id": "audi-a4-mythos-black",
+          "name": "Mythos Black",
+          "hex": "#16181D",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-a4-premium-40-tfsi",
+            "audi-a4-technology-40-tfsi"
+          ]
+        },
+        {
+          "colour_id": "audi-a4-navarra-blue",
+          "name": "Navarra Blue",
+          "hex": "#1A3764",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-a4-premium-40-tfsi",
+            "audi-a4-technology-40-tfsi"
+          ]
+        },
+        {
+          "colour_id": "audi-a4-chronos-grey",
+          "name": "Chronos Grey",
+          "hex": "#6E7378",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-a4-premium-40-tfsi",
+            "audi-a4-technology-40-tfsi"
+          ]
+        },
+        {
+          "colour_id": "audi-a4-daytona-grey-matte",
+          "name": "Daytona Grey Matte",
+          "hex": "#4E5258",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Audi Exclusive",
+          "available_in_variants": [
+            "audi-a4-technology-40-tfsi"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "audi-a4-premium-40-tfsi",
+          "variant_name": "Premium 40 TFSI",
+          "fuel_type": "Petrol",
+          "transmission": "7-Speed DCT",
+          "ex_showroom_price_inr": 4688000,
+          "specs": {
+            "engine_cc": 1984,
+            "battery_kwh": null,
+            "power_bhp": 201.0,
+            "torque_nm": 320.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.audi.in"
+        },
+        {
+          "variant_id": "audi-a4-technology-40-tfsi",
+          "variant_name": "Technology 40 TFSI",
+          "fuel_type": "Petrol",
+          "transmission": "7-Speed DCT",
+          "ex_showroom_price_inr": 5583000,
+          "specs": {
+            "engine_cc": 1984,
+            "battery_kwh": null,
+            "power_bhp": 201.0,
+            "torque_nm": 320.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.audi.in"
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        }
+      ],
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
+    },
+    {
+      "id": "audi-a6",
+      "name": "A6",
+      "body_type": "Sedan",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 6481000,
+      "price_max": 7166000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Audi_A6_C9_IAA_2025_DSC_1920.jpg/960px-Audi_A6_C9_IAA_2025_DSC_1920.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "galleries": [
+        {
+          "image_id": "e20e746cefd660dc",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Audi_A6_C9_IAA_2025_DSC_1920.jpg/960px-Audi_A6_C9_IAA_2025_DSC_1920.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Audi A6 Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "3f891209b1b24859",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Audi_A6_Avant_C9_Rutesheimer_Autoschau_2025_DSC_9194.jpg/960px-Audi_A6_Avant_C9_Rutesheimer_Autoschau_2025_DSC_9194.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Audi A6 Avant C9 Rutesheimer Autoschau 2025 DSC 9194",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "f2176a0061227501",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Audi_A6_C9_IAA_2025_DSC_1917.jpg/960px-Audi_A6_C9_IAA_2025_DSC_1917.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Audi A6 C9 IAA 2025 DSC 1917",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "3009d016d8b8191c",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/2019_Audi_A6_Avant_TDi_40_Interior.jpg/960px-2019_Audi_A6_Avant_TDi_40_Interior.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "2019 Audi A6 Avant TDi 40 Interior",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "6c5bb886d19a81b3",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/AUDI_A6L_C9_INTERIOR.jpg/960px-AUDI_A6L_C9_INTERIOR.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "AUDI A6L C9 INTERIOR",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "68f6291bddccd02e",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/2018_Audi_A6_TDi_Quattro_Rear.jpg/960px-2018_Audi_A6_TDi_Quattro_Rear.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "2018 Audi A6 TDi Quattro Rear",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "bd315496b76594df",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/2014_Audi_A6_Allroad_TDi_Quattro_Automatic_3.0_Rear.jpg/960px-2014_Audi_A6_Allroad_TDi_Quattro_Automatic_3.0_Rear.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "2014 Audi A6 Allroad TDi Quattro Automatic 3.0 Rear",
+          "source": "wikimedia",
+          "verified": true
+        }
+      ],
+      "colours": [
+        {
+          "colour_id": "audi-a6-ibis-white",
+          "name": "Glacier White",
+          "hex": "#F4F5F0",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-a6-45-tfsi-premium-plus",
+            "audi-a6-45-tfsi-technology"
+          ]
+        },
+        {
+          "colour_id": "audi-a6-mythos-black",
+          "name": "Mythos Black",
+          "hex": "#16181D",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-a6-45-tfsi-premium-plus",
+            "audi-a6-45-tfsi-technology"
+          ]
+        },
+        {
+          "colour_id": "audi-a6-navarra-blue",
+          "name": "Navarra Blue",
+          "hex": "#1A3764",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-a6-45-tfsi-premium-plus",
+            "audi-a6-45-tfsi-technology"
+          ]
+        },
+        {
+          "colour_id": "audi-a6-chronos-grey",
+          "name": "Chronos Grey",
+          "hex": "#6E7378",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "audi-a6-45-tfsi-premium-plus",
+            "audi-a6-45-tfsi-technology"
+          ]
+        },
+        {
+          "colour_id": "audi-a6-daytona-grey-matte",
+          "name": "Daytona Grey Matte",
+          "hex": "#4E5258",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Audi Exclusive",
+          "available_in_variants": [
+            "audi-a6-45-tfsi-technology"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "audi-a6-45-tfsi-premium-plus",
+          "variant_name": "45 TFSI Premium Plus",
+          "fuel_type": "Petrol",
+          "transmission": "7-Speed DCT",
+          "ex_showroom_price_inr": 6481000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 261.0,
+            "torque_nm": 370.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.audi.in"
+        },
+        {
+          "variant_id": "audi-a6-45-tfsi-technology",
+          "variant_name": "45 TFSI Technology",
+          "fuel_type": "Petrol",
+          "transmission": "7-Speed DCT",
+          "ex_showroom_price_inr": 7166000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 261.0,
+            "torque_nm": 370.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.audi.in"
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        }
+      ],
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
     },
     {
       "id": "audi-q3",
       "name": "Q3",
       "body_type": "Compact SUV",
       "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
       "price_min": 5199000,
       "price_max": 5599000,
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Audi_Q3_F3_DSC_7494.jpg/960px-Audi_Q3_F3_DSC_7494.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "galleries": [
+        {
+          "image_id": "239dfe5f14aa140e",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Audi_Q3_F3_DSC_7494.jpg/960px-Audi_Q3_F3_DSC_7494.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Audi Q3 Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "50d2455fdf1a3bee",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Audi_Q3_1.5_TFSI_e-hybrid_S_line_%28FJ%29_%E2%80%93_f_29032026.jpg/960px-Audi_Q3_1.5_TFSI_e-hybrid_S_line_%28FJ%29_%E2%80%93_f_29032026.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Audi Q3 1.5 TFSI e-hybrid S line (FJ) – f 29032026",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "7dc03590e4c2b406",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Audi_Q3_1.5_TFSI_e-hybrid_S_line_%28FJ%29_%E2%80%93_h_29032026.jpg/960px-Audi_Q3_1.5_TFSI_e-hybrid_S_line_%28FJ%29_%E2%80%93_h_29032026.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Audi Q3 1.5 TFSI e-hybrid S line (FJ) – h 29032026",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "8d00b1ba1d3262d8",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Audi_Q3_FJ_Sportback_IAA_2025_DSC_1735.jpg/960px-Audi_Q3_FJ_Sportback_IAA_2025_DSC_1735.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Audi Q3 FJ Sportback IAA 2025 DSC 1735",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "b7e3844a51e33613",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/2015_Audi_Q3_2.0_TDI_quattro_Facelift_Typ_8U_Interieur_Cockpit_Innenraum.jpg/960px-2015_Audi_Q3_2.0_TDI_quattro_Facelift_Typ_8U_Interieur_Cockpit_Innenraum.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "2015 Audi Q3 2.0 TDI quattro Facelift Typ 8U Interieur Cockpit Innenraum",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "8a5e3e89bb0bb585",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/2019_Audi_Q3_TFSi_35_Interior.jpg/960px-2019_Audi_Q3_TFSi_35_Interior.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "2019 Audi Q3 TFSi 35 Interior",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "93250ca30b0f565a",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Audi_Q3_S_line_interior.jpg/960px-Audi_Q3_S_line_interior.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "Audi Q3 S line interior",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "a17d836f1cc6578d",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/2020_Audi_Q3_S_Line_35_TFSi_MHEV_S-A_1.5_Rear_%281%29.jpg/960px-2020_Audi_Q3_S_Line_35_TFSi_MHEV_S-A_1.5_Rear_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "2020 Audi Q3 S Line 35 TFSi MHEV S-A 1.5 Rear (1)",
+          "source": "wikimedia",
+          "verified": true
+        }
+      ],
       "colours": [
         {
           "colour_id": "audi-q3-ibis-white",
@@ -425,12 +790,51 @@
           "source_url": "https://www.audi.in"
         }
       ],
-      "gallery": [
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        }
+      ],
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
+    },
+    {
+      "id": "audi-q3-sportback",
+      "name": "Q3 Sportback",
+      "body_type": "Coupe",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 5355000,
+      "price_max": 5355000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Audi_Q3_F3_DSC_7494.jpg/960px-Audi_Q3_F3_DSC_7494.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "galleries": [
         {
           "image_id": "239dfe5f14aa140e",
           "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Audi_Q3_F3_DSC_7494.jpg/960px-Audi_Q3_F3_DSC_7494.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
           "category": "exterior",
-          "title": "Audi Q3 Exterior",
+          "title": "Audi Q3 Sportback Exterior",
           "source": "brand_json",
           "verified": true
         },
@@ -475,10 +879,10 @@
           "verified": true
         },
         {
-          "image_id": "93250ca30b0f565a",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Audi_Q3_S_line_interior.jpg/960px-Audi_Q3_S_line_interior.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "image_id": "47c1a0e6de462629",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/2019_Audi_Q3_Sportback_Interior.jpg/960px-2019_Audi_Q3_Sportback_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
           "category": "interior",
-          "title": "Audi Q3 S line interior",
+          "title": "2019 Audi Q3 Sportback Interior",
           "source": "wikimedia",
           "verified": true
         },
@@ -490,16 +894,7 @@
           "source": "wikimedia",
           "verified": true
         }
-      ]
-    },
-    {
-      "id": "audi-q3-sportback",
-      "name": "Q3 Sportback",
-      "body_type": "Coupe",
-      "status": "on_sale",
-      "price_min": 5355000,
-      "price_max": 5355000,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Audi_Q3_F3_DSC_7494.jpg/960px-Audi_Q3_F3_DSC_7494.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      ],
       "colours": [
         {
           "colour_id": "audi-q3-sportback-ibis-white",
@@ -618,481 +1013,46 @@
           "source_url": "https://www.audi.in"
         }
       ],
-      "gallery": [
+      "official_sources": [
         {
-          "image_id": "239dfe5f14aa140e",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Audi_Q3_F3_DSC_7494.jpg/960px-Audi_Q3_F3_DSC_7494.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "Audi Q3 Sportback Exterior",
-          "source": "brand_json",
-          "verified": true
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
         },
         {
-          "image_id": "50d2455fdf1a3bee",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Audi_Q3_1.5_TFSI_e-hybrid_S_line_%28FJ%29_%E2%80%93_f_29032026.jpg/960px-Audi_Q3_1.5_TFSI_e-hybrid_S_line_%28FJ%29_%E2%80%93_f_29032026.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "Audi Q3 1.5 TFSI e-hybrid S line (FJ) – f 29032026",
-          "source": "wikimedia",
-          "verified": true
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
         },
         {
-          "image_id": "7dc03590e4c2b406",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Audi_Q3_1.5_TFSI_e-hybrid_S_line_%28FJ%29_%E2%80%93_h_29032026.jpg/960px-Audi_Q3_1.5_TFSI_e-hybrid_S_line_%28FJ%29_%E2%80%93_h_29032026.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "Audi Q3 1.5 TFSI e-hybrid S line (FJ) – h 29032026",
-          "source": "wikimedia",
-          "verified": true
-        },
-        {
-          "image_id": "8d00b1ba1d3262d8",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Audi_Q3_FJ_Sportback_IAA_2025_DSC_1735.jpg/960px-Audi_Q3_FJ_Sportback_IAA_2025_DSC_1735.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "Audi Q3 FJ Sportback IAA 2025 DSC 1735",
-          "source": "wikimedia",
-          "verified": true
-        },
-        {
-          "image_id": "b7e3844a51e33613",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/2015_Audi_Q3_2.0_TDI_quattro_Facelift_Typ_8U_Interieur_Cockpit_Innenraum.jpg/960px-2015_Audi_Q3_2.0_TDI_quattro_Facelift_Typ_8U_Interieur_Cockpit_Innenraum.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "interior",
-          "title": "2015 Audi Q3 2.0 TDI quattro Facelift Typ 8U Interieur Cockpit Innenraum",
-          "source": "wikimedia",
-          "verified": true
-        },
-        {
-          "image_id": "8a5e3e89bb0bb585",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/2019_Audi_Q3_TFSi_35_Interior.jpg/960px-2019_Audi_Q3_TFSi_35_Interior.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "interior",
-          "title": "2019 Audi Q3 TFSi 35 Interior",
-          "source": "wikimedia",
-          "verified": true
-        },
-        {
-          "image_id": "47c1a0e6de462629",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/2019_Audi_Q3_Sportback_Interior.jpg/960px-2019_Audi_Q3_Sportback_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "interior",
-          "title": "2019 Audi Q3 Sportback Interior",
-          "source": "wikimedia",
-          "verified": true
-        },
-        {
-          "image_id": "a17d836f1cc6578d",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/2020_Audi_Q3_S_Line_35_TFSi_MHEV_S-A_1.5_Rear_%281%29.jpg/960px-2020_Audi_Q3_S_Line_35_TFSi_MHEV_S-A_1.5_Rear_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "details",
-          "title": "2020 Audi Q3 S Line 35 TFSi MHEV S-A 1.5 Rear (1)",
-          "source": "wikimedia",
-          "verified": true
-        }
-      ]
-    },
-    {
-      "id": "audi-a6",
-      "name": "A6",
-      "body_type": "Sedan",
-      "status": "on_sale",
-      "price_min": 6481000,
-      "price_max": 7166000,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Audi_A6_C9_IAA_2025_DSC_1920.jpg/960px-Audi_A6_C9_IAA_2025_DSC_1920.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "colours": [
-        {
-          "colour_id": "audi-a6-ibis-white",
-          "name": "Glacier White",
-          "hex": "#F4F5F0",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "audi-a6-premium-plus",
-            "audi-a6-technology"
-          ]
-        },
-        {
-          "colour_id": "audi-a6-mythos-black",
-          "name": "Mythos Black",
-          "hex": "#16181D",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "audi-a6-premium-plus",
-            "audi-a6-technology"
-          ]
-        },
-        {
-          "colour_id": "audi-a6-navarra-blue",
-          "name": "Navarra Blue",
-          "hex": "#1A3764",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "audi-a6-premium-plus",
-            "audi-a6-technology"
-          ]
-        },
-        {
-          "colour_id": "audi-a6-chronos-grey",
-          "name": "Chronos Grey",
-          "hex": "#6E7378",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "audi-a6-premium-plus",
-            "audi-a6-technology"
-          ]
-        },
-        {
-          "colour_id": "audi-a6-daytona-grey-matte",
-          "name": "Daytona Grey Matte",
-          "hex": "#4E5258",
-          "finish": "matte",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": null,
-          "special_program": "Audi Exclusive",
-          "available_in_variants": [
-            "audi-a6-technology"
-          ]
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
         }
       ],
-      "variants": [
-        {
-          "variant_id": "audi-a6-premium-plus",
-          "variant_name": "45 TFSI Premium Plus",
-          "fuel_type": "Petrol",
-          "transmission": "7-Speed DCT",
-          "ex_showroom_price_inr": 6481000,
-          "specs": {
-            "engine_cc": null,
-            "battery_kwh": null,
-            "power_bhp": 261.0,
-            "torque_nm": 370.0,
-            "claimed_mileage_kmpl": null,
-            "claimed_range_km": null,
-            "seating_capacity": 5,
-            "boot_space_litres": null,
-            "ground_clearance_mm": null,
-            "tyre_size": ""
-          },
-          "features": {
-            "safety": {
-              "airbags": null,
-              "ncap_rating": "",
-              "adas": null,
-              "abs": null,
-              "esc": null,
-              "camera": ""
-            },
-            "comfort": {
-              "ventilated_front_seats": null,
-              "ventilated_rear_seats": null,
-              "sunroof": "",
-              "climate_control": null,
-              "rear_ac_vents": null,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": null,
-              "speaker_count": null,
-              "speaker_brand": ""
-            }
-          },
-          "source_url": "https://www.audi.in"
-        },
-        {
-          "variant_id": "audi-a6-technology",
-          "variant_name": "45 TFSI Technology",
-          "fuel_type": "Petrol",
-          "transmission": "7-Speed DCT",
-          "ex_showroom_price_inr": 7166000,
-          "specs": {
-            "engine_cc": null,
-            "battery_kwh": null,
-            "power_bhp": 261.0,
-            "torque_nm": 370.0,
-            "claimed_mileage_kmpl": null,
-            "claimed_range_km": null,
-            "seating_capacity": 5,
-            "boot_space_litres": null,
-            "ground_clearance_mm": null,
-            "tyre_size": ""
-          },
-          "features": {
-            "safety": {
-              "airbags": null,
-              "ncap_rating": "",
-              "adas": null,
-              "abs": null,
-              "esc": null,
-              "camera": ""
-            },
-            "comfort": {
-              "ventilated_front_seats": null,
-              "ventilated_rear_seats": null,
-              "sunroof": "",
-              "climate_control": null,
-              "rear_ac_vents": null,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": null,
-              "speaker_count": null,
-              "speaker_brand": ""
-            }
-          },
-          "source_url": "https://www.audi.in"
-        }
-      ],
-      "gallery": [
-        {
-          "image_id": "e20e746cefd660dc",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Audi_A6_C9_IAA_2025_DSC_1920.jpg/960px-Audi_A6_C9_IAA_2025_DSC_1920.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "Audi A6 Exterior",
-          "source": "brand_json",
-          "verified": true
-        },
-        {
-          "image_id": "3f891209b1b24859",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Audi_A6_Avant_C9_Rutesheimer_Autoschau_2025_DSC_9194.jpg/960px-Audi_A6_Avant_C9_Rutesheimer_Autoschau_2025_DSC_9194.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "Audi A6 Avant C9 Rutesheimer Autoschau 2025 DSC 9194",
-          "source": "wikimedia",
-          "verified": true
-        },
-        {
-          "image_id": "f2176a0061227501",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Audi_A6_C9_IAA_2025_DSC_1917.jpg/960px-Audi_A6_C9_IAA_2025_DSC_1917.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "Audi A6 C9 IAA 2025 DSC 1917",
-          "source": "wikimedia",
-          "verified": true
-        },
-        {
-          "image_id": "3009d016d8b8191c",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/2019_Audi_A6_Avant_TDi_40_Interior.jpg/960px-2019_Audi_A6_Avant_TDi_40_Interior.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "interior",
-          "title": "2019 Audi A6 Avant TDi 40 Interior",
-          "source": "wikimedia",
-          "verified": true
-        },
-        {
-          "image_id": "6c5bb886d19a81b3",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/AUDI_A6L_C9_INTERIOR.jpg/960px-AUDI_A6L_C9_INTERIOR.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "interior",
-          "title": "AUDI A6L C9 INTERIOR",
-          "source": "wikimedia",
-          "verified": true
-        },
-        {
-          "image_id": "68f6291bddccd02e",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/2018_Audi_A6_TDi_Quattro_Rear.jpg/960px-2018_Audi_A6_TDi_Quattro_Rear.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "details",
-          "title": "2018 Audi A6 TDi Quattro Rear",
-          "source": "wikimedia",
-          "verified": true
-        },
-        {
-          "image_id": "bd315496b76594df",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/2014_Audi_A6_Allroad_TDi_Quattro_Automatic_3.0_Rear.jpg/960px-2014_Audi_A6_Allroad_TDi_Quattro_Automatic_3.0_Rear.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "details",
-          "title": "2014 Audi A6 Allroad TDi Quattro Automatic 3.0 Rear",
-          "source": "wikimedia",
-          "verified": true
-        }
-      ]
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
     },
     {
       "id": "audi-q5",
       "name": "Q5",
       "body_type": "SUV",
       "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
       "price_min": 6555000,
       "price_max": 7073000,
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Audi_Q5_2.0_TDI_quattro_S_line_%28GU%29_%E2%80%93_f_13102025.jpg/960px-Audi_Q5_2.0_TDI_quattro_S_line_%28GU%29_%E2%80%93_f_13102025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "colours": [
-        {
-          "colour_id": "audi-q5-ibis-white",
-          "name": "Glacier White",
-          "hex": "#F4F5F0",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "audi-q5-premium-plus",
-            "audi-q5-technology"
-          ]
-        },
-        {
-          "colour_id": "audi-q5-mythos-black",
-          "name": "Mythos Black",
-          "hex": "#16181D",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "audi-q5-premium-plus",
-            "audi-q5-technology"
-          ]
-        },
-        {
-          "colour_id": "audi-q5-navarra-blue",
-          "name": "Navarra Blue",
-          "hex": "#1A3764",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "audi-q5-premium-plus",
-            "audi-q5-technology"
-          ]
-        },
-        {
-          "colour_id": "audi-q5-chronos-grey",
-          "name": "Chronos Grey",
-          "hex": "#6E7378",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "audi-q5-premium-plus",
-            "audi-q5-technology"
-          ]
-        },
-        {
-          "colour_id": "audi-q5-daytona-grey-matte",
-          "name": "Daytona Grey Matte",
-          "hex": "#4E5258",
-          "finish": "matte",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": null,
-          "special_program": "Audi Exclusive",
-          "available_in_variants": [
-            "audi-q5-technology"
-          ]
-        }
-      ],
-      "variants": [
-        {
-          "variant_id": "audi-q5-premium-plus",
-          "variant_name": "45 TFSI Premium Plus",
-          "fuel_type": "Petrol",
-          "transmission": "7-Speed DCT",
-          "ex_showroom_price_inr": 6555000,
-          "specs": {
-            "engine_cc": null,
-            "battery_kwh": null,
-            "power_bhp": 261.0,
-            "torque_nm": 370.0,
-            "claimed_mileage_kmpl": null,
-            "claimed_range_km": null,
-            "seating_capacity": 5,
-            "boot_space_litres": null,
-            "ground_clearance_mm": null,
-            "tyre_size": ""
-          },
-          "features": {
-            "safety": {
-              "airbags": null,
-              "ncap_rating": "",
-              "adas": null,
-              "abs": null,
-              "esc": null,
-              "camera": ""
-            },
-            "comfort": {
-              "ventilated_front_seats": null,
-              "ventilated_rear_seats": null,
-              "sunroof": "",
-              "climate_control": null,
-              "rear_ac_vents": null,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": null,
-              "speaker_count": null,
-              "speaker_brand": ""
-            }
-          },
-          "source_url": "https://www.audi.in"
-        },
-        {
-          "variant_id": "audi-q5-technology",
-          "variant_name": "45 TFSI Technology",
-          "fuel_type": "Petrol",
-          "transmission": "7-Speed DCT",
-          "ex_showroom_price_inr": 7073000,
-          "specs": {
-            "engine_cc": null,
-            "battery_kwh": null,
-            "power_bhp": 261.0,
-            "torque_nm": 370.0,
-            "claimed_mileage_kmpl": null,
-            "claimed_range_km": null,
-            "seating_capacity": 5,
-            "boot_space_litres": null,
-            "ground_clearance_mm": null,
-            "tyre_size": ""
-          },
-          "features": {
-            "safety": {
-              "airbags": null,
-              "ncap_rating": "",
-              "adas": null,
-              "abs": null,
-              "esc": null,
-              "camera": ""
-            },
-            "comfort": {
-              "ventilated_front_seats": null,
-              "ventilated_rear_seats": null,
-              "sunroof": "",
-              "climate_control": null,
-              "rear_ac_vents": null,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": null,
-              "speaker_count": null,
-              "speaker_brand": ""
-            }
-          },
-          "source_url": "https://www.audi.in"
-        }
-      ],
-      "gallery": [
+      "galleries": [
         {
           "image_id": "de99b90bcbdce639",
           "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Audi_Q5_2.0_TDI_quattro_S_line_%28GU%29_%E2%80%93_f_13102025.jpg/960px-Audi_Q5_2.0_TDI_quattro_S_line_%28GU%29_%E2%80%93_f_13102025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -1141,19 +1101,10 @@
           "source": "wikimedia",
           "verified": true
         }
-      ]
-    },
-    {
-      "id": "audi-s5-sportback",
-      "name": "S5 Sportback",
-      "body_type": "Sedan",
-      "status": "on_sale",
-      "price_min": 7357000,
-      "price_max": 7357000,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/2018_Audi_S5_sedan_front_4.11.18.jpg/960px-2018_Audi_S5_sedan_front_4.11.18.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      ],
       "colours": [
         {
-          "colour_id": "audi-s5-sportback-ibis-white",
+          "colour_id": "audi-q5-ibis-white",
           "name": "Glacier White",
           "hex": "#F4F5F0",
           "finish": "metallic",
@@ -1163,11 +1114,12 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "audi-s5-sportback-quattro"
+            "audi-q5-45-tfsi-premium-plus",
+            "audi-q5-45-tfsi-technology"
           ]
         },
         {
-          "colour_id": "audi-s5-sportback-mythos-black",
+          "colour_id": "audi-q5-mythos-black",
           "name": "Mythos Black",
           "hex": "#16181D",
           "finish": "metallic",
@@ -1177,11 +1129,12 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "audi-s5-sportback-quattro"
+            "audi-q5-45-tfsi-premium-plus",
+            "audi-q5-45-tfsi-technology"
           ]
         },
         {
-          "colour_id": "audi-s5-sportback-navarra-blue",
+          "colour_id": "audi-q5-navarra-blue",
           "name": "Navarra Blue",
           "hex": "#1A3764",
           "finish": "metallic",
@@ -1191,11 +1144,12 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "audi-s5-sportback-quattro"
+            "audi-q5-45-tfsi-premium-plus",
+            "audi-q5-45-tfsi-technology"
           ]
         },
         {
-          "colour_id": "audi-s5-sportback-chronos-grey",
+          "colour_id": "audi-q5-chronos-grey",
           "name": "Chronos Grey",
           "hex": "#6E7378",
           "finish": "metallic",
@@ -1205,11 +1159,12 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "audi-s5-sportback-quattro"
+            "audi-q5-45-tfsi-premium-plus",
+            "audi-q5-45-tfsi-technology"
           ]
         },
         {
-          "colour_id": "audi-s5-sportback-daytona-grey-matte",
+          "colour_id": "audi-q5-daytona-grey-matte",
           "name": "Daytona Grey Matte",
           "hex": "#4E5258",
           "finish": "matte",
@@ -1219,22 +1174,66 @@
           "extra_cost_inr": null,
           "special_program": "Audi Exclusive",
           "available_in_variants": [
-            "audi-s5-sportback-quattro"
+            "audi-q5-45-tfsi-technology"
           ]
         }
       ],
       "variants": [
         {
-          "variant_id": "audi-s5-sportback-quattro",
-          "variant_name": "3.0L TFSI Quattro",
+          "variant_id": "audi-q5-45-tfsi-premium-plus",
+          "variant_name": "45 TFSI Premium Plus",
           "fuel_type": "Petrol",
-          "transmission": "8-Speed AT",
-          "ex_showroom_price_inr": 7357000,
+          "transmission": "7-Speed DCT",
+          "ex_showroom_price_inr": 6555000,
           "specs": {
             "engine_cc": null,
             "battery_kwh": null,
-            "power_bhp": 349.0,
-            "torque_nm": 500.0,
+            "power_bhp": 261.0,
+            "torque_nm": 370.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.audi.in"
+        },
+        {
+          "variant_id": "audi-q5-45-tfsi-technology",
+          "variant_name": "45 TFSI Technology",
+          "fuel_type": "Petrol",
+          "transmission": "7-Speed DCT",
+          "ex_showroom_price_inr": 7073000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 261.0,
+            "torque_nm": 370.0,
             "claimed_mileage_kmpl": null,
             "claimed_range_km": null,
             "seating_capacity": 5,
@@ -1269,49 +1268,119 @@
           "source_url": "https://www.audi.in"
         }
       ],
-      "gallery": [
+      "official_sources": [
         {
-          "image_id": "0cb976a7c0b4d343",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/2018_Audi_S5_sedan_front_4.11.18.jpg/960px-2018_Audi_S5_sedan_front_4.11.18.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "Audi S5 Sportback Exterior",
-          "source": "brand_json",
-          "verified": true
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
         },
         {
-          "image_id": "b3dd95be1e415c8d",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Audi_S5_Avant%2C_EMS_2024%2C_Essen_%28P1032007%29.jpg/960px-Audi_S5_Avant%2C_EMS_2024%2C_Essen_%28P1032007%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "Audi S5 Avant, EMS 2024, Essen (P1032007)",
-          "source": "wikimedia",
-          "verified": true
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
         },
         {
-          "image_id": "8c06b0879514c446",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/AUDI_S5_SPORTBACK_8T8_China.jpg/960px-AUDI_S5_SPORTBACK_8T8_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "AUDI S5 SPORTBACK 8T8 China",
-          "source": "wikimedia",
-          "verified": true
-        },
-        {
-          "image_id": "7ce2eae230b92192",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/AUDI_S5_SPORTBACK_F5_China.jpg/960px-AUDI_S5_SPORTBACK_F5_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "AUDI S5 SPORTBACK F5 China",
-          "source": "wikimedia",
-          "verified": true
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
         }
-      ]
+      ],
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
     },
     {
       "id": "audi-q7",
       "name": "Q7",
       "body_type": "SUV",
       "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
       "price_min": 8717000,
       "price_max": 9615000,
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Audi_Q7_4M_FL2_3.0_V6_MHEV_quattro_Satellite_Silver_Metallic_01_%28cropped%29.jpg/960px-Audi_Q7_4M_FL2_3.0_V6_MHEV_quattro_Satellite_Silver_Metallic_01_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "galleries": [
+        {
+          "image_id": "8c8e13c63cf223e5",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Audi_Q7_4M_FL2_3.0_V6_MHEV_quattro_Satellite_Silver_Metallic_01_%28cropped%29.jpg/960px-Audi_Q7_4M_FL2_3.0_V6_MHEV_quattro_Satellite_Silver_Metallic_01_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Audi Q7 Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "88ea9ad461022d4b",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/2020_Audi_Q7_S_Line_TDi_MHEV_Quattro_facelift_3.0.jpg/960px-2020_Audi_Q7_S_Line_TDi_MHEV_Quattro_facelift_3.0.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2020 Audi Q7 S Line TDi MHEV Quattro facelift 3.0",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "d1526f1357f48c9d",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/2021_Audi_SQ7_front.jpg/960px-2021_Audi_SQ7_front.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2021 Audi SQ7 front",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "070b24fbc56f2400",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/2025_Audi_Q7_%284M%29_DSC_7475.jpg/960px-2025_Audi_Q7_%284M%29_DSC_7475.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2025 Audi Q7 (4M) DSC 7475",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "9d4b3a5c9cdda708",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/2018_Audi_Q7_TDi_V6_Quattro_3.0_Interior.jpg/960px-2018_Audi_Q7_TDi_V6_Quattro_3.0_Interior.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "2018 Audi Q7 TDi V6 Quattro 3.0 Interior",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "03cead70dcfccb57",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/2019_Audi_Q7_facelift_Interior.jpg/960px-2019_Audi_Q7_facelift_Interior.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "2019 Audi Q7 facelift Interior",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "a4bc51ac36da31f8",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Center_console_Q7_2019.jpg/960px-Center_console_Q7_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "Center console Q7 2019",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "d0a1799c565ae50d",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/2021_Audi_SQ7_front_rear.jpg/960px-2021_Audi_SQ7_front_rear.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "2021 Audi SQ7 front rear",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "bd2c2d07615f606c",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/2017_Audi_Q7_S_Line_Quattro_3.0_Rear.jpg/960px-2017_Audi_Q7_S_Line_Quattro_3.0_Rear.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "2017 Audi Q7 S Line Quattro 3.0 Rear",
+          "source": "wikimedia",
+          "verified": true
+        }
+      ],
       "colours": [
         {
           "colour_id": "audi-q7-ibis-white",
@@ -1478,417 +1547,46 @@
           "source_url": "https://www.audi.in"
         }
       ],
-      "gallery": [
+      "official_sources": [
         {
-          "image_id": "8c8e13c63cf223e5",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Audi_Q7_4M_FL2_3.0_V6_MHEV_quattro_Satellite_Silver_Metallic_01_%28cropped%29.jpg/960px-Audi_Q7_4M_FL2_3.0_V6_MHEV_quattro_Satellite_Silver_Metallic_01_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "Audi Q7 Exterior",
-          "source": "brand_json",
-          "verified": true
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
         },
         {
-          "image_id": "88ea9ad461022d4b",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/2020_Audi_Q7_S_Line_TDi_MHEV_Quattro_facelift_3.0.jpg/960px-2020_Audi_Q7_S_Line_TDi_MHEV_Quattro_facelift_3.0.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "2020 Audi Q7 S Line TDi MHEV Quattro facelift 3.0",
-          "source": "wikimedia",
-          "verified": true
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
         },
         {
-          "image_id": "d1526f1357f48c9d",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/2021_Audi_SQ7_front.jpg/960px-2021_Audi_SQ7_front.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "2021 Audi SQ7 front",
-          "source": "wikimedia",
-          "verified": true
-        },
-        {
-          "image_id": "070b24fbc56f2400",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/2025_Audi_Q7_%284M%29_DSC_7475.jpg/960px-2025_Audi_Q7_%284M%29_DSC_7475.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "2025 Audi Q7 (4M) DSC 7475",
-          "source": "wikimedia",
-          "verified": true
-        },
-        {
-          "image_id": "9d4b3a5c9cdda708",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/2018_Audi_Q7_TDi_V6_Quattro_3.0_Interior.jpg/960px-2018_Audi_Q7_TDi_V6_Quattro_3.0_Interior.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "interior",
-          "title": "2018 Audi Q7 TDi V6 Quattro 3.0 Interior",
-          "source": "wikimedia",
-          "verified": true
-        },
-        {
-          "image_id": "03cead70dcfccb57",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/2019_Audi_Q7_facelift_Interior.jpg/960px-2019_Audi_Q7_facelift_Interior.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "interior",
-          "title": "2019 Audi Q7 facelift Interior",
-          "source": "wikimedia",
-          "verified": true
-        },
-        {
-          "image_id": "a4bc51ac36da31f8",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Center_console_Q7_2019.jpg/960px-Center_console_Q7_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "interior",
-          "title": "Center console Q7 2019",
-          "source": "wikimedia",
-          "verified": true
-        },
-        {
-          "image_id": "d0a1799c565ae50d",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/2021_Audi_SQ7_front_rear.jpg/960px-2021_Audi_SQ7_front_rear.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "details",
-          "title": "2021 Audi SQ7 front rear",
-          "source": "wikimedia",
-          "verified": true
-        },
-        {
-          "image_id": "bd2c2d07615f606c",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/2017_Audi_Q7_S_Line_Quattro_3.0_Rear.jpg/960px-2017_Audi_Q7_S_Line_Quattro_3.0_Rear.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "details",
-          "title": "2017 Audi Q7 S Line Quattro 3.0 Rear",
-          "source": "wikimedia",
-          "verified": true
-        }
-      ]
-    },
-    {
-      "id": "audi-rs5",
-      "name": "RS5 Sportback",
-      "body_type": "Sedan",
-      "status": "on_sale",
-      "price_min": 11300000,
-      "price_max": 11300000,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Audi_A5_B10_DSC_7314.jpg/960px-Audi_A5_B10_DSC_7314.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "colours": [
-        {
-          "colour_id": "audi-rs5-ibis-white",
-          "name": "Glacier White",
-          "hex": "#F4F5F0",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "audi-rs5-sportback"
-          ]
-        },
-        {
-          "colour_id": "audi-rs5-mythos-black",
-          "name": "Mythos Black",
-          "hex": "#16181D",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "audi-rs5-sportback"
-          ]
-        },
-        {
-          "colour_id": "audi-rs5-navarra-blue",
-          "name": "Navarra Blue",
-          "hex": "#1A3764",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "audi-rs5-sportback"
-          ]
-        },
-        {
-          "colour_id": "audi-rs5-chronos-grey",
-          "name": "Chronos Grey",
-          "hex": "#6E7378",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "audi-rs5-sportback"
-          ]
-        },
-        {
-          "colour_id": "audi-rs5-daytona-grey-matte",
-          "name": "Daytona Grey Matte",
-          "hex": "#4E5258",
-          "finish": "matte",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": null,
-          "special_program": "Audi Exclusive",
-          "available_in_variants": [
-            "audi-rs5-sportback"
-          ]
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
         }
       ],
-      "variants": [
-        {
-          "variant_id": "audi-rs5-sportback",
-          "variant_name": "2.9L Bi-Turbo V6",
-          "fuel_type": "Petrol",
-          "transmission": "8-Speed AT",
-          "ex_showroom_price_inr": 11300000,
-          "specs": {
-            "engine_cc": null,
-            "battery_kwh": null,
-            "power_bhp": 444.0,
-            "torque_nm": 600.0,
-            "claimed_mileage_kmpl": null,
-            "claimed_range_km": null,
-            "seating_capacity": 5,
-            "boot_space_litres": null,
-            "ground_clearance_mm": null,
-            "tyre_size": ""
-          },
-          "features": {
-            "safety": {
-              "airbags": null,
-              "ncap_rating": "",
-              "adas": null,
-              "abs": null,
-              "esc": null,
-              "camera": ""
-            },
-            "comfort": {
-              "ventilated_front_seats": null,
-              "ventilated_rear_seats": null,
-              "sunroof": "",
-              "climate_control": null,
-              "rear_ac_vents": null,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": null,
-              "speaker_count": null,
-              "speaker_brand": ""
-            }
-          },
-          "source_url": "https://www.audi.in"
-        }
-      ],
-      "gallery": [
-        {
-          "image_id": "f32eb9eabc70b5e1",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Audi_A5_B10_DSC_7314.jpg/960px-Audi_A5_B10_DSC_7314.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "Audi RS5 Sportback Exterior",
-          "source": "brand_json",
-          "verified": true
-        },
-        {
-          "image_id": "1fb76c0dc095a05f",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/AUDI_RS5_SPORTBACK_5F_China.jpg/960px-AUDI_RS5_SPORTBACK_5F_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "AUDI RS5 SPORTBACK 5F China",
-          "source": "wikimedia",
-          "verified": true
-        },
-        {
-          "image_id": "6b1c6f11e8808351",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/AUDI_RS5_SPORTBACK_5F_China_%282%29.jpg/960px-AUDI_RS5_SPORTBACK_5F_China_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "AUDI RS5 SPORTBACK 5F China (2)",
-          "source": "wikimedia",
-          "verified": true
-        },
-        {
-          "image_id": "83f7a9896d887b10",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Audi_RS5%2C_Binz_%28P1090702%29.jpg/960px-Audi_RS5%2C_Binz_%28P1090702%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "Audi RS5, Binz (P1090702)",
-          "source": "wikimedia",
-          "verified": true
-        }
-      ]
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
     },
     {
       "id": "audi-q8",
       "name": "Q8",
       "body_type": "SUV",
       "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
       "price_min": 11300000,
       "price_max": 11500000,
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/2018_Audi_Q8_S_Line_50_TDi_Quattro_3.0_Front.jpg/960px-2018_Audi_Q8_S_Line_50_TDi_Quattro_3.0_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "colours": [
-        {
-          "colour_id": "audi-q8-ibis-white",
-          "name": "Glacier White",
-          "hex": "#F4F5F0",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "audi-q8-standard",
-            "audi-q8-bold-edition"
-          ]
-        },
-        {
-          "colour_id": "audi-q8-mythos-black",
-          "name": "Mythos Black",
-          "hex": "#16181D",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "audi-q8-standard",
-            "audi-q8-bold-edition"
-          ]
-        },
-        {
-          "colour_id": "audi-q8-navarra-blue",
-          "name": "Navarra Blue",
-          "hex": "#1A3764",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "audi-q8-standard",
-            "audi-q8-bold-edition"
-          ]
-        },
-        {
-          "colour_id": "audi-q8-chronos-grey",
-          "name": "Chronos Grey",
-          "hex": "#6E7378",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "audi-q8-standard",
-            "audi-q8-bold-edition"
-          ]
-        },
-        {
-          "colour_id": "audi-q8-daytona-grey-matte",
-          "name": "Daytona Grey Matte",
-          "hex": "#4E5258",
-          "finish": "matte",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": null,
-          "special_program": "Audi Exclusive",
-          "available_in_variants": [
-            "audi-q8-bold-edition"
-          ]
-        }
-      ],
-      "variants": [
-        {
-          "variant_id": "audi-q8-standard",
-          "variant_name": "Q8 TFSI Quattro",
-          "fuel_type": "Petrol",
-          "transmission": "8-Speed AT",
-          "ex_showroom_price_inr": 11300000,
-          "specs": {
-            "engine_cc": null,
-            "battery_kwh": null,
-            "power_bhp": 335.0,
-            "torque_nm": 500.0,
-            "claimed_mileage_kmpl": null,
-            "claimed_range_km": null,
-            "seating_capacity": 5,
-            "boot_space_litres": null,
-            "ground_clearance_mm": null,
-            "tyre_size": ""
-          },
-          "features": {
-            "safety": {
-              "airbags": null,
-              "ncap_rating": "",
-              "adas": null,
-              "abs": null,
-              "esc": null,
-              "camera": ""
-            },
-            "comfort": {
-              "ventilated_front_seats": null,
-              "ventilated_rear_seats": null,
-              "sunroof": "",
-              "climate_control": null,
-              "rear_ac_vents": null,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": null,
-              "speaker_count": null,
-              "speaker_brand": ""
-            }
-          },
-          "source_url": "https://www.audi.in"
-        },
-        {
-          "variant_id": "audi-q8-bold-edition",
-          "variant_name": "Q8 Bold Edition",
-          "fuel_type": "Petrol",
-          "transmission": "8-Speed AT",
-          "ex_showroom_price_inr": 11500000,
-          "specs": {
-            "engine_cc": null,
-            "battery_kwh": null,
-            "power_bhp": 335.0,
-            "torque_nm": 500.0,
-            "claimed_mileage_kmpl": null,
-            "claimed_range_km": null,
-            "seating_capacity": 5,
-            "boot_space_litres": null,
-            "ground_clearance_mm": null,
-            "tyre_size": ""
-          },
-          "features": {
-            "safety": {
-              "airbags": null,
-              "ncap_rating": "",
-              "adas": null,
-              "abs": null,
-              "esc": null,
-              "camera": ""
-            },
-            "comfort": {
-              "ventilated_front_seats": null,
-              "ventilated_rear_seats": null,
-              "sunroof": "",
-              "climate_control": null,
-              "rear_ac_vents": null,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": null,
-              "speaker_count": null,
-              "speaker_brand": ""
-            }
-          },
-          "source_url": "https://www.audi.in"
-        }
-      ],
-      "gallery": [
+      "galleries": [
         {
           "image_id": "e49066cb577a43dd",
           "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/2018_Audi_Q8_S_Line_50_TDi_Quattro_3.0_Front.jpg/960px-2018_Audi_Q8_S_Line_50_TDi_Quattro_3.0_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -1953,19 +1651,10 @@
           "source": "wikimedia",
           "verified": true
         }
-      ]
-    },
-    {
-      "id": "audi-q8-etron",
-      "name": "Q8 e-tron",
-      "body_type": "SUV",
-      "status": "on_sale",
-      "price_min": 11500000,
-      "price_max": 12700000,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/2020_Audi_e-Tron_Sport_50_Quattro.jpg/960px-2020_Audi_e-Tron_Sport_50_Quattro.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      ],
       "colours": [
         {
-          "colour_id": "audi-q8-etron-ibis-white",
+          "colour_id": "audi-q8-ibis-white",
           "name": "Glacier White",
           "hex": "#F4F5F0",
           "finish": "metallic",
@@ -1975,12 +1664,12 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "audi-q8-etron-50",
-            "audi-q8-etron-55"
+            "audi-q8-q8-tfsi-quattro",
+            "audi-q8-q8-bold-edition"
           ]
         },
         {
-          "colour_id": "audi-q8-etron-mythos-black",
+          "colour_id": "audi-q8-mythos-black",
           "name": "Mythos Black",
           "hex": "#16181D",
           "finish": "metallic",
@@ -1990,12 +1679,12 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "audi-q8-etron-50",
-            "audi-q8-etron-55"
+            "audi-q8-q8-tfsi-quattro",
+            "audi-q8-q8-bold-edition"
           ]
         },
         {
-          "colour_id": "audi-q8-etron-navarra-blue",
+          "colour_id": "audi-q8-navarra-blue",
           "name": "Navarra Blue",
           "hex": "#1A3764",
           "finish": "metallic",
@@ -2005,12 +1694,12 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "audi-q8-etron-50",
-            "audi-q8-etron-55"
+            "audi-q8-q8-tfsi-quattro",
+            "audi-q8-q8-bold-edition"
           ]
         },
         {
-          "colour_id": "audi-q8-etron-chronos-grey",
+          "colour_id": "audi-q8-chronos-grey",
           "name": "Chronos Grey",
           "hex": "#6E7378",
           "finish": "metallic",
@@ -2020,12 +1709,12 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "audi-q8-etron-50",
-            "audi-q8-etron-55"
+            "audi-q8-q8-tfsi-quattro",
+            "audi-q8-q8-bold-edition"
           ]
         },
         {
-          "colour_id": "audi-q8-etron-daytona-grey-matte",
+          "colour_id": "audi-q8-daytona-grey-matte",
           "name": "Daytona Grey Matte",
           "hex": "#4E5258",
           "finish": "matte",
@@ -2035,22 +1724,66 @@
           "extra_cost_inr": null,
           "special_program": "Audi Exclusive",
           "available_in_variants": [
-            "audi-q8-etron-55"
+            "audi-q8-q8-bold-edition"
           ]
         }
       ],
       "variants": [
         {
-          "variant_id": "audi-q8-etron-50",
-          "variant_name": "Q8 e-tron 50 Quattro",
-          "fuel_type": "Electric",
-          "transmission": "Single-speed",
+          "variant_id": "audi-q8-q8-tfsi-quattro",
+          "variant_name": "Q8 TFSI Quattro",
+          "fuel_type": "Petrol",
+          "transmission": "8-Speed AT",
+          "ex_showroom_price_inr": 11300000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 335.0,
+            "torque_nm": 500.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.audi.in"
+        },
+        {
+          "variant_id": "audi-q8-q8-bold-edition",
+          "variant_name": "Q8 Bold Edition",
+          "fuel_type": "Petrol",
+          "transmission": "8-Speed AT",
           "ex_showroom_price_inr": 11500000,
           "specs": {
             "engine_cc": null,
-            "battery_kwh": 95.0,
+            "battery_kwh": null,
             "power_bhp": 335.0,
-            "torque_nm": 664.0,
+            "torque_nm": 500.0,
             "claimed_mileage_kmpl": null,
             "claimed_range_km": null,
             "seating_capacity": 5,
@@ -2083,372 +1816,102 @@
             }
           },
           "source_url": "https://www.audi.in"
-        },
-        {
-          "variant_id": "audi-q8-etron-55",
-          "variant_name": "Q8 e-tron 55 Quattro",
-          "fuel_type": "Electric",
-          "transmission": "Single-speed",
-          "ex_showroom_price_inr": 12700000,
-          "specs": {
-            "engine_cc": null,
-            "battery_kwh": 114.0,
-            "power_bhp": 402.0,
-            "torque_nm": 664.0,
-            "claimed_mileage_kmpl": null,
-            "claimed_range_km": 582.0,
-            "seating_capacity": 5,
-            "boot_space_litres": null,
-            "ground_clearance_mm": null,
-            "tyre_size": ""
-          },
-          "features": {
-            "safety": {
-              "airbags": null,
-              "ncap_rating": "",
-              "adas": null,
-              "abs": null,
-              "esc": null,
-              "camera": ""
-            },
-            "comfort": {
-              "ventilated_front_seats": null,
-              "ventilated_rear_seats": null,
-              "sunroof": "",
-              "climate_control": null,
-              "rear_ac_vents": null,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": null,
-              "speaker_count": null,
-              "speaker_brand": ""
-            }
-          },
-          "source_url": "https://www.audi.in"
         }
       ],
-      "gallery": [
+      "official_sources": [
         {
-          "image_id": "ccab0e5d37808636",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/2020_Audi_e-Tron_Sport_50_Quattro.jpg/960px-2020_Audi_e-Tron_Sport_50_Quattro.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "Audi Q8 e-tron Exterior",
-          "source": "brand_json",
-          "verified": true
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
         },
         {
-          "image_id": "e89c01f60594ea55",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Audi_Q8_e-tron_IAA_2023_1X7A0612.jpg/960px-Audi_Q8_e-tron_IAA_2023_1X7A0612.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        }
+      ],
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
+    },
+    {
+      "id": "audi-e-tron-gt",
+      "name": "e-tron GT",
+      "body_type": "Sedan",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 17200000,
+      "price_max": 20500000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/2024_Audi_e-tron_GT_S_Auto_Zuerich_2024_DSC_6539.jpg/960px-2024_Audi_e-tron_GT_S_Auto_Zuerich_2024_DSC_6539.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "galleries": [
+        {
+          "image_id": "1f51c8a82ddb6a7d",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/2024_Audi_e-tron_GT_S_Auto_Zuerich_2024_DSC_6539.jpg/960px-2024_Audi_e-tron_GT_S_Auto_Zuerich_2024_DSC_6539.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
           "category": "exterior",
-          "title": "Audi Q8 e-tron IAA 2023 1X7A0612",
+          "title": "2024 Audi e-tron GT S Auto Zuerich 2024 DSC 6539",
           "source": "wikimedia",
           "verified": true
         },
         {
-          "image_id": "7a9bb688b0ca4346",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Audi_Q8_e-tron_IAA_2023_1X7A0616.jpg/960px-Audi_Q8_e-tron_IAA_2023_1X7A0616.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "image_id": "1ec688c0dbef2df1",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/2024_Audi_e-tron_GT_S_Auto_Zuerich_2024_DSC_6547.jpg/960px-2024_Audi_e-tron_GT_S_Auto_Zuerich_2024_DSC_6547.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
           "category": "exterior",
-          "title": "Audi Q8 e-tron IAA 2023 1X7A0616",
+          "title": "2024 Audi e-tron GT S Auto Zuerich 2024 DSC 6547",
           "source": "wikimedia",
           "verified": true
         },
         {
-          "image_id": "a4b7eec5619b65ff",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/2023_Audi_e-tron_interior.jpg/960px-2023_Audi_e-tron_interior.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "image_id": "ebc12dd982113d9b",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/2024_Audi_e-tron_GT_S_Auto_Zuerich_2024_DSC_6951.jpg/960px-2024_Audi_e-tron_GT_S_Auto_Zuerich_2024_DSC_6951.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2024 Audi e-tron GT S Auto Zuerich 2024 DSC 6951",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "637163eea8d33f9d",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/2023_Audi_e-tron_GT_interior.jpg/960px-2023_Audi_e-tron_GT_interior.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
           "category": "interior",
-          "title": "2023 Audi e-tron interior",
+          "title": "2023 Audi e-tron GT interior",
           "source": "wikimedia",
           "verified": true
         },
         {
-          "image_id": "10f7b63bc1717140",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/2019_Audi_e-Tron_55_Quattro_Rear.jpg/960px-2019_Audi_e-Tron_55_Quattro_Rear.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "details",
-          "title": "2019 Audi e-Tron 55 Quattro Rear",
+          "image_id": "267778b7a0c0b221",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/2021_Audi_e-tron_GT_RS_-_interior_detail.jpg/960px-2021_Audi_e-tron_GT_RS_-_interior_detail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "2021 Audi e-tron GT RS - interior detail",
           "source": "wikimedia",
           "verified": true
         }
-      ]
-    },
-    {
-      "id": "audi-q8-sportback-etron",
-      "name": "Q8 Sportback e-tron",
-      "body_type": "SUV",
-      "status": "on_sale",
-      "price_min": 11900000,
-      "price_max": 13200000,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/2020_Audi_e-Tron_Sport_50_Quattro.jpg/960px-2020_Audi_e-Tron_Sport_50_Quattro.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "colours": [
-        {
-          "colour_id": "audi-q8-sportback-etron-ibis-white",
-          "name": "Glacier White",
-          "hex": "#F4F5F0",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "audi-q8-sportback-etron-50",
-            "audi-q8-sportback-etron-55"
-          ]
-        },
-        {
-          "colour_id": "audi-q8-sportback-etron-mythos-black",
-          "name": "Mythos Black",
-          "hex": "#16181D",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "audi-q8-sportback-etron-50",
-            "audi-q8-sportback-etron-55"
-          ]
-        },
-        {
-          "colour_id": "audi-q8-sportback-etron-navarra-blue",
-          "name": "Navarra Blue",
-          "hex": "#1A3764",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "audi-q8-sportback-etron-50",
-            "audi-q8-sportback-etron-55"
-          ]
-        },
-        {
-          "colour_id": "audi-q8-sportback-etron-chronos-grey",
-          "name": "Chronos Grey",
-          "hex": "#6E7378",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "audi-q8-sportback-etron-50",
-            "audi-q8-sportback-etron-55"
-          ]
-        },
-        {
-          "colour_id": "audi-q8-sportback-etron-daytona-grey-matte",
-          "name": "Daytona Grey Matte",
-          "hex": "#4E5258",
-          "finish": "matte",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": null,
-          "special_program": "Audi Exclusive",
-          "available_in_variants": [
-            "audi-q8-sportback-etron-55"
-          ]
-        }
       ],
+      "colours": [],
       "variants": [
         {
-          "variant_id": "audi-q8-sportback-etron-50",
-          "variant_name": "50 Quattro",
-          "fuel_type": "Electric",
-          "transmission": "Single-speed",
-          "ex_showroom_price_inr": 11900000,
-          "specs": {
-            "engine_cc": null,
-            "battery_kwh": 95.0,
-            "power_bhp": 335.0,
-            "torque_nm": 664.0,
-            "claimed_mileage_kmpl": null,
-            "claimed_range_km": null,
-            "seating_capacity": 5,
-            "boot_space_litres": null,
-            "ground_clearance_mm": null,
-            "tyre_size": ""
-          },
-          "features": {
-            "safety": {
-              "airbags": null,
-              "ncap_rating": "",
-              "adas": null,
-              "abs": null,
-              "esc": null,
-              "camera": ""
-            },
-            "comfort": {
-              "ventilated_front_seats": null,
-              "ventilated_rear_seats": null,
-              "sunroof": "",
-              "climate_control": null,
-              "rear_ac_vents": null,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": null,
-              "speaker_count": null,
-              "speaker_brand": ""
-            }
-          },
-          "source_url": "https://www.audi.in"
-        },
-        {
-          "variant_id": "audi-q8-sportback-etron-55",
-          "variant_name": "55 Quattro",
-          "fuel_type": "Electric",
-          "transmission": "Single-speed",
-          "ex_showroom_price_inr": 13200000,
-          "specs": {
-            "engine_cc": null,
-            "battery_kwh": 114.0,
-            "power_bhp": 402.0,
-            "torque_nm": 664.0,
-            "claimed_mileage_kmpl": null,
-            "claimed_range_km": null,
-            "seating_capacity": 5,
-            "boot_space_litres": null,
-            "ground_clearance_mm": null,
-            "tyre_size": ""
-          },
-          "features": {
-            "safety": {
-              "airbags": null,
-              "ncap_rating": "",
-              "adas": null,
-              "abs": null,
-              "esc": null,
-              "camera": ""
-            },
-            "comfort": {
-              "ventilated_front_seats": null,
-              "ventilated_rear_seats": null,
-              "sunroof": "",
-              "climate_control": null,
-              "rear_ac_vents": null,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": null,
-              "speaker_count": null,
-              "speaker_brand": ""
-            }
-          },
-          "source_url": "https://www.audi.in"
-        }
-      ],
-      "gallery": [
-        {
-          "image_id": "ccab0e5d37808636",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/2020_Audi_e-Tron_Sport_50_Quattro.jpg/960px-2020_Audi_e-Tron_Sport_50_Quattro.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "Audi Q8 Sportback e-tron Exterior",
-          "source": "brand_json",
-          "verified": true
-        }
-      ]
-    },
-    {
-      "id": "audi-sq8",
-      "name": "SQ8",
-      "body_type": "SUV",
-      "status": "on_sale",
-      "price_min": 18100000,
-      "price_max": 18100000,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/2018_Audi_Q8_S_Line_50_TDi_Quattro_3.0_Front.jpg/960px-2018_Audi_Q8_S_Line_50_TDi_Quattro_3.0_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "colours": [
-        {
-          "colour_id": "audi-sq8-ibis-white",
-          "name": "Glacier White",
-          "hex": "#F4F5F0",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "audi-sq8-performance"
-          ]
-        },
-        {
-          "colour_id": "audi-sq8-mythos-black",
-          "name": "Mythos Black",
-          "hex": "#16181D",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "audi-sq8-performance"
-          ]
-        },
-        {
-          "colour_id": "audi-sq8-navarra-blue",
-          "name": "Navarra Blue",
-          "hex": "#1A3764",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "audi-sq8-performance"
-          ]
-        },
-        {
-          "colour_id": "audi-sq8-chronos-grey",
-          "name": "Chronos Grey",
-          "hex": "#6E7378",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "audi-sq8-performance"
-          ]
-        },
-        {
-          "colour_id": "audi-sq8-daytona-grey-matte",
-          "name": "Daytona Grey Matte",
-          "hex": "#4E5258",
-          "finish": "matte",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": null,
-          "special_program": "Audi Exclusive",
-          "available_in_variants": [
-            "audi-sq8-performance"
-          ]
-        }
-      ],
-      "variants": [
-        {
-          "variant_id": "audi-sq8-performance",
-          "variant_name": "SQ8 V8 Quattro",
-          "fuel_type": "Petrol",
-          "transmission": "8-Speed AT",
-          "ex_showroom_price_inr": 18100000,
+          "variant_id": "audi-e-tron-gt-base",
+          "variant_name": "e-tron GT / RS (₹1.72Cr–₹2.05Cr)",
+          "fuel_type": "EV",
+          "transmission": "Single-Speed EV",
+          "ex_showroom_price_inr": 17200000,
           "specs": {
             "engine_cc": null,
             "battery_kwh": null,
             "power_bhp": null,
-            "torque_nm": 770.0,
+            "torque_nm": null,
             "claimed_mileage_kmpl": null,
             "claimed_range_km": null,
             "seating_capacity": 5,
@@ -2480,52 +1943,108 @@
               "speaker_brand": ""
             }
           },
-          "source_url": "https://www.audi.in"
+          "source_url": "https://www.carwale.com/new-cars/"
+        },
+        {
+          "variant_id": "audi-e-tron-gt-top",
+          "variant_name": "Top Spec / Range High",
+          "fuel_type": "EV",
+          "transmission": "Single-Speed EV",
+          "ex_showroom_price_inr": 20500000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
         }
       ],
-      "gallery": [
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        },
+        {
+          "source_id": "WEB",
+          "source_name": "Autocar India / CarWale",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Verified price range ₹17,200,000–₹20,500,000"
+        }
+      ],
+      "verification": {
+        "verification_status": "Price verified via Autocar India / CarWale; verify full trim sheet with OEM",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Workbook + Autocar India / CarWale",
+        "notes": "Engine/Motor: 93.4–105 kWh Dual-Motor AWD EV"
+      }
+    },
+    {
+      "id": "audi-rs-q8",
+      "name": "RS Q8",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 23400000,
+      "price_max": 23400000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/2018_Audi_Q8_S_Line_50_TDi_Quattro_3.0_Front.jpg/960px-2018_Audi_Q8_S_Line_50_TDi_Quattro_3.0_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "galleries": [
         {
           "image_id": "e49066cb577a43dd",
           "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/2018_Audi_Q8_S_Line_50_TDi_Quattro_3.0_Front.jpg/960px-2018_Audi_Q8_S_Line_50_TDi_Quattro_3.0_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
           "category": "exterior",
-          "title": "Audi SQ8 Exterior",
+          "title": "Audi RS Q8 Performance Exterior",
           "source": "brand_json",
           "verified": true
-        },
-        {
-          "image_id": "5b66dde77b5e60ed",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Audi_SQ8_Facelift_Auto_Zuerich_2023_1X7A1106.jpg/960px-Audi_SQ8_Facelift_Auto_Zuerich_2023_1X7A1106.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "Audi SQ8 Facelift Auto Zuerich 2023 1X7A1106",
-          "source": "wikimedia",
-          "verified": true
-        },
-        {
-          "image_id": "a1447cef36718496",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Audi_SQ8_Facelift_Auto_Zuerich_2023_1X7A1108.jpg/960px-Audi_SQ8_Facelift_Auto_Zuerich_2023_1X7A1108.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "Audi SQ8 Facelift Auto Zuerich 2023 1X7A1108",
-          "source": "wikimedia",
-          "verified": true
-        },
-        {
-          "image_id": "0ddd954126f41f62",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Audi_RSQ8_IMG_4308.jpg/960px-Audi_RSQ8_IMG_4308.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "Audi RSQ8 IMG 4308",
-          "source": "wikimedia",
-          "verified": true
         }
-      ]
-    },
-    {
-      "id": "audi-rs-q8",
-      "name": "RS Q8 Performance",
-      "body_type": "SUV",
-      "status": "on_sale",
-      "price_min": 23400000,
-      "price_max": 23400000,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/2018_Audi_Q8_S_Line_50_TDi_Quattro_3.0_Front.jpg/960px-2018_Audi_Q8_S_Line_50_TDi_Quattro_3.0_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      ],
       "colours": [
         {
           "colour_id": "audi-rs-q8-ibis-white",
@@ -2538,7 +2057,7 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "audi-rs-q8-performance"
+            "audi-rs-q8-rs-q8-v8-turbo"
           ]
         },
         {
@@ -2552,7 +2071,7 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "audi-rs-q8-performance"
+            "audi-rs-q8-rs-q8-v8-turbo"
           ]
         },
         {
@@ -2566,7 +2085,7 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "audi-rs-q8-performance"
+            "audi-rs-q8-rs-q8-v8-turbo"
           ]
         },
         {
@@ -2580,7 +2099,7 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "audi-rs-q8-performance"
+            "audi-rs-q8-rs-q8-v8-turbo"
           ]
         },
         {
@@ -2594,13 +2113,13 @@
           "extra_cost_inr": null,
           "special_program": "Audi Exclusive",
           "available_in_variants": [
-            "audi-rs-q8-performance"
+            "audi-rs-q8-rs-q8-v8-turbo"
           ]
         }
       ],
       "variants": [
         {
-          "variant_id": "audi-rs-q8-performance",
+          "variant_id": "audi-rs-q8-rs-q8-v8-turbo",
           "variant_name": "RS Q8 V8 Turbo",
           "fuel_type": "Petrol",
           "transmission": "8-Speed AT",
@@ -2644,16 +2163,32 @@
           "source_url": "https://www.audi.in"
         }
       ],
-      "gallery": [
+      "official_sources": [
         {
-          "image_id": "e49066cb577a43dd",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/2018_Audi_Q8_S_Line_50_TDi_Quattro_3.0_Front.jpg/960px-2018_Audi_Q8_S_Line_50_TDi_Quattro_3.0_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "Audi RS Q8 Performance Exterior",
-          "source": "brand_json",
-          "verified": true
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
         }
-      ]
+      ],
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
     }
   ]
 }

@@ -12,7 +12,11 @@ from typing import Optional
 from pymongo import MongoClient, UpdateOne
 
 from app.shared.config import Settings
-from app.shared.brand_loader import load_all_brand_cars
+from app.shared.brand_loader import (
+    load_all_brand_cars,
+    load_upcoming_launches,
+    load_verification_logs,
+)
 from app.shared.external_apis import (
     _make_image_id,
     fetch_autodev_listings,
@@ -25,6 +29,7 @@ from app.shared.external_apis import (
 from app.sections.fuel_prices.provider import INDIA_CITY_DEFAULTS, LicensedFuelApiProvider
 from app.shared.models import (
     Car,
+    CityOnRoadPriceRow,
     FuelPriceRecord,
     GalleryPhoto,
     PriceHistoryRecord,
@@ -32,6 +37,8 @@ from app.shared.models import (
     PriceUnmatchedRecord,
     PriceUpdateRunLog,
     ShowroomImageRecord,
+    UpcomingLaunchRecord,
+    VerificationLogRecord,
 )
 
 
@@ -56,6 +63,8 @@ class CarRepository:
         self._fallback_showroom_images: list[ShowroomImageRecord] = self._build_seed_showroom_images(
             self._fallback_cars
         )
+        self._fallback_upcoming: list[UpcomingLaunchRecord] = load_upcoming_launches()
+        self._fallback_verification_logs: list[VerificationLogRecord] = load_verification_logs()
         # Offline fallback stores for Price History, Safety Review Queue, Unmatched, Runs & Fuel Prices
         self._fallback_live_prices: dict[str, dict] = {}
         self._fallback_price_history: list[PriceHistoryRecord] = []
@@ -204,12 +213,30 @@ class CarRepository:
         if operations:
             collection.bulk_write(operations, ordered=False)
 
-        del_res = collection.delete_many(
-            {
-                "id": {"$nin": valid_ids},
-                "photo_source": {"$ne": "admin"},
-            }
-        )
+        del_res = collection.delete_many({"id": {"$nin": valid_ids}})
+
+        # Sync Flowchart `upcoming_launches` & `data_verification_logs` collections
+        upcoming_items = load_upcoming_launches()
+        self._fallback_upcoming = upcoming_items
+        db["upcoming_launches"].create_index("launch_id", unique=True)
+        valid_launch_ids = [u.launch_id for u in upcoming_items]
+        if upcoming_items:
+            db["upcoming_launches"].bulk_write(
+                [UpdateOne({"launch_id": u.launch_id}, {"$set": u.model_dump()}, upsert=True) for u in upcoming_items],
+                ordered=False,
+            )
+        db["upcoming_launches"].delete_many({"launch_id": {"$nin": valid_launch_ids}})
+
+        verif_logs = load_verification_logs()
+        self._fallback_verification_logs = verif_logs
+        db["data_verification_logs"].create_index("log_id", unique=True)
+        valid_log_ids = [v.log_id for v in verif_logs]
+        if verif_logs:
+            db["data_verification_logs"].bulk_write(
+                [UpdateOne({"log_id": v.log_id}, {"$set": v.model_dump()}, upsert=True) for v in verif_logs],
+                ordered=False,
+            )
+        db["data_verification_logs"].delete_many({"log_id": {"$nin": valid_log_ids}})
 
         # Ensure indexes exist on price tracking & fuel collections
         db["price_history"].create_index("variant_id")
@@ -921,6 +948,72 @@ class CarRepository:
                 {"$set": {"status": item.status, "resolved_at": item.resolved_at}},
             )
         return item
+
+    def get_upcoming_launches(self) -> list[UpcomingLaunchRecord]:
+        """Return the separated Upcoming Launches watchlist (`confirmed` vs `reported`)."""
+        if self._db_connected and self._client is not None:
+            docs = list(self._client[Settings().mongodb_db_name]["upcoming_launches"].find({}, {"_id": 0}))
+            if docs:
+                return [UpcomingLaunchRecord(**d) for d in docs]
+        return list(self._fallback_upcoming)
+
+    def get_verification_logs(
+        self, brand: Optional[str] = None, model_id: Optional[str] = None
+    ) -> list[VerificationLogRecord]:
+        """Return `data_verification_logs` records (optionally filtered by brand or model_id)."""
+        if self._db_connected and self._client is not None:
+            query: dict = {}
+            if brand:
+                query["brand"] = brand
+            if model_id:
+                query["model_id"] = model_id
+            docs = list(self._client[Settings().mongodb_db_name]["data_verification_logs"].find(query, {"_id": 0}))
+            if docs or query:
+                return [VerificationLogRecord(**d) for d in docs]
+        items = self._fallback_verification_logs
+        if brand:
+            items = [i for i in items if i.brand.lower() == brand.lower()]
+        if model_id:
+            items = [i for i in items if i.model_id == model_id]
+        return list(items)
+
+    def get_city_on_road_prices(self, car: Car) -> list[CityOnRoadPriceRow]:
+        """
+        Compute city-by-city estimated on-road breakdown (`city_on_road_prices` flowchart block)
+        separating Ex-Showroom, approx. RTO Road Tax, and Insurance. Returns TBA if unpriced.
+        """
+        ex_inr = int(car.ex_showroom_inr or 0)
+        cities = self.get_fuel_prices()
+        rows: list[CityOnRoadPriceRow] = []
+        for c in cities:
+            mult = float(c.rto_multiplier or 1.15)
+            rto_pct = round((mult - 1.0) * 100.0, 1)
+            if ex_inr <= 0:
+                rows.append(
+                    CityOnRoadPriceRow(
+                        city=c.city,
+                        rto_multiplier=mult,
+                        rto_percent=rto_pct,
+                        price_status="tba_seed",
+                    )
+                )
+            else:
+                total = int(round(ex_inr * mult))
+                ins = int(round(ex_inr * 0.022))
+                rto_tax = max(total - ex_inr - ins, 0)
+                rows.append(
+                    CityOnRoadPriceRow(
+                        city=c.city,
+                        rto_multiplier=mult,
+                        rto_percent=rto_pct,
+                        ex_showroom_inr=ex_inr,
+                        rto_road_tax_inr=rto_tax,
+                        insurance_inr=ins,
+                        total_on_road_inr=total,
+                        price_status=car.price_status,
+                    )
+                )
+        return rows
 
     def get_fuel_prices(self) -> list[FuelPriceRecord]:
         """Return city-wise Petrol, Diesel, CNG, and EV tariff rates."""

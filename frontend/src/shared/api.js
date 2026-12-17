@@ -69,7 +69,11 @@ export const api = {
     return requestJson(`/api/cars${query ? `?${query}` : ''}`);
   },
   getCarDetails: (carId) => requestJson(`/api/cars/${carId}`),
+  getCarFlowchart: (carId) => requestJson(`/api/cars/${carId}/flowchart`),
   getModelVariants: (carId) => requestJson(`/api/cars/${carId}/variants`),
+  getUpcomingLaunches: () => requestJson('/api/upcoming-launches'),
+  getVerificationLogs: (brand = '') =>
+    requestJson(`/api/verification-logs${brand ? `?brand=${encodeURIComponent(brand)}` : ''}`),
   suggestCars: (q) => requestJson(`/api/cars/suggest?q=${encodeURIComponent(q)}`),
 
   syncPhotos: (force = false) =>

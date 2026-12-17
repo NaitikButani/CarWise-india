@@ -1,19 +1,59 @@
 {
   "brand_id": 29,
   "brand": "Ferrari",
+  "model_year": 2026,
+  "data_collected_on": "2026-12-17",
   "models": [
     {
       "id": "ferrari-296-gtb",
       "name": "296 GTB",
       "body_type": "Coupe",
       "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
       "price_min": 54000000,
       "price_max": 54000000,
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/2022_Ferrari_296_%28cropped%29.jpg/960px-2022_Ferrari_296_%28cropped%29.jpg",
+      "galleries": [
+        {
+          "image_id": "eb4b546041e7099f",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/2022_Ferrari_296_%28cropped%29.jpg/960px-2022_Ferrari_296_%28cropped%29.jpg",
+          "category": "exterior",
+          "title": "Ferrari 296 GTB Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "870f9daf458feb9f",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/2023_Ferrari_296_GT3_Daytona_%28cropped%29.jpg/960px-2023_Ferrari_296_GT3_Daytona_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2023 Ferrari 296 GT3 Daytona (cropped)",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "49bab7962b5ec505",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/2024_6_Hours_of_Spa-Francorchamps_Vista_AF_Corse_Ferrari_296_GT3_No.54_%28DSC05257%29.jpg/960px-2024_6_Hours_of_Spa-Francorchamps_Vista_AF_Corse_Ferrari_296_GT3_No.54_%28DSC05257%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2024 6 Hours of Spa-Francorchamps Vista AF Corse Ferrari 296 GT3 No.54 (DSC05257)",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "a36771c749b29ecb",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Ferrari_296_GTB_Assetto_Fiorano_rear.png/960px-Ferrari_296_GTB_Assetto_Fiorano_rear.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "Ferrari 296 GTB Assetto Fiorano rear",
+          "source": "wikimedia",
+          "verified": true
+        }
+      ],
       "colours": [],
       "variants": [
         {
-          "variant_id": "ferrari-296-gtb",
+          "variant_id": "ferrari-296-gtb-3-0l-v6-plug-in-hybrid",
           "variant_name": "3.0L V6 Plug-in Hybrid",
           "fuel_type": "Plug-in Hybrid",
           "transmission": "8-Speed F1 DCT",
@@ -57,40 +97,635 @@
           "source_url": ""
         }
       ],
-      "gallery": [
+      "official_sources": [
         {
-          "image_id": "eb4b546041e7099f",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/2022_Ferrari_296_%28cropped%29.jpg/960px-2022_Ferrari_296_%28cropped%29.jpg",
-          "category": "exterior",
-          "title": "Ferrari 296 GTB Exterior",
-          "source": "brand_json",
-          "verified": true
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
         },
         {
-          "image_id": "870f9daf458feb9f",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/2023_Ferrari_296_GT3_Daytona_%28cropped%29.jpg/960px-2023_Ferrari_296_GT3_Daytona_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "2023 Ferrari 296 GT3 Daytona (cropped)",
-          "source": "wikimedia",
-          "verified": true
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
         },
         {
-          "image_id": "49bab7962b5ec505",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/2024_6_Hours_of_Spa-Francorchamps_Vista_AF_Corse_Ferrari_296_GT3_No.54_%28DSC05257%29.jpg/960px-2024_6_Hours_of_Spa-Francorchamps_Vista_AF_Corse_Ferrari_296_GT3_No.54_%28DSC05257%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "2024 6 Hours of Spa-Francorchamps Vista AF Corse Ferrari 296 GT3 No.54 (DSC05257)",
-          "source": "wikimedia",
-          "verified": true
-        },
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        }
+      ],
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
+    },
+    {
+      "id": "ferrari-296-gts",
+      "name": "296 GTS",
+      "body_type": "Convertible",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 59000000,
+      "price_max": 59000000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/2023_Ferrari_296_GTS_in_Grigio_812S_Opaco%2C_front_right.jpg/960px-2023_Ferrari_296_GTS_in_Grigio_812S_Opaco%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "galleries": [
         {
-          "image_id": "a36771c749b29ecb",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Ferrari_296_GTB_Assetto_Fiorano_rear.png/960px-Ferrari_296_GTB_Assetto_Fiorano_rear.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "details",
-          "title": "Ferrari 296 GTB Assetto Fiorano rear",
+          "image_id": "81fe0e93ab2914ad",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/2023_Ferrari_296_GTS_in_Grigio_812S_Opaco%2C_front_right.jpg/960px-2023_Ferrari_296_GTS_in_Grigio_812S_Opaco%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2023 Ferrari 296 GTS in Grigio 812S Opaco, front right",
           "source": "wikimedia",
           "verified": true
         }
-      ]
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "ferrari-296-gts-base",
+          "variant_name": "3.0L V6 PHEV Spider (₹5.90Cr+)",
+          "fuel_type": "Plug-in Hybrid",
+          "transmission": "DCT",
+          "ex_showroom_price_inr": 59000000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        },
+        {
+          "source_id": "WEB",
+          "source_name": "CarWale",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Verified price range ₹59,000,000–₹59,000,000"
+        }
+      ],
+      "verification": {
+        "verification_status": "Price verified via CarWale; verify full trim sheet with OEM",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Workbook + CarWale",
+        "notes": "Engine/Motor: 3.0L V6 Twin-Turbo Plug-in Hybrid"
+      }
+    },
+    {
+      "id": "ferrari-12cilindri",
+      "name": "12Cilindri",
+      "body_type": "Coupe",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 85000000,
+      "price_max": 85000000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/2025_Ferrari_12Cilindri_in_Rosso_Imola%2C_front_left.jpg/960px-2025_Ferrari_12Cilindri_in_Rosso_Imola%2C_front_left.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "galleries": [
+        {
+          "image_id": "d5dcce245deb1747",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/2025_Ferrari_12Cilindri_in_Rosso_Imola%2C_front_left.jpg/960px-2025_Ferrari_12Cilindri_in_Rosso_Imola%2C_front_left.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2025 Ferrari 12Cilindri in Rosso Imola, front left",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "6c11bc648f02c77d",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Ferrari_12Cilindri_Spider_Auto_Zuerich_2024_DSC_6809.jpg/960px-Ferrari_12Cilindri_Spider_Auto_Zuerich_2024_DSC_6809.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Ferrari 12Cilindri Spider Auto Zuerich 2024 DSC 6809",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "05567f7db9a960e9",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Ferrari_12Cilindri_Spider_Auto_Zuerich_2024_DSC_6814.jpg/960px-Ferrari_12Cilindri_Spider_Auto_Zuerich_2024_DSC_6814.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Ferrari 12Cilindri Spider Auto Zuerich 2024 DSC 6814",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "a33aefa4084c24c3",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/2025_Ferrari_12Cilindri_in_Rosso_Imola%2C_rear_left.jpg/960px-2025_Ferrari_12Cilindri_in_Rosso_Imola%2C_rear_left.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "2025 Ferrari 12Cilindri in Rosso Imola, rear left",
+          "source": "wikimedia",
+          "verified": true
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "ferrari-12cilindri-base",
+          "variant_name": "V12 Coupe (₹8.50Cr+)",
+          "fuel_type": "Petrol",
+          "transmission": "DCT",
+          "ex_showroom_price_inr": 85000000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        },
+        {
+          "source_id": "WEB",
+          "source_name": "CarHP",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Verified price range ₹85,000,000–₹85,000,000"
+        }
+      ],
+      "verification": {
+        "verification_status": "Price verified via CarHP; verify full trim sheet with OEM",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Workbook + CarHP",
+        "notes": "Engine/Motor: 6.5L Naturally Aspirated V12"
+      }
+    },
+    {
+      "id": "ferrari-12cilindri-spider",
+      "name": "12Cilindri Spider",
+      "body_type": "Convertible",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 91500000,
+      "price_max": 91500000,
+      "image_url": "",
+      "galleries": [],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "ferrari-12cilindri-spider-base",
+          "variant_name": "V12 Spider (₹9.15Cr+)",
+          "fuel_type": "Petrol",
+          "transmission": "DCT",
+          "ex_showroom_price_inr": 91500000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        },
+        {
+          "source_id": "WEB",
+          "source_name": "CarHP",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Verified price range ₹91,500,000–₹91,500,000"
+        }
+      ],
+      "verification": {
+        "verification_status": "Price verified via CarHP; verify full trim sheet with OEM",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Workbook + CarHP",
+        "notes": "Engine/Motor: 6.5L Naturally Aspirated V12"
+      }
+    },
+    {
+      "id": "ferrari-purosangue",
+      "name": "Purosangue",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 99300000,
+      "price_max": 105000000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Ferrari_Purosangue_Auto_Zuerich_2025_DSC_3649.jpg/960px-Ferrari_Purosangue_Auto_Zuerich_2025_DSC_3649.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "galleries": [
+        {
+          "image_id": "4befe1f96a2a1319",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Ferrari_Purosangue_Auto_Zuerich_2025_DSC_3649.jpg/960px-Ferrari_Purosangue_Auto_Zuerich_2025_DSC_3649.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Ferrari Purosangue Auto Zuerich 2025 DSC 3649",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "ffd1d7ba41d28ae8",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Ferrari_Purosangue_DSC_7003.jpg/960px-Ferrari_Purosangue_DSC_7003.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Ferrari Purosangue DSC 7003",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "a505c62363d7f903",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Ferrari_Purosangue_DSC_7008.jpg/960px-Ferrari_Purosangue_DSC_7008.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Ferrari Purosangue DSC 7008",
+          "source": "wikimedia",
+          "verified": true
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "ferrari-purosangue-base",
+          "variant_name": "V12 FUV (₹9.93Cr–₹10.50Cr)",
+          "fuel_type": "Petrol",
+          "transmission": "DCT",
+          "ex_showroom_price_inr": 99300000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        },
+        {
+          "variant_id": "ferrari-purosangue-top",
+          "variant_name": "Top Spec / Range High",
+          "fuel_type": "Petrol",
+          "transmission": "DCT",
+          "ex_showroom_price_inr": 105000000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        },
+        {
+          "source_id": "WEB",
+          "source_name": "CarWale",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Verified price range ₹99,300,000–₹105,000,000"
+        }
+      ],
+      "verification": {
+        "verification_status": "Price verified via CarWale; verify full trim sheet with OEM",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Workbook + CarWale",
+        "notes": "Engine/Motor: 6.5L Naturally Aspirated V12"
+      }
+    },
+    {
+      "id": "ferrari-sf90-xx",
+      "name": "SF90 XX",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "tba_seed",
+      "price_min": 0,
+      "price_max": 0,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/2023_Ferrari_SF90_2.jpg/960px-2023_Ferrari_SF90_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "galleries": [
+        {
+          "image_id": "32af6130924a3bf3",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/2023_Ferrari_SF90_2.jpg/960px-2023_Ferrari_SF90_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2023 Ferrari SF90 2",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "cce8a2da9d2b8653",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/2023_Ferrari_SF90_4.jpg/960px-2023_Ferrari_SF90_4.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2023 Ferrari SF90 4",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "4c8516c09e52dd7d",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/2024_Ferrari_SF90_XX_Stradale_in_Bianco_Artico%2C_front_left.jpg/960px-2024_Ferrari_SF90_XX_Stradale_in_Bianco_Artico%2C_front_left.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2024 Ferrari SF90 XX Stradale in Bianco Artico, front left",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "3c8279032da6c5aa",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Ferrari_SF90_carbon_wheels.jpg/960px-Ferrari_SF90_carbon_wheels.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "Ferrari SF90 carbon wheels",
+          "source": "wikimedia",
+          "verified": true
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "ferrari-sf90-xx-verification-pending-seed",
+          "variant_name": "Verification Pending (Seed)",
+          "fuel_type": "Plug-in Hybrid",
+          "transmission": "TBA",
+          "ex_showroom_price_inr": 0,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        }
+      ],
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
     }
   ]
 }

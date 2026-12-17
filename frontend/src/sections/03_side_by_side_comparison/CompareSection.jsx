@@ -146,7 +146,9 @@ export default function CompareSection() {
       .then((cars) => {
         setAllCars(cars);
         if (selectedIds.length === 0 && cars.length >= 2) {
-          setSelectedIds([cars[0].id, cars[1].id]);
+          const priced = cars.filter((c) => c.ex_showroom_inr > 0);
+          const pick = priced.length >= 2 ? priced : cars;
+          setSelectedIds([pick[0].id, pick[1].id]);
         }
       })
       .catch((err) => setError(err.message));
@@ -500,7 +502,9 @@ export default function CompareSection() {
                         className={`p-4 ${isBest ? 'bg-emerald-500/15 font-bold text-emerald-700 dark:text-emerald-400' : ''
                           }`}
                       >
-                        {formatINR(car.ex_showroom_inr)} ({formatLakhs(car.ex_showroom_inr)})
+                        {car.ex_showroom_inr > 0
+                          ? `${formatINR(car.ex_showroom_inr)} (${formatLakhs(car.ex_showroom_inr)})`
+                          : 'Price TBA'}
                         {isBest && (
                           <span className="ml-2 inline-flex items-center gap-0.5 rounded bg-emerald-600 px-1.5 py-0.5 text-[10px] text-white">
                             <Check className="h-3 w-3" /> Lowest
@@ -516,7 +520,9 @@ export default function CompareSection() {
                   </td>
                   {comparison.cars.map((car) => (
                     <td key={car.id} className="p-4 text-zinc-800 dark:text-zinc-200">
-                      {formatINR(car.on_road_estimate_inr)} ({formatLakhs(car.on_road_estimate_inr)})
+                      {car.on_road_estimate_inr > 0
+                        ? `${formatINR(car.on_road_estimate_inr)} (${formatLakhs(car.on_road_estimate_inr)})`
+                        : 'Price TBA'}
                     </td>
                   ))}
                 </tr>

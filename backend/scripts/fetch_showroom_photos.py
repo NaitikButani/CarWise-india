@@ -112,7 +112,7 @@ def _fetch_for_model(
     return gallery
 
 
-def run_batch(mode: str, limit: int, city: str, write_json: bool, sync_db: bool, workers: int) -> None:
+def run_batch(mode: str, limit: int, city: str, write_json: bool, sync_db: bool, workers: int, only_missing: bool = False) -> None:
     cfg = Settings()
     use_youtube = bool(cfg.youtube_api_key.strip())
     use_places = bool(cfg.google_places_api_key.strip())
@@ -135,7 +135,10 @@ def run_batch(mode: str, limit: int, city: str, write_json: bool, sync_db: bool,
             continue
         doc = json.loads(bf.read_text(encoding="utf-8-sig"))
         files_data[bf] = doc
-        for idx, _ in enumerate(doc.get("models") or []):
+        for idx, m_doc in enumerate(doc.get("models") or []):
+            has_gal = len(m_doc.get("galleries") or m_doc.get("gallery") or []) > 0
+            if only_missing and has_gal:
+                continue
             tasks.append((bf, doc, idx))
 
     if limit > 0:
@@ -174,13 +177,15 @@ def run_batch(mode: str, limit: int, city: str, write_json: bool, sync_db: bool,
                 interior_models += 1
 
             # Merge without dropping any non-wikimedia photos already saved in JSON
-            existing_gallery = model_doc.get("gallery") or []
+            existing_gallery = model_doc.get("galleries") or model_doc.get("gallery") or []
             merged_by_id = {p["image_id"]: p for p in existing_gallery if p.get("image_id")}
             for p in gallery:
                 merged_by_id[p["image_id"]] = p
             final_gallery = list(merged_by_id.values())
 
-            model_doc["gallery"] = final_gallery
+            model_doc["galleries"] = final_gallery
+            if "gallery" in model_doc:
+                del model_doc["gallery"]
             if not (model_doc.get("image_url") or "").strip() and final_gallery:
                 model_doc["image_url"] = final_gallery[0]["image_url"]
 
@@ -234,5 +239,6 @@ if __name__ == "__main__":
     parser.add_argument("--write-json", action="store_true", help="Persist `gallery` arrays into /data/cars_*.json")
     parser.add_argument("--sync-db", action="store_true", help="Upsert records into MongoDB `car_showroom_images`")
     parser.add_argument("--workers", type=int, default=2, help="Concurrent workers for Wikimedia fetch (kept low to avoid 429)")
+    parser.add_argument("--only-missing", action="store_true", help="Only fetch galleries for models with 0 photos")
     args = parser.parse_args()
-    run_batch(args.mode, args.limit, args.city, args.write_json, args.sync_db, args.workers)
+    run_batch(args.mode, args.limit, args.city, args.write_json, args.sync_db, args.workers, args.only_missing)

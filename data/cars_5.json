@@ -1,182 +1,22 @@
 {
   "brand_id": 5,
   "brand": "Hyundai",
+  "model_year": 2026,
+  "data_collected_on": "2026-12-17",
   "models": [
     {
       "id": "hyundai-grand-i10-nios",
       "name": "Grand i10 Nios",
       "body_type": "Hatchback",
       "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
       "price_min": 560000,
       "price_max": 811000,
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Hyundai_i10_1.0_Intro_%28III%29_%E2%80%93_f_03012021.jpg/960px-Hyundai_i10_1.0_Intro_%28III%29_%E2%80%93_f_03012021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "colours": [
-        {
-          "colour_id": "hyundai-grand-i10-nios-atlas-white",
-          "name": "Atlas White",
-          "hex": "#F4F5F0",
-          "finish": "solid",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "hyundai-nios-era",
-            "hyundai-nios-asta-amt"
-          ]
-        },
-        {
-          "colour_id": "hyundai-grand-i10-nios-abyss-black",
-          "name": "Abyss Black Pearl",
-          "hex": "#16181D",
-          "finish": "pearl",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "hyundai-nios-era",
-            "hyundai-nios-asta-amt"
-          ]
-        },
-        {
-          "colour_id": "hyundai-grand-i10-nios-fiery-red",
-          "name": "Fiery Red",
-          "hex": "#9E1B24",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "hyundai-nios-era",
-            "hyundai-nios-asta-amt"
-          ]
-        },
-        {
-          "colour_id": "hyundai-grand-i10-nios-titan-grey",
-          "name": "Titan Grey",
-          "hex": "#5F6368",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "hyundai-nios-era",
-            "hyundai-nios-asta-amt"
-          ]
-        },
-        {
-          "colour_id": "hyundai-grand-i10-nios-atlas-white-dt",
-          "name": "Atlas White",
-          "hex": "#F4F5F0",
-          "finish": "solid",
-          "dual_tone": true,
-          "roof_colour_name": "Abyss Black",
-          "roof_hex": "#16181D",
-          "extra_cost_inr": null,
-          "special_program": null,
-          "available_in_variants": [
-            "hyundai-nios-asta-amt"
-          ]
-        }
-      ],
-      "variants": [
-        {
-          "variant_id": "hyundai-nios-era",
-          "variant_name": "Era MT",
-          "fuel_type": "Petrol",
-          "transmission": "Manual",
-          "ex_showroom_price_inr": 560000,
-          "specs": {
-            "engine_cc": 1197,
-            "battery_kwh": null,
-            "power_bhp": null,
-            "torque_nm": null,
-            "claimed_mileage_kmpl": null,
-            "claimed_range_km": null,
-            "seating_capacity": 5,
-            "boot_space_litres": null,
-            "ground_clearance_mm": null,
-            "tyre_size": ""
-          },
-          "features": {
-            "safety": {
-              "airbags": null,
-              "ncap_rating": "",
-              "adas": null,
-              "abs": null,
-              "esc": null,
-              "camera": ""
-            },
-            "comfort": {
-              "ventilated_front_seats": null,
-              "ventilated_rear_seats": null,
-              "sunroof": "",
-              "climate_control": null,
-              "rear_ac_vents": null,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": null,
-              "speaker_count": null,
-              "speaker_brand": ""
-            }
-          },
-          "source_url": "https://www.hyundai.com"
-        },
-        {
-          "variant_id": "hyundai-nios-asta-amt",
-          "variant_name": "Asta AMT",
-          "fuel_type": "Petrol",
-          "transmission": "AMT",
-          "ex_showroom_price_inr": 811000,
-          "specs": {
-            "engine_cc": 1197,
-            "battery_kwh": null,
-            "power_bhp": null,
-            "torque_nm": null,
-            "claimed_mileage_kmpl": null,
-            "claimed_range_km": null,
-            "seating_capacity": 5,
-            "boot_space_litres": null,
-            "ground_clearance_mm": null,
-            "tyre_size": ""
-          },
-          "features": {
-            "safety": {
-              "airbags": null,
-              "ncap_rating": "",
-              "adas": null,
-              "abs": null,
-              "esc": null,
-              "camera": ""
-            },
-            "comfort": {
-              "ventilated_front_seats": null,
-              "ventilated_rear_seats": null,
-              "sunroof": "",
-              "climate_control": null,
-              "rear_ac_vents": null,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": null,
-              "speaker_count": null,
-              "speaker_brand": ""
-            }
-          },
-          "source_url": "https://www.hyundai.com"
-        }
-      ],
-      "gallery": [
+      "galleries": [
         {
           "image_id": "cfc04139b05437b6",
           "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Hyundai_i10_1.0_Intro_%28III%29_%E2%80%93_f_03012021.jpg/960px-Hyundai_i10_1.0_Intro_%28III%29_%E2%80%93_f_03012021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -249,19 +89,10 @@
           "source": "wikimedia",
           "verified": true
         }
-      ]
-    },
-    {
-      "id": "hyundai-exter",
-      "name": "Exter",
-      "body_type": "Compact SUV",
-      "status": "on_sale",
-      "price_min": 581000,
-      "price_max": 968000,
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/2023_Hyundai_Exter_SX_%28O%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      ],
       "colours": [
         {
-          "colour_id": "hyundai-exter-atlas-white",
+          "colour_id": "hyundai-grand-i10-nios-atlas-white",
           "name": "Atlas White",
           "hex": "#F4F5F0",
           "finish": "solid",
@@ -271,12 +102,12 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "hyundai-exter-ex",
-            "hyundai-exter-sx-o-connect"
+            "hyundai-grand-i10-nios-era-mt",
+            "hyundai-grand-i10-nios-asta-amt"
           ]
         },
         {
-          "colour_id": "hyundai-exter-abyss-black",
+          "colour_id": "hyundai-grand-i10-nios-abyss-black",
           "name": "Abyss Black Pearl",
           "hex": "#16181D",
           "finish": "pearl",
@@ -286,12 +117,12 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "hyundai-exter-ex",
-            "hyundai-exter-sx-o-connect"
+            "hyundai-grand-i10-nios-era-mt",
+            "hyundai-grand-i10-nios-asta-amt"
           ]
         },
         {
-          "colour_id": "hyundai-exter-fiery-red",
+          "colour_id": "hyundai-grand-i10-nios-fiery-red",
           "name": "Fiery Red",
           "hex": "#9E1B24",
           "finish": "metallic",
@@ -301,12 +132,12 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "hyundai-exter-ex",
-            "hyundai-exter-sx-o-connect"
+            "hyundai-grand-i10-nios-era-mt",
+            "hyundai-grand-i10-nios-asta-amt"
           ]
         },
         {
-          "colour_id": "hyundai-exter-titan-grey",
+          "colour_id": "hyundai-grand-i10-nios-titan-grey",
           "name": "Titan Grey",
           "hex": "#5F6368",
           "finish": "metallic",
@@ -316,12 +147,12 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "hyundai-exter-ex",
-            "hyundai-exter-sx-o-connect"
+            "hyundai-grand-i10-nios-era-mt",
+            "hyundai-grand-i10-nios-asta-amt"
           ]
         },
         {
-          "colour_id": "hyundai-exter-atlas-white-dt",
+          "colour_id": "hyundai-grand-i10-nios-atlas-white-dt",
           "name": "Atlas White",
           "hex": "#F4F5F0",
           "finish": "solid",
@@ -331,17 +162,17 @@
           "extra_cost_inr": null,
           "special_program": null,
           "available_in_variants": [
-            "hyundai-exter-sx-o-connect"
+            "hyundai-grand-i10-nios-asta-amt"
           ]
         }
       ],
       "variants": [
         {
-          "variant_id": "hyundai-exter-ex",
-          "variant_name": "EX MT",
+          "variant_id": "hyundai-grand-i10-nios-era-mt",
+          "variant_name": "Era MT",
           "fuel_type": "Petrol",
           "transmission": "Manual",
-          "ex_showroom_price_inr": 581000,
+          "ex_showroom_price_inr": 560000,
           "specs": {
             "engine_cc": 1197,
             "battery_kwh": null,
@@ -381,11 +212,11 @@
           "source_url": "https://www.hyundai.com"
         },
         {
-          "variant_id": "hyundai-exter-sx-o-connect",
-          "variant_name": "SX(O) Connect AMT",
+          "variant_id": "hyundai-grand-i10-nios-asta-amt",
+          "variant_name": "Asta AMT",
           "fuel_type": "Petrol",
           "transmission": "AMT",
-          "ex_showroom_price_inr": 968000,
+          "ex_showroom_price_inr": 811000,
           "specs": {
             "engine_cc": 1197,
             "battery_kwh": null,
@@ -425,377 +256,46 @@
           "source_url": "https://www.hyundai.com"
         }
       ],
-      "gallery": [
+      "official_sources": [
         {
-          "image_id": "20b1d1b4249e231e",
-          "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/2023_Hyundai_Exter_SX_%28O%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-          "category": "exterior",
-          "title": "Hyundai Exter Exterior",
-          "source": "brand_json",
-          "verified": true
-        }
-      ]
-    },
-    {
-      "id": "hyundai-aura",
-      "name": "Aura",
-      "body_type": "Sedan",
-      "status": "on_sale",
-      "price_min": 600000,
-      "price_max": 869000,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Hyundai_Grand_i10_Sedan_2022_%2853703857804%29_%28cropped%29.jpg/960px-Hyundai_Grand_i10_Sedan_2022_%2853703857804%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "colours": [
-        {
-          "colour_id": "hyundai-aura-atlas-white",
-          "name": "Atlas White",
-          "hex": "#F4F5F0",
-          "finish": "solid",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "hyundai-aura-e",
-            "hyundai-aura-sx-o"
-          ]
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
         },
         {
-          "colour_id": "hyundai-aura-abyss-black",
-          "name": "Abyss Black Pearl",
-          "hex": "#16181D",
-          "finish": "pearl",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "hyundai-aura-e",
-            "hyundai-aura-sx-o"
-          ]
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
         },
         {
-          "colour_id": "hyundai-aura-fiery-red",
-          "name": "Fiery Red",
-          "hex": "#9E1B24",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "hyundai-aura-e",
-            "hyundai-aura-sx-o"
-          ]
-        },
-        {
-          "colour_id": "hyundai-aura-titan-grey",
-          "name": "Titan Grey",
-          "hex": "#5F6368",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "hyundai-aura-e",
-            "hyundai-aura-sx-o"
-          ]
-        },
-        {
-          "colour_id": "hyundai-aura-atlas-white-dt",
-          "name": "Atlas White",
-          "hex": "#F4F5F0",
-          "finish": "solid",
-          "dual_tone": true,
-          "roof_colour_name": "Abyss Black",
-          "roof_hex": "#16181D",
-          "extra_cost_inr": null,
-          "special_program": null,
-          "available_in_variants": [
-            "hyundai-aura-sx-o"
-          ]
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
         }
       ],
-      "variants": [
-        {
-          "variant_id": "hyundai-aura-e",
-          "variant_name": "E MT",
-          "fuel_type": "Petrol",
-          "transmission": "Manual",
-          "ex_showroom_price_inr": 600000,
-          "specs": {
-            "engine_cc": 1197,
-            "battery_kwh": null,
-            "power_bhp": null,
-            "torque_nm": null,
-            "claimed_mileage_kmpl": null,
-            "claimed_range_km": null,
-            "seating_capacity": 5,
-            "boot_space_litres": null,
-            "ground_clearance_mm": null,
-            "tyre_size": ""
-          },
-          "features": {
-            "safety": {
-              "airbags": null,
-              "ncap_rating": "",
-              "adas": null,
-              "abs": null,
-              "esc": null,
-              "camera": ""
-            },
-            "comfort": {
-              "ventilated_front_seats": null,
-              "ventilated_rear_seats": null,
-              "sunroof": "",
-              "climate_control": null,
-              "rear_ac_vents": null,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": null,
-              "speaker_count": null,
-              "speaker_brand": ""
-            }
-          },
-          "source_url": "https://www.hyundai.com"
-        },
-        {
-          "variant_id": "hyundai-aura-sx-o",
-          "variant_name": "SX(O) MT",
-          "fuel_type": "Petrol",
-          "transmission": "Manual",
-          "ex_showroom_price_inr": 869000,
-          "specs": {
-            "engine_cc": 1197,
-            "battery_kwh": null,
-            "power_bhp": null,
-            "torque_nm": null,
-            "claimed_mileage_kmpl": null,
-            "claimed_range_km": null,
-            "seating_capacity": 5,
-            "boot_space_litres": null,
-            "ground_clearance_mm": null,
-            "tyre_size": ""
-          },
-          "features": {
-            "safety": {
-              "airbags": null,
-              "ncap_rating": "",
-              "adas": null,
-              "abs": null,
-              "esc": null,
-              "camera": ""
-            },
-            "comfort": {
-              "ventilated_front_seats": null,
-              "ventilated_rear_seats": null,
-              "sunroof": "",
-              "climate_control": null,
-              "rear_ac_vents": null,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": null,
-              "speaker_count": null,
-              "speaker_brand": ""
-            }
-          },
-          "source_url": "https://www.hyundai.com"
-        }
-      ],
-      "gallery": [
-        {
-          "image_id": "998a4f81ea943ba6",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Hyundai_Grand_i10_Sedan_2022_%2853703857804%29_%28cropped%29.jpg/960px-Hyundai_Grand_i10_Sedan_2022_%2853703857804%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "Hyundai Aura Exterior",
-          "source": "brand_json",
-          "verified": true
-        }
-      ]
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
     },
     {
       "id": "hyundai-i20",
       "name": "i20",
       "body_type": "Hatchback",
       "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
       "price_min": 600000,
       "price_max": 1184000,
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Hyundai_i20_%28III%2C_Facelift%29_%E2%80%93_f_11102025.jpg/960px-Hyundai_i20_%28III%2C_Facelift%29_%E2%80%93_f_11102025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "colours": [
-        {
-          "colour_id": "hyundai-i20-atlas-white",
-          "name": "Atlas White",
-          "hex": "#F4F5F0",
-          "finish": "solid",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "hyundai-i20-era",
-            "hyundai-i20-n8-dct"
-          ]
-        },
-        {
-          "colour_id": "hyundai-i20-abyss-black",
-          "name": "Abyss Black Pearl",
-          "hex": "#16181D",
-          "finish": "pearl",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "hyundai-i20-era",
-            "hyundai-i20-n8-dct"
-          ]
-        },
-        {
-          "colour_id": "hyundai-i20-fiery-red",
-          "name": "Fiery Red",
-          "hex": "#9E1B24",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "hyundai-i20-era",
-            "hyundai-i20-n8-dct"
-          ]
-        },
-        {
-          "colour_id": "hyundai-i20-titan-grey",
-          "name": "Titan Grey",
-          "hex": "#5F6368",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "hyundai-i20-era",
-            "hyundai-i20-n8-dct"
-          ]
-        },
-        {
-          "colour_id": "hyundai-i20-atlas-white-dt",
-          "name": "Atlas White",
-          "hex": "#F4F5F0",
-          "finish": "solid",
-          "dual_tone": true,
-          "roof_colour_name": "Abyss Black",
-          "roof_hex": "#16181D",
-          "extra_cost_inr": null,
-          "special_program": null,
-          "available_in_variants": [
-            "hyundai-i20-n8-dct"
-          ]
-        }
-      ],
-      "variants": [
-        {
-          "variant_id": "hyundai-i20-era",
-          "variant_name": "Era MT",
-          "fuel_type": "Petrol",
-          "transmission": "Manual",
-          "ex_showroom_price_inr": 600000,
-          "specs": {
-            "engine_cc": 1197,
-            "battery_kwh": null,
-            "power_bhp": null,
-            "torque_nm": null,
-            "claimed_mileage_kmpl": null,
-            "claimed_range_km": null,
-            "seating_capacity": 5,
-            "boot_space_litres": null,
-            "ground_clearance_mm": null,
-            "tyre_size": ""
-          },
-          "features": {
-            "safety": {
-              "airbags": null,
-              "ncap_rating": "",
-              "adas": null,
-              "abs": null,
-              "esc": null,
-              "camera": ""
-            },
-            "comfort": {
-              "ventilated_front_seats": null,
-              "ventilated_rear_seats": null,
-              "sunroof": "",
-              "climate_control": null,
-              "rear_ac_vents": null,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": null,
-              "speaker_count": null,
-              "speaker_brand": ""
-            }
-          },
-          "source_url": "https://www.hyundai.com"
-        },
-        {
-          "variant_id": "hyundai-i20-n8-dct",
-          "variant_name": "i20 N Line N8 DCT",
-          "fuel_type": "Petrol",
-          "transmission": "7-Speed DCT",
-          "ex_showroom_price_inr": 1184000,
-          "specs": {
-            "engine_cc": 998,
-            "battery_kwh": null,
-            "power_bhp": null,
-            "torque_nm": null,
-            "claimed_mileage_kmpl": null,
-            "claimed_range_km": null,
-            "seating_capacity": 5,
-            "boot_space_litres": null,
-            "ground_clearance_mm": null,
-            "tyre_size": ""
-          },
-          "features": {
-            "safety": {
-              "airbags": null,
-              "ncap_rating": "",
-              "adas": null,
-              "abs": null,
-              "esc": null,
-              "camera": ""
-            },
-            "comfort": {
-              "ventilated_front_seats": null,
-              "ventilated_rear_seats": null,
-              "sunroof": "",
-              "climate_control": null,
-              "rear_ac_vents": null,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": null,
-              "speaker_count": null,
-              "speaker_brand": ""
-            }
-          },
-          "source_url": "https://www.hyundai.com"
-        }
-      ],
-      "gallery": [
+      "galleries": [
         {
           "image_id": "29516c3d107ae83c",
           "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Hyundai_i20_%28III%2C_Facelift%29_%E2%80%93_f_11102025.jpg/960px-Hyundai_i20_%28III%2C_Facelift%29_%E2%80%93_f_11102025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -852,19 +352,10 @@
           "source": "wikimedia",
           "verified": true
         }
-      ]
-    },
-    {
-      "id": "hyundai-venue",
-      "name": "Venue",
-      "body_type": "Compact SUV",
-      "status": "on_sale",
-      "price_min": 800000,
-      "price_max": 1591000,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/2022_Hyundai_Venue_Preferred_in_Polar_White%2C_Front_Right%2C_09-12-2023.jpg/960px-2022_Hyundai_Venue_Preferred_in_Polar_White%2C_Front_Right%2C_09-12-2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      ],
       "colours": [
         {
-          "colour_id": "hyundai-venue-atlas-white",
+          "colour_id": "hyundai-i20-atlas-white",
           "name": "Atlas White",
           "hex": "#F4F5F0",
           "finish": "solid",
@@ -874,12 +365,12 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "hyundai-venue-e",
-            "hyundai-venue-sx-o"
+            "hyundai-i20-era-mt",
+            "hyundai-i20-i20-n-line-n8-dct"
           ]
         },
         {
-          "colour_id": "hyundai-venue-abyss-black",
+          "colour_id": "hyundai-i20-abyss-black",
           "name": "Abyss Black Pearl",
           "hex": "#16181D",
           "finish": "pearl",
@@ -889,12 +380,12 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "hyundai-venue-e",
-            "hyundai-venue-sx-o"
+            "hyundai-i20-era-mt",
+            "hyundai-i20-i20-n-line-n8-dct"
           ]
         },
         {
-          "colour_id": "hyundai-venue-fiery-red",
+          "colour_id": "hyundai-i20-fiery-red",
           "name": "Fiery Red",
           "hex": "#9E1B24",
           "finish": "metallic",
@@ -904,12 +395,12 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "hyundai-venue-e",
-            "hyundai-venue-sx-o"
+            "hyundai-i20-era-mt",
+            "hyundai-i20-i20-n-line-n8-dct"
           ]
         },
         {
-          "colour_id": "hyundai-venue-titan-grey",
+          "colour_id": "hyundai-i20-titan-grey",
           "name": "Titan Grey",
           "hex": "#5F6368",
           "finish": "metallic",
@@ -919,12 +410,12 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "hyundai-venue-e",
-            "hyundai-venue-sx-o"
+            "hyundai-i20-era-mt",
+            "hyundai-i20-i20-n-line-n8-dct"
           ]
         },
         {
-          "colour_id": "hyundai-venue-atlas-white-dt",
+          "colour_id": "hyundai-i20-atlas-white-dt",
           "name": "Atlas White",
           "hex": "#F4F5F0",
           "finish": "solid",
@@ -934,17 +425,17 @@
           "extra_cost_inr": null,
           "special_program": null,
           "available_in_variants": [
-            "hyundai-venue-sx-o"
+            "hyundai-i20-i20-n-line-n8-dct"
           ]
         }
       ],
       "variants": [
         {
-          "variant_id": "hyundai-venue-e",
-          "variant_name": "E MT",
+          "variant_id": "hyundai-i20-era-mt",
+          "variant_name": "Era MT",
           "fuel_type": "Petrol",
           "transmission": "Manual",
-          "ex_showroom_price_inr": 800000,
+          "ex_showroom_price_inr": 600000,
           "specs": {
             "engine_cc": 1197,
             "battery_kwh": null,
@@ -984,11 +475,11 @@
           "source_url": "https://www.hyundai.com"
         },
         {
-          "variant_id": "hyundai-venue-sx-o",
-          "variant_name": "SX(O) Turbo DCT",
+          "variant_id": "hyundai-i20-i20-n-line-n8-dct",
+          "variant_name": "i20 N Line N8 DCT",
           "fuel_type": "Petrol",
           "transmission": "7-Speed DCT",
-          "ex_showroom_price_inr": 1591000,
+          "ex_showroom_price_inr": 1184000,
           "specs": {
             "engine_cc": 998,
             "battery_kwh": null,
@@ -1028,7 +519,613 @@
           "source_url": "https://www.hyundai.com"
         }
       ],
-      "gallery": [
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        }
+      ],
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
+    },
+    {
+      "id": "hyundai-i20-n-line",
+      "name": "i20 N Line",
+      "body_type": "Hatchback",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 937000,
+      "price_max": 1184000,
+      "image_url": "",
+      "galleries": [],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "hyundai-i20-n-line-base",
+          "variant_name": "N6 Turbo MT (Lineup ₹9.37L–₹11.84L)",
+          "fuel_type": "Petrol",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 937000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        },
+        {
+          "variant_id": "hyundai-i20-n-line-top",
+          "variant_name": "Top Spec / Range High",
+          "fuel_type": "Petrol",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 1184000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        },
+        {
+          "source_id": "WEB",
+          "source_name": "CarWale / CarDekho",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Verified price range ₹937,000–₹1,184,000"
+        }
+      ],
+      "verification": {
+        "verification_status": "Price verified via CarWale / CarDekho; verify full trim sheet with OEM",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Workbook + CarWale / CarDekho",
+        "notes": "Engine/Motor: 1.0L Turbo GDi Petrol"
+      }
+    },
+    {
+      "id": "hyundai-aura",
+      "name": "Aura",
+      "body_type": "Sedan",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 600000,
+      "price_max": 869000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Hyundai_Grand_i10_Sedan_2022_%2853703857804%29_%28cropped%29.jpg/960px-Hyundai_Grand_i10_Sedan_2022_%2853703857804%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "galleries": [
+        {
+          "image_id": "998a4f81ea943ba6",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Hyundai_Grand_i10_Sedan_2022_%2853703857804%29_%28cropped%29.jpg/960px-Hyundai_Grand_i10_Sedan_2022_%2853703857804%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Hyundai Aura Exterior",
+          "source": "brand_json",
+          "verified": true
+        }
+      ],
+      "colours": [
+        {
+          "colour_id": "hyundai-aura-atlas-white",
+          "name": "Atlas White",
+          "hex": "#F4F5F0",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "hyundai-aura-e-mt",
+            "hyundai-aura-sx-o-mt"
+          ]
+        },
+        {
+          "colour_id": "hyundai-aura-abyss-black",
+          "name": "Abyss Black Pearl",
+          "hex": "#16181D",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "hyundai-aura-e-mt",
+            "hyundai-aura-sx-o-mt"
+          ]
+        },
+        {
+          "colour_id": "hyundai-aura-fiery-red",
+          "name": "Fiery Red",
+          "hex": "#9E1B24",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "hyundai-aura-e-mt",
+            "hyundai-aura-sx-o-mt"
+          ]
+        },
+        {
+          "colour_id": "hyundai-aura-titan-grey",
+          "name": "Titan Grey",
+          "hex": "#5F6368",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "hyundai-aura-e-mt",
+            "hyundai-aura-sx-o-mt"
+          ]
+        },
+        {
+          "colour_id": "hyundai-aura-atlas-white-dt",
+          "name": "Atlas White",
+          "hex": "#F4F5F0",
+          "finish": "solid",
+          "dual_tone": true,
+          "roof_colour_name": "Abyss Black",
+          "roof_hex": "#16181D",
+          "extra_cost_inr": null,
+          "special_program": null,
+          "available_in_variants": [
+            "hyundai-aura-sx-o-mt"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "hyundai-aura-e-mt",
+          "variant_name": "E MT",
+          "fuel_type": "Petrol",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 600000,
+          "specs": {
+            "engine_cc": 1197,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.hyundai.com"
+        },
+        {
+          "variant_id": "hyundai-aura-sx-o-mt",
+          "variant_name": "SX(O) MT",
+          "fuel_type": "Petrol",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 869000,
+          "specs": {
+            "engine_cc": 1197,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.hyundai.com"
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        }
+      ],
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
+    },
+    {
+      "id": "hyundai-exter",
+      "name": "Exter",
+      "body_type": "Compact SUV",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 581000,
+      "price_max": 968000,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/2023_Hyundai_Exter_SX_%28O%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "galleries": [
+        {
+          "image_id": "20b1d1b4249e231e",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/2023_Hyundai_Exter_SX_%28O%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "category": "exterior",
+          "title": "Hyundai Exter Exterior",
+          "source": "brand_json",
+          "verified": true
+        }
+      ],
+      "colours": [
+        {
+          "colour_id": "hyundai-exter-atlas-white",
+          "name": "Atlas White",
+          "hex": "#F4F5F0",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "hyundai-exter-ex-mt",
+            "hyundai-exter-sx-o-connect-amt"
+          ]
+        },
+        {
+          "colour_id": "hyundai-exter-abyss-black",
+          "name": "Abyss Black Pearl",
+          "hex": "#16181D",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "hyundai-exter-ex-mt",
+            "hyundai-exter-sx-o-connect-amt"
+          ]
+        },
+        {
+          "colour_id": "hyundai-exter-fiery-red",
+          "name": "Fiery Red",
+          "hex": "#9E1B24",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "hyundai-exter-ex-mt",
+            "hyundai-exter-sx-o-connect-amt"
+          ]
+        },
+        {
+          "colour_id": "hyundai-exter-titan-grey",
+          "name": "Titan Grey",
+          "hex": "#5F6368",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "hyundai-exter-ex-mt",
+            "hyundai-exter-sx-o-connect-amt"
+          ]
+        },
+        {
+          "colour_id": "hyundai-exter-atlas-white-dt",
+          "name": "Atlas White",
+          "hex": "#F4F5F0",
+          "finish": "solid",
+          "dual_tone": true,
+          "roof_colour_name": "Abyss Black",
+          "roof_hex": "#16181D",
+          "extra_cost_inr": null,
+          "special_program": null,
+          "available_in_variants": [
+            "hyundai-exter-sx-o-connect-amt"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "hyundai-exter-ex-mt",
+          "variant_name": "EX MT",
+          "fuel_type": "Petrol",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 581000,
+          "specs": {
+            "engine_cc": 1197,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.hyundai.com"
+        },
+        {
+          "variant_id": "hyundai-exter-sx-o-connect-amt",
+          "variant_name": "SX(O) Connect AMT",
+          "fuel_type": "Petrol",
+          "transmission": "AMT",
+          "ex_showroom_price_inr": 968000,
+          "specs": {
+            "engine_cc": 1197,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.hyundai.com"
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        }
+      ],
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
+    },
+    {
+      "id": "hyundai-venue",
+      "name": "Venue",
+      "body_type": "Compact SUV",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 800000,
+      "price_max": 1591000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/2022_Hyundai_Venue_Preferred_in_Polar_White%2C_Front_Right%2C_09-12-2023.jpg/960px-2022_Hyundai_Venue_Preferred_in_Polar_White%2C_Front_Right%2C_09-12-2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "galleries": [
         {
           "image_id": "c3166a560d230309",
           "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/2022_Hyundai_Venue_Preferred_in_Polar_White%2C_Front_Right%2C_09-12-2023.jpg/960px-2022_Hyundai_Venue_Preferred_in_Polar_White%2C_Front_Right%2C_09-12-2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -1093,19 +1190,10 @@
           "source": "wikimedia",
           "verified": true
         }
-      ]
-    },
-    {
-      "id": "hyundai-verna",
-      "name": "Verna",
-      "body_type": "Sedan",
-      "status": "on_sale",
-      "price_min": 1099000,
-      "price_max": 1848000,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/2020_Hyundai_Verna_Facelift_China_RC_%281%29.jpg/960px-2020_Hyundai_Verna_Facelift_China_RC_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      ],
       "colours": [
         {
-          "colour_id": "hyundai-verna-atlas-white",
+          "colour_id": "hyundai-venue-atlas-white",
           "name": "Atlas White",
           "hex": "#F4F5F0",
           "finish": "solid",
@@ -1115,12 +1203,12 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "hyundai-verna-ex",
-            "hyundai-verna-sx-o-turbo"
+            "hyundai-venue-e-mt",
+            "hyundai-venue-sx-o-turbo-dct"
           ]
         },
         {
-          "colour_id": "hyundai-verna-abyss-black",
+          "colour_id": "hyundai-venue-abyss-black",
           "name": "Abyss Black Pearl",
           "hex": "#16181D",
           "finish": "pearl",
@@ -1130,12 +1218,12 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "hyundai-verna-ex",
-            "hyundai-verna-sx-o-turbo"
+            "hyundai-venue-e-mt",
+            "hyundai-venue-sx-o-turbo-dct"
           ]
         },
         {
-          "colour_id": "hyundai-verna-fiery-red",
+          "colour_id": "hyundai-venue-fiery-red",
           "name": "Fiery Red",
           "hex": "#9E1B24",
           "finish": "metallic",
@@ -1145,12 +1233,12 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "hyundai-verna-ex",
-            "hyundai-verna-sx-o-turbo"
+            "hyundai-venue-e-mt",
+            "hyundai-venue-sx-o-turbo-dct"
           ]
         },
         {
-          "colour_id": "hyundai-verna-titan-grey",
+          "colour_id": "hyundai-venue-titan-grey",
           "name": "Titan Grey",
           "hex": "#5F6368",
           "finish": "metallic",
@@ -1160,12 +1248,12 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "hyundai-verna-ex",
-            "hyundai-verna-sx-o-turbo"
+            "hyundai-venue-e-mt",
+            "hyundai-venue-sx-o-turbo-dct"
           ]
         },
         {
-          "colour_id": "hyundai-verna-atlas-white-dt",
+          "colour_id": "hyundai-venue-atlas-white-dt",
           "name": "Atlas White",
           "hex": "#F4F5F0",
           "finish": "solid",
@@ -1175,19 +1263,19 @@
           "extra_cost_inr": null,
           "special_program": null,
           "available_in_variants": [
-            "hyundai-verna-sx-o-turbo"
+            "hyundai-venue-sx-o-turbo-dct"
           ]
         }
       ],
       "variants": [
         {
-          "variant_id": "hyundai-verna-ex",
-          "variant_name": "EX MT",
+          "variant_id": "hyundai-venue-e-mt",
+          "variant_name": "E MT",
           "fuel_type": "Petrol",
           "transmission": "Manual",
-          "ex_showroom_price_inr": 1099000,
+          "ex_showroom_price_inr": 800000,
           "specs": {
-            "engine_cc": 1497,
+            "engine_cc": 1197,
             "battery_kwh": null,
             "power_bhp": null,
             "torque_nm": null,
@@ -1225,13 +1313,13 @@
           "source_url": "https://www.hyundai.com"
         },
         {
-          "variant_id": "hyundai-verna-sx-o-turbo",
+          "variant_id": "hyundai-venue-sx-o-turbo-dct",
           "variant_name": "SX(O) Turbo DCT",
           "fuel_type": "Petrol",
           "transmission": "7-Speed DCT",
-          "ex_showroom_price_inr": 1848000,
+          "ex_showroom_price_inr": 1591000,
           "specs": {
-            "engine_cc": 1482,
+            "engine_cc": 998,
             "battery_kwh": null,
             "power_bhp": null,
             "torque_nm": null,
@@ -1269,329 +1357,54 @@
           "source_url": "https://www.hyundai.com"
         }
       ],
-      "gallery": [
+      "official_sources": [
         {
-          "image_id": "186cc15774e65f18",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/2020_Hyundai_Verna_Facelift_China_RC_%281%29.jpg/960px-2020_Hyundai_Verna_Facelift_China_RC_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "2020 Hyundai Verna Facelift China RC (1)",
-          "source": "wikimedia",
-          "verified": true
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
         },
         {
-          "image_id": "f0c858bd4f8d0ca0",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/2020_Hyundai_Verna_SX%28O%29_1.5_Diesel_front_view_%28India%29.png/960px-2020_Hyundai_Verna_SX%28O%29_1.5_Diesel_front_view_%28India%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "2020 Hyundai Verna SX(O) 1.5 Diesel front view (India)",
-          "source": "wikimedia",
-          "verified": true
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
         },
         {
-          "image_id": "ea436572a124ba75",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/2017_Beijing-Hyundai_Verna%2C_front_8.7.18.jpg/960px-2017_Beijing-Hyundai_Verna%2C_front_8.7.18.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "2017 Beijing-Hyundai Verna, front 8.7.18",
-          "source": "wikimedia",
-          "verified": true
-        },
-        {
-          "image_id": "1e993266de27e8d5",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/2020_Hyundai_Verna_SX%28O%29_1.5_Diesel_interior_%28India%29.png/960px-2020_Hyundai_Verna_SX%28O%29_1.5_Diesel_interior_%28India%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "interior",
-          "title": "2020 Hyundai Verna SX(O) 1.5 Diesel interior (India)",
-          "source": "wikimedia",
-          "verified": true
-        },
-        {
-          "image_id": "181bd678697ba5eb",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/2022_Hyundai_Verna_1.6AT_black_interior_view_in_Brunei.jpg/960px-2022_Hyundai_Verna_1.6AT_black_interior_view_in_Brunei.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "interior",
-          "title": "2022 Hyundai Verna 1.6AT black interior view in Brunei",
-          "source": "wikimedia",
-          "verified": true
-        },
-        {
-          "image_id": "b7e1ef5a72700b2e",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/2017_Beijing-Hyundai_Verna%2C_rear_8.4.18.jpg/960px-2017_Beijing-Hyundai_Verna%2C_rear_8.4.18.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "details",
-          "title": "2017 Beijing-Hyundai Verna, rear 8.4.18",
-          "source": "wikimedia",
-          "verified": true
-        }
-      ]
-    },
-    {
-      "id": "hyundai-alcazar",
-      "name": "Alcazar",
-      "body_type": "SUV",
-      "status": "on_sale",
-      "price_min": 1453000,
-      "price_max": 2198000,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/2021_Hyundai_Alcazar_2.0_Signature_%28India%29_front_view.png/960px-2021_Hyundai_Alcazar_2.0_Signature_%28India%29_front_view.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "colours": [
-        {
-          "colour_id": "hyundai-alcazar-atlas-white",
-          "name": "Atlas White",
-          "hex": "#F4F5F0",
-          "finish": "solid",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "hyundai-alcazar-prestige",
-            "hyundai-alcazar-signature"
-          ]
-        },
-        {
-          "colour_id": "hyundai-alcazar-abyss-black",
-          "name": "Abyss Black Pearl",
-          "hex": "#16181D",
-          "finish": "pearl",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "hyundai-alcazar-prestige",
-            "hyundai-alcazar-signature"
-          ]
-        },
-        {
-          "colour_id": "hyundai-alcazar-fiery-red",
-          "name": "Fiery Red",
-          "hex": "#9E1B24",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "hyundai-alcazar-prestige",
-            "hyundai-alcazar-signature"
-          ]
-        },
-        {
-          "colour_id": "hyundai-alcazar-titan-grey",
-          "name": "Titan Grey",
-          "hex": "#5F6368",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "hyundai-alcazar-prestige",
-            "hyundai-alcazar-signature"
-          ]
-        },
-        {
-          "colour_id": "hyundai-alcazar-atlas-white-dt",
-          "name": "Atlas White",
-          "hex": "#F4F5F0",
-          "finish": "solid",
-          "dual_tone": true,
-          "roof_colour_name": "Abyss Black",
-          "roof_hex": "#16181D",
-          "extra_cost_inr": null,
-          "special_program": null,
-          "available_in_variants": [
-            "hyundai-alcazar-signature"
-          ]
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
         }
       ],
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
+    },
+    {
+      "id": "hyundai-venue-n-line",
+      "name": "Venue N Line",
+      "body_type": "Compact SUV",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 1066000,
+      "price_max": 1567000,
+      "image_url": "",
+      "galleries": [],
+      "colours": [],
       "variants": [
         {
-          "variant_id": "hyundai-alcazar-prestige",
-          "variant_name": "Prestige MT",
+          "variant_id": "hyundai-venue-n-line-base",
+          "variant_name": "N6 Turbo MT (Lineup ₹10.66L–₹15.67L)",
           "fuel_type": "Petrol",
           "transmission": "Manual",
-          "ex_showroom_price_inr": 1453000,
-          "specs": {
-            "engine_cc": null,
-            "battery_kwh": null,
-            "power_bhp": null,
-            "torque_nm": null,
-            "claimed_mileage_kmpl": null,
-            "claimed_range_km": null,
-            "seating_capacity": 7,
-            "boot_space_litres": null,
-            "ground_clearance_mm": null,
-            "tyre_size": ""
-          },
-          "features": {
-            "safety": {
-              "airbags": null,
-              "ncap_rating": "",
-              "adas": null,
-              "abs": null,
-              "esc": null,
-              "camera": ""
-            },
-            "comfort": {
-              "ventilated_front_seats": null,
-              "ventilated_rear_seats": null,
-              "sunroof": "",
-              "climate_control": null,
-              "rear_ac_vents": null,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": null,
-              "speaker_count": null,
-              "speaker_brand": ""
-            }
-          },
-          "source_url": "https://www.hyundai.com"
-        },
-        {
-          "variant_id": "hyundai-alcazar-signature",
-          "variant_name": "Signature DCT",
-          "fuel_type": "Petrol",
-          "transmission": "7-Speed DCT",
-          "ex_showroom_price_inr": 2198000,
-          "specs": {
-            "engine_cc": null,
-            "battery_kwh": null,
-            "power_bhp": null,
-            "torque_nm": null,
-            "claimed_mileage_kmpl": null,
-            "claimed_range_km": null,
-            "seating_capacity": 6,
-            "boot_space_litres": null,
-            "ground_clearance_mm": null,
-            "tyre_size": ""
-          },
-          "features": {
-            "safety": {
-              "airbags": null,
-              "ncap_rating": "",
-              "adas": null,
-              "abs": null,
-              "esc": null,
-              "camera": ""
-            },
-            "comfort": {
-              "ventilated_front_seats": null,
-              "ventilated_rear_seats": null,
-              "sunroof": "",
-              "climate_control": null,
-              "rear_ac_vents": null,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": null,
-              "speaker_count": null,
-              "speaker_brand": ""
-            }
-          },
-          "source_url": "https://www.hyundai.com"
-        }
-      ],
-      "gallery": [
-        {
-          "image_id": "0b74967008ae524b",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/2021_Hyundai_Alcazar_2.0_Signature_%28India%29_front_view.png/960px-2021_Hyundai_Alcazar_2.0_Signature_%28India%29_front_view.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "Hyundai Alcazar Exterior",
-          "source": "brand_json",
-          "verified": true
-        }
-      ]
-    },
-    {
-      "id": "hyundai-ioniq-5",
-      "name": "Ioniq 5",
-      "body_type": "SUV",
-      "status": "on_sale",
-      "price_min": 5570000,
-      "price_max": 5570000,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Hyundai_Ioniq_5_AWD_Techniq-Paket_%E2%80%93_f_31122024.jpg/960px-Hyundai_Ioniq_5_AWD_Techniq-Paket_%E2%80%93_f_31122024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "colours": [
-        {
-          "colour_id": "hyundai-ioniq-5-atlas-white",
-          "name": "Atlas White",
-          "hex": "#F4F5F0",
-          "finish": "solid",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "hyundai-ioniq-5-rwd"
-          ]
-        },
-        {
-          "colour_id": "hyundai-ioniq-5-abyss-black",
-          "name": "Abyss Black Pearl",
-          "hex": "#16181D",
-          "finish": "pearl",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "hyundai-ioniq-5-rwd"
-          ]
-        },
-        {
-          "colour_id": "hyundai-ioniq-5-fiery-red",
-          "name": "Fiery Red",
-          "hex": "#9E1B24",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "hyundai-ioniq-5-rwd"
-          ]
-        },
-        {
-          "colour_id": "hyundai-ioniq-5-titan-grey",
-          "name": "Titan Grey",
-          "hex": "#5F6368",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "hyundai-ioniq-5-rwd"
-          ]
-        },
-        {
-          "colour_id": "hyundai-ioniq-5-atlas-white-dt",
-          "name": "Atlas White",
-          "hex": "#F4F5F0",
-          "finish": "solid",
-          "dual_tone": true,
-          "roof_colour_name": "Abyss Black",
-          "roof_hex": "#16181D",
-          "extra_cost_inr": null,
-          "special_program": null,
-          "available_in_variants": [
-            "hyundai-ioniq-5-rwd"
-          ]
-        }
-      ],
-      "variants": [
-        {
-          "variant_id": "hyundai-ioniq-5-rwd",
-          "variant_name": "Long Range RWD",
-          "fuel_type": "Electric",
-          "transmission": "Single-speed",
-          "ex_showroom_price_inr": 5570000,
+          "ex_showroom_price_inr": 1066000,
           "specs": {
             "engine_cc": null,
             "battery_kwh": null,
@@ -1628,295 +1441,99 @@
               "speaker_brand": ""
             }
           },
-          "source_url": "https://www.hyundai.com"
+          "source_url": "https://www.carwale.com/new-cars/"
+        },
+        {
+          "variant_id": "hyundai-venue-n-line-top",
+          "variant_name": "Top Spec / Range High",
+          "fuel_type": "Petrol",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 1567000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
         }
       ],
-      "gallery": [
+      "official_sources": [
         {
-          "image_id": "1725690c88dd68d6",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Hyundai_Ioniq_5_AWD_Techniq-Paket_%E2%80%93_f_31122024.jpg/960px-Hyundai_Ioniq_5_AWD_Techniq-Paket_%E2%80%93_f_31122024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "Hyundai Ioniq 5 Exterior",
-          "source": "brand_json",
-          "verified": true
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
         },
         {
-          "image_id": "9b277d692794c260",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Hyundai_Ioniq_5_AWD_Techniq-Paket_%E2%80%93_h_31122024.jpg/960px-Hyundai_Ioniq_5_AWD_Techniq-Paket_%E2%80%93_h_31122024.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "Hyundai Ioniq 5 AWD Techniq-Paket – h 31122024",
-          "source": "wikimedia",
-          "verified": true
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
         },
         {
-          "image_id": "261e5c5b750a381a",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Hyundai_Ioniq_5_AWD_Techniq-Paket_%E2%80%93_i_31122024.jpg/960px-Hyundai_Ioniq_5_AWD_Techniq-Paket_%E2%80%93_i_31122024.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "Hyundai Ioniq 5 AWD Techniq-Paket – i 31122024",
-          "source": "wikimedia",
-          "verified": true
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
         },
         {
-          "image_id": "d42dab22156fbe0d",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/2022_Hyundai_Ioniq_5_Voyage_AWD_Japan_Interior.jpg/960px-2022_Hyundai_Ioniq_5_Voyage_AWD_Japan_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "interior",
-          "title": "2022 Hyundai Ioniq 5 Voyage AWD Japan Interior",
-          "source": "wikimedia",
-          "verified": true
-        },
-        {
-          "image_id": "b369308e447647fb",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/2024_Hyundai_Ioniq_5_N_AWD_dashboard%2C_06-16-2024.jpg/960px-2024_Hyundai_Ioniq_5_N_AWD_dashboard%2C_06-16-2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "interior",
-          "title": "2024 Hyundai Ioniq 5 N AWD dashboard, 06-16-2024",
-          "source": "wikimedia",
-          "verified": true
-        },
-        {
-          "image_id": "3c5e222052f4bed4",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/MIAS_2024_-_2024_Hyundai_Ioniq_5_N_%28interior%29.jpg/960px-MIAS_2024_-_2024_Hyundai_Ioniq_5_N_%28interior%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "interior",
-          "title": "MIAS 2024 - 2024 Hyundai Ioniq 5 N (interior)",
-          "source": "wikimedia",
-          "verified": true
+          "source_id": "WEB",
+          "source_name": "CarWale",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Verified price range ₹1,066,000–₹1,567,000"
         }
-      ]
+      ],
+      "verification": {
+        "verification_status": "Price verified via CarWale; verify full trim sheet with OEM",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Workbook + CarWale",
+        "notes": "Engine/Motor: 1.0L Turbo GDi Petrol"
+      }
     },
     {
       "id": "hyundai-creta",
       "name": "Creta",
       "body_type": "SUV",
       "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
       "price_min": 1096000,
       "price_max": 2048000,
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/2024_Hyundai_Creta_1.5_MPi_SX%28O%29_%28India%29_front_view.png/960px-2024_Hyundai_Creta_1.5_MPi_SX%28O%29_%28India%29_front_view.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "colours": [
-        {
-          "colour_id": "creta-atlas-white",
-          "name": "Atlas White",
-          "hex": "#F4F5F0",
-          "finish": "solid",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "hyundai-creta-e",
-            "hyundai-creta-sx-tech",
-            "hyundai-creta-sx-o-knight"
-          ]
-        },
-        {
-          "colour_id": "creta-abyss-black",
-          "name": "Abyss Black Pearl",
-          "hex": "#16181D",
-          "finish": "pearl",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "hyundai-creta-e",
-            "hyundai-creta-sx-tech",
-            "hyundai-creta-sx-o-knight"
-          ]
-        },
-        {
-          "colour_id": "creta-fiery-red",
-          "name": "Fiery Red",
-          "hex": "#9E1B24",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "hyundai-creta-e",
-            "hyundai-creta-sx-tech"
-          ]
-        },
-        {
-          "colour_id": "creta-titanium-black-matte",
-          "name": "Titanium Black Matte",
-          "hex": "#222428",
-          "finish": "matte",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": null,
-          "special_program": null,
-          "available_in_variants": [
-            "hyundai-creta-sx-o-knight"
-          ]
-        },
-        {
-          "colour_id": "creta-ecotronic-grey-matte",
-          "name": "Ecotronic Grey Matte",
-          "hex": "#585B60",
-          "finish": "matte",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": null,
-          "special_program": null,
-          "available_in_variants": [
-            "hyundai-creta-sx-o-knight"
-          ]
-        },
-        {
-          "colour_id": "creta-atlas-white-dt",
-          "name": "Atlas White",
-          "hex": "#F4F5F0",
-          "finish": "solid",
-          "dual_tone": true,
-          "roof_colour_name": "Abyss Black",
-          "roof_hex": "#16181D",
-          "extra_cost_inr": null,
-          "special_program": null,
-          "available_in_variants": [
-            "hyundai-creta-sx-tech",
-            "hyundai-creta-sx-o-knight"
-          ]
-        }
-      ],
-      "variants": [
-        {
-          "variant_id": "hyundai-creta-e",
-          "variant_name": "E Petrol MT",
-          "fuel_type": "Petrol",
-          "transmission": "Manual",
-          "ex_showroom_price_inr": 1096000,
-          "specs": {
-            "engine_cc": 1497,
-            "battery_kwh": null,
-            "power_bhp": null,
-            "torque_nm": null,
-            "claimed_mileage_kmpl": null,
-            "claimed_range_km": null,
-            "seating_capacity": 5,
-            "boot_space_litres": null,
-            "ground_clearance_mm": null,
-            "tyre_size": ""
-          },
-          "features": {
-            "safety": {
-              "airbags": null,
-              "ncap_rating": "",
-              "adas": null,
-              "abs": null,
-              "esc": null,
-              "camera": ""
-            },
-            "comfort": {
-              "ventilated_front_seats": null,
-              "ventilated_rear_seats": null,
-              "sunroof": "",
-              "climate_control": null,
-              "rear_ac_vents": null,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": null,
-              "speaker_count": null,
-              "speaker_brand": ""
-            }
-          },
-          "source_url": "https://www.hyundai.com"
-        },
-        {
-          "variant_id": "hyundai-creta-sx-tech",
-          "variant_name": "SX Tech Petrol IVT",
-          "fuel_type": "Petrol",
-          "transmission": "CVT",
-          "ex_showroom_price_inr": 1749000,
-          "specs": {
-            "engine_cc": 1497,
-            "battery_kwh": null,
-            "power_bhp": null,
-            "torque_nm": null,
-            "claimed_mileage_kmpl": null,
-            "claimed_range_km": null,
-            "seating_capacity": 5,
-            "boot_space_litres": null,
-            "ground_clearance_mm": null,
-            "tyre_size": ""
-          },
-          "features": {
-            "safety": {
-              "airbags": null,
-              "ncap_rating": "",
-              "adas": null,
-              "abs": null,
-              "esc": null,
-              "camera": ""
-            },
-            "comfort": {
-              "ventilated_front_seats": null,
-              "ventilated_rear_seats": null,
-              "sunroof": "",
-              "climate_control": null,
-              "rear_ac_vents": null,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": null,
-              "speaker_count": null,
-              "speaker_brand": ""
-            }
-          },
-          "source_url": "https://www.hyundai.com"
-        },
-        {
-          "variant_id": "hyundai-creta-sx-o-knight",
-          "variant_name": "SX(O) Matte / Knight AT",
-          "fuel_type": "Diesel",
-          "transmission": "Torque Converter",
-          "ex_showroom_price_inr": 2048000,
-          "specs": {
-            "engine_cc": 1493,
-            "battery_kwh": null,
-            "power_bhp": null,
-            "torque_nm": null,
-            "claimed_mileage_kmpl": null,
-            "claimed_range_km": null,
-            "seating_capacity": 5,
-            "boot_space_litres": null,
-            "ground_clearance_mm": null,
-            "tyre_size": ""
-          },
-          "features": {
-            "safety": {
-              "airbags": null,
-              "ncap_rating": "",
-              "adas": null,
-              "abs": null,
-              "esc": null,
-              "camera": ""
-            },
-            "comfort": {
-              "ventilated_front_seats": null,
-              "ventilated_rear_seats": null,
-              "sunroof": "",
-              "climate_control": null,
-              "rear_ac_vents": null,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": null,
-              "speaker_count": null,
-              "speaker_brand": ""
-            }
-          },
-          "source_url": "https://www.hyundai.com"
-        }
-      ],
-      "gallery": [
+      "galleries": [
         {
           "image_id": "27a112e3cd21a11c",
           "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/2024_Hyundai_Creta_1.5_MPi_SX%28O%29_%28India%29_front_view.png/960px-2024_Hyundai_Creta_1.5_MPi_SX%28O%29_%28India%29_front_view.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -2005,19 +1622,10 @@
           "source": "wikimedia",
           "verified": true
         }
-      ]
-    },
-    {
-      "id": "hyundai-creta-electric",
-      "name": "Creta Electric",
-      "body_type": "SUV",
-      "status": "on_sale",
-      "price_min": 1803000,
-      "price_max": 2522000,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/2024_Hyundai_Creta_1.5_MPi_SX%28O%29_%28India%29_front_view.png/960px-2024_Hyundai_Creta_1.5_MPi_SX%28O%29_%28India%29_front_view.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      ],
       "colours": [
         {
-          "colour_id": "creta-ev-atlas-white",
+          "colour_id": "creta-atlas-white",
           "name": "Atlas White",
           "hex": "#F4F5F0",
           "finish": "solid",
@@ -2027,12 +1635,58 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "hyundai-creta-ev-exec",
-            "hyundai-creta-ev-excell-lr"
+            "hyundai-creta-e-petrol-mt",
+            "hyundai-creta-sx-tech-petrol-ivt",
+            "hyundai-creta-sx-o-matte-knight-at"
           ]
         },
         {
-          "colour_id": "creta-ev-ecotronic-matte",
+          "colour_id": "creta-abyss-black",
+          "name": "Abyss Black Pearl",
+          "hex": "#16181D",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "hyundai-creta-e-petrol-mt",
+            "hyundai-creta-sx-tech-petrol-ivt",
+            "hyundai-creta-sx-o-matte-knight-at"
+          ]
+        },
+        {
+          "colour_id": "creta-fiery-red",
+          "name": "Fiery Red",
+          "hex": "#9E1B24",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "hyundai-creta-e-petrol-mt",
+            "hyundai-creta-sx-tech-petrol-ivt"
+          ]
+        },
+        {
+          "colour_id": "creta-titanium-black-matte",
+          "name": "Titanium Black Matte",
+          "hex": "#222428",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": null,
+          "available_in_variants": [
+            "hyundai-creta-sx-o-matte-knight-at"
+          ]
+        },
+        {
+          "colour_id": "creta-ecotronic-grey-matte",
           "name": "Ecotronic Grey Matte",
           "hex": "#585B60",
           "finish": "matte",
@@ -2042,11 +1696,11 @@
           "extra_cost_inr": null,
           "special_program": null,
           "available_in_variants": [
-            "hyundai-creta-ev-excell-lr"
+            "hyundai-creta-sx-o-matte-knight-at"
           ]
         },
         {
-          "colour_id": "creta-ev-white-dt",
+          "colour_id": "creta-atlas-white-dt",
           "name": "Atlas White",
           "hex": "#F4F5F0",
           "finish": "solid",
@@ -2056,19 +1710,20 @@
           "extra_cost_inr": null,
           "special_program": null,
           "available_in_variants": [
-            "hyundai-creta-ev-excell-lr"
+            "hyundai-creta-sx-tech-petrol-ivt",
+            "hyundai-creta-sx-o-matte-knight-at"
           ]
         }
       ],
       "variants": [
         {
-          "variant_id": "hyundai-creta-ev-exec",
-          "variant_name": "Executive EV",
-          "fuel_type": "Electric",
-          "transmission": "Single-speed",
-          "ex_showroom_price_inr": 1803000,
+          "variant_id": "hyundai-creta-e-petrol-mt",
+          "variant_name": "E Petrol MT",
+          "fuel_type": "Petrol",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 1096000,
           "specs": {
-            "engine_cc": null,
+            "engine_cc": 1497,
             "battery_kwh": null,
             "power_bhp": null,
             "torque_nm": null,
@@ -2106,13 +1761,57 @@
           "source_url": "https://www.hyundai.com"
         },
         {
-          "variant_id": "hyundai-creta-ev-excell-lr",
-          "variant_name": "Excellence Long Range",
-          "fuel_type": "Electric",
-          "transmission": "Single-speed",
-          "ex_showroom_price_inr": 2522000,
+          "variant_id": "hyundai-creta-sx-tech-petrol-ivt",
+          "variant_name": "SX Tech Petrol IVT",
+          "fuel_type": "Petrol",
+          "transmission": "CVT",
+          "ex_showroom_price_inr": 1749000,
           "specs": {
-            "engine_cc": null,
+            "engine_cc": 1497,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.hyundai.com"
+        },
+        {
+          "variant_id": "hyundai-creta-sx-o-matte-knight-at",
+          "variant_name": "SX(O) Matte / Knight AT",
+          "fuel_type": "Diesel",
+          "transmission": "Torque Converter",
+          "ex_showroom_price_inr": 2048000,
+          "specs": {
+            "engine_cc": 1493,
             "battery_kwh": null,
             "power_bhp": null,
             "torque_nm": null,
@@ -2150,7 +1849,46 @@
           "source_url": "https://www.hyundai.com"
         }
       ],
-      "gallery": [
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        }
+      ],
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
+    },
+    {
+      "id": "hyundai-creta-electric",
+      "name": "Creta Electric",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 1803000,
+      "price_max": 2522000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/2024_Hyundai_Creta_1.5_MPi_SX%28O%29_%28India%29_front_view.png/960px-2024_Hyundai_Creta_1.5_MPi_SX%28O%29_%28India%29_front_view.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "galleries": [
         {
           "image_id": "27a112e3cd21a11c",
           "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/2024_Hyundai_Creta_1.5_MPi_SX%28O%29_%28India%29_front_view.png/960px-2024_Hyundai_Creta_1.5_MPi_SX%28O%29_%28India%29_front_view.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -2223,7 +1961,921 @@
           "source": "wikimedia",
           "verified": true
         }
-      ]
+      ],
+      "colours": [
+        {
+          "colour_id": "creta-ev-atlas-white",
+          "name": "Atlas White",
+          "hex": "#F4F5F0",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "hyundai-creta-electric-executive-ev",
+            "hyundai-creta-electric-excellence-long-range"
+          ]
+        },
+        {
+          "colour_id": "creta-ev-ecotronic-matte",
+          "name": "Ecotronic Grey Matte",
+          "hex": "#585B60",
+          "finish": "matte",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": null,
+          "available_in_variants": [
+            "hyundai-creta-electric-excellence-long-range"
+          ]
+        },
+        {
+          "colour_id": "creta-ev-white-dt",
+          "name": "Atlas White",
+          "hex": "#F4F5F0",
+          "finish": "solid",
+          "dual_tone": true,
+          "roof_colour_name": "Abyss Black",
+          "roof_hex": "#16181D",
+          "extra_cost_inr": null,
+          "special_program": null,
+          "available_in_variants": [
+            "hyundai-creta-electric-excellence-long-range"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "hyundai-creta-electric-executive-ev",
+          "variant_name": "Executive EV",
+          "fuel_type": "Electric",
+          "transmission": "Single-speed",
+          "ex_showroom_price_inr": 1803000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.hyundai.com"
+        },
+        {
+          "variant_id": "hyundai-creta-electric-excellence-long-range",
+          "variant_name": "Excellence Long Range",
+          "fuel_type": "Electric",
+          "transmission": "Single-speed",
+          "ex_showroom_price_inr": 2522000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.hyundai.com"
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        }
+      ],
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
+    },
+    {
+      "id": "hyundai-alcazar",
+      "name": "Alcazar",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 1453000,
+      "price_max": 2198000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/2021_Hyundai_Alcazar_2.0_Signature_%28India%29_front_view.png/960px-2021_Hyundai_Alcazar_2.0_Signature_%28India%29_front_view.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "galleries": [
+        {
+          "image_id": "0b74967008ae524b",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/2021_Hyundai_Alcazar_2.0_Signature_%28India%29_front_view.png/960px-2021_Hyundai_Alcazar_2.0_Signature_%28India%29_front_view.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Hyundai Alcazar Exterior",
+          "source": "brand_json",
+          "verified": true
+        }
+      ],
+      "colours": [
+        {
+          "colour_id": "hyundai-alcazar-atlas-white",
+          "name": "Atlas White",
+          "hex": "#F4F5F0",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "hyundai-alcazar-prestige-mt",
+            "hyundai-alcazar-signature-dct"
+          ]
+        },
+        {
+          "colour_id": "hyundai-alcazar-abyss-black",
+          "name": "Abyss Black Pearl",
+          "hex": "#16181D",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "hyundai-alcazar-prestige-mt",
+            "hyundai-alcazar-signature-dct"
+          ]
+        },
+        {
+          "colour_id": "hyundai-alcazar-fiery-red",
+          "name": "Fiery Red",
+          "hex": "#9E1B24",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "hyundai-alcazar-prestige-mt",
+            "hyundai-alcazar-signature-dct"
+          ]
+        },
+        {
+          "colour_id": "hyundai-alcazar-titan-grey",
+          "name": "Titan Grey",
+          "hex": "#5F6368",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "hyundai-alcazar-prestige-mt",
+            "hyundai-alcazar-signature-dct"
+          ]
+        },
+        {
+          "colour_id": "hyundai-alcazar-atlas-white-dt",
+          "name": "Atlas White",
+          "hex": "#F4F5F0",
+          "finish": "solid",
+          "dual_tone": true,
+          "roof_colour_name": "Abyss Black",
+          "roof_hex": "#16181D",
+          "extra_cost_inr": null,
+          "special_program": null,
+          "available_in_variants": [
+            "hyundai-alcazar-signature-dct"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "hyundai-alcazar-prestige-mt",
+          "variant_name": "Prestige MT",
+          "fuel_type": "Petrol",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 1453000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 7,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.hyundai.com"
+        },
+        {
+          "variant_id": "hyundai-alcazar-signature-dct",
+          "variant_name": "Signature DCT",
+          "fuel_type": "Petrol",
+          "transmission": "7-Speed DCT",
+          "ex_showroom_price_inr": 2198000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 6,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.hyundai.com"
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        }
+      ],
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
+    },
+    {
+      "id": "hyundai-verna",
+      "name": "Verna",
+      "body_type": "Sedan",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 1099000,
+      "price_max": 1848000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/2020_Hyundai_Verna_Facelift_China_RC_%281%29.jpg/960px-2020_Hyundai_Verna_Facelift_China_RC_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "galleries": [
+        {
+          "image_id": "186cc15774e65f18",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/2020_Hyundai_Verna_Facelift_China_RC_%281%29.jpg/960px-2020_Hyundai_Verna_Facelift_China_RC_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2020 Hyundai Verna Facelift China RC (1)",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "f0c858bd4f8d0ca0",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/2020_Hyundai_Verna_SX%28O%29_1.5_Diesel_front_view_%28India%29.png/960px-2020_Hyundai_Verna_SX%28O%29_1.5_Diesel_front_view_%28India%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2020 Hyundai Verna SX(O) 1.5 Diesel front view (India)",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "ea436572a124ba75",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/2017_Beijing-Hyundai_Verna%2C_front_8.7.18.jpg/960px-2017_Beijing-Hyundai_Verna%2C_front_8.7.18.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2017 Beijing-Hyundai Verna, front 8.7.18",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "1e993266de27e8d5",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/2020_Hyundai_Verna_SX%28O%29_1.5_Diesel_interior_%28India%29.png/960px-2020_Hyundai_Verna_SX%28O%29_1.5_Diesel_interior_%28India%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "2020 Hyundai Verna SX(O) 1.5 Diesel interior (India)",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "181bd678697ba5eb",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/2022_Hyundai_Verna_1.6AT_black_interior_view_in_Brunei.jpg/960px-2022_Hyundai_Verna_1.6AT_black_interior_view_in_Brunei.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "2022 Hyundai Verna 1.6AT black interior view in Brunei",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "b7e1ef5a72700b2e",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/2017_Beijing-Hyundai_Verna%2C_rear_8.4.18.jpg/960px-2017_Beijing-Hyundai_Verna%2C_rear_8.4.18.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "2017 Beijing-Hyundai Verna, rear 8.4.18",
+          "source": "wikimedia",
+          "verified": true
+        }
+      ],
+      "colours": [
+        {
+          "colour_id": "hyundai-verna-atlas-white",
+          "name": "Atlas White",
+          "hex": "#F4F5F0",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "hyundai-verna-ex-mt",
+            "hyundai-verna-sx-o-turbo-dct"
+          ]
+        },
+        {
+          "colour_id": "hyundai-verna-abyss-black",
+          "name": "Abyss Black Pearl",
+          "hex": "#16181D",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "hyundai-verna-ex-mt",
+            "hyundai-verna-sx-o-turbo-dct"
+          ]
+        },
+        {
+          "colour_id": "hyundai-verna-fiery-red",
+          "name": "Fiery Red",
+          "hex": "#9E1B24",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "hyundai-verna-ex-mt",
+            "hyundai-verna-sx-o-turbo-dct"
+          ]
+        },
+        {
+          "colour_id": "hyundai-verna-titan-grey",
+          "name": "Titan Grey",
+          "hex": "#5F6368",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "hyundai-verna-ex-mt",
+            "hyundai-verna-sx-o-turbo-dct"
+          ]
+        },
+        {
+          "colour_id": "hyundai-verna-atlas-white-dt",
+          "name": "Atlas White",
+          "hex": "#F4F5F0",
+          "finish": "solid",
+          "dual_tone": true,
+          "roof_colour_name": "Abyss Black",
+          "roof_hex": "#16181D",
+          "extra_cost_inr": null,
+          "special_program": null,
+          "available_in_variants": [
+            "hyundai-verna-sx-o-turbo-dct"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "hyundai-verna-ex-mt",
+          "variant_name": "EX MT",
+          "fuel_type": "Petrol",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 1099000,
+          "specs": {
+            "engine_cc": 1497,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.hyundai.com"
+        },
+        {
+          "variant_id": "hyundai-verna-sx-o-turbo-dct",
+          "variant_name": "SX(O) Turbo DCT",
+          "fuel_type": "Petrol",
+          "transmission": "7-Speed DCT",
+          "ex_showroom_price_inr": 1848000,
+          "specs": {
+            "engine_cc": 1482,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.hyundai.com"
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        }
+      ],
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
+    },
+    {
+      "id": "hyundai-ioniq-5",
+      "name": "IONIQ 5",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 5570000,
+      "price_max": 5570000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Hyundai_Ioniq_5_AWD_Techniq-Paket_%E2%80%93_f_31122024.jpg/960px-Hyundai_Ioniq_5_AWD_Techniq-Paket_%E2%80%93_f_31122024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "galleries": [
+        {
+          "image_id": "1725690c88dd68d6",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Hyundai_Ioniq_5_AWD_Techniq-Paket_%E2%80%93_f_31122024.jpg/960px-Hyundai_Ioniq_5_AWD_Techniq-Paket_%E2%80%93_f_31122024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Hyundai Ioniq 5 Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "9b277d692794c260",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Hyundai_Ioniq_5_AWD_Techniq-Paket_%E2%80%93_h_31122024.jpg/960px-Hyundai_Ioniq_5_AWD_Techniq-Paket_%E2%80%93_h_31122024.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Hyundai Ioniq 5 AWD Techniq-Paket – h 31122024",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "261e5c5b750a381a",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Hyundai_Ioniq_5_AWD_Techniq-Paket_%E2%80%93_i_31122024.jpg/960px-Hyundai_Ioniq_5_AWD_Techniq-Paket_%E2%80%93_i_31122024.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Hyundai Ioniq 5 AWD Techniq-Paket – i 31122024",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "d42dab22156fbe0d",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/2022_Hyundai_Ioniq_5_Voyage_AWD_Japan_Interior.jpg/960px-2022_Hyundai_Ioniq_5_Voyage_AWD_Japan_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "2022 Hyundai Ioniq 5 Voyage AWD Japan Interior",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "b369308e447647fb",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/2024_Hyundai_Ioniq_5_N_AWD_dashboard%2C_06-16-2024.jpg/960px-2024_Hyundai_Ioniq_5_N_AWD_dashboard%2C_06-16-2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "2024 Hyundai Ioniq 5 N AWD dashboard, 06-16-2024",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "3c5e222052f4bed4",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/MIAS_2024_-_2024_Hyundai_Ioniq_5_N_%28interior%29.jpg/960px-MIAS_2024_-_2024_Hyundai_Ioniq_5_N_%28interior%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "MIAS 2024 - 2024 Hyundai Ioniq 5 N (interior)",
+          "source": "wikimedia",
+          "verified": true
+        }
+      ],
+      "colours": [
+        {
+          "colour_id": "hyundai-ioniq-5-atlas-white",
+          "name": "Atlas White",
+          "hex": "#F4F5F0",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "hyundai-ioniq-5-long-range-rwd"
+          ]
+        },
+        {
+          "colour_id": "hyundai-ioniq-5-abyss-black",
+          "name": "Abyss Black Pearl",
+          "hex": "#16181D",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "hyundai-ioniq-5-long-range-rwd"
+          ]
+        },
+        {
+          "colour_id": "hyundai-ioniq-5-fiery-red",
+          "name": "Fiery Red",
+          "hex": "#9E1B24",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "hyundai-ioniq-5-long-range-rwd"
+          ]
+        },
+        {
+          "colour_id": "hyundai-ioniq-5-titan-grey",
+          "name": "Titan Grey",
+          "hex": "#5F6368",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "hyundai-ioniq-5-long-range-rwd"
+          ]
+        },
+        {
+          "colour_id": "hyundai-ioniq-5-atlas-white-dt",
+          "name": "Atlas White",
+          "hex": "#F4F5F0",
+          "finish": "solid",
+          "dual_tone": true,
+          "roof_colour_name": "Abyss Black",
+          "roof_hex": "#16181D",
+          "extra_cost_inr": null,
+          "special_program": null,
+          "available_in_variants": [
+            "hyundai-ioniq-5-long-range-rwd"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "hyundai-ioniq-5-long-range-rwd",
+          "variant_name": "Long Range RWD",
+          "fuel_type": "Electric",
+          "transmission": "Single-speed",
+          "ex_showroom_price_inr": 5570000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.hyundai.com"
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        }
+      ],
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
+    },
+    {
+      "id": "hyundai-ioniq-p-working-expected-name",
+      "name": "IONIQ P (working/expected name)",
+      "body_type": "Compact SUV",
+      "status": "upcoming",
+      "model_year": 2027,
+      "availability_status": "Expected / Reported (Q1 2027)",
+      "launch_date": "Q1 2027",
+      "launch_note": "Expected / Reported",
+      "price_status": "tba_seed",
+      "price_min": 0,
+      "price_max": 0,
+      "image_url": "",
+      "galleries": [],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "hyundai-ioniq-p-working-expected-name-expected",
+          "variant_name": "Q1 2027 (Expected / Reported)",
+          "fuel_type": "EV",
+          "transmission": "Single-Speed EV",
+          "ex_showroom_price_inr": 0,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.autocarindia.com/car-news/upcoming-ev-launches-in-2027-441587"
+        }
+      ],
+      "official_sources": [
+        {
+          "source_id": "UPCOMING",
+          "source_name": "Manufacturer timing reported; model details not fully confirmed",
+          "url": "https://www.autocarindia.com/car-news/upcoming-ev-launches-in-2027-441587",
+          "notes": "Hyundai has indicated its India mass-market EV timing; name/specs remain subject to confirmation."
+        }
+      ],
+      "verification": {
+        "verification_status": "Manufacturer timing reported; model details not fully confirmed",
+        "last_checked": "2026-12-17",
+        "discovery_source": "https://www.autocarindia.com/car-news/upcoming-ev-launches-in-2027-441587",
+        "notes": "Hyundai has indicated its India mass-market EV timing; name/specs remain subject to confirmation."
+      }
     }
   ]
 }

@@ -1,18 +1,66 @@
 {
   "brand_id": 25,
   "brand": "Porsche",
+  "model_year": 2026,
+  "data_collected_on": "2026-12-17",
   "models": [
     {
-      "id": "porsche-macan",
-      "name": "Macan",
-      "body_type": "SUV",
+      "id": "porsche-911",
+      "name": "911",
+      "body_type": "Coupe",
       "status": "on_sale",
-      "price_min": 9600000,
-      "price_max": 16900000,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Porsche_Macan_4_IMG_2153.jpg/960px-Porsche_Macan_4_IMG_2153.jpg",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 20000000,
+      "price_max": 38200000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Porsche_911_No_1000000%2C_70_Years_Porsche_Sports_Car%2C_Berlin_%281X7A3888%29.jpg/960px-Porsche_911_No_1000000%2C_70_Years_Porsche_Sports_Car%2C_Berlin_%281X7A3888%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "galleries": [
+        {
+          "image_id": "b1211b35053f983a",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Porsche_911_No_1000000%2C_70_Years_Porsche_Sports_Car%2C_Berlin_%281X7A3888%29.jpg/960px-Porsche_911_No_1000000%2C_70_Years_Porsche_Sports_Car%2C_Berlin_%281X7A3888%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Porsche 911 Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "a370b2701d10ba82",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/2015_Porsche_911_Carrera_4S_Coupe.jpg/960px-2015_Porsche_911_Carrera_4S_Coupe.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2015 Porsche 911 Carrera 4S Coupe",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "c494f5d832571f50",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/2019_Porsche_911_Carrera_S_S-A_3.0_Front.jpg/960px-2019_Porsche_911_Carrera_S_S-A_3.0_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2019 Porsche 911 Carrera S S-A 3.0 Front",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "0d2df16dba611050",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Festival_automobile_international_2015_-_Porsche_911_Targa_-_003_%28cropped%29.jpg/960px-Festival_automobile_international_2015_-_Porsche_911_Targa_-_003_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Festival automobile international 2015 - Porsche 911 Targa - 003 (cropped)",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "0b6df3a2ba7296cd",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Porsche_911_Speedster_Concept%2C_Paris_Motor_Show_2018%2C_IMG_0434.jpg/960px-Porsche_911_Speedster_Concept%2C_Paris_Motor_Show_2018%2C_IMG_0434.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "showroom",
+          "title": "Porsche 911 Speedster Concept, Paris Motor Show 2018, IMG 0434",
+          "source": "wikimedia",
+          "verified": true
+        }
+      ],
       "colours": [
         {
-          "colour_id": "porsche-macan-white",
+          "colour_id": "porsche-911-white",
           "name": "White",
           "hex": "#F5F5F2",
           "finish": "solid",
@@ -22,13 +70,13 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "porsche-macan-ev",
-            "porsche-macan-macan-4-electric-awd",
-            "porsche-macan-macan-turbo-electric-awd"
+            "porsche-911-911-carrera",
+            "porsche-911-911-gt3",
+            "porsche-911-911-turbo-s"
           ]
         },
         {
-          "colour_id": "porsche-macan-guards-red",
+          "colour_id": "porsche-911-guards-red",
           "name": "Guards Red",
           "hex": "#B81D24",
           "finish": "solid",
@@ -38,13 +86,13 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "porsche-macan-ev",
-            "porsche-macan-macan-4-electric-awd",
-            "porsche-macan-macan-turbo-electric-awd"
+            "porsche-911-911-carrera",
+            "porsche-911-911-gt3",
+            "porsche-911-911-turbo-s"
           ]
         },
         {
-          "colour_id": "porsche-macan-carrera-white",
+          "colour_id": "porsche-911-carrara-white",
           "name": "Carrara White Metallic",
           "hex": "#EAEBE4",
           "finish": "metallic",
@@ -54,13 +102,13 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "porsche-macan-ev",
-            "porsche-macan-macan-4-electric-awd",
-            "porsche-macan-macan-turbo-electric-awd"
+            "porsche-911-911-carrera",
+            "porsche-911-911-gt3",
+            "porsche-911-911-turbo-s"
           ]
         },
         {
-          "colour_id": "porsche-macan-pts-oak-green",
+          "colour_id": "porsche-911-pts-oak-green",
           "name": "Oak Green Metallic Neo",
           "hex": "#294635",
           "finish": "special",
@@ -70,35 +118,35 @@
           "extra_cost_inr": null,
           "special_program": "Porsche Paint to Sample",
           "available_in_variants": [
-            "porsche-macan-ev",
-            "porsche-macan-macan-4-electric-awd",
-            "porsche-macan-macan-turbo-electric-awd"
+            "porsche-911-911-carrera",
+            "porsche-911-911-gt3",
+            "porsche-911-911-turbo-s"
           ]
         }
       ],
       "variants": [
         {
-          "variant_id": "porsche-macan-ev",
-          "variant_name": "Electric / Turbo Performance SUV",
-          "fuel_type": "Electric",
-          "transmission": "Single-Speed Automatic",
-          "ex_showroom_price_inr": 9600000,
+          "variant_id": "porsche-911-911-carrera",
+          "variant_name": "911 Carrera",
+          "fuel_type": "Petrol",
+          "transmission": "8-Speed PDK DCT",
+          "ex_showroom_price_inr": 20000000,
           "specs": {
             "engine_cc": null,
-            "battery_kwh": 100.0,
-            "power_bhp": 355.0,
-            "torque_nm": 563.0,
+            "battery_kwh": null,
+            "power_bhp": 389.0,
+            "torque_nm": 450.0,
             "claimed_mileage_kmpl": null,
-            "claimed_range_km": 641.0,
-            "seating_capacity": 5,
-            "boot_space_litres": 540,
-            "ground_clearance_mm": 185,
+            "claimed_range_km": null,
+            "seating_capacity": 4,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
             "tyre_size": ""
           },
           "features": {
             "safety": {
-              "airbags": 8,
-              "ncap_rating": "5.0★ (Euro NCAP 5-Star)",
+              "airbags": null,
+              "ncap_rating": "",
               "adas": null,
               "abs": null,
               "esc": null,
@@ -119,30 +167,30 @@
               "speaker_brand": ""
             }
           },
-          "source_url": ""
+          "source_url": "https://www.porsche.com"
         },
         {
-          "variant_id": "porsche-macan-macan-4-electric-awd",
-          "variant_name": "Macan 4 Electric AWD",
-          "fuel_type": "Electric",
-          "transmission": "Single-Speed AWD",
-          "ex_showroom_price_inr": 12200000,
+          "variant_id": "porsche-911-911-gt3",
+          "variant_name": "911 GT3",
+          "fuel_type": "Petrol",
+          "transmission": "7-Speed PDK DCT",
+          "ex_showroom_price_inr": 33200000,
           "specs": {
             "engine_cc": null,
-            "battery_kwh": 100.0,
-            "power_bhp": 402.0,
-            "torque_nm": 650.0,
+            "battery_kwh": null,
+            "power_bhp": 502.0,
+            "torque_nm": 465.0,
             "claimed_mileage_kmpl": null,
-            "claimed_range_km": 613.0,
-            "seating_capacity": 5,
-            "boot_space_litres": 540,
-            "ground_clearance_mm": 185,
+            "claimed_range_km": null,
+            "seating_capacity": 2,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
             "tyre_size": ""
           },
           "features": {
             "safety": {
-              "airbags": 8,
-              "ncap_rating": "5.0★ (Euro NCAP 5-Star)",
+              "airbags": null,
+              "ncap_rating": "",
               "adas": null,
               "abs": null,
               "esc": null,
@@ -163,30 +211,30 @@
               "speaker_brand": ""
             }
           },
-          "source_url": ""
+          "source_url": "https://www.porsche.com"
         },
         {
-          "variant_id": "porsche-macan-macan-turbo-electric-awd",
-          "variant_name": "Macan Turbo Electric AWD",
-          "fuel_type": "Electric",
-          "transmission": "Single-Speed AWD",
-          "ex_showroom_price_inr": 16900000,
+          "variant_id": "porsche-911-911-turbo-s",
+          "variant_name": "911 Turbo S",
+          "fuel_type": "Petrol",
+          "transmission": "8-Speed PDK DCT",
+          "ex_showroom_price_inr": 38200000,
           "specs": {
             "engine_cc": null,
-            "battery_kwh": 100.0,
-            "power_bhp": 630.0,
-            "torque_nm": 1130.0,
+            "battery_kwh": null,
+            "power_bhp": 641.0,
+            "torque_nm": 800.0,
             "claimed_mileage_kmpl": null,
-            "claimed_range_km": 591.0,
-            "seating_capacity": 5,
-            "boot_space_litres": 540,
-            "ground_clearance_mm": 185,
+            "claimed_range_km": null,
+            "seating_capacity": 4,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
             "tyre_size": ""
           },
           "features": {
             "safety": {
-              "airbags": 8,
-              "ncap_rating": "5.0★ (Euro NCAP 5-Star)",
+              "airbags": null,
+              "ncap_rating": "",
               "adas": null,
               "abs": null,
               "esc": null,
@@ -207,10 +255,49 @@
               "speaker_brand": ""
             }
           },
-          "source_url": ""
+          "source_url": "https://www.porsche.com"
         }
       ],
-      "gallery": [
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        }
+      ],
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
+    },
+    {
+      "id": "porsche-macan-electric",
+      "name": "Macan Electric",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 9600000,
+      "price_max": 16900000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Porsche_Macan_4_IMG_2153.jpg/960px-Porsche_Macan_4_IMG_2153.jpg",
+      "galleries": [
         {
           "image_id": "333e9c9a51adf7f7",
           "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Porsche_Macan_4_IMG_2153.jpg/960px-Porsche_Macan_4_IMG_2153.jpg",
@@ -283,19 +370,10 @@
           "source": "wikimedia",
           "verified": true
         }
-      ]
-    },
-    {
-      "id": "porsche-cayenne",
-      "name": "Cayenne",
-      "body_type": "SUV",
-      "status": "on_sale",
-      "price_min": 13900000,
-      "price_max": 22800000,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Porsche_Cayenne_%28III%2C_Facelift%29_%E2%80%93_f_01012025.jpg/960px-Porsche_Cayenne_%28III%2C_Facelift%29_%E2%80%93_f_01012025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      ],
       "colours": [
         {
-          "colour_id": "porsche-cayenne-white",
+          "colour_id": "porsche-macan-white",
           "name": "White",
           "hex": "#F5F5F2",
           "finish": "solid",
@@ -305,13 +383,13 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "porsche-cayenne-base",
-            "porsche-cayenne-coupe",
-            "porsche-cayenne-turbo"
+            "porsche-macan-electric-electric-turbo-performance-suv",
+            "porsche-macan-electric-macan-4-electric-awd",
+            "porsche-macan-electric-macan-turbo-electric-awd"
           ]
         },
         {
-          "colour_id": "porsche-cayenne-guards-red",
+          "colour_id": "porsche-macan-guards-red",
           "name": "Guards Red",
           "hex": "#B81D24",
           "finish": "solid",
@@ -321,13 +399,13 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "porsche-cayenne-base",
-            "porsche-cayenne-coupe",
-            "porsche-cayenne-turbo"
+            "porsche-macan-electric-electric-turbo-performance-suv",
+            "porsche-macan-electric-macan-4-electric-awd",
+            "porsche-macan-electric-macan-turbo-electric-awd"
           ]
         },
         {
-          "colour_id": "porsche-cayenne-carrara-white",
+          "colour_id": "porsche-macan-carrera-white",
           "name": "Carrara White Metallic",
           "hex": "#EAEBE4",
           "finish": "metallic",
@@ -337,13 +415,13 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "porsche-cayenne-base",
-            "porsche-cayenne-coupe",
-            "porsche-cayenne-turbo"
+            "porsche-macan-electric-electric-turbo-performance-suv",
+            "porsche-macan-electric-macan-4-electric-awd",
+            "porsche-macan-electric-macan-turbo-electric-awd"
           ]
         },
         {
-          "colour_id": "porsche-cayenne-pts-oak-green",
+          "colour_id": "porsche-macan-pts-oak-green",
           "name": "Oak Green Metallic Neo",
           "hex": "#294635",
           "finish": "special",
@@ -353,35 +431,35 @@
           "extra_cost_inr": null,
           "special_program": "Porsche Paint to Sample",
           "available_in_variants": [
-            "porsche-cayenne-base",
-            "porsche-cayenne-coupe",
-            "porsche-cayenne-turbo"
+            "porsche-macan-electric-electric-turbo-performance-suv",
+            "porsche-macan-electric-macan-4-electric-awd",
+            "porsche-macan-electric-macan-turbo-electric-awd"
           ]
         }
       ],
       "variants": [
         {
-          "variant_id": "porsche-cayenne-base",
-          "variant_name": "Cayenne V6 Petrol",
-          "fuel_type": "Petrol",
-          "transmission": "8-Speed AT",
-          "ex_showroom_price_inr": 13900000,
+          "variant_id": "porsche-macan-electric-electric-turbo-performance-suv",
+          "variant_name": "Electric / Turbo Performance SUV",
+          "fuel_type": "Electric",
+          "transmission": "Single-Speed Automatic",
+          "ex_showroom_price_inr": 9600000,
           "specs": {
             "engine_cc": null,
-            "battery_kwh": null,
-            "power_bhp": 348.0,
-            "torque_nm": 500.0,
+            "battery_kwh": 100.0,
+            "power_bhp": 355.0,
+            "torque_nm": 563.0,
             "claimed_mileage_kmpl": null,
-            "claimed_range_km": null,
+            "claimed_range_km": 641.0,
             "seating_capacity": 5,
-            "boot_space_litres": null,
-            "ground_clearance_mm": null,
+            "boot_space_litres": 540,
+            "ground_clearance_mm": 185,
             "tyre_size": ""
           },
           "features": {
             "safety": {
-              "airbags": null,
-              "ncap_rating": "",
+              "airbags": 8,
+              "ncap_rating": "5.0★ (Euro NCAP 5-Star)",
               "adas": null,
               "abs": null,
               "esc": null,
@@ -402,30 +480,30 @@
               "speaker_brand": ""
             }
           },
-          "source_url": "https://www.porsche.com"
+          "source_url": ""
         },
         {
-          "variant_id": "porsche-cayenne-coupe",
-          "variant_name": "Cayenne Coupe",
-          "fuel_type": "Petrol",
-          "transmission": "8-Speed AT",
-          "ex_showroom_price_inr": 14400000,
+          "variant_id": "porsche-macan-electric-macan-4-electric-awd",
+          "variant_name": "Macan 4 Electric AWD",
+          "fuel_type": "Electric",
+          "transmission": "Single-Speed AWD",
+          "ex_showroom_price_inr": 12200000,
           "specs": {
             "engine_cc": null,
-            "battery_kwh": null,
-            "power_bhp": 348.0,
-            "torque_nm": 500.0,
+            "battery_kwh": 100.0,
+            "power_bhp": 402.0,
+            "torque_nm": 650.0,
             "claimed_mileage_kmpl": null,
-            "claimed_range_km": null,
+            "claimed_range_km": 613.0,
             "seating_capacity": 5,
-            "boot_space_litres": null,
-            "ground_clearance_mm": null,
+            "boot_space_litres": 540,
+            "ground_clearance_mm": 185,
             "tyre_size": ""
           },
           "features": {
             "safety": {
-              "airbags": null,
-              "ncap_rating": "",
+              "airbags": 8,
+              "ncap_rating": "5.0★ (Euro NCAP 5-Star)",
               "adas": null,
               "abs": null,
               "esc": null,
@@ -446,30 +524,30 @@
               "speaker_brand": ""
             }
           },
-          "source_url": "https://www.porsche.com"
+          "source_url": ""
         },
         {
-          "variant_id": "porsche-cayenne-turbo",
-          "variant_name": "Cayenne Turbo",
-          "fuel_type": "Petrol",
-          "transmission": "8-Speed AT",
-          "ex_showroom_price_inr": 22800000,
+          "variant_id": "porsche-macan-electric-macan-turbo-electric-awd",
+          "variant_name": "Macan Turbo Electric AWD",
+          "fuel_type": "Electric",
+          "transmission": "Single-Speed AWD",
+          "ex_showroom_price_inr": 16900000,
           "specs": {
             "engine_cc": null,
-            "battery_kwh": null,
-            "power_bhp": null,
-            "torque_nm": null,
+            "battery_kwh": 100.0,
+            "power_bhp": 630.0,
+            "torque_nm": 1130.0,
             "claimed_mileage_kmpl": null,
-            "claimed_range_km": null,
+            "claimed_range_km": 591.0,
             "seating_capacity": 5,
-            "boot_space_litres": null,
-            "ground_clearance_mm": null,
+            "boot_space_litres": 540,
+            "ground_clearance_mm": 185,
             "tyre_size": ""
           },
           "features": {
             "safety": {
-              "airbags": null,
-              "ncap_rating": "",
+              "airbags": 8,
+              "ncap_rating": "5.0★ (Euro NCAP 5-Star)",
               "adas": null,
               "abs": null,
               "esc": null,
@@ -490,10 +568,49 @@
               "speaker_brand": ""
             }
           },
-          "source_url": "https://www.porsche.com"
+          "source_url": ""
         }
       ],
-      "gallery": [
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        }
+      ],
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
+    },
+    {
+      "id": "porsche-cayenne",
+      "name": "Cayenne",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 13900000,
+      "price_max": 22800000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Porsche_Cayenne_%28III%2C_Facelift%29_%E2%80%93_f_01012025.jpg/960px-Porsche_Cayenne_%28III%2C_Facelift%29_%E2%80%93_f_01012025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "galleries": [
         {
           "image_id": "47d6e61464a6bfd2",
           "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Porsche_Cayenne_%28III%2C_Facelift%29_%E2%80%93_f_01012025.jpg/960px-Porsche_Cayenne_%28III%2C_Facelift%29_%E2%80%93_f_01012025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -550,19 +667,10 @@
           "source": "wikimedia",
           "verified": true
         }
-      ]
-    },
-    {
-      "id": "porsche-taycan",
-      "name": "Taycan",
-      "body_type": "Sedan",
-      "status": "on_sale",
-      "price_min": 17000000,
-      "price_max": 27400000,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/2020_Porsche_Taycan_4S_79kWh_Front.jpg/960px-2020_Porsche_Taycan_4S_79kWh_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      ],
       "colours": [
         {
-          "colour_id": "porsche-taycan-white",
+          "colour_id": "porsche-cayenne-white",
           "name": "White",
           "hex": "#F5F5F2",
           "finish": "solid",
@@ -572,13 +680,13 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "porsche-taycan-base",
-            "porsche-taycan-4s",
-            "porsche-taycan-turbo-s"
+            "porsche-cayenne-cayenne-v6-petrol",
+            "porsche-cayenne-cayenne-coupe",
+            "porsche-cayenne-cayenne-turbo"
           ]
         },
         {
-          "colour_id": "porsche-taycan-guards-red",
+          "colour_id": "porsche-cayenne-guards-red",
           "name": "Guards Red",
           "hex": "#B81D24",
           "finish": "solid",
@@ -588,13 +696,13 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "porsche-taycan-base",
-            "porsche-taycan-4s",
-            "porsche-taycan-turbo-s"
+            "porsche-cayenne-cayenne-v6-petrol",
+            "porsche-cayenne-cayenne-coupe",
+            "porsche-cayenne-cayenne-turbo"
           ]
         },
         {
-          "colour_id": "porsche-taycan-carrara-white",
+          "colour_id": "porsche-cayenne-carrara-white",
           "name": "Carrara White Metallic",
           "hex": "#EAEBE4",
           "finish": "metallic",
@@ -604,13 +712,13 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "porsche-taycan-base",
-            "porsche-taycan-4s",
-            "porsche-taycan-turbo-s"
+            "porsche-cayenne-cayenne-v6-petrol",
+            "porsche-cayenne-cayenne-coupe",
+            "porsche-cayenne-cayenne-turbo"
           ]
         },
         {
-          "colour_id": "porsche-taycan-pts-oak-green",
+          "colour_id": "porsche-cayenne-pts-oak-green",
           "name": "Oak Green Metallic Neo",
           "hex": "#294635",
           "finish": "special",
@@ -620,23 +728,111 @@
           "extra_cost_inr": null,
           "special_program": "Porsche Paint to Sample",
           "available_in_variants": [
-            "porsche-taycan-base",
-            "porsche-taycan-4s",
-            "porsche-taycan-turbo-s"
+            "porsche-cayenne-cayenne-v6-petrol",
+            "porsche-cayenne-cayenne-coupe",
+            "porsche-cayenne-cayenne-turbo"
           ]
         }
       ],
       "variants": [
         {
-          "variant_id": "porsche-taycan-base",
-          "variant_name": "Taycan RWD",
-          "fuel_type": "Electric",
-          "transmission": "Single-speed",
-          "ex_showroom_price_inr": 17000000,
+          "variant_id": "porsche-cayenne-cayenne-v6-petrol",
+          "variant_name": "Cayenne V6 Petrol",
+          "fuel_type": "Petrol",
+          "transmission": "8-Speed AT",
+          "ex_showroom_price_inr": 13900000,
           "specs": {
             "engine_cc": null,
             "battery_kwh": null,
-            "power_bhp": 402.0,
+            "power_bhp": 348.0,
+            "torque_nm": 500.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.porsche.com"
+        },
+        {
+          "variant_id": "porsche-cayenne-cayenne-coupe",
+          "variant_name": "Cayenne Coupe",
+          "fuel_type": "Petrol",
+          "transmission": "8-Speed AT",
+          "ex_showroom_price_inr": 14400000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 348.0,
+            "torque_nm": 500.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.porsche.com"
+        },
+        {
+          "variant_id": "porsche-cayenne-cayenne-turbo",
+          "variant_name": "Cayenne Turbo",
+          "fuel_type": "Petrol",
+          "transmission": "8-Speed AT",
+          "ex_showroom_price_inr": 22800000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
             "torque_nm": null,
             "claimed_mileage_kmpl": null,
             "claimed_range_km": null,
@@ -670,18 +866,163 @@
             }
           },
           "source_url": "https://www.porsche.com"
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
         },
         {
-          "variant_id": "porsche-taycan-4s",
-          "variant_name": "Taycan 4S",
-          "fuel_type": "Electric",
-          "transmission": "Single-speed",
-          "ex_showroom_price_inr": 20000000,
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        }
+      ],
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
+    },
+    {
+      "id": "porsche-panamera",
+      "name": "Panamera",
+      "body_type": "Sedan",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 17100000,
+      "price_max": 23500000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Porsche_972_Turbo_E-Hybrid_IMG_0445.jpg/960px-Porsche_972_Turbo_E-Hybrid_IMG_0445.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "galleries": [
+        {
+          "image_id": "ff87e93eb6276c01",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Porsche_972_Turbo_E-Hybrid_IMG_0445.jpg/960px-Porsche_972_Turbo_E-Hybrid_IMG_0445.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Porsche Panamera Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "aca45ebb40d92cec",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/2021_Porsche_Panamera_ST_Turbo_S.jpg/960px-2021_Porsche_Panamera_ST_Turbo_S.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2021 Porsche Panamera ST Turbo S",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "b48b2d9841dfbc32",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/2023_Porsche_Panamera_ST_GTS.jpg/960px-2023_Porsche_Panamera_ST_GTS.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2023 Porsche Panamera ST GTS",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "d3d86ea4ce08d66a",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Porsche_971_Panamera_Turbo_S_E-Hybrid_Sport_Turismo_Classic-Gala_2021_1X7A0234.jpg/960px-Porsche_971_Panamera_Turbo_S_E-Hybrid_Sport_Turismo_Classic-Gala_2021_1X7A0234.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Porsche 971 Panamera Turbo S E-Hybrid Sport Turismo Classic-Gala 2021 1X7A0234",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "029af51c27f57eb3",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Porsche_Panamera_970%2C_facelift%2C_rear_view.jpg/960px-Porsche_Panamera_970%2C_facelift%2C_rear_view.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "Porsche Panamera 970, facelift, rear view",
+          "source": "wikimedia",
+          "verified": true
+        }
+      ],
+      "colours": [
+        {
+          "colour_id": "porsche-panamera-white",
+          "name": "White",
+          "hex": "#F5F5F2",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "porsche-panamera-panamera-v6",
+            "porsche-panamera-panamera-turbo-e-hybrid"
+          ]
+        },
+        {
+          "colour_id": "porsche-panamera-guards-red",
+          "name": "Guards Red",
+          "hex": "#B81D24",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "porsche-panamera-panamera-v6",
+            "porsche-panamera-panamera-turbo-e-hybrid"
+          ]
+        },
+        {
+          "colour_id": "porsche-panamera-carrara-white",
+          "name": "Carrara White Metallic",
+          "hex": "#EAEBE4",
+          "finish": "metallic",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "porsche-panamera-panamera-v6",
+            "porsche-panamera-panamera-turbo-e-hybrid"
+          ]
+        },
+        {
+          "colour_id": "porsche-panamera-pts-oak-green",
+          "name": "Oak Green Metallic Neo",
+          "hex": "#294635",
+          "finish": "special",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": null,
+          "special_program": "Porsche Paint to Sample",
+          "available_in_variants": [
+            "porsche-panamera-panamera-v6",
+            "porsche-panamera-panamera-turbo-e-hybrid"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "porsche-panamera-panamera-v6",
+          "variant_name": "Panamera V6",
+          "fuel_type": "Petrol",
+          "transmission": "8-Speed PDK DCT",
+          "ex_showroom_price_inr": 17100000,
           "specs": {
             "engine_cc": null,
             "battery_kwh": null,
-            "power_bhp": 598.0,
-            "torque_nm": 650.0,
+            "power_bhp": 348.0,
+            "torque_nm": 500.0,
             "claimed_mileage_kmpl": null,
             "claimed_range_km": null,
             "seating_capacity": 5,
@@ -716,16 +1057,16 @@
           "source_url": "https://www.porsche.com"
         },
         {
-          "variant_id": "porsche-taycan-turbo-s",
-          "variant_name": "Taycan Turbo S",
-          "fuel_type": "Electric",
-          "transmission": "Single-speed",
-          "ex_showroom_price_inr": 27400000,
+          "variant_id": "porsche-panamera-panamera-turbo-e-hybrid",
+          "variant_name": "Panamera Turbo E-Hybrid",
+          "fuel_type": "Plug-in Hybrid",
+          "transmission": "8-Speed PDK DCT",
+          "ex_showroom_price_inr": 23500000,
           "specs": {
             "engine_cc": null,
             "battery_kwh": null,
-            "power_bhp": 952.0,
-            "torque_nm": 1100.0,
+            "power_bhp": 670.0,
+            "torque_nm": 930.0,
             "claimed_mileage_kmpl": null,
             "claimed_range_km": null,
             "seating_capacity": 5,
@@ -760,7 +1101,46 @@
           "source_url": "https://www.porsche.com"
         }
       ],
-      "gallery": [
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        }
+      ],
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
+    },
+    {
+      "id": "porsche-taycan",
+      "name": "Taycan",
+      "body_type": "Sedan",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 17000000,
+      "price_max": 27400000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/2020_Porsche_Taycan_4S_79kWh_Front.jpg/960px-2020_Porsche_Taycan_4S_79kWh_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "galleries": [
         {
           "image_id": "ba4867d55158fee3",
           "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/2020_Porsche_Taycan_4S_79kWh_Front.jpg/960px-2020_Porsche_Taycan_4S_79kWh_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -809,19 +1189,10 @@
           "source": "wikimedia",
           "verified": true
         }
-      ]
-    },
-    {
-      "id": "porsche-panamera",
-      "name": "Panamera",
-      "body_type": "Sedan",
-      "status": "on_sale",
-      "price_min": 17100000,
-      "price_max": 23500000,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Porsche_972_Turbo_E-Hybrid_IMG_0445.jpg/960px-Porsche_972_Turbo_E-Hybrid_IMG_0445.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      ],
       "colours": [
         {
-          "colour_id": "porsche-panamera-white",
+          "colour_id": "porsche-taycan-white",
           "name": "White",
           "hex": "#F5F5F2",
           "finish": "solid",
@@ -831,12 +1202,13 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "porsche-panamera-base",
-            "porsche-panamera-turbo-ehybrid"
+            "porsche-taycan-taycan-rwd",
+            "porsche-taycan-taycan-4s",
+            "porsche-taycan-taycan-turbo-s"
           ]
         },
         {
-          "colour_id": "porsche-panamera-guards-red",
+          "colour_id": "porsche-taycan-guards-red",
           "name": "Guards Red",
           "hex": "#B81D24",
           "finish": "solid",
@@ -846,12 +1218,13 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "porsche-panamera-base",
-            "porsche-panamera-turbo-ehybrid"
+            "porsche-taycan-taycan-rwd",
+            "porsche-taycan-taycan-4s",
+            "porsche-taycan-taycan-turbo-s"
           ]
         },
         {
-          "colour_id": "porsche-panamera-carrara-white",
+          "colour_id": "porsche-taycan-carrara-white",
           "name": "Carrara White Metallic",
           "hex": "#EAEBE4",
           "finish": "metallic",
@@ -861,12 +1234,13 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "porsche-panamera-base",
-            "porsche-panamera-turbo-ehybrid"
+            "porsche-taycan-taycan-rwd",
+            "porsche-taycan-taycan-4s",
+            "porsche-taycan-taycan-turbo-s"
           ]
         },
         {
-          "colour_id": "porsche-panamera-pts-oak-green",
+          "colour_id": "porsche-taycan-pts-oak-green",
           "name": "Oak Green Metallic Neo",
           "hex": "#294635",
           "finish": "special",
@@ -876,23 +1250,24 @@
           "extra_cost_inr": null,
           "special_program": "Porsche Paint to Sample",
           "available_in_variants": [
-            "porsche-panamera-base",
-            "porsche-panamera-turbo-ehybrid"
+            "porsche-taycan-taycan-rwd",
+            "porsche-taycan-taycan-4s",
+            "porsche-taycan-taycan-turbo-s"
           ]
         }
       ],
       "variants": [
         {
-          "variant_id": "porsche-panamera-base",
-          "variant_name": "Panamera V6",
-          "fuel_type": "Petrol",
-          "transmission": "8-Speed PDK DCT",
-          "ex_showroom_price_inr": 17100000,
+          "variant_id": "porsche-taycan-taycan-rwd",
+          "variant_name": "Taycan RWD",
+          "fuel_type": "Electric",
+          "transmission": "Single-speed",
+          "ex_showroom_price_inr": 17000000,
           "specs": {
             "engine_cc": null,
             "battery_kwh": null,
-            "power_bhp": 348.0,
-            "torque_nm": 500.0,
+            "power_bhp": 402.0,
+            "torque_nm": null,
             "claimed_mileage_kmpl": null,
             "claimed_range_km": null,
             "seating_capacity": 5,
@@ -927,182 +1302,19 @@
           "source_url": "https://www.porsche.com"
         },
         {
-          "variant_id": "porsche-panamera-turbo-ehybrid",
-          "variant_name": "Panamera Turbo E-Hybrid",
-          "fuel_type": "Plug-in Hybrid",
-          "transmission": "8-Speed PDK DCT",
-          "ex_showroom_price_inr": 23500000,
-          "specs": {
-            "engine_cc": null,
-            "battery_kwh": null,
-            "power_bhp": 670.0,
-            "torque_nm": 930.0,
-            "claimed_mileage_kmpl": null,
-            "claimed_range_km": null,
-            "seating_capacity": 5,
-            "boot_space_litres": null,
-            "ground_clearance_mm": null,
-            "tyre_size": ""
-          },
-          "features": {
-            "safety": {
-              "airbags": null,
-              "ncap_rating": "",
-              "adas": null,
-              "abs": null,
-              "esc": null,
-              "camera": ""
-            },
-            "comfort": {
-              "ventilated_front_seats": null,
-              "ventilated_rear_seats": null,
-              "sunroof": "",
-              "climate_control": null,
-              "rear_ac_vents": null,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": null,
-              "speaker_count": null,
-              "speaker_brand": ""
-            }
-          },
-          "source_url": "https://www.porsche.com"
-        }
-      ],
-      "gallery": [
-        {
-          "image_id": "ff87e93eb6276c01",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Porsche_972_Turbo_E-Hybrid_IMG_0445.jpg/960px-Porsche_972_Turbo_E-Hybrid_IMG_0445.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "Porsche Panamera Exterior",
-          "source": "brand_json",
-          "verified": true
-        },
-        {
-          "image_id": "aca45ebb40d92cec",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/2021_Porsche_Panamera_ST_Turbo_S.jpg/960px-2021_Porsche_Panamera_ST_Turbo_S.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "2021 Porsche Panamera ST Turbo S",
-          "source": "wikimedia",
-          "verified": true
-        },
-        {
-          "image_id": "b48b2d9841dfbc32",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/2023_Porsche_Panamera_ST_GTS.jpg/960px-2023_Porsche_Panamera_ST_GTS.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "2023 Porsche Panamera ST GTS",
-          "source": "wikimedia",
-          "verified": true
-        },
-        {
-          "image_id": "d3d86ea4ce08d66a",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Porsche_971_Panamera_Turbo_S_E-Hybrid_Sport_Turismo_Classic-Gala_2021_1X7A0234.jpg/960px-Porsche_971_Panamera_Turbo_S_E-Hybrid_Sport_Turismo_Classic-Gala_2021_1X7A0234.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "Porsche 971 Panamera Turbo S E-Hybrid Sport Turismo Classic-Gala 2021 1X7A0234",
-          "source": "wikimedia",
-          "verified": true
-        },
-        {
-          "image_id": "029af51c27f57eb3",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Porsche_Panamera_970%2C_facelift%2C_rear_view.jpg/960px-Porsche_Panamera_970%2C_facelift%2C_rear_view.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "details",
-          "title": "Porsche Panamera 970, facelift, rear view",
-          "source": "wikimedia",
-          "verified": true
-        }
-      ]
-    },
-    {
-      "id": "porsche-911",
-      "name": "911",
-      "body_type": "Coupe",
-      "status": "on_sale",
-      "price_min": 20000000,
-      "price_max": 38200000,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Porsche_911_No_1000000%2C_70_Years_Porsche_Sports_Car%2C_Berlin_%281X7A3888%29.jpg/960px-Porsche_911_No_1000000%2C_70_Years_Porsche_Sports_Car%2C_Berlin_%281X7A3888%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "colours": [
-        {
-          "colour_id": "porsche-911-white",
-          "name": "White",
-          "hex": "#F5F5F2",
-          "finish": "solid",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "porsche-911-carrera",
-            "porsche-911-gt3",
-            "porsche-911-turbo-s"
-          ]
-        },
-        {
-          "colour_id": "porsche-911-guards-red",
-          "name": "Guards Red",
-          "hex": "#B81D24",
-          "finish": "solid",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "porsche-911-carrera",
-            "porsche-911-gt3",
-            "porsche-911-turbo-s"
-          ]
-        },
-        {
-          "colour_id": "porsche-911-carrara-white",
-          "name": "Carrara White Metallic",
-          "hex": "#EAEBE4",
-          "finish": "metallic",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "porsche-911-carrera",
-            "porsche-911-gt3",
-            "porsche-911-turbo-s"
-          ]
-        },
-        {
-          "colour_id": "porsche-911-pts-oak-green",
-          "name": "Oak Green Metallic Neo",
-          "hex": "#294635",
-          "finish": "special",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": null,
-          "special_program": "Porsche Paint to Sample",
-          "available_in_variants": [
-            "porsche-911-carrera",
-            "porsche-911-gt3",
-            "porsche-911-turbo-s"
-          ]
-        }
-      ],
-      "variants": [
-        {
-          "variant_id": "porsche-911-carrera",
-          "variant_name": "911 Carrera",
-          "fuel_type": "Petrol",
-          "transmission": "8-Speed PDK DCT",
+          "variant_id": "porsche-taycan-taycan-4s",
+          "variant_name": "Taycan 4S",
+          "fuel_type": "Electric",
+          "transmission": "Single-speed",
           "ex_showroom_price_inr": 20000000,
           "specs": {
             "engine_cc": null,
             "battery_kwh": null,
-            "power_bhp": 389.0,
-            "torque_nm": 450.0,
+            "power_bhp": 598.0,
+            "torque_nm": 650.0,
             "claimed_mileage_kmpl": null,
             "claimed_range_km": null,
-            "seating_capacity": 4,
+            "seating_capacity": 5,
             "boot_space_litres": null,
             "ground_clearance_mm": null,
             "tyre_size": ""
@@ -1134,63 +1346,19 @@
           "source_url": "https://www.porsche.com"
         },
         {
-          "variant_id": "porsche-911-gt3",
-          "variant_name": "911 GT3",
-          "fuel_type": "Petrol",
-          "transmission": "7-Speed PDK DCT",
-          "ex_showroom_price_inr": 33200000,
+          "variant_id": "porsche-taycan-taycan-turbo-s",
+          "variant_name": "Taycan Turbo S",
+          "fuel_type": "Electric",
+          "transmission": "Single-speed",
+          "ex_showroom_price_inr": 27400000,
           "specs": {
             "engine_cc": null,
             "battery_kwh": null,
-            "power_bhp": 502.0,
-            "torque_nm": 465.0,
+            "power_bhp": 952.0,
+            "torque_nm": 1100.0,
             "claimed_mileage_kmpl": null,
             "claimed_range_km": null,
-            "seating_capacity": 2,
-            "boot_space_litres": null,
-            "ground_clearance_mm": null,
-            "tyre_size": ""
-          },
-          "features": {
-            "safety": {
-              "airbags": null,
-              "ncap_rating": "",
-              "adas": null,
-              "abs": null,
-              "esc": null,
-              "camera": ""
-            },
-            "comfort": {
-              "ventilated_front_seats": null,
-              "ventilated_rear_seats": null,
-              "sunroof": "",
-              "climate_control": null,
-              "rear_ac_vents": null,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": null,
-              "speaker_count": null,
-              "speaker_brand": ""
-            }
-          },
-          "source_url": "https://www.porsche.com"
-        },
-        {
-          "variant_id": "porsche-911-turbo-s",
-          "variant_name": "911 Turbo S",
-          "fuel_type": "Petrol",
-          "transmission": "8-Speed PDK DCT",
-          "ex_showroom_price_inr": 38200000,
-          "specs": {
-            "engine_cc": null,
-            "battery_kwh": null,
-            "power_bhp": 641.0,
-            "torque_nm": 800.0,
-            "claimed_mileage_kmpl": null,
-            "claimed_range_km": null,
-            "seating_capacity": 4,
+            "seating_capacity": 5,
             "boot_space_litres": null,
             "ground_clearance_mm": null,
             "tyre_size": ""
@@ -1222,48 +1390,32 @@
           "source_url": "https://www.porsche.com"
         }
       ],
-      "gallery": [
+      "official_sources": [
         {
-          "image_id": "b1211b35053f983a",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Porsche_911_No_1000000%2C_70_Years_Porsche_Sports_Car%2C_Berlin_%281X7A3888%29.jpg/960px-Porsche_911_No_1000000%2C_70_Years_Porsche_Sports_Car%2C_Berlin_%281X7A3888%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "Porsche 911 Exterior",
-          "source": "brand_json",
-          "verified": true
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
         },
         {
-          "image_id": "a370b2701d10ba82",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/2015_Porsche_911_Carrera_4S_Coupe.jpg/960px-2015_Porsche_911_Carrera_4S_Coupe.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "2015 Porsche 911 Carrera 4S Coupe",
-          "source": "wikimedia",
-          "verified": true
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
         },
         {
-          "image_id": "c494f5d832571f50",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/2019_Porsche_911_Carrera_S_S-A_3.0_Front.jpg/960px-2019_Porsche_911_Carrera_S_S-A_3.0_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "2019 Porsche 911 Carrera S S-A 3.0 Front",
-          "source": "wikimedia",
-          "verified": true
-        },
-        {
-          "image_id": "0d2df16dba611050",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Festival_automobile_international_2015_-_Porsche_911_Targa_-_003_%28cropped%29.jpg/960px-Festival_automobile_international_2015_-_Porsche_911_Targa_-_003_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "Festival automobile international 2015 - Porsche 911 Targa - 003 (cropped)",
-          "source": "wikimedia",
-          "verified": true
-        },
-        {
-          "image_id": "0b6df3a2ba7296cd",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Porsche_911_Speedster_Concept%2C_Paris_Motor_Show_2018%2C_IMG_0434.jpg/960px-Porsche_911_Speedster_Concept%2C_Paris_Motor_Show_2018%2C_IMG_0434.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "showroom",
-          "title": "Porsche 911 Speedster Concept, Paris Motor Show 2018, IMG 0434",
-          "source": "wikimedia",
-          "verified": true
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
         }
-      ]
+      ],
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
     }
   ]
 }

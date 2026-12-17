@@ -1,7 +1,7 @@
 {
   "market": "India",
-  "source": "CarDekho new cars brand list",
-  "last_updated": "2026-10-26",
+  "source": "India Car Master Catalogue Workbook (Snapshot 17 Dec 2026)",
+  "last_updated": "2026-12-17",
   "brands": [
     {
       "id": 1,
@@ -9,55 +9,59 @@
       "slug": "maruti-suzuki",
       "category": "mass_market",
       "status": "on_sale",
-      "parent_group": "Suzuki"
+      "segment": "Mass market",
+      "channel_note": "Official nationwide dealer network",
+      "catalogue_treatment": "Core catalogue"
     },
     {
       "id": 2,
-      "name": "Tata",
-      "slug": "tata",
-      "category": "mass_market",
+      "name": "Tata Motors",
+      "slug": "tata-motors",
+      "category": "mass_market_ev",
       "status": "on_sale",
-      "parent_group": "Tata Motors"
+      "segment": "Mass market / EV",
+      "channel_note": "Official nationwide dealer network",
+      "catalogue_treatment": "Core catalogue"
     },
     {
       "id": 3,
       "name": "Mahindra",
       "slug": "mahindra",
-      "category": "mass_market",
+      "category": "mass_market_suv_ev",
       "status": "on_sale",
-      "parent_group": "Mahindra & Mahindra"
-    },
-    {
-      "id": 4,
-      "name": "Force",
-      "slug": "force",
-      "category": "mass_market",
-      "status": "on_sale",
-      "parent_group": "Force Motors"
+      "segment": "Mass market / SUV / EV",
+      "channel_note": "Official nationwide dealer network",
+      "catalogue_treatment": "Core catalogue"
     },
     {
       "id": 5,
       "name": "Hyundai",
       "slug": "hyundai",
-      "category": "mass_market",
+      "category": "mass_market_ev",
       "status": "on_sale",
-      "parent_group": "Hyundai Motor Group"
+      "segment": "Mass market / EV",
+      "channel_note": "Official nationwide dealer network",
+      "catalogue_treatment": "Core catalogue"
     },
     {
       "id": 6,
       "name": "Kia",
       "slug": "kia",
-      "category": "mass_market",
+      "category": "mass_market_ev",
       "status": "on_sale",
-      "parent_group": "Hyundai Motor Group"
+      "segment": "Mass market / EV",
+      "channel_note": "Official nationwide dealer network",
+      "catalogue_treatment": "Core catalogue"
     },
     {
       "id": 7,
       "name": "Toyota",
       "slug": "toyota",
-      "category": "mass_market",
+      "category": "mass_market_premium",
       "status": "on_sale",
-      "parent_group": "Toyota"
+      "segment": "Mass market / premium",
+      "channel_note": "Official nationwide dealer network",
+      "catalogue_treatment": "Core catalogue"
     },
     {
       "id": 8,
@@ -65,31 +69,9 @@
       "slug": "honda",
       "category": "mass_market",
       "status": "on_sale",
-      "parent_group": "Honda"
-    },
-    {
-      "id": 9,
-      "name": "MG Motor",
-      "slug": "mg",
-      "category": "mass_market",
-      "status": "on_sale",
-      "parent_group": "JSW MG Motor India"
-    },
-    {
-      "id": 10,
-      "name": "Skoda",
-      "slug": "skoda",
-      "category": "mass_market",
-      "status": "on_sale",
-      "parent_group": "Volkswagen Group"
-    },
-    {
-      "id": 11,
-      "name": "Volkswagen",
-      "slug": "volkswagen",
-      "category": "mass_market",
-      "status": "on_sale",
-      "parent_group": "Volkswagen Group"
+      "segment": "Mass market",
+      "channel_note": "Official nationwide dealer network",
+      "catalogue_treatment": "Core catalogue"
     },
     {
       "id": 12,
@@ -97,7 +79,9 @@
       "slug": "renault",
       "category": "mass_market",
       "status": "on_sale",
-      "parent_group": "Renault Group"
+      "segment": "Mass market",
+      "channel_note": "Official dealer network",
+      "catalogue_treatment": "Core catalogue"
     },
     {
       "id": 13,
@@ -105,31 +89,129 @@
       "slug": "nissan",
       "category": "mass_market",
       "status": "on_sale",
-      "parent_group": "Nissan"
+      "segment": "Mass market",
+      "channel_note": "Official dealer network",
+      "catalogue_treatment": "Core catalogue"
+    },
+    {
+      "id": 10,
+      "name": "Škoda",
+      "slug": "skoda",
+      "category": "mass_market_premium",
+      "status": "on_sale",
+      "segment": "Mass market / premium",
+      "channel_note": "Official dealer network",
+      "catalogue_treatment": "Core catalogue"
+    },
+    {
+      "id": 11,
+      "name": "Volkswagen",
+      "slug": "volkswagen",
+      "category": "mass_market_premium",
+      "status": "on_sale",
+      "segment": "Mass market / premium",
+      "channel_note": "Official dealer network",
+      "catalogue_treatment": "Core catalogue"
+    },
+    {
+      "id": 15,
+      "name": "Citroën",
+      "slug": "citroen",
+      "category": "mass_market",
+      "status": "on_sale",
+      "segment": "Mass market",
+      "channel_note": "Official dealer network",
+      "catalogue_treatment": "Core catalogue"
+    },
+    {
+      "id": 9,
+      "name": "MG Motor",
+      "slug": "mg-motor",
+      "category": "mass_market_ev_premium",
+      "status": "on_sale",
+      "segment": "Mass market / EV / premium",
+      "channel_note": "Official dealer network",
+      "catalogue_treatment": "Core catalogue"
     },
     {
       "id": 14,
       "name": "Jeep",
       "slug": "jeep",
-      "category": "mass_market",
+      "category": "premium_suv",
       "status": "on_sale",
-      "parent_group": "Stellantis"
-    },
-    {
-      "id": 15,
-      "name": "Citroen",
-      "slug": "citroen",
-      "category": "mass_market",
-      "status": "on_sale",
-      "parent_group": "Stellantis"
+      "segment": "Premium SUV",
+      "channel_note": "Official dealer network",
+      "catalogue_treatment": "Core catalogue"
     },
     {
       "id": 16,
       "name": "Isuzu",
       "slug": "isuzu",
-      "category": "mass_market",
+      "category": "utility_pickup",
       "status": "on_sale",
-      "parent_group": "Isuzu"
+      "segment": "Utility / pickup",
+      "channel_note": "Official dealer network",
+      "catalogue_treatment": "Core catalogue"
+    },
+    {
+      "id": 4,
+      "name": "Force Motors",
+      "slug": "force-motors",
+      "category": "utility_suv_people_mover",
+      "status": "on_sale",
+      "segment": "Utility / SUV / people mover",
+      "channel_note": "Official dealer network",
+      "catalogue_treatment": "Core catalogue"
+    },
+    {
+      "id": 35,
+      "name": "BYD",
+      "slug": "byd",
+      "category": "ev",
+      "status": "on_sale",
+      "segment": "EV",
+      "channel_note": "Official dealer network",
+      "catalogue_treatment": "Core catalogue"
+    },
+    {
+      "id": 45,
+      "name": "Denza",
+      "slug": "denza",
+      "category": "premium_ev",
+      "status": "on_sale",
+      "segment": "Premium EV",
+      "channel_note": "Official India launch / retail listing; verify outlet reach",
+      "catalogue_treatment": "Core catalogue"
+    },
+    {
+      "id": 36,
+      "name": "VinFast",
+      "slug": "vinfast",
+      "category": "ev",
+      "status": "on_sale",
+      "segment": "EV",
+      "channel_note": "Official India retail presence",
+      "catalogue_treatment": "Core catalogue"
+    },
+    {
+      "id": 34,
+      "name": "Tesla",
+      "slug": "tesla",
+      "category": "ev",
+      "status": "on_sale",
+      "segment": "EV",
+      "channel_note": "Official India retail presence",
+      "catalogue_treatment": "Core catalogue"
+    },
+    {
+      "id": 43,
+      "name": "JSW Motors",
+      "slug": "jsw-motors",
+      "category": "new_entrant",
+      "status": "on_sale",
+      "segment": "New entrant",
+      "channel_note": "India launch / retail status to verify model-by-model",
+      "catalogue_treatment": "Core catalogue"
     },
     {
       "id": 17,
@@ -137,7 +219,9 @@
       "slug": "mercedes-benz",
       "category": "luxury",
       "status": "on_sale",
-      "parent_group": "Mercedes-Benz Group"
+      "segment": "Luxury",
+      "channel_note": "Official India dealer network",
+      "catalogue_treatment": "Luxury catalogue"
     },
     {
       "id": 18,
@@ -145,7 +229,9 @@
       "slug": "bmw",
       "category": "luxury",
       "status": "on_sale",
-      "parent_group": "BMW Group"
+      "segment": "Luxury",
+      "channel_note": "Official India dealer network",
+      "catalogue_treatment": "Luxury catalogue"
     },
     {
       "id": 19,
@@ -153,15 +239,9 @@
       "slug": "audi",
       "category": "luxury",
       "status": "on_sale",
-      "parent_group": "Volkswagen Group"
-    },
-    {
-      "id": 20,
-      "name": "Mini",
-      "slug": "mini",
-      "category": "luxury",
-      "status": "on_sale",
-      "parent_group": "BMW Group"
+      "segment": "Luxury",
+      "channel_note": "Official India dealer network",
+      "catalogue_treatment": "Luxury catalogue"
     },
     {
       "id": 21,
@@ -169,23 +249,9 @@
       "slug": "volvo",
       "category": "luxury",
       "status": "on_sale",
-      "parent_group": "Volvo Cars"
-    },
-    {
-      "id": 22,
-      "name": "Jaguar",
-      "slug": "jaguar",
-      "category": "luxury",
-      "status": "on_sale",
-      "parent_group": "Tata Motors (JLR)"
-    },
-    {
-      "id": 23,
-      "name": "Land Rover",
-      "slug": "land-rover",
-      "category": "luxury",
-      "status": "on_sale",
-      "parent_group": "Tata Motors (JLR)"
+      "segment": "Luxury",
+      "channel_note": "Official India dealer network",
+      "catalogue_treatment": "Luxury catalogue"
     },
     {
       "id": 24,
@@ -193,15 +259,69 @@
       "slug": "lexus",
       "category": "luxury",
       "status": "on_sale",
-      "parent_group": "Toyota"
+      "segment": "Luxury",
+      "channel_note": "Official India dealer network",
+      "catalogue_treatment": "Luxury catalogue"
+    },
+    {
+      "id": 23,
+      "name": "Land Rover",
+      "slug": "land-rover",
+      "category": "luxury_suv",
+      "status": "on_sale",
+      "segment": "Luxury SUV",
+      "channel_note": "Official India dealer network",
+      "catalogue_treatment": "Luxury catalogue"
+    },
+    {
+      "id": 20,
+      "name": "MINI",
+      "slug": "mini",
+      "category": "premium",
+      "status": "on_sale",
+      "segment": "Premium",
+      "channel_note": "Official India dealer network",
+      "catalogue_treatment": "Luxury catalogue"
     },
     {
       "id": 25,
       "name": "Porsche",
       "slug": "porsche",
-      "category": "luxury",
+      "category": "luxury_performance",
       "status": "on_sale",
-      "parent_group": "Volkswagen Group"
+      "segment": "Luxury / performance",
+      "channel_note": "Official India dealer network",
+      "catalogue_treatment": "Luxury catalogue"
+    },
+    {
+      "id": 22,
+      "name": "Jaguar",
+      "slug": "jaguar",
+      "category": "luxury",
+      "status": "review_empty",
+      "segment": "Luxury",
+      "channel_note": "No active new-model retail line verified in this pass",
+      "catalogue_treatment": "Review / do not add stale models"
+    },
+    {
+      "id": 29,
+      "name": "Ferrari",
+      "slug": "ferrari",
+      "category": "exotic",
+      "status": "on_sale",
+      "segment": "Exotic",
+      "channel_note": "Authorised importer / dealer; orderability model-specific",
+      "catalogue_treatment": "Exotic catalogue"
+    },
+    {
+      "id": 30,
+      "name": "Lamborghini",
+      "slug": "lamborghini",
+      "category": "exotic",
+      "status": "on_sale",
+      "segment": "Exotic",
+      "channel_note": "Official India retail presence",
+      "catalogue_treatment": "Exotic catalogue"
     },
     {
       "id": 26,
@@ -209,7 +329,9 @@
       "slug": "rolls-royce",
       "category": "ultra_luxury",
       "status": "on_sale",
-      "parent_group": "BMW Group"
+      "segment": "Ultra-luxury",
+      "channel_note": "Official India dealer network",
+      "catalogue_treatment": "Exotic catalogue"
     },
     {
       "id": 27,
@@ -217,191 +339,59 @@
       "slug": "bentley",
       "category": "ultra_luxury",
       "status": "on_sale",
-      "parent_group": "Volkswagen Group"
+      "segment": "Ultra-luxury",
+      "channel_note": "Official India dealer network; current India model range narrow",
+      "catalogue_treatment": "Exotic catalogue"
     },
     {
       "id": 28,
       "name": "Aston Martin",
       "slug": "aston-martin",
-      "category": "ultra_luxury",
+      "category": "exotic",
       "status": "on_sale",
-      "parent_group": "Aston Martin"
-    },
-    {
-      "id": 29,
-      "name": "Ferrari",
-      "slug": "ferrari",
-      "category": "ultra_luxury",
-      "status": "on_sale",
-      "parent_group": "Ferrari"
-    },
-    {
-      "id": 30,
-      "name": "Lamborghini",
-      "slug": "lamborghini",
-      "category": "ultra_luxury",
-      "status": "on_sale",
-      "parent_group": "Volkswagen Group"
+      "segment": "Exotic",
+      "channel_note": "Official India retail presence / importer",
+      "catalogue_treatment": "Exotic catalogue"
     },
     {
       "id": 31,
       "name": "McLaren",
       "slug": "mclaren",
-      "category": "ultra_luxury",
+      "category": "exotic",
       "status": "on_sale",
-      "parent_group": "McLaren"
+      "segment": "Exotic",
+      "channel_note": "Authorised retail partner",
+      "catalogue_treatment": "Exotic catalogue"
     },
     {
       "id": 32,
       "name": "Maserati",
       "slug": "maserati",
-      "category": "ultra_luxury",
+      "category": "luxury_exotic",
       "status": "on_sale",
-      "parent_group": "Stellantis"
+      "segment": "Luxury / exotic",
+      "channel_note": "India retail/importer availability to verify",
+      "catalogue_treatment": "Exotic catalogue"
     },
     {
       "id": 33,
       "name": "Lotus",
       "slug": "lotus",
+      "category": "performance_ev_sports",
+      "status": "on_sale",
+      "segment": "Performance EV / sports",
+      "channel_note": "India retail/importer availability to verify",
+      "catalogue_treatment": "Exotic catalogue"
+    },
+    {
+      "id": 51,
+      "name": "Mercedes-Maybach",
+      "slug": "mercedes-maybach",
       "category": "ultra_luxury",
       "status": "on_sale",
-      "parent_group": "Geely"
-    },
-    {
-      "id": 34,
-      "name": "Tesla",
-      "slug": "tesla",
-      "category": "electric",
-      "status": "on_sale",
-      "parent_group": "Tesla"
-    },
-    {
-      "id": 35,
-      "name": "BYD",
-      "slug": "byd",
-      "category": "electric",
-      "status": "on_sale",
-      "parent_group": "BYD"
-    },
-    {
-      "id": 36,
-      "name": "VinFast",
-      "slug": "vinfast",
-      "category": "electric",
-      "status": "on_sale",
-      "parent_group": "Vingroup"
-    },
-    {
-      "id": 37,
-      "name": "Bajaj",
-      "slug": "bajaj",
-      "category": "micro_ev",
-      "status": "on_sale",
-      "parent_group": "Bajaj Auto"
-    },
-    {
-      "id": 38,
-      "name": "Blinq Mobility",
-      "slug": "blinq-mobility",
-      "category": "micro_ev",
-      "status": "on_sale",
-      "parent_group": null
-    },
-    {
-      "id": 39,
-      "name": "PMV",
-      "slug": "pmv",
-      "category": "micro_ev",
-      "status": "on_sale",
-      "parent_group": null
-    },
-    {
-      "id": 40,
-      "name": "Pravaig",
-      "slug": "pravaig",
-      "category": "micro_ev",
-      "status": "on_sale",
-      "parent_group": null
-    },
-    {
-      "id": 41,
-      "name": "Strom Motors",
-      "slug": "strom-motors",
-      "category": "micro_ev",
-      "status": "on_sale",
-      "parent_group": null
-    },
-    {
-      "id": 42,
-      "name": "Vayve Mobility",
-      "slug": "vayve-mobility",
-      "category": "micro_ev",
-      "status": "on_sale",
-      "parent_group": null
-    },
-    {
-      "id": 43,
-      "name": "JSW",
-      "slug": "jsw",
-      "category": "mass_market",
-      "status": "upcoming",
-      "parent_group": "JSW Group"
-    },
-    {
-      "id": 44,
-      "name": "Leapmotor",
-      "slug": "leapmotor",
-      "category": "electric",
-      "status": "upcoming",
-      "parent_group": "Stellantis (partner)"
-    },
-    {
-      "id": 45,
-      "name": "Denza",
-      "slug": "denza",
-      "category": "luxury",
-      "status": "upcoming",
-      "parent_group": "BYD"
-    },
-    {
-      "id": 46,
-      "name": "Genesis",
-      "slug": "genesis",
-      "category": "luxury",
-      "status": "upcoming",
-      "parent_group": "Hyundai Motor Group"
-    },
-    {
-      "id": 47,
-      "name": "Haval",
-      "slug": "haval",
-      "category": "mass_market",
-      "status": "upcoming",
-      "parent_group": "Great Wall Motor"
-    },
-    {
-      "id": 48,
-      "name": "Haima",
-      "slug": "haima",
-      "category": "mass_market",
-      "status": "upcoming",
-      "parent_group": null
-    },
-    {
-      "id": 49,
-      "name": "Xiaomi",
-      "slug": "xiaomi",
-      "category": "electric",
-      "status": "upcoming",
-      "parent_group": "Xiaomi"
-    },
-    {
-      "id": 50,
-      "name": "Koenigsegg",
-      "slug": "koenigsegg",
-      "category": "ultra_luxury",
-      "status": "upcoming",
-      "parent_group": "Koenigsegg"
+      "segment": "Ultra-luxury",
+      "channel_note": "Official India Maybach sub-brand offering",
+      "catalogue_treatment": "Ultra-luxury catalogue"
     }
   ]
 }

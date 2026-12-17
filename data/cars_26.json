@@ -1,63 +1,22 @@
 {
   "brand_id": 26,
   "brand": "Rolls-Royce",
+  "model_year": 2026,
+  "data_collected_on": "2026-12-17",
   "models": [
     {
       "id": "rolls-royce-ghost",
       "name": "Ghost",
       "body_type": "Sedan",
       "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
       "price_min": 89500000,
       "price_max": 89500000,
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/2022_Rolls-Royce_Ghost_Black_Badge_in_Arctic_White%2C_front_left.jpg/960px-2022_Rolls-Royce_Ghost_Black_Badge_in_Arctic_White%2C_front_left.jpg",
-      "colours": [],
-      "variants": [
-        {
-          "variant_id": "rolls-royce-ghost",
-          "variant_name": "Series II Standard",
-          "fuel_type": "Petrol",
-          "transmission": "8-Speed Satellite Aided AT",
-          "ex_showroom_price_inr": 89500000,
-          "specs": {
-            "engine_cc": null,
-            "battery_kwh": null,
-            "power_bhp": 563.0,
-            "torque_nm": 850.0,
-            "claimed_mileage_kmpl": 6.3,
-            "claimed_range_km": null,
-            "seating_capacity": 5,
-            "boot_space_litres": 507,
-            "ground_clearance_mm": 150,
-            "tyre_size": ""
-          },
-          "features": {
-            "safety": {
-              "airbags": 8,
-              "ncap_rating": "5.0★ (Reported / Estimated)",
-              "adas": null,
-              "abs": null,
-              "esc": null,
-              "camera": ""
-            },
-            "comfort": {
-              "ventilated_front_seats": null,
-              "ventilated_rear_seats": null,
-              "sunroof": "",
-              "climate_control": null,
-              "rear_ac_vents": null,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": null,
-              "speaker_count": null,
-              "speaker_brand": ""
-            }
-          },
-          "source_url": ""
-        }
-      ],
-      "gallery": [
+      "galleries": [
         {
           "image_id": "224c412fb3a87262",
           "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/2022_Rolls-Royce_Ghost_Black_Badge_in_Arctic_White%2C_front_left.jpg/960px-2022_Rolls-Royce_Ghost_Black_Badge_in_Arctic_White%2C_front_left.jpg",
@@ -122,7 +81,502 @@
           "source": "wikimedia",
           "verified": true
         }
-      ]
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "rolls-royce-ghost-series-ii-standard",
+          "variant_name": "Series II Standard",
+          "fuel_type": "Petrol",
+          "transmission": "8-Speed Satellite Aided AT",
+          "ex_showroom_price_inr": 89500000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 563.0,
+            "torque_nm": 850.0,
+            "claimed_mileage_kmpl": 6.3,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 507,
+            "ground_clearance_mm": 150,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 8,
+              "ncap_rating": "5.0★ (Reported / Estimated)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        }
+      ],
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
+    },
+    {
+      "id": "rolls-royce-cullinan",
+      "name": "Cullinan",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 65700000,
+      "price_max": 65700000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/2024_Rolls-Royce_Cullinan_V12_-_6749cc_6.75_%28571PS%29_Petrol_-_Salamanca_Blue_-_01-2025%2C_Side.jpg/960px-2024_Rolls-Royce_Cullinan_V12_-_6749cc_6.75_%28571PS%29_Petrol_-_Salamanca_Blue_-_01-2025%2C_Side.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "galleries": [
+        {
+          "image_id": "a23bb686592b3f6f",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/2024_Rolls-Royce_Cullinan_V12_-_6749cc_6.75_%28571PS%29_Petrol_-_Salamanca_Blue_-_01-2025%2C_Side.jpg/960px-2024_Rolls-Royce_Cullinan_V12_-_6749cc_6.75_%28571PS%29_Petrol_-_Salamanca_Blue_-_01-2025%2C_Side.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2024 Rolls-Royce Cullinan V12 - 6749cc 6.75 (571PS) Petrol - Salamanca Blue - 01-2025, Side",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "6cb7a86b7edc9290",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/2019_Rolls-Royce_Cullinan_V12_Automatic_6.75_Front.jpg/960px-2019_Rolls-Royce_Cullinan_V12_Automatic_6.75_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2019 Rolls-Royce Cullinan V12 Automatic 6.75 Front",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "bac64f0294725d30",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Rolls-Royce_Cullinan_2018_%2831569773828%29.jpg/960px-Rolls-Royce_Cullinan_2018_%2831569773828%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Rolls-Royce Cullinan 2018 (31569773828)",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "3ec156ed9a21c0fb",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/2019_Rolls-Royce_Cullinan_dashboard%2C_Greenwich_2019.jpg/960px-2019_Rolls-Royce_Cullinan_dashboard%2C_Greenwich_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "2019 Rolls-Royce Cullinan dashboard, Greenwich 2019",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "803bbf71b96a6dfc",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/2024_Rolls-Royce_Cullinan_V12_-_6749cc_6.75_%28571PS%29_Petrol_-_Salamanca_Blue_-_01-2025%2C_Rear.jpg/960px-2024_Rolls-Royce_Cullinan_V12_-_6749cc_6.75_%28571PS%29_Petrol_-_Salamanca_Blue_-_01-2025%2C_Rear.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "2024 Rolls-Royce Cullinan V12 - 6749cc 6.75 (571PS) Petrol - Salamanca Blue - 01-2025, Rear",
+          "source": "wikimedia",
+          "verified": true
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "rolls-royce-cullinan-base",
+          "variant_name": "Cullinan Series II (₹6.57Cr+)",
+          "fuel_type": "Petrol",
+          "transmission": "AT",
+          "ex_showroom_price_inr": 65700000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        },
+        {
+          "source_id": "WEB",
+          "source_name": "CarWale / CarDekho",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Verified price range ₹65,700,000–₹65,700,000"
+        }
+      ],
+      "verification": {
+        "verification_status": "Price verified via CarWale / CarDekho; verify full trim sheet with OEM",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Workbook + CarWale / CarDekho",
+        "notes": "Engine/Motor: 6.75L V12 Twin-Turbo Petrol"
+      }
+    },
+    {
+      "id": "rolls-royce-phantom",
+      "name": "Phantom",
+      "body_type": "Sedan",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 89900000,
+      "price_max": 89900000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/D%C3%BClmen%2C_Rolls-Royce_Phantom_II%2C_Innenraum_--_2024_--_5876.jpg/960px-D%C3%BClmen%2C_Rolls-Royce_Phantom_II%2C_Innenraum_--_2024_--_5876.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "galleries": [
+        {
+          "image_id": "5768d74fa9bc67f6",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/D%C3%BClmen%2C_Rolls-Royce_Phantom_II%2C_Innenraum_--_2024_--_5876.jpg/960px-D%C3%BClmen%2C_Rolls-Royce_Phantom_II%2C_Innenraum_--_2024_--_5876.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Dülmen, Rolls-Royce Phantom II, Innenraum -- 2024 -- 5876",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "de345d1a5411227a",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/D%C3%BClmen%2C_Rolls-Royce_Phantom_II%2C_Innenraum_--_2024_--_5876_%28bw%29.jpg/960px-D%C3%BClmen%2C_Rolls-Royce_Phantom_II%2C_Innenraum_--_2024_--_5876_%28bw%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Dülmen, Rolls-Royce Phantom II, Innenraum -- 2024 -- 5876 (bw)",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "0373c7f068cf74c8",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/D%C3%BClmen%2C_Rolls-Royce_Phantom_II%2C_Innenraum_--_2024_--_5877.jpg/960px-D%C3%BClmen%2C_Rolls-Royce_Phantom_II%2C_Innenraum_--_2024_--_5877.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Dülmen, Rolls-Royce Phantom II, Innenraum -- 2024 -- 5877",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "cfcd8cb7f3443521",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Rolls_Royce_Phantom_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "category": "interior",
+          "title": "Rolls Royce Phantom interior",
+          "source": "wikimedia",
+          "verified": true
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "rolls-royce-phantom-base",
+          "variant_name": "Phantom Series II (₹8.99Cr+)",
+          "fuel_type": "Petrol",
+          "transmission": "AT",
+          "ex_showroom_price_inr": 89900000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        },
+        {
+          "source_id": "WEB",
+          "source_name": "CarWale",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Verified price range ₹89,900,000–₹89,900,000"
+        }
+      ],
+      "verification": {
+        "verification_status": "Price verified via CarWale; verify full trim sheet with OEM",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Workbook + CarWale",
+        "notes": "Engine/Motor: 6.75L V12 Twin-Turbo Petrol"
+      }
+    },
+    {
+      "id": "rolls-royce-spectre",
+      "name": "Spectre",
+      "body_type": "Coupe",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 75000000,
+      "price_max": 95000000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/2024_Rolls-Royce_Spectre_in_Midnight_Sapphire_over_Silver%2C_front_left.jpg/960px-2024_Rolls-Royce_Spectre_in_Midnight_Sapphire_over_Silver%2C_front_left.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "galleries": [
+        {
+          "image_id": "13a5258c41d87b12",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/2024_Rolls-Royce_Spectre_in_Midnight_Sapphire_over_Silver%2C_front_left.jpg/960px-2024_Rolls-Royce_Spectre_in_Midnight_Sapphire_over_Silver%2C_front_left.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2024 Rolls-Royce Spectre in Midnight Sapphire over Silver, front left",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "431448bb29ea17f9",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Rolls-Royce_Spectre_IAA_2023_1X7A0752.jpg/960px-Rolls-Royce_Spectre_IAA_2023_1X7A0752.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Rolls-Royce Spectre IAA 2023 1X7A0752",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "e8d90258b23649fe",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/2024_Rolls-Royce_Spectre_in_Midnight_Sapphire_over_Silver%2C_rear_right.jpg/960px-2024_Rolls-Royce_Spectre_in_Midnight_Sapphire_over_Silver%2C_rear_right.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "2024 Rolls-Royce Spectre in Midnight Sapphire over Silver, rear right",
+          "source": "wikimedia",
+          "verified": true
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "rolls-royce-spectre-base",
+          "variant_name": "Spectre Ultra-Luxury EV (₹7.50Cr–₹9.50Cr)",
+          "fuel_type": "EV",
+          "transmission": "Single-Speed EV",
+          "ex_showroom_price_inr": 75000000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        },
+        {
+          "variant_id": "rolls-royce-spectre-top",
+          "variant_name": "Top Spec / Range High",
+          "fuel_type": "EV",
+          "transmission": "Single-Speed EV",
+          "ex_showroom_price_inr": 95000000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        },
+        {
+          "source_id": "WEB",
+          "source_name": "CarWale",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Verified price range ₹75,000,000–₹95,000,000"
+        }
+      ],
+      "verification": {
+        "verification_status": "Price verified via CarWale; verify full trim sheet with OEM",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Workbook + CarWale",
+        "notes": "Engine/Motor: 102 kWh Dual-Motor AWD EV"
+      }
     }
   ]
 }

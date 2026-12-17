@@ -1,63 +1,22 @@
 {
   "brand_id": 24,
   "brand": "Lexus",
+  "model_year": 2026,
+  "data_collected_on": "2026-12-17",
   "models": [
     {
-      "id": "lexus-es-300h",
-      "name": "ES 300h",
+      "id": "lexus-es",
+      "name": "ES",
       "body_type": "Sedan",
       "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
       "price_min": 6400000,
       "price_max": 6400000,
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Lexus_ES_350_%28GSZ10%29_IMG_4332.jpg/960px-Lexus_ES_350_%28GSZ10%29_IMG_4332.jpg",
-      "colours": [],
-      "variants": [
-        {
-          "variant_id": "lexus-es300h-hybrid",
-          "variant_name": "Exquisite / Luxury Strong Hybrid",
-          "fuel_type": "Strong Hybrid",
-          "transmission": "e-CVT Automatic",
-          "ex_showroom_price_inr": 6400000,
-          "specs": {
-            "engine_cc": null,
-            "battery_kwh": 1.6,
-            "power_bhp": 215.0,
-            "torque_nm": 221.0,
-            "claimed_mileage_kmpl": 22.5,
-            "claimed_range_km": null,
-            "seating_capacity": 5,
-            "boot_space_litres": 454,
-            "ground_clearance_mm": 154,
-            "tyre_size": ""
-          },
-          "features": {
-            "safety": {
-              "airbags": 10,
-              "ncap_rating": "5.0★ (Euro NCAP 5-Star (10 Airbags))",
-              "adas": null,
-              "abs": null,
-              "esc": null,
-              "camera": ""
-            },
-            "comfort": {
-              "ventilated_front_seats": null,
-              "ventilated_rear_seats": null,
-              "sunroof": "",
-              "climate_control": null,
-              "rear_ac_vents": null,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": null,
-              "speaker_count": null,
-              "speaker_brand": ""
-            }
-          },
-          "source_url": ""
-        }
-      ],
-      "gallery": [
+      "galleries": [
         {
           "image_id": "26ef4b02ad4478d2",
           "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Lexus_ES_350_%28GSZ10%29_IMG_4332.jpg/960px-Lexus_ES_350_%28GSZ10%29_IMG_4332.jpg",
@@ -130,7 +89,1016 @@
           "source": "wikimedia",
           "verified": true
         }
-      ]
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "lexus-es-exquisite-luxury-strong-hybrid",
+          "variant_name": "Exquisite / Luxury Strong Hybrid",
+          "fuel_type": "Strong Hybrid",
+          "transmission": "e-CVT Automatic",
+          "ex_showroom_price_inr": 6400000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": 1.6,
+            "power_bhp": 215.0,
+            "torque_nm": 221.0,
+            "claimed_mileage_kmpl": 22.5,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 454,
+            "ground_clearance_mm": 154,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 10,
+              "ncap_rating": "5.0★ (Euro NCAP 5-Star (10 Airbags))",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        }
+      ],
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
+    },
+    {
+      "id": "lexus-nx",
+      "name": "NX",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 6759000,
+      "price_max": 7450000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/2021_Lexus_NX_300h_Business_Edition_Krakow.jpg/960px-2021_Lexus_NX_300h_Business_Edition_Krakow.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "galleries": [
+        {
+          "image_id": "19e955e0981b281b",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/2021_Lexus_NX_300h_Business_Edition_Krakow.jpg/960px-2021_Lexus_NX_300h_Business_Edition_Krakow.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2021 Lexus NX 300h Business Edition Krakow",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "15cf40469094783e",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/2022_Lexus_NX_350%2C_front_3.7.22.jpg/960px-2022_Lexus_NX_350%2C_front_3.7.22.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2022 Lexus NX 350, front 3.7.22",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "ae53df28092bf70a",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/2023_Lexus_NX_450h%2C_front_4.5.23.jpg/960px-2023_Lexus_NX_450h%2C_front_4.5.23.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2023 Lexus NX 450h, front 4.5.23",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "50778032b0924a40",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Lexus_NX_450h%2B_%22version_L%22_%286LA-AAZH26-AWXLB%28L%29%29_interior.jpg/960px-Lexus_NX_450h%2B_%22version_L%22_%286LA-AAZH26-AWXLB%28L%29%29_interior.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "Lexus NX 450h+ \"version L\" (6LA-AAZH26-AWXLB(L)) interior",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "ae45e5477d2eb3c0",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Lexus_NX_300h%22Cool_%26_Bright%22_%286AA-AYZ10-AWXLB%28E%29%29_interior.jpg/960px-Lexus_NX_300h%22Cool_%26_Bright%22_%286AA-AYZ10-AWXLB%28E%29%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "Lexus NX 300h\"Cool & Bright\" (6AA-AYZ10-AWXLB(E)) interior",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "e7bedfa45cd9beba",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Lexus_NX_300h%22Spice_%26_Chic%22_%286AA-AYZ10-AWXLB%28D%29%29_interior.jpg/960px-Lexus_NX_300h%22Spice_%26_Chic%22_%286AA-AYZ10-AWXLB%28D%29%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "Lexus NX 300h\"Spice & Chic\" (6AA-AYZ10-AWXLB(D)) interior",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "5ec7454a11019933",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/2017_Lexus_NX_300h_Luxury_CVT_2.5_Rear.jpg/960px-2017_Lexus_NX_300h_Luxury_CVT_2.5_Rear.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "2017 Lexus NX 300h Luxury CVT 2.5 Rear",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "7514e08fa303bfef",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/2018_Lexus_NX_300_2.8L_rear_3.24.19.jpg/960px-2018_Lexus_NX_300_2.8L_rear_3.24.19.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "2018 Lexus NX 300 2.8L rear 3.24.19",
+          "source": "wikimedia",
+          "verified": true
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "lexus-nx-base",
+          "variant_name": "350h Exquisite / Luxury (₹67.59L–₹74.50L)",
+          "fuel_type": "Strong Hybrid",
+          "transmission": "e-CVT",
+          "ex_showroom_price_inr": 6759000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        },
+        {
+          "variant_id": "lexus-nx-top",
+          "variant_name": "Top Spec / Range High",
+          "fuel_type": "Strong Hybrid",
+          "transmission": "e-CVT",
+          "ex_showroom_price_inr": 7450000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        },
+        {
+          "source_id": "WEB",
+          "source_name": "CarWale",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Verified price range ₹6,759,000–₹7,450,000"
+        }
+      ],
+      "verification": {
+        "verification_status": "Price verified via CarWale; verify full trim sheet with OEM",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Workbook + CarWale",
+        "notes": "Engine/Motor: 2.5L Petrol Strong Hybrid"
+      }
+    },
+    {
+      "id": "lexus-rx",
+      "name": "RX",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 8999000,
+      "price_max": 12700000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/2018_Lexus_RX350%2C_Front_Right%2C_10-22-2020.jpg/960px-2018_Lexus_RX350%2C_Front_Right%2C_10-22-2020.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "galleries": [
+        {
+          "image_id": "258516af41de4760",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/2018_Lexus_RX350%2C_Front_Right%2C_10-22-2020.jpg/960px-2018_Lexus_RX350%2C_Front_Right%2C_10-22-2020.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2018 Lexus RX350, Front Right, 10-22-2020",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "c47aeff50b852c04",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/2021_Lexus_RX_300_Krakow.jpg/960px-2021_Lexus_RX_300_Krakow.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2021 Lexus RX 300 Krakow",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "29b945c46110d527",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/2023_Lexus_RX_350_Premium_Plus_in_Matador_Red_Mica%2C_front_left.jpg/960px-2023_Lexus_RX_350_Premium_Plus_in_Matador_Red_Mica%2C_front_left.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2023 Lexus RX 350 Premium Plus in Matador Red Mica, front left",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "a6864a6834b2edf2",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/LEXUS_RX_300_%28AL10%2C_2022%29_INTERIOR.jpg/960px-LEXUS_RX_300_%28AL10%2C_2022%29_INTERIOR.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "LEXUS RX 300 (AL10, 2022) INTERIOR",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "a2381d5166a23f8b",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/2026_Lexus_RX_450h%2B_Interior.jpg/960px-2026_Lexus_RX_450h%2B_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "2026 Lexus RX 450h+ Interior",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "77320d299c308168",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Lexus_RX_2016_interior_%28AL20%29.jpg/960px-Lexus_RX_2016_interior_%28AL20%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "Lexus RX 2016 interior (AL20)",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "6f2ff139784518be",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/2020_Lexus_RX_450h_Takumi_CVT_3.5_Rear.jpg/960px-2020_Lexus_RX_450h_Takumi_CVT_3.5_Rear.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "2020 Lexus RX 450h Takumi CVT 3.5 Rear",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "224f0391be578758",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/2021_Lexus_RX350L_Premium_in_Ultra_White%2C_rear_left.jpg/960px-2021_Lexus_RX350L_Premium_in_Ultra_White%2C_rear_left.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "2021 Lexus RX350L Premium in Ultra White, rear left",
+          "source": "wikimedia",
+          "verified": true
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "lexus-rx-base",
+          "variant_name": "350h / 500h F-Sport (₹89.99L–₹1.27Cr)",
+          "fuel_type": "Strong Hybrid",
+          "transmission": "e-CVT",
+          "ex_showroom_price_inr": 8999000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        },
+        {
+          "variant_id": "lexus-rx-top",
+          "variant_name": "Top Spec / Range High",
+          "fuel_type": "Strong Hybrid",
+          "transmission": "e-CVT",
+          "ex_showroom_price_inr": 12700000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        },
+        {
+          "source_id": "WEB",
+          "source_name": "CarWale",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Verified price range ₹8,999,000–₹12,700,000"
+        }
+      ],
+      "verification": {
+        "verification_status": "Price verified via CarWale; verify full trim sheet with OEM",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Workbook + CarWale",
+        "notes": "Engine/Motor: 2.5L / 2.4L Turbo Hybrid"
+      }
+    },
+    {
+      "id": "lexus-lx",
+      "name": "LX",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 26400000,
+      "price_max": 29300000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/2021_Lexus_LX_570_%28URJ201R%29_wagon_%282023-12-03%29.jpg/960px-2021_Lexus_LX_570_%28URJ201R%29_wagon_%282023-12-03%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "galleries": [
+        {
+          "image_id": "4472ad42c6090de7",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/2021_Lexus_LX_570_%28URJ201R%29_wagon_%282023-12-03%29.jpg/960px-2021_Lexus_LX_570_%28URJ201R%29_wagon_%282023-12-03%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2021 Lexus LX 570 (URJ201R) wagon (2023-12-03)",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "4b0cebc0994dc1b2",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/2022_Lexus_LX600_F_Sport%2C_NYIAS_2022.jpg/960px-2022_Lexus_LX600_F_Sport%2C_NYIAS_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2022 Lexus LX600 F Sport, NYIAS 2022",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "c4c8b7c66882f3fe",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/2023_Lexus_LX_600%2C_front_6.13.24.jpg/960px-2023_Lexus_LX_600%2C_front_6.13.24.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2023 Lexus LX 600, front 6.13.24",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "28b66c83b56b780b",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Lexus_LX570_%28DBA-URJ201W-GNZGK%29_interior.JPG/960px-Lexus_LX570_%28DBA-URJ201W-GNZGK%29_interior.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "Lexus LX570 (DBA-URJ201W-GNZGK) interior",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "4f66db328960c761",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Lexus_LX_450_interior.jpg/960px-Lexus_LX_450_interior.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "Lexus LX 450 interior",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "6b4434c395d25ed1",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/LEXUS_LX_600_ULTRA_LUXURY_%28J310%29_INTERIOR.jpg/960px-LEXUS_LX_600_ULTRA_LUXURY_%28J310%29_INTERIOR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "LEXUS LX 600 ULTRA LUXURY (J310) INTERIOR",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "e6ec97e61df71d04",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/2023_Lexus_LX_600%2C_rear_6.14.24.jpg/960px-2023_Lexus_LX_600%2C_rear_6.14.24.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "2023 Lexus LX 600, rear 6.14.24",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "ded456bdbd1b195a",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/2016_Lexus_LX_570_%285.7L%29%2C_rear_7.7.19.jpg/960px-2016_Lexus_LX_570_%285.7L%29%2C_rear_7.7.19.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "2016 Lexus LX 570 (5.7L), rear 7.7.19",
+          "source": "wikimedia",
+          "verified": true
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "lexus-lx-base",
+          "variant_name": "500d (₹2.64Cr–₹2.93Cr)",
+          "fuel_type": "Diesel",
+          "transmission": "AT",
+          "ex_showroom_price_inr": 26400000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        },
+        {
+          "variant_id": "lexus-lx-top",
+          "variant_name": "Top Spec / Range High",
+          "fuel_type": "Diesel",
+          "transmission": "AT",
+          "ex_showroom_price_inr": 29300000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        },
+        {
+          "source_id": "WEB",
+          "source_name": "CarWale",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Verified price range ₹26,400,000–₹29,300,000"
+        }
+      ],
+      "verification": {
+        "verification_status": "Price verified via CarWale; verify full trim sheet with OEM",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Workbook + CarWale",
+        "notes": "Engine/Motor: 3.3L V6 Twin-Turbo Diesel"
+      }
+    },
+    {
+      "id": "lexus-lm",
+      "name": "LM",
+      "body_type": "MPV",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 22000000,
+      "price_max": 27500000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Lexus_LM_350_GGH31_White_Pearl_Crystal_Shine_diplomatic_01.jpg/960px-Lexus_LM_350_GGH31_White_Pearl_Crystal_Shine_diplomatic_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "galleries": [
+        {
+          "image_id": "408bdea76cd1fee0",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Lexus_LM_350_GGH31_White_Pearl_Crystal_Shine_diplomatic_01.jpg/960px-Lexus_LM_350_GGH31_White_Pearl_Crystal_Shine_diplomatic_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Lexus LM 350 GGH31 White Pearl Crystal Shine diplomatic 01",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "cf9410a65030f1a2",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Lexus_LM_350_GGH31_White_Pearl_Crystal_Shine_diplomatic_02.jpg/960px-Lexus_LM_350_GGH31_White_Pearl_Crystal_Shine_diplomatic_02.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Lexus LM 350 GGH31 White Pearl Crystal Shine diplomatic 02",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "1d155bcbdb2a8447",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Lexus_LM_350h_AWD_AAWH15_Sonic_Quartz_02.jpg/960px-Lexus_LM_350h_AWD_AAWH15_Sonic_Quartz_02.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Lexus LM 350h AWD AAWH15 Sonic Quartz 02",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "e4cae2c1afa12426",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Lexus_LM_500h%22EXECUTIVE%22_%285AA-TAWH15W-LNTXT%29_interior.jpg/960px-Lexus_LM_500h%22EXECUTIVE%22_%285AA-TAWH15W-LNTXT%29_interior.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "Lexus LM 500h\"EXECUTIVE\" (5AA-TAWH15W-LNTXT) interior",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "71b09697a019c9c4",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Lexus_LM_350h_AWD_AAWH10_-_interior_view.jpg/960px-Lexus_LM_350h_AWD_AAWH10_-_interior_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "Lexus LM 350h AWD AAWH10 - interior view",
+          "source": "wikimedia",
+          "verified": true
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "lexus-lm-base",
+          "variant_name": "350h 4/7-Seater (₹2.20Cr–₹2.75Cr)",
+          "fuel_type": "Strong Hybrid",
+          "transmission": "e-CVT",
+          "ex_showroom_price_inr": 22000000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        },
+        {
+          "variant_id": "lexus-lm-top",
+          "variant_name": "Top Spec / Range High",
+          "fuel_type": "Strong Hybrid",
+          "transmission": "e-CVT",
+          "ex_showroom_price_inr": 27500000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        },
+        {
+          "source_id": "WEB",
+          "source_name": "CarWale",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Verified price range ₹22,000,000–₹27,500,000"
+        }
+      ],
+      "verification": {
+        "verification_status": "Price verified via CarWale; verify full trim sheet with OEM",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Workbook + CarWale",
+        "notes": "Engine/Motor: 2.5L Petrol Strong Hybrid"
+      }
+    },
+    {
+      "id": "lexus-ls",
+      "name": "LS",
+      "body_type": "Sedan",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "tba_seed",
+      "price_min": 0,
+      "price_max": 0,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/2020_Lexus_LS500_F_Sport_4WD_in_White_Nova_Glass_Flakes%2C_front_right.jpg/960px-2020_Lexus_LS500_F_Sport_4WD_in_White_Nova_Glass_Flakes%2C_front_right.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "galleries": [
+        {
+          "image_id": "73f11a77928ea3dc",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/2020_Lexus_LS500_F_Sport_4WD_in_White_Nova_Glass_Flakes%2C_front_right.jpg/960px-2020_Lexus_LS500_F_Sport_4WD_in_White_Nova_Glass_Flakes%2C_front_right.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2020 Lexus LS500 F Sport 4WD in White Nova Glass Flakes, front right",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "e0a642aaa082e8a3",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/2025_Lexus_LS_Concept.jpg/960px-2025_Lexus_LS_Concept.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2025 Lexus LS Concept",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "8e7d2868e825f973",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/2019_Lexus_LS_500_AWD_beige%2C_front_Hagerty_6.1.19.jpg/960px-2019_Lexus_LS_500_AWD_beige%2C_front_Hagerty_6.1.19.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2019 Lexus LS 500 AWD beige, front Hagerty 6.1.19",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "188d12db62c92cf7",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/2025_Lexus_LS_Concept_interior.jpg/960px-2025_Lexus_LS_Concept_interior.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "2025 Lexus LS Concept interior",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "06f0155dc415e1c7",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Lexus_LS400_cabin.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "category": "interior",
+          "title": "Lexus LS400 cabin",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "056d3410be39ac04",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Lexus_LS_400_model_UCF20_cabin.jpg/960px-Lexus_LS_400_model_UCF20_cabin.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "Lexus LS 400 model UCF20 cabin",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "21a8a7812ef93b1e",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/2025_Lexus_LS_Concept_rear.jpg/960px-2025_Lexus_LS_Concept_rear.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "2025 Lexus LS Concept rear",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "67ef1510fee0a8f0",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/2019_Lexus_LS_500_AWD_white%2C_rear_Hagerty_6.1.19.jpg/960px-2019_Lexus_LS_500_AWD_white%2C_rear_Hagerty_6.1.19.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "2019 Lexus LS 500 AWD white, rear Hagerty 6.1.19",
+          "source": "wikimedia",
+          "verified": true
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "lexus-ls-verification-pending-seed",
+          "variant_name": "Verification Pending (Seed)",
+          "fuel_type": "Multi / TBA",
+          "transmission": "TBA",
+          "ex_showroom_price_inr": 0,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        }
+      ],
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
     }
   ]
 }

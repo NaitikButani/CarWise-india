@@ -18,11 +18,63 @@ FuelType = Literal[
     "Mild Hybrid",
     "Plug-in Hybrid",
     "Hybrid",
+    "Multi / TBA",
 ]
 BodyType = Literal["Hatchback", "Sedan", "Compact SUV", "SUV", "MPV", "Coupe", "Crossover", "Pickup", "Convertible"]
-TransmissionCategory = Literal["Manual", "AMT", "AT", "CVT", "DCT", "e-CVT", "Single-Speed EV"]
+TransmissionCategory = Literal["Manual", "AMT", "AT", "CVT", "DCT", "e-CVT", "Single-Speed EV", "TBA"]
 CatalogStatus = Literal["available", "new_model", "upcoming", "on_sale"]
 ColourFinish = Literal["solid", "metallic", "pearl", "matte", "satin", "special"]
+
+
+class OfficialSource(BaseModel):
+    """Source citation linked to a model or upcoming launch (OEM site or workbook source S1..S14)."""
+    source_id: str = ""
+    source_name: str = ""
+    url: str = ""
+    notes: str = ""
+
+
+class UpcomingLaunchRecord(BaseModel):
+    """Upcoming / watchlist entry separating confirmed maker timelines from reported estimates."""
+    launch_id: str
+    brand_id: Optional[int] = None
+    brand: str
+    model_name: str
+    segment: str = ""
+    body_type: BodyType = "SUV"
+    expected_timing: str = ""
+    confirmation_level: str = ""
+    confirmed: bool = False
+    publication_badge: str = "Expected / Reported"
+    evidence: str = ""
+    source_url: str = ""
+    linked_car_id: Optional[str] = None
+    announced_price_inr: Optional[int] = None
+
+
+class VerificationLogRecord(BaseModel):
+    """Audit log entry matching the `data_verification_logs` table of the architecture flowchart."""
+    log_id: str
+    brand: str
+    model: str
+    model_id: str
+    verification_status: str = ""
+    last_checked: str = ""
+    discovery_source: str = ""
+    price_status: str = "verified"
+    notes: str = ""
+
+
+class CityOnRoadPriceRow(BaseModel):
+    """Breakdown of estimated ex-showroom, RTO tax, insurance & total on-road price for one city."""
+    city: str
+    rto_multiplier: float
+    rto_percent: float
+    ex_showroom_inr: Optional[int] = None
+    rto_road_tax_inr: Optional[int] = None
+    insurance_inr: Optional[int] = None
+    total_on_road_inr: Optional[int] = None
+    price_status: str = "verified"
 
 
 PhotoCategory = Literal["exterior", "interior", "showroom", "dealership", "details"]
@@ -224,6 +276,15 @@ class Car(BaseModel):
     price_source: Optional[str] = None
     recent_price_change_inr: Optional[int] = None
     recent_price_change_percent: Optional[float] = None
+    # Exact Flowchart Fields: model_year, availability_status, launch_date, official_sources, verification
+    model_year: int = 2026
+    availability_status: str = "Listed as on sale / retail offering — verify live"
+    launch_date: str = "On Sale (2026)"
+    price_status: str = "verified"
+    official_sources: list[OfficialSource] = Field(default_factory=list)
+    verification_status: str = "Verified catalog entry"
+    last_checked: str = "2026-12-17"
+    verification_notes: str = ""
 
 
 # --- Section 5: 5-Year & 10-Year TCO + Loan EMI Calculator ---

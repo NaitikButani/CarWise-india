@@ -1,39 +1,71 @@
 {
   "brand_id": 33,
   "brand": "Lotus",
+  "model_year": 2026,
+  "data_collected_on": "2026-12-17",
   "models": [
     {
-      "id": "lotus-eletre",
-      "name": "Eletre",
-      "body_type": "SUV",
+      "id": "lotus-emira",
+      "name": "Emira",
+      "body_type": "Coupe",
       "status": "on_sale",
-      "price_min": 25500000,
-      "price_max": 25500000,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Lotus_Eletre_Automesse_Ludwigsburg_2025_DSC_2658.jpg/960px-Lotus_Eletre_Automesse_Ludwigsburg_2025_DSC_2658.jpg",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 30500000,
+      "price_max": 30500000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/2022_Lotus_Emira_GT4_White.jpg/960px-2022_Lotus_Emira_GT4_White.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "galleries": [
+        {
+          "image_id": "7e8c157bd373ab75",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/2022_Lotus_Emira_GT4_White.jpg/960px-2022_Lotus_Emira_GT4_White.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2022 Lotus Emira GT4 White",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "daa8dd20ae1a19a8",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/2025_Lotus_Emira_V6_in_Vivid_Red%2C_front_right.jpg/960px-2025_Lotus_Emira_V6_in_Vivid_Red%2C_front_right.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2025 Lotus Emira V6 in Vivid Red, front right",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "69709cdd7bf3449b",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/2026_Lotus_Emira_V6_SE_Scura%2C_front_right_%28Greenwich_2026%29.jpg/960px-2026_Lotus_Emira_V6_SE_Scura%2C_front_right_%28Greenwich_2026%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2026 Lotus Emira V6 SE Scura, front right (Greenwich 2026)",
+          "source": "wikimedia",
+          "verified": true
+        }
+      ],
       "colours": [],
       "variants": [
         {
-          "variant_id": "lotus-eletre-ev",
-          "variant_name": "Standard / S Electric Hyper-SUV",
-          "fuel_type": "Electric",
-          "transmission": "Single-Speed AWD",
-          "ex_showroom_price_inr": 25500000,
+          "variant_id": "lotus-emira-base",
+          "variant_name": "First Edition (₹3.05Cr+)",
+          "fuel_type": "Petrol",
+          "transmission": "DCT",
+          "ex_showroom_price_inr": 30500000,
           "specs": {
             "engine_cc": null,
-            "battery_kwh": 112.0,
-            "power_bhp": 603.0,
-            "torque_nm": 710.0,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
             "claimed_mileage_kmpl": null,
-            "claimed_range_km": 600.0,
+            "claimed_range_km": null,
             "seating_capacity": 5,
-            "boot_space_litres": 688,
-            "ground_clearance_mm": 194,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
             "tyre_size": ""
           },
           "features": {
             "safety": {
-              "airbags": 7,
-              "ncap_rating": "5.0★ (Reported / Estimated)",
+              "airbags": null,
+              "ncap_rating": "",
               "adas": null,
               "abs": null,
               "esc": null,
@@ -54,10 +86,55 @@
               "speaker_brand": ""
             }
           },
-          "source_url": ""
+          "source_url": "https://www.carwale.com/new-cars/"
         }
       ],
-      "gallery": [
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        },
+        {
+          "source_id": "WEB",
+          "source_name": "CarWale",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Verified price range ₹30,500,000–₹30,500,000"
+        }
+      ],
+      "verification": {
+        "verification_status": "Price verified via CarWale; verify full trim sheet with OEM",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Workbook + CarWale",
+        "notes": "Engine/Motor: 2.0L Turbo / 3.5L V6"
+      }
+    },
+    {
+      "id": "lotus-eletre",
+      "name": "Eletre",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 25500000,
+      "price_max": 25500000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Lotus_Eletre_Automesse_Ludwigsburg_2025_DSC_2658.jpg/960px-Lotus_Eletre_Automesse_Ludwigsburg_2025_DSC_2658.jpg",
+      "galleries": [
         {
           "image_id": "ef6d9c4f5dd52f2f",
           "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Lotus_Eletre_Automesse_Ludwigsburg_2025_DSC_2658.jpg/960px-Lotus_Eletre_Automesse_Ludwigsburg_2025_DSC_2658.jpg",
@@ -106,7 +183,198 @@
           "source": "wikimedia",
           "verified": true
         }
-      ]
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "lotus-eletre-standard-s-electric-hyper-suv",
+          "variant_name": "Standard / S Electric Hyper-SUV",
+          "fuel_type": "Electric",
+          "transmission": "Single-Speed AWD",
+          "ex_showroom_price_inr": 25500000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": 112.0,
+            "power_bhp": 603.0,
+            "torque_nm": 710.0,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": 600.0,
+            "seating_capacity": 5,
+            "boot_space_litres": 688,
+            "ground_clearance_mm": 194,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 7,
+              "ncap_rating": "5.0★ (Reported / Estimated)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        }
+      ],
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
+    },
+    {
+      "id": "lotus-emeya",
+      "name": "Emeya",
+      "body_type": "Sedan",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 23400000,
+      "price_max": 23400000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Lotus_Emeya_Auto_Zuerich_2024_DSC_6791.jpg/960px-Lotus_Emeya_Auto_Zuerich_2024_DSC_6791.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "galleries": [
+        {
+          "image_id": "1f45d221243c3f2b",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Lotus_Emeya_Auto_Zuerich_2024_DSC_6791.jpg/960px-Lotus_Emeya_Auto_Zuerich_2024_DSC_6791.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Lotus Emeya Auto Zuerich 2024 DSC 6791",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "d503c4ace15ed19e",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Lotus_Emeya_001_%28cropped%29.jpg/960px-Lotus_Emeya_001_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Lotus Emeya 001 (cropped)",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "6b1619fae5f6354c",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Lotus_Emeya_004_%28cropped%29.jpg/960px-Lotus_Emeya_004_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Lotus Emeya 004 (cropped)",
+          "source": "wikimedia",
+          "verified": true
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "lotus-emeya-base",
+          "variant_name": "Hyper-GT EV (₹2.34Cr+)",
+          "fuel_type": "EV",
+          "transmission": "Single-Speed EV",
+          "ex_showroom_price_inr": 23400000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        },
+        {
+          "source_id": "WEB",
+          "source_name": "CarWale",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Verified price range ₹23,400,000–₹23,400,000"
+        }
+      ],
+      "verification": {
+        "verification_status": "Price verified via CarWale; verify full trim sheet with OEM",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Workbook + CarWale",
+        "notes": "Engine/Motor: 102 kWh Dual-Motor AWD EV"
+      }
     }
   ]
 }

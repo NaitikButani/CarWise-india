@@ -1,63 +1,22 @@
 {
   "brand_id": 14,
   "brand": "Jeep",
+  "model_year": 2026,
+  "data_collected_on": "2026-12-17",
   "models": [
     {
       "id": "jeep-compass",
       "name": "Compass",
       "body_type": "SUV",
       "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
       "price_min": 2069000,
       "price_max": 2069000,
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Jeep_Compass_e_%28J4U%29_IMG_6588.jpg/960px-Jeep_Compass_e_%28J4U%29_IMG_6588.jpg",
-      "colours": [],
-      "variants": [
-        {
-          "variant_id": "jeep-compass-diesel",
-          "variant_name": "Longitude / Limited 2.0D",
-          "fuel_type": "Diesel",
-          "transmission": "6-Speed Manual / 9-Speed AT",
-          "ex_showroom_price_inr": 2069000,
-          "specs": {
-            "engine_cc": null,
-            "battery_kwh": null,
-            "power_bhp": 168.0,
-            "torque_nm": 350.0,
-            "claimed_mileage_kmpl": 17.1,
-            "claimed_range_km": null,
-            "seating_capacity": 5,
-            "boot_space_litres": 438,
-            "ground_clearance_mm": 178,
-            "tyre_size": ""
-          },
-          "features": {
-            "safety": {
-              "airbags": 6,
-              "ncap_rating": "5.0★ (Euro NCAP 5-Star)",
-              "adas": null,
-              "abs": null,
-              "esc": null,
-              "camera": ""
-            },
-            "comfort": {
-              "ventilated_front_seats": null,
-              "ventilated_rear_seats": null,
-              "sunroof": "",
-              "climate_control": null,
-              "rear_ac_vents": null,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": null,
-              "speaker_count": null,
-              "speaker_brand": ""
-            }
-          },
-          "source_url": ""
-        }
-      ],
-      "gallery": [
+      "galleries": [
         {
           "image_id": "00578cf49b2df59c",
           "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Jeep_Compass_e_%28J4U%29_IMG_6588.jpg/960px-Jeep_Compass_e_%28J4U%29_IMG_6588.jpg",
@@ -122,7 +81,589 @@
           "source": "wikimedia",
           "verified": true
         }
-      ]
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "jeep-compass-longitude-limited-2-0d",
+          "variant_name": "Longitude / Limited 2.0D",
+          "fuel_type": "Diesel",
+          "transmission": "6-Speed Manual / 9-Speed AT",
+          "ex_showroom_price_inr": 2069000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 168.0,
+            "torque_nm": 350.0,
+            "claimed_mileage_kmpl": 17.1,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 438,
+            "ground_clearance_mm": 178,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 6,
+              "ncap_rating": "5.0★ (Euro NCAP 5-Star)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        }
+      ],
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
+    },
+    {
+      "id": "jeep-meridian",
+      "name": "Meridian",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 2333000,
+      "price_max": 4389000,
+      "image_url": "",
+      "galleries": [],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "jeep-meridian-base",
+          "variant_name": "Longitude (Lineup ₹23.33L–₹43.89L)",
+          "fuel_type": "Diesel",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 2333000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        },
+        {
+          "variant_id": "jeep-meridian-top",
+          "variant_name": "Top Spec / Range High",
+          "fuel_type": "Diesel",
+          "transmission": "Manual",
+          "ex_showroom_price_inr": 4389000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        },
+        {
+          "source_id": "WEB",
+          "source_name": "CarWale",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Verified price range ₹2,333,000–₹4,389,000"
+        }
+      ],
+      "verification": {
+        "verification_status": "Price verified via CarWale; verify full trim sheet with OEM",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Workbook + CarWale",
+        "notes": "Engine/Motor: 2.0L Multijet II Diesel"
+      }
+    },
+    {
+      "id": "jeep-wrangler",
+      "name": "Wrangler",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 6770000,
+      "price_max": 8597000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/2021_Jeep_Wrangler_JL_two-door_Islander_1of3.jpg/960px-2021_Jeep_Wrangler_JL_two-door_Islander_1of3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "galleries": [
+        {
+          "image_id": "7dcd349993190d11",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/2021_Jeep_Wrangler_JL_two-door_Islander_1of3.jpg/960px-2021_Jeep_Wrangler_JL_two-door_Islander_1of3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2021 Jeep Wrangler JL two-door Islander 1of3",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "9343948a9a8d391b",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/2021_Jeep_Wrangler_JL_two-door_Islander_2of3.jpg/960px-2021_Jeep_Wrangler_JL_two-door_Islander_2of3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2021 Jeep Wrangler JL two-door Islander 2of3",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "e5f04aba4261118f",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/2021_Jeep_Wrangler_JL_two-door_Islander_3of3.jpg/960px-2021_Jeep_Wrangler_JL_two-door_Islander_3of3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2021 Jeep Wrangler JL two-door Islander 3of3",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "838c775c1d9e7ea6",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/2023_Jeep_Wrangler_Unlimited_interior.jpg/960px-2023_Jeep_Wrangler_Unlimited_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "2023 Jeep Wrangler Unlimited interior",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "98f3ec4c81723995",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/2024_Jeep_Wrangler_Unlimited_interior.jpg/960px-2024_Jeep_Wrangler_Unlimited_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "2024 Jeep Wrangler Unlimited interior",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "0d7a4a7e5a974204",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Jeep_Wrangler_Unlimited_Sport_interior.jpg/960px-Jeep_Wrangler_Unlimited_Sport_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "Jeep Wrangler Unlimited Sport interior",
+          "source": "wikimedia",
+          "verified": true
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "jeep-wrangler-base",
+          "variant_name": "Unlimited / Rubicon (Lineup ₹67.70L–₹85.97L)",
+          "fuel_type": "Petrol",
+          "transmission": "AT",
+          "ex_showroom_price_inr": 6770000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        },
+        {
+          "variant_id": "jeep-wrangler-top",
+          "variant_name": "Top Spec / Range High",
+          "fuel_type": "Petrol",
+          "transmission": "AT",
+          "ex_showroom_price_inr": 8597000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        },
+        {
+          "source_id": "WEB",
+          "source_name": "CarWale",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Verified price range ₹6,770,000–₹8,597,000"
+        }
+      ],
+      "verification": {
+        "verification_status": "Price verified via CarWale; verify full trim sheet with OEM",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Workbook + CarWale",
+        "notes": "Engine/Motor: 2.0L Turbo Petrol 4x4"
+      }
+    },
+    {
+      "id": "jeep-grand-cherokee",
+      "name": "Grand Cherokee",
+      "body_type": "SUV",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 6300000,
+      "price_max": 7599000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/2022_Jeep_Grand_Cherokee_4xe_Trailhawk.jpg/960px-2022_Jeep_Grand_Cherokee_4xe_Trailhawk.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "galleries": [
+        {
+          "image_id": "5bf6bab8c1873cea",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/2022_Jeep_Grand_Cherokee_4xe_Trailhawk.jpg/960px-2022_Jeep_Grand_Cherokee_4xe_Trailhawk.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2022 Jeep Grand Cherokee 4xe Trailhawk",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "6d6d5d561102a554",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/2022_Jeep_Grand_Cherokee_Summit_Reserve_4x4_in_Bright_White%2C_Front_Left%2C_01-16-2022.jpg/960px-2022_Jeep_Grand_Cherokee_Summit_Reserve_4x4_in_Bright_White%2C_Front_Left%2C_01-16-2022.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2022 Jeep Grand Cherokee Summit Reserve 4x4 in Bright White, Front Left, 01-16-2022",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "c87c4d3e39128a03",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/2023_Jeep_Grand_Cherokee_L_Altitude_4x4%2C_front_left%2C_09-09-2023.jpg/960px-2023_Jeep_Grand_Cherokee_L_Altitude_4x4%2C_front_left%2C_09-09-2023.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2023 Jeep Grand Cherokee L Altitude 4x4, front left, 09-09-2023",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "8a95f319073b8179",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/1993_Jeep_Grand_Cherokee_Laredo_-_Blackberry_with_Crimson_interior_08.jpg/960px-1993_Jeep_Grand_Cherokee_Laredo_-_Blackberry_with_Crimson_interior_08.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "1993 Jeep Grand Cherokee Laredo - Blackberry with Crimson interior 08",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "bb7c2567f59c29f9",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/2022_Jeep_Grand_Cherokee_Summit_Reserve_4x4_in_Bright_White%2C_Rear_Left%2C_01-16-2022.jpg/960px-2022_Jeep_Grand_Cherokee_Summit_Reserve_4x4_in_Bright_White%2C_Rear_Left%2C_01-16-2022.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "2022 Jeep Grand Cherokee Summit Reserve 4x4 in Bright White, Rear Left, 01-16-2022",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "40a0076efc432115",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/2006_Jeep_Grand_Cherokee_CRD_Limited_Automatic_3.0_Rear.jpg/960px-2006_Jeep_Grand_Cherokee_CRD_Limited_Automatic_3.0_Rear.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "2006 Jeep Grand Cherokee CRD Limited Automatic 3.0 Rear",
+          "source": "wikimedia",
+          "verified": true
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "jeep-grand-cherokee-base",
+          "variant_name": "Limited (O) (Lineup ₹63.00L–₹75.99L)",
+          "fuel_type": "Petrol",
+          "transmission": "AT",
+          "ex_showroom_price_inr": 6300000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        },
+        {
+          "variant_id": "jeep-grand-cherokee-top",
+          "variant_name": "Top Spec / Range High",
+          "fuel_type": "Petrol",
+          "transmission": "AT",
+          "ex_showroom_price_inr": 7599000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        },
+        {
+          "source_id": "WEB",
+          "source_name": "CarWale",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Verified price range ₹6,300,000–₹7,599,000"
+        }
+      ],
+      "verification": {
+        "verification_status": "Price verified via CarWale; verify full trim sheet with OEM",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Workbook + CarWale",
+        "notes": "Engine/Motor: 2.0L Turbo Petrol AWD"
+      }
     }
   ]
 }

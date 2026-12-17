@@ -51,7 +51,10 @@ export default function TCOCalculatorSection() {
         diesel_price_inr: cityInfo.diesel_inr,
         cng_price_inr: cityInfo.cng_inr,
         electricity_rate_inr: cityInfo.electricity_inr,
-        on_road_price_inr: chosen ? estimateOnRoad(chosen.ex_showroom_inr) : prev.on_road_price_inr,
+        on_road_price_inr:
+          chosen && chosen.ex_showroom_inr > 0
+            ? estimateOnRoad(chosen.ex_showroom_inr) || chosen.on_road_estimate_inr
+            : prev.on_road_price_inr,
       };
     });
   }, [cityInfo, cars.length]);
@@ -61,12 +64,18 @@ export default function TCOCalculatorSection() {
       .listCars()
       .then((list) => {
         setCars(list);
-        const chosen = list.find((c) => c.id === initialCarId) || list[0];
+        const chosen =
+          list.find((c) => c.id === initialCarId) ||
+          list.find((c) => c.ex_showroom_inr > 0) ||
+          list[0];
         if (chosen) {
           setForm((prev) => ({
             ...prev,
             car_id: chosen.id,
-            on_road_price_inr: chosen.on_road_estimate_inr,
+            on_road_price_inr:
+              chosen.ex_showroom_inr > 0
+                ? estimateOnRoad(chosen.ex_showroom_inr) || chosen.on_road_estimate_inr
+                : 1000000,
           }));
         }
       })
@@ -91,7 +100,10 @@ export default function TCOCalculatorSection() {
     setForm((prev) => ({
       ...prev,
       car_id: carId,
-      on_road_price_inr: chosen ? chosen.on_road_estimate_inr : prev.on_road_price_inr,
+      on_road_price_inr:
+        chosen && chosen.ex_showroom_inr > 0
+          ? estimateOnRoad(chosen.ex_showroom_inr) || chosen.on_road_estimate_inr
+          : prev.on_road_price_inr || 1000000,
     }));
   };
 

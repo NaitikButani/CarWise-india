@@ -1,19 +1,35 @@
 {
   "brand_id": 10,
-  "brand": "Skoda",
+  "brand": "Škoda",
+  "model_year": 2026,
+  "data_collected_on": "2026-12-17",
   "models": [
     {
       "id": "skoda-kylaq",
       "name": "Kylaq",
       "body_type": "Compact SUV",
       "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
       "price_min": 789000,
       "price_max": 1440000,
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/2025_Skoda_Kylaq.png/960px-2025_Skoda_Kylaq.png",
+      "galleries": [
+        {
+          "image_id": "9f988bfd180c1be6",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/2025_Skoda_Kylaq.png/960px-2025_Skoda_Kylaq.png",
+          "category": "exterior",
+          "title": "Skoda Kylaq Exterior",
+          "source": "brand_json",
+          "verified": true
+        }
+      ],
       "colours": [],
       "variants": [
         {
-          "variant_id": "skoda-kylaq-petrol",
+          "variant_id": "skoda-kylaq-signature-plus-1-0-tsi",
           "variant_name": "Signature+ 1.0 TSI",
           "fuel_type": "Petrol",
           "transmission": "6-Speed Manual / 6-Speed AT",
@@ -145,25 +161,63 @@
           "source_url": ""
         }
       ],
-      "gallery": [
+      "official_sources": [
         {
-          "image_id": "9f988bfd180c1be6",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/2025_Skoda_Kylaq.png/960px-2025_Skoda_Kylaq.png",
-          "category": "exterior",
-          "title": "Skoda Kylaq Exterior",
-          "source": "brand_json",
-          "verified": true
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
         }
-      ]
+      ],
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
     },
     {
       "id": "skoda-slavia",
       "name": "Slavia",
       "body_type": "Sedan",
       "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
       "price_min": 1000000,
       "price_max": 1884000,
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/2021_%C5%A0koda_Slavia_1.5_TSI_Style_%28India%29_front_view.png/960px-2021_%C5%A0koda_Slavia_1.5_TSI_Style_%28India%29_front_view.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "galleries": [
+        {
+          "image_id": "593dd64d6ac7ecf2",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/2021_%C5%A0koda_Slavia_1.5_TSI_Style_%28India%29_front_view.png/960px-2021_%C5%A0koda_Slavia_1.5_TSI_Style_%28India%29_front_view.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Skoda Slavia Exterior",
+          "source": "brand_json",
+          "verified": true
+        },
+        {
+          "image_id": "799acf77e9e67fe4",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Skoda_Slavia_Side_view.jpg/960px-Skoda_Slavia_Side_view.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Skoda Slavia Side view",
+          "source": "wikimedia",
+          "verified": true
+        }
+      ],
       "colours": [
         {
           "colour_id": "skoda-slavia-candy-white",
@@ -176,8 +230,8 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "skoda-slavia-classic",
-            "skoda-slavia-monte-carlo"
+            "skoda-slavia-classic-1-0-tsi-mt",
+            "skoda-slavia-monte-carlo-1-5-tsi-dsg"
           ]
         },
         {
@@ -191,8 +245,8 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "skoda-slavia-classic",
-            "skoda-slavia-monte-carlo"
+            "skoda-slavia-classic-1-0-tsi-mt",
+            "skoda-slavia-monte-carlo-1-5-tsi-dsg"
           ]
         },
         {
@@ -206,14 +260,14 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "skoda-slavia-classic",
-            "skoda-slavia-monte-carlo"
+            "skoda-slavia-classic-1-0-tsi-mt",
+            "skoda-slavia-monte-carlo-1-5-tsi-dsg"
           ]
         }
       ],
       "variants": [
         {
-          "variant_id": "skoda-slavia-classic",
+          "variant_id": "skoda-slavia-classic-1-0-tsi-mt",
           "variant_name": "Classic 1.0 TSI MT",
           "fuel_type": "Petrol",
           "transmission": "Manual",
@@ -257,7 +311,7 @@
           "source_url": "https://www.skoda-auto.co.in"
         },
         {
-          "variant_id": "skoda-slavia-monte-carlo",
+          "variant_id": "skoda-slavia-monte-carlo-1-5-tsi-dsg",
           "variant_name": "Monte Carlo 1.5 TSI DSG",
           "fuel_type": "Petrol",
           "transmission": "7-Speed DCT",
@@ -301,33 +355,55 @@
           "source_url": "https://www.skoda-auto.co.in"
         }
       ],
-      "gallery": [
+      "official_sources": [
         {
-          "image_id": "593dd64d6ac7ecf2",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/2021_%C5%A0koda_Slavia_1.5_TSI_Style_%28India%29_front_view.png/960px-2021_%C5%A0koda_Slavia_1.5_TSI_Style_%28India%29_front_view.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "Skoda Slavia Exterior",
-          "source": "brand_json",
-          "verified": true
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
         },
         {
-          "image_id": "799acf77e9e67fe4",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Skoda_Slavia_Side_view.jpg/960px-Skoda_Slavia_Side_view.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "Skoda Slavia Side view",
-          "source": "wikimedia",
-          "verified": true
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
         }
-      ]
+      ],
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
     },
     {
       "id": "skoda-kushaq",
       "name": "Kushaq",
       "body_type": "Compact SUV",
       "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
       "price_min": 1069000,
       "price_max": 1919000,
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/2021_%C5%A0koda_Kushaq_%28India%29_front_view.png/960px-2021_%C5%A0koda_Kushaq_%28India%29_front_view.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "galleries": [
+        {
+          "image_id": "349053dd796fcc9f",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/2021_%C5%A0koda_Kushaq_%28India%29_front_view.png/960px-2021_%C5%A0koda_Kushaq_%28India%29_front_view.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Skoda Kushaq Exterior",
+          "source": "brand_json",
+          "verified": true
+        }
+      ],
       "colours": [
         {
           "colour_id": "skoda-kushaq-candy-white",
@@ -340,8 +416,8 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "skoda-kushaq-classic",
-            "skoda-kushaq-monte-carlo"
+            "skoda-kushaq-classic-1-0-tsi-mt",
+            "skoda-kushaq-monte-carlo-1-5-tsi-dsg"
           ]
         },
         {
@@ -355,8 +431,8 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "skoda-kushaq-classic",
-            "skoda-kushaq-monte-carlo"
+            "skoda-kushaq-classic-1-0-tsi-mt",
+            "skoda-kushaq-monte-carlo-1-5-tsi-dsg"
           ]
         },
         {
@@ -370,14 +446,14 @@
           "extra_cost_inr": 0,
           "special_program": null,
           "available_in_variants": [
-            "skoda-kushaq-classic",
-            "skoda-kushaq-monte-carlo"
+            "skoda-kushaq-classic-1-0-tsi-mt",
+            "skoda-kushaq-monte-carlo-1-5-tsi-dsg"
           ]
         }
       ],
       "variants": [
         {
-          "variant_id": "skoda-kushaq-classic",
+          "variant_id": "skoda-kushaq-classic-1-0-tsi-mt",
           "variant_name": "Classic 1.0 TSI MT",
           "fuel_type": "Petrol",
           "transmission": "Manual",
@@ -421,7 +497,7 @@
           "source_url": "https://www.skoda-auto.co.in"
         },
         {
-          "variant_id": "skoda-kushaq-monte-carlo",
+          "variant_id": "skoda-kushaq-monte-carlo-1-5-tsi-dsg",
           "variant_name": "Monte Carlo 1.5 TSI DSG",
           "fuel_type": "Petrol",
           "transmission": "7-Speed DCT",
@@ -465,116 +541,46 @@
           "source_url": "https://www.skoda-auto.co.in"
         }
       ],
-      "gallery": [
+      "official_sources": [
         {
-          "image_id": "349053dd796fcc9f",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/2021_%C5%A0koda_Kushaq_%28India%29_front_view.png/960px-2021_%C5%A0koda_Kushaq_%28India%29_front_view.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-          "category": "exterior",
-          "title": "Skoda Kushaq Exterior",
-          "source": "brand_json",
-          "verified": true
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
         }
-      ]
+      ],
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
     },
     {
       "id": "skoda-kodiaq",
       "name": "Kodiaq",
       "body_type": "SUV",
       "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
       "price_min": 3999000,
       "price_max": 3999000,
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/%C5%A0koda_Kodiaq_II_IMG_9825.jpg/960px-%C5%A0koda_Kodiaq_II_IMG_9825.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "colours": [
-        {
-          "colour_id": "skoda-kodiaq-candy-white",
-          "name": "Candy White",
-          "hex": "#F4F4F0",
-          "finish": "solid",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "skoda-kodiaq-lk"
-          ]
-        },
-        {
-          "colour_id": "skoda-kodiaq-deep-black",
-          "name": "Deep Black",
-          "hex": "#17181C",
-          "finish": "pearl",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "skoda-kodiaq-lk"
-          ]
-        },
-        {
-          "colour_id": "skoda-kodiaq-tornado-red",
-          "name": "Tornado Red",
-          "hex": "#B11226",
-          "finish": "solid",
-          "dual_tone": false,
-          "roof_colour_name": null,
-          "roof_hex": null,
-          "extra_cost_inr": 0,
-          "special_program": null,
-          "available_in_variants": [
-            "skoda-kodiaq-lk"
-          ]
-        }
-      ],
-      "variants": [
-        {
-          "variant_id": "skoda-kodiaq-lk",
-          "variant_name": "L&K 2.0 TSI 4x4",
-          "fuel_type": "Petrol",
-          "transmission": "7-Speed DCT",
-          "ex_showroom_price_inr": 3999000,
-          "specs": {
-            "engine_cc": 1984,
-            "battery_kwh": null,
-            "power_bhp": null,
-            "torque_nm": null,
-            "claimed_mileage_kmpl": null,
-            "claimed_range_km": null,
-            "seating_capacity": 7,
-            "boot_space_litres": null,
-            "ground_clearance_mm": null,
-            "tyre_size": ""
-          },
-          "features": {
-            "safety": {
-              "airbags": null,
-              "ncap_rating": "",
-              "adas": null,
-              "abs": null,
-              "esc": null,
-              "camera": ""
-            },
-            "comfort": {
-              "ventilated_front_seats": null,
-              "ventilated_rear_seats": null,
-              "sunroof": "",
-              "climate_control": null,
-              "rear_ac_vents": null,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": null,
-              "speaker_count": null,
-              "speaker_brand": ""
-            }
-          },
-          "source_url": "https://www.skoda-auto.co.in"
-        }
-      ],
-      "gallery": [
+      "galleries": [
         {
           "image_id": "701e1fde112261cb",
           "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/%C5%A0koda_Kodiaq_II_IMG_9825.jpg/960px-%C5%A0koda_Kodiaq_II_IMG_9825.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -623,7 +629,382 @@
           "source": "wikimedia",
           "verified": true
         }
-      ]
+      ],
+      "colours": [
+        {
+          "colour_id": "skoda-kodiaq-candy-white",
+          "name": "Candy White",
+          "hex": "#F4F4F0",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "skoda-kodiaq-l-k-2-0-tsi-4x4"
+          ]
+        },
+        {
+          "colour_id": "skoda-kodiaq-deep-black",
+          "name": "Deep Black",
+          "hex": "#17181C",
+          "finish": "pearl",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "skoda-kodiaq-l-k-2-0-tsi-4x4"
+          ]
+        },
+        {
+          "colour_id": "skoda-kodiaq-tornado-red",
+          "name": "Tornado Red",
+          "hex": "#B11226",
+          "finish": "solid",
+          "dual_tone": false,
+          "roof_colour_name": null,
+          "roof_hex": null,
+          "extra_cost_inr": 0,
+          "special_program": null,
+          "available_in_variants": [
+            "skoda-kodiaq-l-k-2-0-tsi-4x4"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variant_id": "skoda-kodiaq-l-k-2-0-tsi-4x4",
+          "variant_name": "L&K 2.0 TSI 4x4",
+          "fuel_type": "Petrol",
+          "transmission": "7-Speed DCT",
+          "ex_showroom_price_inr": 3999000,
+          "specs": {
+            "engine_cc": 1984,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 7,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.skoda-auto.co.in"
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        }
+      ],
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
+    },
+    {
+      "id": "skoda-octavia-rs",
+      "name": "Octavia RS",
+      "body_type": "Sedan",
+      "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 5669000,
+      "price_max": 5669000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/2015_%C5%A0koda_Octavia_in_Brilliant_Silver_Metallic%2C_front_right%2C_06-05-2025.jpg/960px-2015_%C5%A0koda_Octavia_in_Brilliant_Silver_Metallic%2C_front_right%2C_06-05-2025.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "galleries": [
+        {
+          "image_id": "fd467aaeb3877194",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/2015_%C5%A0koda_Octavia_in_Brilliant_Silver_Metallic%2C_front_right%2C_06-05-2025.jpg/960px-2015_%C5%A0koda_Octavia_in_Brilliant_Silver_Metallic%2C_front_right%2C_06-05-2025.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2015 Škoda Octavia in Brilliant Silver Metallic, front right, 06-05-2025",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "33dfd3574a45ece2",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/2021_Skoda_Octavia_SE_First_Edition_TSi_e-TEC_SA_1.0_Front.jpg/960px-2021_Skoda_Octavia_SE_First_Edition_TSi_e-TEC_SA_1.0_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2021 Skoda Octavia SE First Edition TSi e-TEC SA 1.0 Front",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "a5db03a9f95eed29",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/2024_Skoda_Octavia_LCI.jpg/960px-2024_Skoda_Octavia_LCI.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2024 Skoda Octavia LCI",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "aae2431bc60b0f26",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/2021_SKODA_Octavia_1.4_TSI_Ambition_red_interior_view_in_Brunei.jpg/960px-2021_SKODA_Octavia_1.4_TSI_Ambition_red_interior_view_in_Brunei.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "2021 SKODA Octavia 1.4 TSI Ambition red interior view in Brunei",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "77661ecf2992713b",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/2013_Skoda_Octavia_III_%28Typ_5E%29_1.8_TSI_Elegance_Interieur_Cockpit_Innenraum.JPG/960px-2013_Skoda_Octavia_III_%28Typ_5E%29_1.8_TSI_Elegance_Interieur_Cockpit_Innenraum.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "2013 Skoda Octavia III (Typ 5E) 1.8 TSI Elegance Interieur Cockpit Innenraum",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "ebcf044c057deed3",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Skoda_Octavia_IV_interior.jpg/960px-Skoda_Octavia_IV_interior.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "Skoda Octavia IV interior",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "922e58dda3dc8206",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/2015_%C5%A0koda_Octavia_in_Brilliant_Silver_Metallic%2C_rear_right%2C_06-05-2025.jpg/960px-2015_%C5%A0koda_Octavia_in_Brilliant_Silver_Metallic%2C_rear_right%2C_06-05-2025.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "2015 Škoda Octavia in Brilliant Silver Metallic, rear right, 06-05-2025",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "f7b12f9edbe08483",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/2021_Skoda_Octavia_SE_First_Edition_TSi_e-TEC_SA_1.0_Rear.jpg/960px-2021_Skoda_Octavia_SE_First_Edition_TSi_e-TEC_SA_1.0_Rear.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "2021 Skoda Octavia SE First Edition TSi e-TEC SA 1.0 Rear",
+          "source": "wikimedia",
+          "verified": true
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "skoda-octavia-rs-base",
+          "variant_name": "2.0 TSI DSG (₹56.69L)",
+          "fuel_type": "Petrol",
+          "transmission": "DCT",
+          "ex_showroom_price_inr": 5669000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.carwale.com/new-cars/"
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        },
+        {
+          "source_id": "WEB",
+          "source_name": "CarWale",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Verified price range ₹5,669,000–₹5,669,000"
+        }
+      ],
+      "verification": {
+        "verification_status": "Price verified via CarWale; verify full trim sheet with OEM",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Workbook + CarWale",
+        "notes": "Engine/Motor: 2.0L TSI Turbo Petrol"
+      }
+    },
+    {
+      "id": "skoda-peaq",
+      "name": "Peaq",
+      "body_type": "SUV",
+      "status": "upcoming",
+      "model_year": 2027,
+      "availability_status": "Expected / Reported (2027 (reported Q2))",
+      "launch_date": "2027 (reported Q2)",
+      "launch_note": "Expected / Reported",
+      "price_status": "tba_seed",
+      "price_min": 0,
+      "price_max": 0,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/%C5%A0koda_Peaq_Sindelfingen_2026_IMG_8235.jpg/960px-%C5%A0koda_Peaq_Sindelfingen_2026_IMG_8235.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "galleries": [
+        {
+          "image_id": "278550e55ae7fc1c",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/%C5%A0koda_Peaq_Sindelfingen_2026_IMG_8235.jpg/960px-%C5%A0koda_Peaq_Sindelfingen_2026_IMG_8235.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Škoda Peaq Sindelfingen 2026 IMG 8235",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "3240e92ff18bce56",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/%C5%A0koda_Peaq_Sindelfingen_2026_IMG_8237.jpg/960px-%C5%A0koda_Peaq_Sindelfingen_2026_IMG_8237.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Škoda Peaq Sindelfingen 2026 IMG 8237",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "bff13053006d59b9",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/2026_Skoda_Peaq_%285%29.jpg/960px-2026_Skoda_Peaq_%285%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2026 Skoda Peaq (5)",
+          "source": "wikimedia",
+          "verified": true
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "skoda-peaq-expected",
+          "variant_name": "2027 (reported Q2) (Expected / Reported)",
+          "fuel_type": "Multi / TBA",
+          "transmission": "TBA",
+          "ex_showroom_price_inr": 0,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.autocarindia.com/car-news/upcoming-premium-car-and-suv-launches-in-2027-441573"
+        }
+      ],
+      "official_sources": [
+        {
+          "source_id": "UPCOMING",
+          "source_name": "India import plan acknowledged; launch not committed",
+          "url": "https://www.autocarindia.com/car-news/upcoming-premium-car-and-suv-launches-in-2027-441573",
+          "notes": "Skoda India has said CBU import is under consideration; no committed India launch date."
+        }
+      ],
+      "verification": {
+        "verification_status": "India import plan acknowledged; launch not committed",
+        "last_checked": "2026-12-17",
+        "discovery_source": "https://www.autocarindia.com/car-news/upcoming-premium-car-and-suv-launches-in-2027-441573",
+        "notes": "Skoda India has said CBU import is under consideration; no committed India launch date."
+      }
     }
   ]
 }

@@ -1,63 +1,22 @@
 {
   "brand_id": 27,
   "brand": "Bentley",
+  "model_year": 2026,
+  "data_collected_on": "2026-12-17",
   "models": [
     {
       "id": "bentley-bentayga",
       "name": "Bentayga",
       "body_type": "SUV",
       "status": "on_sale",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
       "price_min": 50000000,
       "price_max": 50000000,
       "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Bentley_Bentayga_V8_%28FL%29_IMG_0005.jpg/960px-Bentley_Bentayga_V8_%28FL%29_IMG_0005.jpg",
-      "colours": [],
-      "variants": [
-        {
-          "variant_id": "bentley-bentayga-v8",
-          "variant_name": "V8 / EWB",
-          "fuel_type": "Petrol",
-          "transmission": "8-Speed Automatic AWD",
-          "ex_showroom_price_inr": 50000000,
-          "specs": {
-            "engine_cc": null,
-            "battery_kwh": null,
-            "power_bhp": 542.0,
-            "torque_nm": 770.0,
-            "claimed_mileage_kmpl": 7.8,
-            "claimed_range_km": null,
-            "seating_capacity": 5,
-            "boot_space_litres": 484,
-            "ground_clearance_mm": 210,
-            "tyre_size": ""
-          },
-          "features": {
-            "safety": {
-              "airbags": 8,
-              "ncap_rating": "5.0★ (Reported / Estimated)",
-              "adas": null,
-              "abs": null,
-              "esc": null,
-              "camera": ""
-            },
-            "comfort": {
-              "ventilated_front_seats": null,
-              "ventilated_rear_seats": null,
-              "sunroof": "",
-              "climate_control": null,
-              "rear_ac_vents": null,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": null,
-              "speaker_count": null,
-              "speaker_brand": ""
-            }
-          },
-          "source_url": ""
-        }
-      ],
-      "gallery": [
+      "galleries": [
         {
           "image_id": "5f652a19b51c58fa",
           "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Bentley_Bentayga_V8_%28FL%29_IMG_0005.jpg/960px-Bentley_Bentayga_V8_%28FL%29_IMG_0005.jpg",
@@ -106,7 +65,173 @@
           "source": "wikimedia",
           "verified": true
         }
-      ]
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "bentley-bentayga-v8-ewb",
+          "variant_name": "V8 / EWB",
+          "fuel_type": "Petrol",
+          "transmission": "8-Speed Automatic AWD",
+          "ex_showroom_price_inr": 50000000,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": 542.0,
+            "torque_nm": 770.0,
+            "claimed_mileage_kmpl": 7.8,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": 484,
+            "ground_clearance_mm": 210,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": 8,
+              "ncap_rating": "5.0★ (Reported / Estimated)",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": ""
+        }
+      ],
+      "official_sources": [
+        {
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        }
+      ],
+      "verification": {
+        "verification_status": "Verified specs & prices (cross-checked with workbook)",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Catalog + S1/S2/S3",
+        "notes": "Confirm current OEM orderability and city price list before publication."
+      }
+    },
+    {
+      "id": "bentley-torcal",
+      "name": "Torcal",
+      "body_type": "SUV",
+      "status": "upcoming",
+      "model_year": 2027,
+      "availability_status": "Expected / Reported (Mid-2027)",
+      "launch_date": "Mid-2027",
+      "launch_note": "Expected / Reported",
+      "price_status": "tba_seed",
+      "price_min": 0,
+      "price_max": 0,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Bentley_Torcal_Auto_Zuerich_2026_IMG_8651.jpg/960px-Bentley_Torcal_Auto_Zuerich_2026_IMG_8651.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "galleries": [
+        {
+          "image_id": "928d3879fe6e1f55",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Bentley_Torcal_Auto_Zuerich_2026_IMG_8651.jpg/960px-Bentley_Torcal_Auto_Zuerich_2026_IMG_8651.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Bentley Torcal Auto Zuerich 2026 IMG 8651",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "6fc92d84e4f4335d",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Bentley_Torcal_Auto_Zuerich_2026_IMG_8654.jpg/960px-Bentley_Torcal_Auto_Zuerich_2026_IMG_8654.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "Bentley Torcal Auto Zuerich 2026 IMG 8654",
+          "source": "wikimedia",
+          "verified": true
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "variant_id": "bentley-torcal-expected",
+          "variant_name": "Mid-2027 (Expected / Reported)",
+          "fuel_type": "Multi / TBA",
+          "transmission": "TBA",
+          "ex_showroom_price_inr": 0,
+          "specs": {
+            "engine_cc": null,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
+            "claimed_mileage_kmpl": null,
+            "claimed_range_km": null,
+            "seating_capacity": 5,
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
+          },
+          "features": {
+            "safety": {
+              "airbags": null,
+              "ncap_rating": "",
+              "adas": null,
+              "abs": null,
+              "esc": null,
+              "camera": ""
+            },
+            "comfort": {
+              "ventilated_front_seats": null,
+              "ventilated_rear_seats": null,
+              "sunroof": "",
+              "climate_control": null,
+              "rear_ac_vents": null,
+              "powered_seats": null
+            },
+            "infotainment": {
+              "touchscreen_inches": null,
+              "wireless_android_auto_carplay": null,
+              "speaker_count": null,
+              "speaker_brand": ""
+            }
+          },
+          "source_url": "https://www.autocarindia.com/cars/bentley"
+        }
+      ],
+      "official_sources": [
+        {
+          "source_id": "UPCOMING",
+          "source_name": "Reported / future model",
+          "url": "https://www.autocarindia.com/cars/bentley",
+          "notes": "India availability not confirmed; do not mark orderable without Bentley India confirmation."
+        }
+      ],
+      "verification": {
+        "verification_status": "Reported / future model",
+        "last_checked": "2026-12-17",
+        "discovery_source": "https://www.autocarindia.com/cars/bentley",
+        "notes": "India availability not confirmed; do not mark orderable without Bentley India confirmation."
+      }
     }
   ]
 }

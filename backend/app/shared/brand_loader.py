@@ -25,8 +25,11 @@ from app.shared.models import (
     FuelType,
     GalleryPhoto,
     InfotainmentSpecs,
+    OfficialSource,
     PerformanceSpecs,
     SafetySpecs,
+    UpcomingLaunchRecord,
+    VerificationLogRecord,
     WarrantySpecs,
     WheelsSpecs,
 )
@@ -34,6 +37,8 @@ from app.shared.models import (
 # Root `/data` directory: c:\Users\naiti\OneDrive\Desktop\cars website\data
 ROOT_DATA_DIR = Path(__file__).resolve().parents[3] / "data"
 INDIA_BRANDS_JSON = ROOT_DATA_DIR / "india_car_brands.json"
+UPCOMING_LAUNCHES_JSON = ROOT_DATA_DIR / "upcoming_launches.json"
+VERIFICATION_LOGS_JSON = ROOT_DATA_DIR / "data_verification_logs.json"
 
 BODY_TYPE_MAP: dict[str, BodyType] = {
     "Hatchback": "Hatchback",
@@ -58,6 +63,7 @@ VALID_FUELS: set[str] = {
     "Mild Hybrid",
     "Plug-in Hybrid",
     "Hybrid",
+    "Multi / TBA",
 }
 
 COLOUR_FAMILY_KEYWORDS: list[tuple[str, tuple[str, ...]]] = [
@@ -168,7 +174,9 @@ def _map_variant_to_car(
 
     transmission = str(variant_doc.get("transmission") or "Manual").strip()
     t_lower = transmission.lower()
-    if is_ev or "single" in t_lower:
+    if t_lower in ("tba", "tbd", "pending", "n/a"):
+        trans_cat = "TBA"
+    elif is_ev or "single" in t_lower:
         trans_cat = "Single-Speed EV"
     elif "e-cvt" in t_lower:
         trans_cat = "e-CVT"
@@ -244,8 +252,8 @@ def _map_variant_to_car(
     img_raw = (model_doc.get("image_url") or "").strip() or None
     src_url = (variant_doc.get("source_url") or "").strip() or None
 
-    # Build deduplicated multi-photo gallery (exterior, interior, showroom, dealership)
-    raw_gallery = model_doc.get("gallery") or []
+    # Build deduplicated multi-photo gallery (supports both flowchart `galleries` & `gallery` keys)
+    raw_gallery = model_doc.get("galleries") or model_doc.get("gallery") or []
     gallery_items: list[GalleryPhoto] = []
     seen_gallery_urls: set[str] = set()
     if img_raw:
@@ -290,6 +298,21 @@ def _map_variant_to_car(
         ]
         if x
     ]
+
+    # Read flowchart model-level metadata (`model_year`, `availability_status`, `launch_date`, `official_sources`, `verification`)
+    model_year = int(model_doc.get("model_year") or 2026)
+    avail_status = str(
+        model_doc.get("availability_status")
+        or ("upcoming" if catalog_status == "upcoming" else "Listed as on sale / retail offering — verify live")
+    )
+    launch_date = str(model_doc.get("launch_date") or ("Upcoming" if catalog_status == "upcoming" else "On Sale (2026)"))
+    price_status = str(model_doc.get("price_status") or ("verified" if ex_inr > 0 else "tba_seed"))
+    raw_sources = model_doc.get("official_sources") or ([] if not src_url else [{"source_id": "OEM", "source_name": f"{brand_name} India", "url": src_url, "notes": ""}])
+    parsed_sources = [OfficialSource(**s) for s in raw_sources if isinstance(s, dict)]
+    verif = model_doc.get("verification") or {}
+    verif_status = str(verif.get("verification_status") or ("Verified catalog entry" if ex_inr > 0 else "Seed entry — verify model is orderable with brand/dealer before publishing"))
+    last_checked = str(verif.get("last_checked") or "2026-12-17")
+    verif_notes = str(verif.get("notes") or "")
 
     return Car(
         id=variant_id,
@@ -390,9 +413,17 @@ def _map_variant_to_car(
         gallery=gallery_items,
         summary=f"{brand_name} {model_name} {variant_name} ({fuel} • {transmission}).",
         catalog_status=catalog_status,
-        launch_note="Upcoming" if catalog_status == "upcoming" else None,
+        launch_note=model_doc.get("launch_note") or ("Upcoming" if catalog_status == "upcoming" else None),
         wikipedia_title=f"{brand_name} {model_name}",
         photo_source="brand_json" if img_raw else "none",
+        model_year=model_year,
+        availability_status=avail_status,
+        launch_date=launch_date,
+        price_status=price_status,
+        official_sources=parsed_sources,
+        verification_status=verif_status,
+        last_checked=last_checked,
+        verification_notes=verif_notes,
     )
 
 
@@ -429,3 +460,19 @@ def load_all_brand_cars() -> list[Car]:
                 )
 
     return all_cars
+
+
+def load_upcoming_launches() -> list[UpcomingLaunchRecord]:
+    """Load separated Upcoming Launches watchlist (`/data/upcoming_launches.json`) matching workbook Sheet 2."""
+    if not UPCOMING_LAUNCHES_JSON.exists():
+        return []
+    raw = json.loads(UPCOMING_LAUNCHES_JSON.read_text(encoding="utf-8-sig"))
+    return [UpcomingLaunchRecord(**item) for item in (raw.get("upcoming_launches") or [])]
+
+
+def load_verification_logs() -> list[VerificationLogRecord]:
+    """Load `data_verification_logs` audit records (`/data/data_verification_logs.json`)."""
+    if not VERIFICATION_LOGS_JSON.exists():
+        return []
+    raw = json.loads(VERIFICATION_LOGS_JSON.read_text(encoding="utf-8-sig"))
+    return [VerificationLogRecord(**item) for item in (raw.get("logs") or [])]

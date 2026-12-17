@@ -1,160 +1,202 @@
 {
   "brand_id": 34,
   "brand": "Tesla",
+  "model_year": 2026,
+  "data_collected_on": "2026-12-17",
   "models": [
     {
-      "id": "tesla-model-3-global",
-      "name": "Model 3 (Global)",
-      "body_type": "Sedan",
+      "id": "tesla-model-y",
+      "name": "Model Y",
+      "body_type": "SUV",
       "status": "on_sale",
-      "price_min": 3294655,
-      "price_max": 4646655,
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Tesla_Model_3_%282023%29_Autofr%C3%BChling_Ulm_IMG_9282.jpg/960px-Tesla_Model_3_%282023%29_Autofr%C3%BChling_Ulm_IMG_9282.jpg",
+      "model_year": 2026,
+      "availability_status": "Listed as on sale / retail offering — verify live",
+      "launch_date": "On Sale (2026)",
+      "price_status": "verified",
+      "price_min": 5089000,
+      "price_max": 6789000,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/2020_Tesla_Model_Y_Performance.jpg/960px-2020_Tesla_Model_Y_Performance.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "galleries": [
+        {
+          "image_id": "2a7026fb8bb7d39a",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/2020_Tesla_Model_Y_Performance.jpg/960px-2020_Tesla_Model_Y_Performance.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2020 Tesla Model Y Performance",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "f4c36bc475eb44f9",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/2022_Tesla_Model_Y_Performance_AWD.jpg/960px-2022_Tesla_Model_Y_Performance_AWD.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2022 Tesla Model Y Performance AWD",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "3f3bec086e788e2c",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/2024_Tesla_Model_Y_RWD_front.jpg/960px-2024_Tesla_Model_Y_RWD_front.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "exterior",
+          "title": "2024 Tesla Model Y RWD front",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "5e4513f529d54b5e",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Tesla_Model_Y_2025_interior.jpg/960px-Tesla_Model_Y_2025_interior.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "Tesla Model Y 2025 interior",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "c1e1d58544a40a5a",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/%28SGP-Singapore%29_Showcar_Tesla_Model_Y_No-plate_Interior_2025-02-01.jpg/960px-%28SGP-Singapore%29_Showcar_Tesla_Model_Y_No-plate_Interior_2025-02-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "(SGP-Singapore) Showcar Tesla Model Y No-plate Interior 2025-02-01",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "5013bfc2604c5d2e",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Tesla_Model_Y_L_Premium_Long_Range_AWD_interior.jpg/960px-Tesla_Model_Y_L_Premium_Long_Range_AWD_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "interior",
+          "title": "Tesla Model Y L Premium Long Range AWD interior",
+          "source": "wikimedia",
+          "verified": true
+        },
+        {
+          "image_id": "2dc089545e1e3a98",
+          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/2024_Tesla_Model_Y_RWD_rear.jpg/960px-2024_Tesla_Model_Y_RWD_rear.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "category": "details",
+          "title": "2024 Tesla Model Y RWD rear",
+          "source": "wikimedia",
+          "verified": true
+        }
+      ],
       "colours": [],
       "variants": [
         {
-          "variant_id": "tesla-model3-global",
-          "variant_name": "RWD Standard Range",
-          "fuel_type": "Electric",
-          "transmission": "Single-Speed Automatic",
-          "ex_showroom_price_inr": 3294655,
+          "variant_id": "tesla-model-y-base",
+          "variant_name": "RWD / Long Range (₹50.89L–₹67.89L)",
+          "fuel_type": "EV",
+          "transmission": "Single-Speed EV",
+          "ex_showroom_price_inr": 5089000,
           "specs": {
             "engine_cc": null,
-            "battery_kwh": 60.0,
-            "power_bhp": 283.0,
-            "torque_nm": 420.0,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
             "claimed_mileage_kmpl": null,
-            "claimed_range_km": 513.0,
+            "claimed_range_km": null,
             "seating_capacity": 5,
-            "boot_space_litres": 594,
-            "ground_clearance_mm": 138,
-            "tyre_size": "235/45 R18"
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
           },
           "features": {
             "safety": {
-              "airbags": 8,
-              "ncap_rating": "5.0★ (Euro NCAP 5-Star)",
+              "airbags": null,
+              "ncap_rating": "",
               "adas": null,
-              "abs": true,
-              "esc": true,
-              "camera": "Side + Rear Cameras"
+              "abs": null,
+              "esc": null,
+              "camera": ""
             },
             "comfort": {
-              "ventilated_front_seats": true,
+              "ventilated_front_seats": null,
               "ventilated_rear_seats": null,
-              "sunroof": "Fixed Panoramic Glass",
-              "climate_control": "Dual-Zone Auto",
+              "sunroof": "",
+              "climate_control": null,
               "rear_ac_vents": null,
               "powered_seats": null
             },
             "infotainment": {
               "touchscreen_inches": null,
               "wireless_android_auto_carplay": null,
-              "speaker_count": 9,
-              "speaker_brand": "Tesla Custom"
+              "speaker_count": null,
+              "speaker_brand": ""
             }
           },
-          "source_url": ""
+          "source_url": "https://www.carwale.com/new-cars/"
         },
         {
-          "variant_id": "tesla-model3-long-range-awd-global",
-          "variant_name": "Long Range AWD (Global)",
-          "fuel_type": "Electric",
-          "transmission": "Single-Speed AWD",
-          "ex_showroom_price_inr": 4012905,
+          "variant_id": "tesla-model-y-top",
+          "variant_name": "Top Spec / Range High",
+          "fuel_type": "EV",
+          "transmission": "Single-Speed EV",
+          "ex_showroom_price_inr": 6789000,
           "specs": {
             "engine_cc": null,
-            "battery_kwh": 75.0,
-            "power_bhp": 394.0,
-            "torque_nm": 510.0,
+            "battery_kwh": null,
+            "power_bhp": null,
+            "torque_nm": null,
             "claimed_mileage_kmpl": null,
-            "claimed_range_km": 548.0,
+            "claimed_range_km": null,
             "seating_capacity": 5,
-            "boot_space_litres": 594,
-            "ground_clearance_mm": 138,
-            "tyre_size": "235/45 R18"
+            "boot_space_litres": null,
+            "ground_clearance_mm": null,
+            "tyre_size": ""
           },
           "features": {
             "safety": {
-              "airbags": 8,
-              "ncap_rating": "5.0★ (Euro NCAP 5-Star)",
+              "airbags": null,
+              "ncap_rating": "",
               "adas": null,
-              "abs": true,
-              "esc": true,
-              "camera": "Side + Rear Cameras"
+              "abs": null,
+              "esc": null,
+              "camera": ""
             },
             "comfort": {
-              "ventilated_front_seats": true,
+              "ventilated_front_seats": null,
               "ventilated_rear_seats": null,
-              "sunroof": "Fixed Panoramic Glass",
-              "climate_control": "Dual-Zone Auto",
+              "sunroof": "",
+              "climate_control": null,
               "rear_ac_vents": null,
               "powered_seats": null
             },
             "infotainment": {
               "touchscreen_inches": null,
               "wireless_android_auto_carplay": null,
-              "speaker_count": 9,
-              "speaker_brand": "Tesla Custom"
+              "speaker_count": null,
+              "speaker_brand": ""
             }
           },
-          "source_url": ""
-        },
-        {
-          "variant_id": "tesla-model3-performance-awd-global",
-          "variant_name": "Performance AWD (Global)",
-          "fuel_type": "Electric",
-          "transmission": "Single-Speed AWD",
-          "ex_showroom_price_inr": 4646655,
-          "specs": {
-            "engine_cc": null,
-            "battery_kwh": 75.0,
-            "power_bhp": 510.0,
-            "torque_nm": 741.0,
-            "claimed_mileage_kmpl": null,
-            "claimed_range_km": 488.0,
-            "seating_capacity": 5,
-            "boot_space_litres": 594,
-            "ground_clearance_mm": 138,
-            "tyre_size": "235/45 R18"
-          },
-          "features": {
-            "safety": {
-              "airbags": 8,
-              "ncap_rating": "5.0★ (Euro NCAP 5-Star)",
-              "adas": null,
-              "abs": true,
-              "esc": true,
-              "camera": "Side + Rear Cameras"
-            },
-            "comfort": {
-              "ventilated_front_seats": true,
-              "ventilated_rear_seats": null,
-              "sunroof": "Fixed Panoramic Glass",
-              "climate_control": "Dual-Zone Auto",
-              "rear_ac_vents": null,
-              "powered_seats": null
-            },
-            "infotainment": {
-              "touchscreen_inches": null,
-              "wireless_android_auto_carplay": null,
-              "speaker_count": 9,
-              "speaker_brand": "Tesla Custom"
-            }
-          },
-          "source_url": ""
+          "source_url": "https://www.carwale.com/new-cars/"
         }
       ],
-      "gallery": [
+      "official_sources": [
         {
-          "image_id": "7790de330549b900",
-          "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Tesla_Model_3_%282023%29_Autofr%C3%BChling_Ulm_IMG_9282.jpg/960px-Tesla_Model_3_%282023%29_Autofr%C3%BChling_Ulm_IMG_9282.jpg",
-          "category": "exterior",
-          "title": "Tesla Model 3 (Global) Exterior",
-          "source": "brand_json",
-          "verified": true
+          "id": "S1",
+          "name": "CarWale – New cars in India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Secondary catalogue; useful for broad market coverage, not a substitute for OEM confirmation."
+        },
+        {
+          "id": "S2",
+          "name": "CarWale – Best cars / brands in India",
+          "url": "https://www.carwale.com/new/best-cars/?showOfferUpfront=true",
+          "notes": "Secondary catalogue; brand coverage and listed model cross-check."
+        },
+        {
+          "id": "S3",
+          "name": "Auto Grid – India car catalogue (reported 209 models / 30 brands)",
+          "url": "https://www.autogrid.shop/cars",
+          "notes": "Secondary catalogue snapshot; counts and listings should be independently verified."
+        },
+        {
+          "source_id": "WEB",
+          "source_name": "Autocar India",
+          "url": "https://www.carwale.com/new-cars/",
+          "notes": "Verified price range ₹5,089,000–₹6,789,000"
         }
-      ]
+      ],
+      "verification": {
+        "verification_status": "Price verified via Autocar India; verify full trim sheet with OEM",
+        "last_checked": "2026-12-17",
+        "discovery_source": "Workbook + Autocar India",
+        "notes": "Engine/Motor: Electric Motor Powertrain"
+      }
     }
   ]
 }

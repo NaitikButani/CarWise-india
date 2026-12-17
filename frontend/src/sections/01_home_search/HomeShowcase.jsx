@@ -7,7 +7,7 @@
 
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { CalendarClock, Flame, RefreshCw, Scale } from 'lucide-react';
+import { CalendarClock, CheckCircle2, Clock, ExternalLink, Flame, RefreshCw, Scale } from 'lucide-react';
 import CarGalleryCarousel from '../../shared/CarGalleryCarousel';
 import { formatLakhs } from '../../shared/format';
 import { useCompare } from '../../shared/CompareContext';
@@ -45,6 +45,9 @@ function ShowcaseCard({ car, badgeText, badgeClass }) {
               </h3>
               <p className="text-xs text-zinc-500 dark:text-zinc-400">
                 {car.body_type} • {car.variant}
+              </p>
+              <p className="mt-0.5 text-[11px] font-medium text-zinc-400 dark:text-zinc-500">
+                MY {car.model_year || 2026} • {car.launch_date || 'On Sale'}
               </p>
             </div>
             <p className="shrink-0 text-right text-sm font-extrabold text-red-600 dark:text-red-400">
@@ -90,15 +93,18 @@ function ShowcaseCard({ car, badgeText, badgeClass }) {
 
 export default function HomeShowcase({ showcase, onSyncPhotos, syncing }) {
   const [activeTab, setActiveTab] = useState('new');
+  const [showAllUpcoming, setShowAllUpcoming] = useState(false);
 
   if (!showcase) return null;
 
+  const upcomingLaunches = showcase.upcoming_launches || [];
   const tabs = [
     { id: 'new', label: 'New & Featured', icon: Flame, count: showcase.new_models?.length || 0 },
-    { id: 'upcoming', label: 'Upcoming Cars', icon: CalendarClock, count: showcase.upcoming_cars?.length || 0 },
+    { id: 'upcoming', label: 'Upcoming Cars', icon: CalendarClock, count: upcomingLaunches.length || showcase.upcoming_cars?.length || 0 },
   ];
 
   const activeCars = activeTab === 'upcoming' ? showcase.upcoming_cars : showcase.new_models;
+  const visibleLaunches = showAllUpcoming ? upcomingLaunches : upcomingLaunches.slice(0, 8);
 
   return (
     <section className="space-y-4">
@@ -164,26 +170,112 @@ export default function HomeShowcase({ showcase, onSyncPhotos, syncing }) {
         </div>
 
       {/* Showcase Grid */}
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-        {(activeCars || []).slice(0, 4).map((car) => {
-          const badgeText =
-            activeTab === 'upcoming'
-              ? car.launch_note || 'Upcoming'
-              : car.launch_note || `${car.brand}`;
-          const badgeClass =
-            activeTab === 'upcoming'
-              ? 'bg-amber-500 text-zinc-950'
-              : 'bg-red-600 text-white';
-          return (
-            <ShowcaseCard
-              key={car.id}
-              car={car}
-              badgeText={badgeText}
-              badgeClass={badgeClass}
-            />
-          );
-        })}
-      </div>
+      {activeTab === 'upcoming' && upcomingLaunches.length > 0 ? (
+        <div className="space-y-4">
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {visibleLaunches.map((item) => (
+              <article
+                key={item.launch_id}
+                className="flex flex-col justify-between rounded-2xl border border-zinc-200 bg-white p-4 shadow-sm transition hover:-translate-y-0.5 hover:border-amber-500/60 dark:border-zinc-800 dark:bg-zinc-900"
+              >
+                <div>
+                  <div className="flex flex-wrap items-center justify-between gap-1.5">
+                    <span
+                      className={`inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wide ${
+                        item.confirmed
+                          ? 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-300'
+                          : 'bg-amber-500/20 text-amber-700 dark:text-amber-300'
+                      }`}
+                    >
+                      {item.confirmed ? <CheckCircle2 className="h-3 w-3" /> : <Clock className="h-3 w-3" />}
+                      {item.publication_badge || (item.confirmed ? 'Confirmed Launch Window' : 'Expected / Reported')}
+                    </span>
+                    <span className="rounded-lg bg-zinc-100 px-2 py-0.5 text-[10px] font-bold text-zinc-700 dark:bg-zinc-800 dark:text-zinc-300">
+                      {item.expected_timing}
+                    </span>
+                  </div>
+
+                  <div className="mt-3 flex items-start justify-between gap-2">
+                    <div>
+                      <h3 className="text-base font-bold text-zinc-900 dark:text-white">
+                        {item.brand} {item.model_name}
+                      </h3>
+                      <p className="text-xs text-zinc-500 dark:text-zinc-400">
+                        {item.body_type || item.segment}
+                      </p>
+                    </div>
+                    <p className="shrink-0 text-right text-xs font-extrabold text-red-600 dark:text-red-400">
+                      {item.announced_price_inr ? formatLakhs(item.announced_price_inr) : 'Price TBA'}
+                    </p>
+                  </div>
+
+                  <p className="mt-2 line-clamp-3 text-xs text-zinc-600 dark:text-zinc-400">
+                    {item.evidence}
+                  </p>
+                </div>
+
+                <div className="mt-4 flex items-center gap-2 border-t border-zinc-100 pt-3 dark:border-zinc-800">
+                  {item.linked_car_id && (
+                    <Link
+                      to={`/cars/${item.linked_car_id}`}
+                      className="inline-flex flex-1 items-center justify-center rounded-xl bg-zinc-900 px-3 py-1.5 text-xs font-semibold text-white transition hover:bg-red-600 dark:bg-zinc-100 dark:text-zinc-950 dark:hover:bg-red-500 dark:hover:text-white"
+                    >
+                      View Flowchart
+                    </Link>
+                  )}
+                  {item.source_url && (
+                    <a
+                      href={item.source_url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center justify-center gap-1 rounded-xl border border-zinc-200 px-2.5 py-1.5 text-xs font-semibold text-zinc-700 transition hover:bg-zinc-100 dark:border-zinc-700 dark:text-zinc-300 dark:hover:bg-zinc-800"
+                      title="Open official/reported launch source"
+                    >
+                      Source
+                      <ExternalLink className="h-3 w-3" />
+                    </a>
+                  )}
+                </div>
+              </article>
+            ))}
+          </div>
+
+          {upcomingLaunches.length > 8 && (
+            <div className="flex justify-center">
+              <button
+                type="button"
+                onClick={() => setShowAllUpcoming((v) => !v)}
+                className="rounded-xl border border-zinc-200 bg-white px-4 py-2 text-xs font-bold text-zinc-800 shadow-sm transition hover:border-red-500 hover:text-red-600 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-200"
+              >
+                {showAllUpcoming
+                  ? 'Show Fewer Upcoming Models'
+                  : `Show All ${upcomingLaunches.length} Upcoming Launches`}
+              </button>
+            </div>
+          )}
+        </div>
+      ) : (
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {(activeCars || []).slice(0, 4).map((car) => {
+            const badgeText =
+              activeTab === 'upcoming'
+                ? car.launch_note || 'Upcoming'
+                : car.launch_note || `${car.brand}`;
+            const badgeClass =
+              activeTab === 'upcoming'
+                ? 'bg-amber-500 text-zinc-950'
+                : 'bg-red-600 text-white';
+            return (
+              <ShowcaseCard
+                key={car.id}
+                car={car}
+                badgeText={badgeText}
+                badgeClass={badgeClass}
+              />
+            );
+          })}
+        </div>
+      )}
     </section>
   );
 }

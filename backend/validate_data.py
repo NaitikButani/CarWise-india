@@ -81,9 +81,10 @@ def validate_catalog() -> int:
             if status not in VALID_STATUSES:
                 errors.append(f"{brand_file.name} ({mid}): invalid status '{status}'")
 
+            price_status = m.get("price_status") or "verified"
             pmin = m.get("price_min")
             pmax = m.get("price_max")
-            if pmin is None or pmax is None or pmin <= 0 or pmax <= 0:
+            if price_status != "tba_seed" and (pmin is None or pmax is None or pmin <= 0 or pmax <= 0):
                 errors.append(f"{brand_file.name} ({mid}): missing or non-positive price_min/price_max")
 
             variants = m.get("variants") or []
@@ -105,10 +106,16 @@ def validate_catalog() -> int:
                     model_variant_ids.add(vid)
 
                 price = v.get("ex_showroom_price_inr")
-                if price is None or not isinstance(price, (int, float)) or price <= 0:
-                    errors.append(f"{brand_file.name} ({mid}/{vid}): missing or non-positive ex_showroom_price_inr")
+                if price_status == "tba_seed":
+                    if price is None or not isinstance(price, (int, float)) or price < 0:
+                        errors.append(f"{brand_file.name} ({mid}/{vid}): invalid negative/null price on tba_seed")
+                    elif price > 0:
+                        variant_prices.append(int(price))
                 else:
-                    variant_prices.append(int(price))
+                    if price is None or not isinstance(price, (int, float)) or price <= 0:
+                        errors.append(f"{brand_file.name} ({mid}/{vid}): missing or non-positive ex_showroom_price_inr")
+                    else:
+                        variant_prices.append(int(price))
 
                 for req_key in ("specs", "features"):
                     if not isinstance(v.get(req_key), dict):
