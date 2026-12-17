@@ -1,17 +1,11 @@
 # CarWise India — V2
 
-A fresh rebuild of CarWise India using React + Vite, FastAPI, and MongoDB.
+Fresh rebuild using React + Vite, FastAPI and MongoDB.
 
-## Project structure
+- `frontend/`: React discovery experience
+- `backend/`: FastAPI service and MongoDB catalogue endpoint
+- `docs/`: architecture and development notes
 
-- `frontend/` — React application (Vite)
-- `backend/` — FastAPI service
-- `docs/` — architecture and development notes
+See each application README to run locally. Every source file includes a learning comment section explaining purpose, libraries, algorithms and design decisions.
 
-## Development status
-
-The V2 branch is an isolated rebuild. The production `main` branch is intentionally unchanged. Database collections are not modified by this repository reset; database cleanup will be handled separately after the active Atlas connection and backup state are verified.
-
-## Planned setup
-
-Frontend and backend setup instructions will be added as the implementation lands.
+Work on `rebuild/carwise-v2`; production `main` remains untouched. Secrets stay in environment variables. Preview catalogue prices are illustrative. Verify database backups and target before any destructive operation.
