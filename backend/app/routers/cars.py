@@ -138,6 +138,8 @@ def list_normalized_catalogue(
                 {"$limit": limit},
                 {"$project": {
                     "_id": {"$concat": ["$model_id", "-", "$variant_record.variant_id"]},
+                    "modelId": "$model_id",
+                    "variantId": "$variant_record.variant_id",
                     "brand": "$brand_label",
                     "model": "$name",
                     "variant": "$variant_record.name",
@@ -161,3 +163,64 @@ def list_normalized_catalogue(
         return {"items": facet.get("items", []), "total": total, "limit": limit, "skip": skip}
     except PyMongoError as exc:
         raise HTTPException(status_code=503, detail="Unable to read the V2 car catalogue.") from exc
+
+
+
+@router.get("/catalogue/{model_id}/{variant_id}")
+def get_catalogue_car_details(model_id: str, variant_id: str) -> dict[str, Any]:
+    """
+    Return the related read-only V2 records for one model/variant detail view.
+    Data flow: React detail panel -> this endpoint -> model, brand, variant,
+    specifications, features, colours, prices and media collections.
+    """
+    client = get_client()
+    if client is None:
+        raise HTTPException(status_code=503, detail="MongoDB is not configured.")
+    database = client[get_settings().mongodb_database]
+
+    try:
+        model = database["models"].find_one({"_id": model_id})
+        variant = database["variants"].find_one({"_id": variant_id, "model_id": model_id})
+        if model is None or variant is None:
+            raise HTTPException(status_code=404, detail="Car model or variant was not found.")
+
+        brand = database["brands"].find_one({"_id": str(model.get("brand_id"))}) or {}
+        specifications = database["specifications"].find_one({"variant_id": variant_id}) or {}
+        features = database["features"].find_one({"variant_id": variant_id}) or {}
+        colours = list(database["colours"].find({
+            "model_id": model_id,
+            "available_in_variants": variant_id,
+        }))
+        prices = list(database["prices"].find({"variant_id": variant_id}))
+        media = list(database["media"].find({"model_id": model_id}).sort(
+            [("category", 1), ("_id", 1)]
+        ))
+
+        # Return only JSON-safe public catalogue fields; internal Mongo IDs and
+        # source bookkeeping are intentionally excluded from the detail payload.
+        return {
+            "brand": brand.get("name") or brand.get("brand_name") or "Unknown brand",
+            "model": model.get("name"),
+            "body_type": model.get("body_type"),
+            "variant": {
+                "id": variant_id,
+                "name": variant.get("name"),
+                "fuel_type": variant.get("fuel_type"),
+                "transmission": variant.get("transmission"),
+            },
+            "price": prices[0].get("amount") if prices else model.get("price_min_inr"),
+            "specifications": specifications.get("values", {}),
+            "features": features.get("groups", {}),
+            "colours": [
+                {"name": colour.get("name") or colour.get("colour_name"), "hex": colour.get("hex_code") or colour.get("hex")}
+                for colour in colours
+            ],
+            "media": [
+                {"url": item.get("url"), "category": item.get("category"), "title": item.get("title")}
+                for item in media if item.get("url")
+            ],
+        }
+    except HTTPException:
+        raise
+    except PyMongoError as exc:
+        raise HTTPException(status_code=503, detail="Unable to read car details from the V2 catalogue.") from exc
