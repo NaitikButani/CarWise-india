@@ -8,11 +8,11 @@ from __future__ import annotations
 
 import argparse
 import json
-import os
 import sys
 from pathlib import Path
 from typing import Any
 
+from app.core.config import get_settings
 from app.services.catalogue_importer import COLLECTION_NAMES, load_catalogue_zip
 
 TARGET_DATABASE = "carwise_india_v2"
@@ -101,8 +101,10 @@ def main() -> int:
         return 2
 
     if args.apply:
-        uri = os.getenv("MONGODB_URI", "").strip()
-        database_name = os.getenv("MONGODB_DATABASE", "")
+        # Pydantic Settings loads backend/.env using the same config as FastAPI.
+        settings = get_settings()
+        uri = settings.mongodb_uri.strip()
+        database_name = settings.mongodb_database
         if not uri or not database_name:
             report["status"] = "blocked"
             report["errors"].append("Set MONGODB_URI and MONGODB_DATABASE in backend/.env")
