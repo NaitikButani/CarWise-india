@@ -61,6 +61,25 @@ function CarCard({ car, index, saved, compared, onSave, onCompare, onDetails }) 
   </article>;
 }
 
+function EMICalculator({ price }) {
+  const [downPayment, setDownPayment] = useState(20);
+  const [interest, setInterest] = useState(9);
+  const [tenure, setTenure] = useState(60);
+  const principal = Math.max(0, Number(price || 0) * (1 - downPayment / 100));
+  const monthlyRate = interest / 1200;
+  const emi = principal === 0 ? 0 : monthlyRate === 0 ? principal / tenure :
+    principal * monthlyRate * Math.pow(1 + monthlyRate, tenure) /
+    (Math.pow(1 + monthlyRate, tenure) - 1);
+  return <section className="emi-section">
+    <div className="emi-heading"><div><span className="eyebrow">PLAN YOUR PURCHASE</span><h3>Monthly EMI estimate</h3></div><IndianRupee size={19}/></div>
+    <div className="emi-result"><small>ESTIMATED MONTHLY PAYMENT</small><strong>{money(Math.round(emi))}</strong><span>Loan amount: {money(Math.round(principal))}</span></div>
+    <label className="emi-control"><span>Down payment <b>{downPayment}%</b></span><input type="range" min="10" max="60" step="5" value={downPayment} onChange={event => setDownPayment(Number(event.target.value))}/></label>
+    <label className="emi-control"><span>Interest rate <b>{interest.toFixed(1)}% p.a.</b></span><input type="range" min="6" max="16" step=".5" value={interest} onChange={event => setInterest(Number(event.target.value))}/></label>
+    <label className="emi-control"><span>Loan tenure <b>{tenure / 12} years</b></span><input type="range" min="12" max="84" step="12" value={tenure} onChange={event => setTenure(Number(event.target.value))}/></label>
+    <p className="emi-disclaimer">Illustrative estimate only. Actual EMI depends on lender terms, fees, credit profile and on-road price.</p>
+  </section>;
+}
+
 function DetailPanel({ car, onClose, onSave, saved, onCompare, compared }) {
   const [details, setDetails] = useState(null);
   const [detailsStatus, setDetailsStatus] = useState("loading");
@@ -79,6 +98,7 @@ function DetailPanel({ car, onClose, onSave, saved, onCompare, compared }) {
       <div className="detail-image"><img src={car.image || imageFallback} alt={car.brand + " " + car.model}/><span>{car.bodyType || "CAR"} · {car.fuel || "FUEL TYPE NOT LISTED"}</span></div>
       <p className="eyebrow detail-brand">{car.brand}</p><h2>{car.model}</h2><p className="detail-variant">{car.variant}</p>
       <div className="detail-price"><span>Starting listed price</span><strong>{money(car.price)}</strong><small>Ex-showroom estimate from imported catalogue. Verify with the brand/dealer.</small></div>
+      <EMICalculator price={car.price}/>
       <div className="detail-spec-grid">
         <div><Fuel/><small>Fuel</small><b>{car.fuel || "Not listed"}</b></div>
         <div><Zap/><small>Transmission</small><b>{car.transmission || "Not listed"}</b></div>
