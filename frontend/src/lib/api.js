@@ -33,7 +33,7 @@ function toCardModel(car) {
  * its preview data if the API is unavailable or has no records yet.
  */
 export async function getCars() {
-  const response = await fetch(`${API_BASE_URL}/api/v1/cars?limit=100&sort=name_asc`, {
+  const response = await fetch(`${API_BASE_URL}/api/v1/cars/catalogue?limit=100&sort=name_asc`, {
     headers: { Accept: "application/json" },
   });
 
