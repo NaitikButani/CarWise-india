@@ -1,33 +1,43 @@
-# CarWise India V2 — Initial Catalogue Data Model
+# CarWise India V2 — Normalized catalogue data model
 
 ## Purpose
-This document records the initial MongoDB document shape expected by the read-only API. It is a starting contract, not a destructive migration or a claim that the Atlas database has already been changed.
+This document describes the normalized MongoDB collections imported into the
+separate `carwise_india_v2` database. The original database remains untouched.
+The catalogue API is read-only and does not drop, clear or rewrite collections.
 
-## Libraries and data flow
-The backend uses PyMongo to read documents from the `cars` collection. React requests a catalogue page; FastAPI applies search/filter/sort and returns JSON documents with Mongo `_id` represented as a string.
+## Collections and relationships
 
-## Suggested document shape
+- `brands`: manufacturer identity and market metadata.
+- `models`: model name, body type, brand relationship, price range and primary image.
+- `variants`: variant name, fuel type and transmission, linked to model and brand.
+- `prices`: variant-level ex-showroom amount and currency/type metadata.
+- `specifications`: structured technical specification values per variant.
+- `features`: grouped feature data per variant.
+- `colours`: model colours and the variants in which each colour is available.
+- `media`: model-scoped primary and gallery image records.
+- `sources`: source URLs and related catalogue record IDs.
+- `legacy_* `: preserved source JSON documents for audit and future normalization.
 
-```json
-{
-  "make": "Maruti Suzuki",
-  "model": "Swift",
-  "variant": "ZXi+",
-  "fuel": "Petrol",
-  "transmission": "Manual",
-  "body_type": "Hatchback",
-  "price": 899000,
-  "ex_showroom_price": 899000,
-  "seating_capacity": 5,
-  "is_active": true
-}
-```
+## API data flow
 
-## Algorithms and indexes
-- Search is case-insensitive across `make`, `brand`, `model`, and `variant`.
-- Fuel is matched case-insensitively as an exact value.
-- Sorting currently supports `price_asc`, `price_desc`, and `name_asc`.
-- Recommended future indexes: `{ make: 1, model: 1 }`, `{ fuel: 1 }`, and `{ price: 1 }` after confirming actual query patterns.
+React requests `GET /api/v1/cars/catalogue`. FastAPI joins `models` to
+`brands`, `variants`, `prices` and `media`, then returns one card record
+per available variant. The primary image URL on the model is preferred over
+gallery images to prevent unrelated gallery assets appearing on cards.
 
-## Customization
-Agree on canonical field names before importing the old catalogue. If the existing source data uses different names, normalize it in an import script rather than scattering field-name aliases across frontend components. No Atlas collections are modified by this backend foundation.
+When a visitor opens a car, React requests
+`GET /api/v1/cars/catalogue/{model_id}/{variant_id}`. This read-only endpoint
+returns the related model, variant, price, specifications, features, colours
+and media for the detail view.
+
+## Safety and customization
+
+- The V2 catalogue endpoints perform read operations only.
+- The importer uses deterministic IDs and insert/update upserts; it has no
+  delete/drop path.
+- Add a new card field in the catalogue aggregation projection and map it in
+  `frontend/src/lib/api.js`.
+- Add detail fields in the variant detail endpoint and render them in the
+  detail drawer.
+- Verify the original source data before treating any value as current market
+  pricing or manufacturer-confirmed specifications.
