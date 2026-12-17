@@ -1,0 +1,51 @@
+/*
+ * PURPOSE: Keep HTTP communication between the React UI and FastAPI in one place.
+ * LIBRARIES: Browser Fetch API; no HTTP client package is needed.
+ * ALGORITHM: Request a bounded page -> validate HTTP status -> unwrap items -> map
+ * backend snake_case fields into the camelCase view model consumed by App.jsx.
+ * DATA FLOW: App useEffect -> getCars() -> FastAPI -> normalized card records -> UI.
+ * CUSTOMIZE: Set VITE_API_BASE_URL in frontend/.env.local when the API uses another host.
+ */
+const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL || "http://127.0.0.1:8000").replace(/\/$/, "");
+
+function toCardModel(car) {
+  const brand = car.brand || car.make || car.brand_name || "Unknown brand";
+  const model = car.model || car.model_name || car.name || "Unknown model";
+  const rawPrice = car.price ?? car.price_min_inr ?? car.ex_showroom_price_inr ?? car.amount ?? 0;
+
+  return {
+    id: String(car.id || car._id || car.variant_id || car.model_id || `${brand}-${model}`),
+    brand,
+    model,
+    variant: car.variant || car.variant_name || car.name_of_variant || "Explore available variants",
+    bodyType: car.bodyType || car.body_type || car.category || "",
+    fuel: car.fuel || car.fuel_type || "",
+    mileage: car.mileage || car.range || car.range_km || "—",
+    transmission: car.transmission || "",
+    price: Number(rawPrice) || 0,
+    image: car.image || car.image_url || car.primary_image_url || "",
+    tag: car.tag || car.body_type || car.category || "Explore",
+  };
+}
+
+/**
+ * Fetch the initial catalogue page. Returning an empty array lets App.jsx retain
+ * its preview data if the API is unavailable or has no records yet.
+ */
+export async function getCars() {
+  const response = await fetch(`${API_BASE_URL}/api/v1/cars?limit=100&sort=name_asc`, {
+    headers: { Accept: "application/json" },
+  });
+
+  if (!response.ok) {
+    throw new Error(`Car catalogue request failed (HTTP ${response.status}).`);
+  }
+
+  const payload = await response.json();
+  const records = Array.isArray(payload) ? payload : payload.items;
+  if (!Array.isArray(records)) {
+    throw new Error("The car catalogue API returned an unexpected response.");
+  }
+
+  return records.map(toCardModel);
+}
