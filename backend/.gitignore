@@ -1,0 +1,7 @@
+# Purpose: Keep local Python environments, secrets, caches and test artifacts out of Git.
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.env
+*.py[cod]

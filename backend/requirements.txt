@@ -1,0 +1,9 @@
+# Purpose: Pin the Python libraries required by the CarWise FastAPI backend.
+# Libraries: FastAPI exposes HTTP APIs; Uvicorn runs the ASGI app; PyMongo connects to MongoDB;
+# pydantic-settings loads validated configuration from environment variables; pytest supports tests.
+fastapi==0.115.12
+uvicorn[standard]==0.34.0
+pymongo[srv]==4.11.3
+pydantic-settings==2.8.1
+pytest==8.3.5
+httpx==0.28.1
