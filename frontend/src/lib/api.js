@@ -15,6 +15,8 @@ function toCardModel(car) {
 
   return {
     id: String(car.id || car._id || car.variant_id || car.model_id || `${brand}-${model}`),
+    modelId: car.modelId || car.model_id || "",
+    variantId: car.variantId || car.variant_id || "",
     brand,
     model,
     variant: car.variant || car.variant_name || car.name_of_variant || "Explore available variants",
@@ -48,4 +50,19 @@ export async function getCars() {
   }
 
   return records.map(toCardModel);
+}
+
+
+/**
+ * Load the normalized detail records for a selected catalogue variant.
+ * The endpoint is read-only and returns only public catalogue information.
+ */
+export async function getCarDetails(car) {
+  if (!car?.modelId || !car?.variantId) return null;
+  const response = await fetch(
+    `${API_BASE_URL}/api/v1/cars/catalogue/${encodeURIComponent(car.modelId)}/${encodeURIComponent(car.variantId)}`,
+    { headers: { Accept: "application/json" } }
+  );
+  if (!response.ok) throw new Error(`Car detail request failed (HTTP ${response.status}).`);
+  return response.json();
 }
