@@ -128,6 +128,7 @@ export default function App() {
   const [query, setQuery] = useState("");
   const [fuel, setFuel] = useState("All");
   const [body, setBody] = useState("All");
+  const [brandFilter, setBrandFilter] = useState("All");
   const [sort, setSort] = useState("featured");
   const [maxPrice, setMaxPrice] = useState("Any");
   const [apiStatus, setApiStatus] = useState("loading");
@@ -149,6 +150,7 @@ export default function App() {
   useEffect(() => { localStorage.setItem("carwise:saved", JSON.stringify(savedIds)); }, [savedIds]);
 
   const bodyTypes = useMemo(() => ["All", ...new Set(cars.map(car => car.bodyType).filter(Boolean).sort())], [cars]);
+  const brandNames = useMemo(() => ["All", ...new Set(cars.map(car => car.brand).filter(Boolean).sort())], [cars]);
   const savedCars = useMemo(() => cars.filter(car => savedIds.includes(car.id)), [cars, savedIds]);
   const compareCars = useMemo(() => compareIds.map(id => cars.find(car => car.id === id)).filter(Boolean), [cars, compareIds]);
   const filteredCars = useMemo(() => {
@@ -157,8 +159,9 @@ export default function App() {
       const textMatch = !term || [car.brand, car.model, car.variant, car.bodyType, car.fuel].some(value => String(value || "").toLowerCase().includes(term));
       const fuelMatch = fuel === "All" || String(car.fuel || "").toLowerCase() === fuel.toLowerCase();
       const bodyMatch = body === "All" || String(car.bodyType || "").toLowerCase() === body.toLowerCase();
+      const brandMatch = brandFilter === "All" || car.brand === brandFilter;
       const priceMatch = maxPrice === "Any" || (Number(car.price) > 0 && Number(car.price) <= Number(maxPrice));
-      return textMatch && fuelMatch && bodyMatch && priceMatch;
+      return textMatch && fuelMatch && bodyMatch && brandMatch && priceMatch;
     });
     if (sort === "low-high") result.sort((a, b) => (Number(a.price) || Infinity) - (Number(b.price) || Infinity));
     if (sort === "high-low") result.sort((a, b) => (Number(b.price) || 0) - (Number(a.price) || 0));
@@ -168,7 +171,7 @@ export default function App() {
 
   const pageCount = Math.max(1, Math.ceil(filteredCars.length / pageSize));
   const visibleCars = filteredCars.slice((page - 1) * pageSize, page * pageSize);
-  const resetFilters = () => { setQuery(""); setFuel("All"); setBody("All"); setMaxPrice("Any"); setSort("featured"); setPage(1); };
+  const resetFilters = () => { setQuery(""); setFuel("All"); setBody("All"); setBrandFilter("All"); setMaxPrice("Any"); setSort("featured"); setPage(1); };
   const toggleSaved = car => setSavedIds(ids => ids.includes(car.id) ? ids.filter(id => id !== car.id) : [...ids, car.id]);
   const toggleCompare = car => setCompareIds(ids => ids.includes(car.id) ? ids.filter(id => id !== car.id) : ids.length >= 3 ? ids : [...ids, car.id]);
   const openDetails = car => { setActiveCar(car); setPanel("detail"); };
@@ -199,6 +202,7 @@ export default function App() {
         </div>
       </div>
       {mobileFilters && <div className="advanced-filters">
+        <label>Brand<select value={brandFilter} onChange={event => {setBrandFilter(event.target.value);setPage(1);}}>{brandNames.map(name => <option key={name}>{name}</option>)}</select></label>
         <label>Body style<select value={body} onChange={event => {setBody(event.target.value);setPage(1);}}>{bodyTypes.map(type => <option key={type}>{type}</option>)}</select></label>
         <label>Maximum ex-showroom price<select value={maxPrice} onChange={event => {setMaxPrice(event.target.value);setPage(1);}}><option value="Any">Any budget</option><option value="500000">Up to ₹5 lakh</option><option value="1000000">Up to ₹10 lakh</option><option value="1500000">Up to ₹15 lakh</option><option value="2500000">Up to ₹25 lakh</option><option value="5000000">Up to ₹50 lakh</option></select></label>
         <button className="reset-button" onClick={resetFilters}><RotateCcw size={14}/> Reset all</button>
