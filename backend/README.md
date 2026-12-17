@@ -1,37 +1,57 @@
 # CarWise India V2 — Backend
 
 ## Purpose
-This folder contains the FastAPI service used by the React frontend. It provides health and car-catalogue endpoints and reads catalogue records from MongoDB Atlas.
+
+This folder contains the FastAPI service for the React frontend. It exposes
+health, normalized catalogue and variant-detail endpoints backed by MongoDB
+Atlas. The V2 API reads from the separate `carwise_india_v2` database.
 
 ## Libraries
+
 - FastAPI: API routes and request validation.
 - Uvicorn: local ASGI development server.
-- PyMongo: synchronous MongoDB client.
+- PyMongo: synchronous MongoDB client and aggregation pipeline.
 - pydantic-settings: typed environment configuration.
-- pytest/httpx: API tests.
+- pytest/httpx: backend test tooling.
 
-## Data flow
-React sends HTTP requests to `/api/v1`. FastAPI validates query parameters, the cars router builds a safe MongoDB filter/sort, and the database layer reads the configured `cars` collection. MongoDB `_id` values are serialized as strings. No endpoint writes or deletes data.
+## API endpoints
 
-## Algorithms
-Catalogue search uses a case-insensitive regular-expression match against make, model, and variant. Fuel filtering uses an exact normalized match. Sorting is restricted to an allow-list so user input cannot become an arbitrary database field. Results are limited to a bounded page size.
+- `GET /api/v1/health`: service and database connectivity status.
+- `GET /api/v1/cars/catalogue`: paginated variant cards with search, fuel,
+  sort and limit/skip parameters.
+- `GET /api/v1/cars/catalogue/{model_id}/{variant_id}`: related model,
+  variant, price, specifications, features, colours and media for a detail view.
+- `GET /api/v1/cars`: legacy flat-catalogue endpoint retained for compatibility.
+
+The normalized catalogue joins `models`, `brands`, `variants`, `prices`
+and `media`. The detail endpoint reads `specifications`, `features`,
+`colours` and media for the selected variant. The catalogue endpoints are
+read-only: they do not insert, update, delete or drop documents.
 
 ## Run on Windows (PowerShell)
+
 From the repository root:
 
 ```powershell
 cd backend
 python -m venv .venv
-.venv\Scripts\Activate.ps1
+.venv\\Scripts\\Activate.ps1
 pip install -r requirements.txt
 Copy-Item .env.example .env
 uvicorn app.main:app --reload --port 8000
 ```
 
-Open `http://127.0.0.1:8000/docs` for API documentation. If MongoDB is not configured, health remains available and the cars endpoint returns HTTP 503 with a clear message.
+Open `http://127.0.0.1:8000/docs` for interactive API documentation.
 
 ## MongoDB setup
-Set `MONGODB_URI` and `MONGODB_DATABASE` in your local `.env`. Keep `.env` private and never paste credentials into chat or commit them. The backend expects a collection named `cars`; its initial schema is described in `docs/DATA_MODEL.md`.
+
+Set `MONGODB_URI` and `MONGODB_DATABASE=carwise_india_v2` in your local
+`.env`. Keep `.env` private and never paste credentials into chat or commit
+them. The original database is not used by the V2 catalogue routes.
 
 ## Customize
-Change allowed sort fields in `app/routers/cars.py`, database/collection names in `.env`, and the response model in `app/models/car.py`. Add new routes under `app/routers` and register them in `app/main.py`.
+
+Change the allow-listed sort fields and response projection in
+`app/routers/cars.py`. Add detail fields in the variant-detail endpoint and
+map them in `frontend/src/lib/api.js`. Update the data contract in
+`docs/DATA_MODEL.md` whenever normalized collection relationships change.
