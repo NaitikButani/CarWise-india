@@ -1,7 +1,0 @@
-// PURPOSE: Browser entry point that mounts the React application.
-// APPROACH: createRoot initializes React; StrictMode enables extra development checks for unsafe side effects.
-import React from "react";
-import ReactDOM from "react-dom/client";
-import App from "./App.jsx";
-import "./styles.css";
-ReactDOM.createRoot(document.getElementById("root")).render(<React.StrictMode><App /></React.StrictMode>);

@@ -1,1 +1,0 @@
-"""PURPOSE: Marks the backend app directory as an importable Python package."""

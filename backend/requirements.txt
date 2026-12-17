@@ -1,6 +1,0 @@
-# PURPOSE: Python dependencies for the API.
-# FastAPI validates/routes HTTP; Uvicorn runs ASGI; PyMongo connects to MongoDB; pydantic-settings loads config.
-fastapi==0.115.6
-uvicorn[standard]==0.34.0
-pymongo==4.10.1
-pydantic-settings==2.7.0
