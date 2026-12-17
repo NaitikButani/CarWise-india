@@ -8,16 +8,14 @@
  */
 import { useEffect, useMemo, useState } from "react";
 import {
-  ArrowDownUp, ArrowLeft, ArrowRight, Bookmark, Check, ChevronDown, CircleHelp,
+  ArrowDownUp, ArrowLeft, ArrowRight, Bookmark, ChevronDown,
   Compass, Fuel, Gauge, Heart, Menu, Search, SlidersHorizontal, Sparkles,
-  X, Zap, GitCompareArrows, CarFront, RotateCcw, IndianRupee, ShieldCheck,
-  Settings2, Share2, LayoutGrid, ListFilter
+  X, Zap, GitCompareArrows, CarFront, RotateCcw, IndianRupee, ShieldCheck
 } from "lucide-react";
 import { previewCars } from "./data/cars.js";
 import { getCars, getCarDetails } from "./lib/api.js";
 
 const money = value => value ? new Intl.NumberFormat("en-IN", { style: "currency", currency: "INR", maximumFractionDigits: 0 }).format(Number(value)) : "Price unavailable";
-const compactMoney = value => value ? new Intl.NumberFormat("en-IN", { notation: "compact", maximumFractionDigits: 1 }).format(Number(value)) : "—";
 const imageFallback = "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=80";
 
 function BrandMark() {
