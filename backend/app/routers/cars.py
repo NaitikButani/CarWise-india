@@ -69,7 +69,7 @@ def list_normalized_catalogue(
     search: str | None = Query(default=None, max_length=80),
     fuel: str | None = Query(default=None, max_length=30),
     sort: str = Query(default="name_asc"),
-    limit: int = Query(default=100, ge=1, le=100),
+    limit: int = Query(default=500, ge=1, le=500),
     skip: int = Query(default=0, ge=0),
 ) -> dict[str, Any]:
     """Join normalized V2 collections into one card record per available variant."""
