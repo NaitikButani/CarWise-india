@@ -17,6 +17,7 @@ algorithms, data flow and customization points in their opening comments.
   available colours from the normalized V2 API.
 - Save/favourite cars with browser-local persistence.
 - Side-by-side comparison for up to three catalogue entries.
+- Interactive EMI calculator with adjustable down payment, interest rate and loan tenure.
 - Graceful preview catalogue fallback when the API is unavailable.
 
 ## Install and run
