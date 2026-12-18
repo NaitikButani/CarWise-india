@@ -57,8 +57,8 @@ def load_manifest(path: Path) -> dict[str, Any]:
             raise ValueError("Every verified variant needs an official HTTPS source_url.")
         if not isinstance(item.get("features"), dict) or not isinstance(item.get("specifications"), dict):
             raise ValueError("Verified variants need feature and specification objects.")
-        if not isinstance(item.get("price"), (int, float)) or item["price"] <= 0:
-            raise ValueError("Verified variants need a positive ex-showroom price.")
+        if item.get("price") is not None and (not isinstance(item["price"], (int, float)) or item["price"] <= 0):
+            raise ValueError("A verified ex-showroom price must be a positive number when supplied.")
 
     for item in media:
         if item.get("model_id") not in set(model_ids):
@@ -103,6 +103,7 @@ def build_plan(payload: dict[str, Any], verified_at: str) -> dict[str, list[dict
             "source_url": source_url,
             "specifications_verified_at": verified_at,
             "features_verified_at": verified_at,
+            "price_verified_at": verified_at if item.get("price") is not None else None,
         })
         plan["features"].append({
             "variant_id": variant_id,
@@ -116,14 +117,15 @@ def build_plan(payload: dict[str, Any], verified_at: str) -> dict[str, list[dict
             "source_url": source_url,
             "verified_at": verified_at,
         })
-        plan["prices"].append({
-            "variant_id": variant_id,
-            "amount": item["price"],
-            "price_type": "ex_showroom",
-            "currency": "INR",
-            "source_url": source_url,
-            "verified_at": verified_at,
-        })
+        if item.get("price") is not None:
+            plan["prices"].append({
+                "variant_id": variant_id,
+                "amount": item["price"],
+                "price_type": "ex_showroom",
+                "currency": "INR",
+                "source_url": source_url,
+                "verified_at": verified_at,
+            })
 
     for item in payload.get("media", []):
         plan["media"].append({
