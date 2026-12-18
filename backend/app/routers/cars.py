@@ -221,6 +221,8 @@ def get_catalogue_car_details(model_id: str, variant_id: str) -> dict[str, Any]:
                 "name": variant.get("name"),
                 "fuel_type": variant.get("fuel_type"),
                 "transmission": variant.get("transmission"),
+                "specifications_verified": bool(variant.get("specifications_verified_at")),
+                "features_verified": bool(variant.get("features_verified_at")),
             },
             "price": prices[0].get("amount") if prices else model.get("price_min_inr"),
             "specifications": specifications.get("values", {}),
@@ -231,6 +233,8 @@ def get_catalogue_car_details(model_id: str, variant_id: str) -> dict[str, Any]:
                 "price": all_prices.get(item.get("variant_id")),
                 "specifications": all_specs.get(item.get("variant_id"), {}),
                 "features": all_features.get(item.get("variant_id"), {}),
+                "specifications_verified": bool(item.get("specifications_verified_at")),
+                "features_verified": bool(item.get("features_verified_at")),
             } for item in model_variants],
             "colours": [
                 {"name": colour.get("name") or colour.get("colour_name"), "hex": colour.get("hex_code") or colour.get("hex")}
