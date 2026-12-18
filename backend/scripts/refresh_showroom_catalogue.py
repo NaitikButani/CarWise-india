@@ -158,7 +158,7 @@ def main() -> int:
             "status": "written",
             "write_performed": True,
             "models_marked_unverified": database["models"].count_documents({"showroom_status": "unverified"}),
-            "models_marked_available": model_result.modified_count + model_result.matched_count,
+            "models_marked_available": model_result.matched_count,
             "official_media_upserted": (media_result.upserted_count + media_result.modified_count) if media_result else 0,
         })
         print(json.dumps(summary, indent=2))
