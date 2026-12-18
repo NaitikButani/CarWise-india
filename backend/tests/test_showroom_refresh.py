@@ -70,3 +70,22 @@ def test_flat_legacy_variant_fields_are_mapped_to_provisional_groups():
     assert features["safety"]["airbags"] == 6
     assert features["comfort"]["sunroof"] == "None"
     assert features["comfort"]["ventilated_front_seats"] is False
+
+
+def test_legacy_values_support_wrapped_and_nested_source_records():
+    """Legacy importer wrappers and nested specs/features retain provisional values."""
+    wrapped = {
+        "variant_id": "example-variant",
+        "document": {
+            "specifications": {"engine_cc": 1197, "power_bhp": 88.5},
+            "features": {
+                "safety": {"airbags": 6},
+                "comfort": {"sunroof": True},
+            },
+        },
+    }
+    specs, features = build_legacy_variant_values(wrapped["document"])
+
+    assert specs == {"engine_cc": 1197, "power_bhp": 88.5}
+    assert features["safety"]["airbags"] == 6
+    assert features["comfort"]["sunroof"] is True
