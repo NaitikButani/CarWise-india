@@ -72,10 +72,10 @@ def list_normalized_catalogue(
     limit: int = Query(default=500, ge=1, le=500),
     skip: int = Query(default=0, ge=0),
 ) -> dict[str, Any]:
-    """Join V2 collections into one card record per source-listed on-sale variant.
+    """Join verified official-showroom models to their imported variant records.
 
-    The imported on_sale flag is a legacy source label, not a live dealer-stock guarantee.
-    The official model-by-model verification pass is documented in docs/CURRENT_SHOWROOM_CATALOGUE.md.
+    Model visibility comes from showroom_status, not the legacy on_sale flag. Variant
+    specifications/features may still be awaiting their own manufacturer verification.
     """
     if sort not in SORT_FIELDS:
         raise HTTPException(status_code=400, detail="Unsupported sort option.")
@@ -188,7 +188,7 @@ def get_catalogue_car_details(model_id: str, variant_id: str) -> dict[str, Any]:
     database = client[database_name]
 
     try:
-        model = database["models"].find_one({"_id": model_id})
+        model = database["models"].find_one({"_id": model_id, "showroom_status": "available"})
         variant = database["variants"].find_one({"_id": variant_id, "model_id": model_id})
         if model is None or variant is None:
             raise HTTPException(status_code=404, detail="Car model or variant was not found.")
