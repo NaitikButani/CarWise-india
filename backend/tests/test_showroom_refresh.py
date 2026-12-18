@@ -8,7 +8,7 @@ Customize: Extend these assertions whenever another manufacturer/model gets veri
 """
 from pathlib import Path
 
-from scripts.refresh_showroom_catalogue import build_plan, load_manifest
+from scripts.refresh_showroom_catalogue import build_legacy_variant_values, build_plan, load_manifest
 
 
 def test_official_showroom_manifest_has_expected_coverage():
@@ -51,3 +51,22 @@ def test_mg_windsor_essence_pro_has_adas_but_exclusive_pro_does_not():
     assert variants["Exclusive Pro"]["features"]["safety"]["adas_level_2"] is False
     assert variants["Essence"]["features"]["comfort"]["panoramic_glass_roof"] is True
     assert variants["Exclusive Pro"]["features"]["comfort"]["panoramic_glass_roof"] is False
+
+
+def test_flat_legacy_variant_fields_are_mapped_to_provisional_groups():
+    """The original JSON uses flat fields, so mileage and equipment must be retained."""
+    specs, features = build_legacy_variant_values({
+        "claimed_mileage_kmpl": 24.39,
+        "claimed_mileage_km_per_kg": None,
+        "power_bhp": 68.0,
+        "sunroof": "None",
+        "adas": None,
+        "airbags": 6,
+        "ventilated_front_seats": False,
+    })
+
+    assert specs["claimed_mileage_kmpl"] == 24.39
+    assert specs["power_bhp"] == 68.0
+    assert features["safety"]["airbags"] == 6
+    assert features["comfort"]["sunroof"] == "None"
+    assert features["comfort"]["ventilated_front_seats"] is False
