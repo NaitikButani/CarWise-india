@@ -99,7 +99,7 @@ def list_normalized_catalogue(
         {"$lookup": {"from": "variants", "localField": "model_id", "foreignField": "model_id", "as": "variant_record"}},
         {"$addFields": {"verified_variant_records": {"$filter": {
             "input": "$variant_record", "as": "variant",
-            "cond": {"$eq": ["$variant.variant_verification_status", "verified"]},
+            "cond": {"$eq": ["$$variant.variant_verification_status", "verified"]},
         }}}},
         {"$addFields": {"variant_record": {"$cond": [
             {"$gt": [{"$size": "$verified_variant_records"}, 0]},
