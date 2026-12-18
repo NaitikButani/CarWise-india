@@ -187,7 +187,7 @@ function ComparePanel({ cars, onClose, onRemove }) {
         <tr className="compare-section-row"><th colSpan={cars.length+1}>PERFORMANCE & VALUE</th></tr>
         {metrics.map(row=>{const best=winners(row);return <tr key={row.key}><th>{row.label}</th>{cars.map(c=><td key={c.id} className={best.includes(c.id)?"compare-winner":""}>{row.show(c)}{best.includes(c.id)&&<span className="winner-label">BEST</span>}</td>)}</tr>;})}
         <tr className="compare-section-row"><th colSpan={cars.length+1}>FEATURE-BY-FEATURE</th></tr>
-        {featureKeys.map(key=><tr key={key}><th>{key.replace(/[._]/g," ")}</th>{cars.map(c=>{const value=flattenFeatureRows(features(c))[key];return <td key={c.id} className={value===true?"feature-cell-yes":value===false||value==="None"?"feature-cell-no":""}>{label(value)}</td>;})}</tr>)}
+        {featureKeys.length ? featureKeys.map(key=><tr key={key}><th>{key.replace(/[._]/g," ")}</th>{cars.map(c=>{const value=flattenFeatureRows(features(c))[key];return <td key={c.id} className={value===true?"feature-cell-yes":value===false||value==="None"?"feature-cell-no":""}>{label(value)}</td>;})}</tr>) : <tr><td colSpan={cars.length+1}>No manufacturer-verified feature data is available for these selected variants yet.</td></tr>}
       </tbody></table></div></>}
       <p className="compare-disclaimer">BEST means lowest price or highest efficiency, range, power, torque, battery capacity, seating, boot space or airbag count among the cars with available values. Imported specification and feature values still require manufacturer-level variant verification. “Not listed” is not treated as No.</p>
     </section>
