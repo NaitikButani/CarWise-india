@@ -13,12 +13,11 @@ algorithms, data flow and customization points in their opening comments.
 - Search across brand, model, variant, body style and fuel type.
 - Fuel, body-style and maximum-price filters.
 - Sorting by featured order, price and name, plus pagination.
-- Variant detail drawer connected to technical specifications, features and
-  available colours from the normalized V2 API.
+- Full-screen vehicle profile with variant selector, official-media gallery, technical specifications, variant features and colours.
 - Save/favourite cars with browser-local persistence.
-- Side-by-side comparison for up to three catalogue entries.
+- Full-screen comparison for up to three cars, with best-in-category highlights and feature-by-feature differences.
 - Interactive EMI calculator with adjustable down payment, interest rate and loan tenure.
-- Graceful preview catalogue fallback when the API is unavailable.
+- No legacy/sample fallback: a failed V2 API connection shows an error instead of displaying stale sample cars.
 
 ## Install and run
 
@@ -52,7 +51,4 @@ Vite variables are exposed to the browser.
 
 ## Data accuracy
 
-Live catalogue data comes from the normalized `carwise_india_v2` database.
-Imported prices and specifications may be outdated or incomplete. The website
-labels prices as catalogue values and asks visitors to verify current offers
-with the manufacturer or dealer. Preview data is illustrative only.
+Catalogue reads are locked to the `carwise_india_v2` database. The API excludes records whose imported status is `upcoming`. That legacy `on_sale` flag is not yet proof of current showroom availability, so the official manufacturer lineup must still be checked model by model before calling the roster current. Customer-facing car photos are restricted to media explicitly marked `manufacturer`, `official` or `manufacturer_website`; older Wikimedia/reference photos are not used. Missing official exterior/interior photos display a placeholder rather than a misleading image. Prices and specifications must be checked against current manufacturer pages.
