@@ -146,6 +146,7 @@ def list_normalized_catalogue(
                     "_id": {"$concat": ["$model_id", "-", "$variant_record.variant_id"]},
                     "modelId": "$model_id",
                     "variantId": "$variant_record.variant_id",
+            "variantVerified": {"$eq": ["$variant_record.variant_verification_status", "verified"]},
                     "brand": "$brand_label",
                     "model": "$name",
                     "variant": "$variant_record.name",
@@ -196,7 +197,11 @@ def get_catalogue_car_details(model_id: str, variant_id: str) -> dict[str, Any]:
         brand = database["brands"].find_one({"_id": str(model.get("brand_id"))}) or {}
         specifications = database["specifications"].find_one({"variant_id": variant_id}) or {}
         features = database["features"].find_one({"variant_id": variant_id}) or {}
-        model_variants = list(database["variants"].find({"model_id": model_id}).sort("name", 1))
+        all_model_variants = list(database["variants"].find({"model_id": model_id}).sort("name", 1))
+        verified_model_variants = [item for item in all_model_variants if item.get("variant_verification_status") == "verified"]
+        model_variants = verified_model_variants or all_model_variants
+        if verified_model_variants and variant_id not in {item.get("variant_id") for item in verified_model_variants}:
+            raise HTTPException(status_code=404, detail="This variant has not been verified for the current showroom catalogue.")
         variant_ids = [item.get("variant_id") for item in model_variants]
         all_specs = {item["variant_id"]: item.get("values", {}) for item in database["specifications"].find({"variant_id": {"$in": variant_ids}})}
         all_features = {item["variant_id"]: item.get("groups", {}) for item in database["features"].find({"variant_id": {"$in": variant_ids}})}
