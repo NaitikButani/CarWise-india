@@ -99,3 +99,5 @@
 .car-image-placeholder svg{color:#d6f36a}
 .compare-no-image{height:clamp(110px,18vw,220px);padding:12px}
 .saved-no-image{width:105px;height:72px;font-size:8px}
+
+.saved-row .compare-no-image{width:105px;height:72px;font-size:8px;letter-spacing:.5px}
