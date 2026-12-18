@@ -102,6 +102,7 @@ def list_normalized_catalogue(
             "localField": "model_id",
             "foreignField": "model_id",
             "pipeline": [
+                {"$match": {"source": {"$in": ["manufacturer", "official", "manufacturer_website"]}}},
                 {"$addFields": {"_display_priority": {"$cond": [{"$eq": ["$category", "primary"]}, 0, 1]}}},
                 {"$sort": {"_display_priority": 1, "_id": 1}},
             ],
@@ -113,12 +114,9 @@ def list_normalized_catalogue(
                 {"$ifNull": [{"$arrayElemAt": ["$brand_record.brand_name", 0]}, "Unknown brand"]},
             ]},
             "price_value": {"$ifNull": [{"$arrayElemAt": ["$price_records.amount", 0]}, "$price_min_inr"]},
-            # Prefer the image URL stored directly on this model; use its sorted primary
-            # media record only as a fallback, then the first available gallery image.
-            "image_value": {"$ifNull": [
-                "$image_url",
-                {"$arrayElemAt": ["$media_records.url", 0]},
-            ]},
+            # Customer-facing cards use manufacturer-verified media only. Old catalogue
+            # and Wikimedia images are intentionally not shown as current model photography.
+            "image_value": {"$arrayElemAt": ["$media_records.url", 0]},
         }},
     ]
 
