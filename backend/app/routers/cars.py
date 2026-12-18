@@ -79,9 +79,13 @@ def list_normalized_catalogue(
     client = get_client()
     if client is None:
         raise HTTPException(status_code=503, detail="MongoDB is not configured.")
-    database = client[get_settings().mongodb_database]
+    database_name = get_settings().mongodb_database
+    if database_name != "carwise_india_v2":
+        raise HTTPException(status_code=503, detail="V2 catalogue is locked to carwise_india_v2. Check backend/.env.")
+    database = client[database_name]
 
     pipeline: list[dict[str, Any]] = [
+        {"$match": {"status": "on_sale"}},
         {"$lookup": {
             "from": "brands",
             "let": {"brand_key": {"$toString": "$brand_id"}},
@@ -176,7 +180,10 @@ def get_catalogue_car_details(model_id: str, variant_id: str) -> dict[str, Any]:
     client = get_client()
     if client is None:
         raise HTTPException(status_code=503, detail="MongoDB is not configured.")
-    database = client[get_settings().mongodb_database]
+    database_name = get_settings().mongodb_database
+    if database_name != "carwise_india_v2":
+        raise HTTPException(status_code=503, detail="V2 catalogue is locked to carwise_india_v2. Check backend/.env.")
+    database = client[database_name]
 
     try:
         model = database["models"].find_one({"_id": model_id})
@@ -187,6 +194,11 @@ def get_catalogue_car_details(model_id: str, variant_id: str) -> dict[str, Any]:
         brand = database["brands"].find_one({"_id": str(model.get("brand_id"))}) or {}
         specifications = database["specifications"].find_one({"variant_id": variant_id}) or {}
         features = database["features"].find_one({"variant_id": variant_id}) or {}
+        model_variants = list(database["variants"].find({"model_id": model_id}).sort("name", 1))
+        variant_ids = [item.get("variant_id") for item in model_variants]
+        all_specs = {item["variant_id"]: item.get("values", {}) for item in database["specifications"].find({"variant_id": {"$in": variant_ids}})}
+        all_features = {item["variant_id"]: item.get("groups", {}) for item in database["features"].find({"variant_id": {"$in": variant_ids}})}
+        all_prices = {item["variant_id"]: item.get("amount") for item in database["prices"].find({"variant_id": {"$in": variant_ids}, "price_type": "ex_showroom"})}
         colours = list(database["colours"].find({
             "model_id": model_id,
             "available_in_variants": variant_id,
@@ -211,12 +223,21 @@ def get_catalogue_car_details(model_id: str, variant_id: str) -> dict[str, Any]:
             "price": prices[0].get("amount") if prices else model.get("price_min_inr"),
             "specifications": specifications.get("values", {}),
             "features": features.get("groups", {}),
+            "variants": [{
+                "id": item.get("variant_id"), "name": item.get("name"),
+                "fuel_type": item.get("fuel_type"), "transmission": item.get("transmission"),
+                "price": all_prices.get(item.get("variant_id")),
+                "specifications": all_specs.get(item.get("variant_id"), {}),
+                "features": all_features.get(item.get("variant_id"), {}),
+            } for item in model_variants],
             "colours": [
                 {"name": colour.get("name") or colour.get("colour_name"), "hex": colour.get("hex_code") or colour.get("hex")}
                 for colour in colours
             ],
             "media": [
-                {"url": item.get("url"), "category": item.get("category"), "title": item.get("title")}
+                {"url": item.get("url"), "category": item.get("category"), "title": item.get("title"),
+                 "source": item.get("source"),
+                 "official": item.get("source") in {"manufacturer", "official", "manufacturer_website"}}
                 for item in media if item.get("url")
             ],
         }
