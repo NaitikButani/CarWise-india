@@ -50,7 +50,7 @@ function CarCard({ car, index, saved, compared, onSave, onCompare, onDetails }) 
       <span className="image-index">{String(index + 1).padStart(2, "0")}</span>
     </div>
     <div className="car-card-body">
-      <div className="car-title-line"><div><p className="eyebrow">{car.brand}</p><h3>{car.model}</h3></div><span className="car-price">{money(car.price)}<small>ex-showroom*</small></span></div>
+      <div className="car-title-line"><div><p className="eyebrow">{car.brand}</p><h3>{car.model}</h3></div><span className="car-price">{money(car.price)}<small>{car.priceVerified ? "verified variant price" : "source price · verify"}</small></span></div>
       <p className="variant-name">{car.variant || "Explore available variants"}</p><span className={car.variantVerified ? "variant-data-status verified" : "variant-data-status"}>{car.variantVerified ? "OFFICIAL VARIANT DATA" : "VARIANT CHECK PENDING"}</span>
       <div className="car-specs"><span><Fuel size={14}/>{car.fuel || "—"}</span><span><Gauge size={14}/>{car.mileage || "—"}</span><span><Zap size={14}/>{car.transmission || "—"}</span></div>
       <button className="card-link" type="button" onClick={() => onDetails(car)}>Explore car <ArrowRight size={16}/></button>
@@ -120,7 +120,7 @@ function DetailPanel({ car, onClose, onSave, saved, onCompare, compared }) {
           <p className="eyebrow detail-brand">{car.brand} · {car.bodyType || "CAR"}</p><h1>{car.model}</h1>
           <p className="detail-variant">{selected.name || car.variant} · {selected.fuel_type || car.fuel || "Fuel not listed"} · {selected.transmission || car.transmission || "Transmission not listed"}</p>
           {variants.length > 0 && <label className="variant-picker"><span>SELECT VARIANT</span><select value={selectedVariantId} onChange={event=>setSelectedVariantId(event.target.value)}>{variants.map(item=><option key={item.id} value={item.id}>{item.name} · {item.fuel_type || "Fuel N/A"}</option>)}</select></label>}
-          <div className="detail-price"><span>Listed ex-showroom price</span><strong>{money(price)}</strong><small>Confirm current price and dealer stock with the manufacturer.</small>{details?.showroom_source_url && <a className="official-source-link" href={details.showroom_source_url} target="_blank" rel="noreferrer">View official manufacturer listing ↗</a>}</div>
+          <div className="detail-price"><span>{selected.price_verified || details?.price_verified ? "Verified variant ex-showroom price" : "Source starting price · verify exact trim"}</span><strong>{money(price)}</strong><small>Confirm current price and dealer stock with the manufacturer.</small>{details?.showroom_source_url && <a className="official-source-link" href={details.showroom_source_url} target="_blank" rel="noreferrer">View official manufacturer listing ↗</a>}</div>
           <div className="detail-spec-grid"><div><Fuel/><small>Fuel</small><b>{selected.fuel_type || car.fuel || "Not listed"}</b></div><div><Zap/><small>Transmission</small><b>{selected.transmission || car.transmission || "Not listed"}</b></div><div><Gauge/><small>Mileage / range</small><b>{displayValue(specs.claimed_mileage_kmpl || specs.claimed_range_km || car.mileage)}</b></div><div><CarFront/><small>Body type</small><b>{car.bodyType || "Not listed"}</b></div></div>
           {detailsStatus==="loading" && <p className="detail-loading">Loading specifications…</p>}
           {detailsStatus==="unavailable" && <p className="detail-loading">Detailed specifications are unavailable.</p>}
@@ -159,7 +159,7 @@ function ComparePanel({ cars, onClose, onRemove }) {
   const specs = car => detailsById[car.id]?.specifications || {};
   const features = car => detailsById[car.id]?.features || {};
   const metrics = [
-    {label:"Ex-showroom price",key:"price",best:"min",get:c=>Number(c.price),show:c=>money(c.price)},
+    {label:"Ex-showroom price",key:"price",best:"min",get:c=>c.priceVerified?Number(c.price):NaN,show:c=>c.priceVerified?money(c.price):"Not verified"},
     {label:"Claimed efficiency",key:"mileage",best:"max",get:c=>Number(specs(c).claimed_mileage_kmpl),show:c=>specs(c).claimed_mileage_kmpl ? specs(c).claimed_mileage_kmpl+(String(c.fuel).toLowerCase().includes("cng")?" km/kg":" km/l"):"Not listed"},
     {label:"Claimed range (km)",key:"range",best:"max",get:c=>Number(specs(c).claimed_range_km),show:c=>specs(c).claimed_range_km ? specs(c).claimed_range_km+" km":"Not listed"},
     {label:"Power (bhp equivalent)",key:"power",best:"max",get:c=>Number(specs(c).power_bhp || (specs(c).power_ps ? specs(c).power_ps*0.98632 : NaN)),show:c=>specs(c).power_ps ? specs(c).power_ps+" PS" : specs(c).power_bhp ? specs(c).power_bhp+" bhp":"Not listed"},
