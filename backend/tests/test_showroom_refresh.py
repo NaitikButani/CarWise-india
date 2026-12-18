@@ -12,10 +12,10 @@ from scripts.refresh_showroom_catalogue import build_plan, load_manifest
 
 
 def test_official_showroom_manifest_has_expected_coverage():
-    """The first curated release contains 67 models, 30 variants and 14 images."""
+    """The first curated release contains 78 models, 30 variants and 14 images."""
     payload = load_manifest(Path("data/official_showroom_catalogue.json"))
 
-    assert len(payload["models"]) == 67
+    assert len(payload["models"]) == 78
     assert len(payload["variants"]) == 30
     assert len(payload["media"]) == 14
 
