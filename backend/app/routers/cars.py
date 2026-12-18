@@ -111,6 +111,10 @@ def list_normalized_catalogue(
             "from": "prices", "localField": "variant_record.variant_id", "foreignField": "variant_id",
             "pipeline": [{"$match": {"price_type": "ex_showroom"}}], "as": "price_records",
         }},
+        {"$lookup": {
+            "from": "specifications", "localField": "variant_record.variant_id",
+            "foreignField": "variant_id", "as": "specification_records",
+        }},
         # MongoDB does not promise lookup array order. Put the model's primary image first
         # so the card never accidentally displays an unrelated gallery photo.
         {"$lookup": {
@@ -133,6 +137,7 @@ def list_normalized_catalogue(
             # Customer-facing cards use manufacturer-verified media only. Old catalogue
             # and Wikimedia images are intentionally not shown as current model photography.
             "image_value": {"$arrayElemAt": ["$media_records.url", 0]},
+            "specification_value": {"$ifNull": [{"$arrayElemAt": ["$specification_records.values", 0]}, {}]},
         }},
     ]
 
@@ -168,6 +173,9 @@ def list_normalized_catalogue(
                     "transmission": "$variant_record.transmission",
                     "price": "$price_value",
                     "image": "$image_value",
+                    "mileage": {"$ifNull": ["$specification_value.claimed_mileage_kmpl", "$specification_value.claimed_mileage_km_per_kg"]},
+                    "mileageUnit": {"$cond": [{"$ne": ["$specification_value.claimed_mileage_km_per_kg", null]}, "km/kg", "km/l"]},
+                    "sourceDataStatus": {"$ifNull": [{"$arrayElemAt": ["$specification_records.source_status", 0]}, "legacy_unverified"]},
                     "tag": "$body_type",
                 }},
             ],
