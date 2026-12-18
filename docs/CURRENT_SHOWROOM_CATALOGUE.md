@@ -34,6 +34,11 @@ These are starting points for model-by-model verification, not a substitute for 
 - MG Motor India: https://www.mgmotor.co.in/
 - Renault India: https://www.renault.co.in/all-renault-cars.html
 - Škoda India: https://www.skoda-auto.co.in/models/range
+- Volkswagen India: https://www.volkswagen.co.in/en/models.html
+- Nissan India: https://www.nissan.in/vehicles/new/nissan-magnite.html
+- BYD India: https://www.bydautoindia.com/car-dealer/electric-car-price
+- Volvo Cars India: https://www.volvocars.com/in/cars/family-cars/
+- VinFast India: https://www.vinfastauto.in/en/vf6
 
 ## Current implementation status
 
