@@ -18,6 +18,7 @@ function toCardModel(car) {
     modelId: car.modelId || car.model_id || "",
     variantId: car.variantId || car.variant_id || "",
     variantVerified: car.variantVerified === true,
+    priceVerified: car.priceVerified === true,
     brand,
     model,
     variant: car.variant || car.variant_name || car.name_of_variant || "Explore available variants",
