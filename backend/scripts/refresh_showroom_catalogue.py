@@ -144,6 +144,36 @@ def build_plan(payload: dict[str, Any], verified_at: str) -> dict[str, list[dict
     return plan
 
 
+
+def build_legacy_variant_values(document: dict[str, Any]) -> tuple[dict[str, Any], dict[str, Any]]:
+    """Split imported flat variant fields into provisional technical and feature groups.
+
+    The source ZIP stores specs/features as flat keys, not nested objects. These values
+    are useful to display, but retain legacy_unverified provenance until checked against
+    a current manufacturer brochure or configurator.
+    """
+    specification_keys = (
+        "engine_cc", "battery_kwh", "power_bhp", "torque_nm",
+        "claimed_mileage_kmpl", "claimed_mileage_km_per_kg", "claimed_range_km",
+        "seating_capacity", "boot_space_litres", "ground_clearance_mm", "tyre_size",
+    )
+    specifications = {
+        key: document.get(key) for key in specification_keys
+        if document.get(key) not in (None, "")
+    }
+    feature_groups = {
+        "safety": ("airbags", "ncap_rating", "adas", "camera"),
+        "comfort": ("sunroof", "ventilated_front_seats", "ventilated_rear_seats", "climate_control"),
+        "infotainment": ("speaker_count", "speaker_brand", "touchscreen_inches", "wireless_android_auto_carplay"),
+    }
+    features = {
+        group: {key: document.get(key) for key in keys if document.get(key) not in (None, "")}
+        for group, keys in feature_groups.items()
+    }
+    features = {group: values for group, values in features.items() if values}
+    return specifications, features
+
+
 def main() -> int:
     """Run a dry-run by default; --apply performs guarded updates/upserts."""
     parser = argparse.ArgumentParser(description="Refresh official CarWise V2 showroom records.")
@@ -261,6 +291,39 @@ def main() -> int:
                 for item in plan["media"]
             ], ordered=True)
 
+        # Backfill flat legacy variant fields into visible provisional records. Verified
+        # records from the curated manifest are never overwritten by this legacy pass.
+        provisional_specs = 0
+        provisional_features = 0
+        for legacy in database["legacy_variants"].find({"model_id": {"$in": model_ids}}):
+            variant_id = legacy.get("variant_id") or legacy.get("_id")
+            document = legacy.get("document") or {}
+            if not variant_id or not isinstance(document, dict):
+                continue
+            specs_values, feature_values = build_legacy_variant_values(document)
+            if specs_values:
+                current = database["specifications"].find_one({"_id": variant_id})
+                if not current or not current.get("verified_at"):
+                    database["specifications"].update_one(
+                        {"_id": variant_id},
+                        {"$set": {"variant_id": variant_id, "model_id": legacy.get("model_id"),
+                                  "values": specs_values, "source_status": "legacy_unverified",
+                                  "source_note": "Imported from the original project catalogue; verify against the current manufacturer source."}},
+                        upsert=True,
+                    )
+                    provisional_specs += 1
+            if feature_values:
+                current = database["features"].find_one({"_id": variant_id})
+                if not current or not current.get("verified_at"):
+                    database["features"].update_one(
+                        {"_id": variant_id},
+                        {"$set": {"variant_id": variant_id, "model_id": legacy.get("model_id"),
+                                  "groups": feature_values, "source_status": "legacy_unverified",
+                                  "source_note": "Imported from the original project catalogue; verify against the current manufacturer source."}},
+                        upsert=True,
+                    )
+                    provisional_features += 1
+
         summary.update({
             "status": "written",
             "write_performed": True,
@@ -269,6 +332,8 @@ def main() -> int:
             "variants_marked_verified": (variant_result.matched_count + variant_result.upserted_count) if variant_result else 0,
             "variants_still_provisional": database["variants"].count_documents({"variant_verification_status": "unverified"}),
             "feature_sets_updated": (feature_result.matched_count + feature_result.upserted_count) if feature_result else 0,
+            "legacy_specification_sets_backfilled": provisional_specs,
+            "legacy_feature_sets_backfilled": provisional_features,
             "specification_sets_updated": (specification_result.matched_count + specification_result.upserted_count) if specification_result else 0,
             "prices_updated": (price_result.matched_count + price_result.upserted_count) if price_result else 0,
             "official_media_upserted": (media_result.upserted_count + media_result.modified_count) if media_result else 0,
