@@ -47,6 +47,6 @@ The API is locked to `carwise_india_v2`, excludes source records marked upcoming
 
 ## First curated data wave
 
-The manifest currently contains 78 model IDs from 15 manufacturer groups: Maruti Suzuki, Tata EV, Toyota, Hyundai, Kia, Honda, Mahindra, MG, Škoda, Renault, Volkswagen, Nissan, BYD, Volvo and VinFast. It also contains 14 official exterior/interior images for Toyota Glanza, Hyundai Creta, Kia Seltos and MG Windsor EV. Other verified models intentionally show an official-photo placeholder until their own manufacturer gallery has been checked and added.
+The manifest currently contains 78 model IDs from 15 manufacturer groups: Maruti Suzuki, Tata EV, Toyota, Hyundai, Kia, Honda, Mahindra, MG, Škoda, Renault, Volkswagen, Nissan, BYD, Volvo and VinFast. It also contains 23 official exterior/interior images for Toyota Glanza, Hyundai Creta, Kia Seltos, MG Windsor EV, Hyundai Venue, Kia Sonet, Nissan Magnite and Volvo XC60. Other verified models intentionally show an official-photo placeholder until their own manufacturer gallery has been checked and added.
 
 Model lineup verification is separate from variant verification. The first verified variant wave covers five MG Windsor EV trims and 25 Hyundai Creta trim/powertrain combinations. Other imported variant names, specifications and features are labelled as pending manufacturer checks until a verified timestamp is written to the variant record. This prevents the UI from implying that older ADAS, sunroof or equipment data has been freshly confirmed.
