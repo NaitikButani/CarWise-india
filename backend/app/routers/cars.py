@@ -89,7 +89,7 @@ def list_normalized_catalogue(
     database = client[database_name]
 
     pipeline: list[dict[str, Any]] = [
-        {"$match": {"status": "on_sale"}},
+        {"$match": {"showroom_status": "available"}},
         {"$lookup": {
             "from": "brands",
             "let": {"brand_key": {"$toString": "$brand_id"}},
