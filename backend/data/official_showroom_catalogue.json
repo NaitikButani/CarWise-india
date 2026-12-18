@@ -313,6 +313,56 @@
       "url": "https://static3.toyotabharat.com/images/showroom/glanza/new/interior/03-new.webp",
       "source": "manufacturer_website",
       "source_url": "https://www.toyotabharat.com/showroom/glanza/index.html"
+    },
+    {
+      "id": "hyundai-creta-exterior-side",
+      "model_id": "hyundai-creta",
+      "brand_id": 5,
+      "category": "exterior",
+      "title": "Hyundai Creta official exterior side view",
+      "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Creta/Exterior/pc/Hyundai-creta-suv-exterior-big-1120x600-side-1.jpg",
+      "source": "manufacturer_website",
+      "source_url": "https://www.hyundai.com/in/en/find-a-car/creta/exterior"
+    },
+    {
+      "id": "hyundai-creta-interior-dashboard",
+      "model_id": "hyundai-creta",
+      "brand_id": 5,
+      "category": "interior",
+      "title": "Hyundai Creta official interior dashboard",
+      "url": "https://org2.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Creta/Interior/cretakinginterior.jpg",
+      "source": "manufacturer_website",
+      "source_url": "https://www.hyundai.com/in/en/find-a-car/creta/interior"
+    },
+    {
+      "id": "kia-seltos-exterior-main",
+      "model_id": "kia-seltos",
+      "brand_id": 6,
+      "category": "exterior",
+      "title": "Kia Seltos official exterior image",
+      "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/new-seltos/showroom/section/bncap.png",
+      "source": "manufacturer_website",
+      "source_url": "https://www.kia.com/in/our-vehicles/seltos/showroom.html"
+    },
+    {
+      "id": "kia-seltos-interior-dashboard",
+      "model_id": "kia-seltos",
+      "brand_id": 6,
+      "category": "interior",
+      "title": "Kia Seltos official interior dashboard",
+      "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/new-seltos/showroom/interior/int_mb_2.png",
+      "source": "manufacturer_website",
+      "source_url": "https://www.kia.com/in/our-vehicles/seltos/showroom.html"
+    },
+    {
+      "id": "kia-seltos-interior-seats",
+      "model_id": "kia-seltos",
+      "brand_id": 6,
+      "category": "interior",
+      "title": "Kia Seltos official interior seating",
+      "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/new-seltos/showroom/interior/int_desk_4.png",
+      "source": "manufacturer_website",
+      "source_url": "https://www.kia.com/in/our-vehicles/seltos/showroom.html"
     }
   ]
 }
