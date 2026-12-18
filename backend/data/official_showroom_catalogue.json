@@ -545,6 +545,46 @@
       "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/bltf65e777b296a810c/67b451f9a2c9e76f5f06804d/xc60-fuel-spotlighthero-4x5.jpg?branch=prod_alias&format=auto&iar=0&quality=85&w=3840",
       "source": "manufacturer_website",
       "source_url": "https://www.volvocars.com/in/cars/xc60/"
+    },
+    {
+      "id": "maruti-brezza-exterior-current-2026",
+      "model_id": "maruti-suzuki-brezza",
+      "brand_id": 1,
+      "category": "exterior",
+      "title": "Maruti Suzuki Brezza current official exterior",
+      "url": "https://www.marutisuzuki.com/adobe/dynamicmedia/deliver/dm-aid--98742e7a-dea9-48a0-a5ae-793ea6118f04/BB_0054.jpg?preferwebp=true&quality=50",
+      "source": "manufacturer_website",
+      "source_url": "https://www.marutisuzuki.com/arena/brezza/price"
+    },
+    {
+      "id": "maruti-swift-exterior-current",
+      "model_id": "maruti-suzuki-swift",
+      "brand_id": 1,
+      "category": "exterior",
+      "title": "Maruti Suzuki Swift official 2025 exterior render",
+      "url": "https://www.marutisuzuki.com/adobe/dynamicmedia/deliver/dm-aid--c90aa11c-a1d8-491b-bea5-2aff89dda7a9/_025_03_25_09_12_54_Swift_360_RedBlack_PathTracer_0054.jpg?preferwebp=true&quality=50",
+      "source": "manufacturer_website",
+      "source_url": "https://www.marutisuzuki.com/arena/swift/price"
+    },
+    {
+      "id": "maruti-celerio-exterior-current",
+      "model_id": "maruti-suzuki-celerio",
+      "brand_id": 1,
+      "category": "exterior",
+      "title": "Maruti Suzuki Celerio official 2025 exterior render",
+      "url": "https://www.marutisuzuki.com/adobe/dynamicmedia/deliver/dm-aid--b92203ab-b436-4c0f-927c-03a8b1192eb2/_025_04_15_13_08_19_Celerio_360_Red_PathTracer_0054.jpg?preferwebp=true&quality=50",
+      "source": "manufacturer_website",
+      "source_url": "https://www.marutisuzuki.com/arena/celerio/price"
+    },
+    {
+      "id": "maruti-ertiga-exterior-current",
+      "model_id": "maruti-suzuki-ertiga",
+      "brand_id": 1,
+      "category": "exterior",
+      "title": "Maruti Suzuki Ertiga official 2025 exterior render",
+      "url": "https://www.marutisuzuki.com/adobe/dynamicmedia/deliver/dm-aid--a6f8a0c7-9d65-402f-9b0e-b8964056737c/_025_04_17_17_41_15_Ertiga_360_Red_PathTracer_0054.jpg?preferwebp=true&quality=50",
+      "source": "manufacturer_website",
+      "source_url": "https://www.marutisuzuki.com/arena/ertiga/price"
     }
   ],
   "variants": [
