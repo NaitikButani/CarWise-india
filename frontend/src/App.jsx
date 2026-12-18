@@ -162,7 +162,7 @@ function ComparePanel({ cars, onClose, onRemove }) {
     {label:"Ex-showroom price",key:"price",best:"min",get:c=>Number(c.price),show:c=>money(c.price)},
     {label:"Claimed efficiency",key:"mileage",best:"max",get:c=>Number(specs(c).claimed_mileage_kmpl),show:c=>specs(c).claimed_mileage_kmpl ? specs(c).claimed_mileage_kmpl+(String(c.fuel).toLowerCase().includes("cng")?" km/kg":" km/l"):"Not listed"},
     {label:"Claimed range (km)",key:"range",best:"max",get:c=>Number(specs(c).claimed_range_km),show:c=>specs(c).claimed_range_km ? specs(c).claimed_range_km+" km":"Not listed"},
-    {label:"Power (bhp)",key:"power",best:"max",get:c=>Number(specs(c).power_bhp),show:c=>specs(c).power_bhp ? specs(c).power_bhp+" bhp":"Not listed"},
+    {label:"Power (bhp equivalent)",key:"power",best:"max",get:c=>Number(specs(c).power_bhp || (specs(c).power_ps ? specs(c).power_ps*0.98632 : NaN)),show:c=>specs(c).power_ps ? specs(c).power_ps+" PS" : specs(c).power_bhp ? specs(c).power_bhp+" bhp":"Not listed"},
     {label:"Torque (Nm)",key:"torque",best:"max",get:c=>Number(specs(c).torque_nm),show:c=>specs(c).torque_nm ? specs(c).torque_nm+" Nm":"Not listed"},
     {label:"Battery (kWh)",key:"battery",best:"max",get:c=>Number(specs(c).battery_kwh),show:c=>specs(c).battery_kwh ? specs(c).battery_kwh+" kWh":"Not listed"},
     {label:"Seating capacity",key:"seats",best:"max",get:c=>Number(specs(c).seating_capacity),show:c=>specs(c).seating_capacity ? specs(c).seating_capacity+" seats":"Not listed"},
