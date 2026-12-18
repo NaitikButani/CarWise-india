@@ -72,7 +72,11 @@ def list_normalized_catalogue(
     limit: int = Query(default=500, ge=1, le=500),
     skip: int = Query(default=0, ge=0),
 ) -> dict[str, Any]:
-    """Join normalized V2 collections into one card record per available variant."""
+    """Join V2 collections into one card record per source-listed on-sale variant.
+
+    The imported on_sale flag is a legacy source label, not a live dealer-stock guarantee.
+    The official model-by-model verification pass is documented in docs/CURRENT_SHOWROOM_CATALOGUE.md.
+    """
     if sort not in SORT_FIELDS:
         raise HTTPException(status_code=400, detail="Unsupported sort option.")
 
