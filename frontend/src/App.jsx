@@ -189,7 +189,7 @@ function ComparePanel({ cars, onClose, onRemove }) {
         <tr className="compare-section-row"><th colSpan={cars.length+1}>FEATURE-BY-FEATURE</th></tr>
         {featureKeys.length ? featureKeys.map(key=><tr key={key}><th>{key.replace(/[._]/g," ")}</th>{cars.map(c=>{const value=flattenFeatureRows(features(c))[key];return <td key={c.id} className={value===true?"feature-cell-yes":value===false||value==="None"?"feature-cell-no":""}>{label(value)}</td>;})}</tr>) : <tr><td colSpan={cars.length+1}>No manufacturer-verified feature data is available for these selected variants yet.</td></tr>}
       </tbody></table></div></>}
-      <p className="compare-disclaimer">BEST means lowest price or highest efficiency, range, power, torque, battery capacity, seating, boot space or airbag count among the cars with available values. Imported specification and feature values still require manufacturer-level variant verification. “Not listed” is not treated as No.</p>
+      <p className="compare-disclaimer">BEST means lowest price or highest efficiency, range, power, torque, battery capacity, seating, boot space or airbag count among the cars with available values. Only manufacturer-verified values participate in winner calculations and feature comparisons. “Not listed” is not treated as No.</p>
     </section>
   </div>;
 }
