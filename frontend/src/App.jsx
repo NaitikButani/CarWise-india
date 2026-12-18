@@ -124,8 +124,8 @@ function DetailPanel({ car, onClose, onSave, saved, onCompare, compared }) {
           <div className="detail-spec-grid"><div><Fuel/><small>Fuel</small><b>{selected.fuel_type || car.fuel || "Not listed"}</b></div><div><Zap/><small>Transmission</small><b>{selected.transmission || car.transmission || "Not listed"}</b></div><div><Gauge/><small>Mileage / range</small><b>{displayValue(specs.claimed_mileage_kmpl || specs.claimed_range_km || car.mileage)}</b></div><div><CarFront/><small>Body type</small><b>{car.bodyType || "Not listed"}</b></div></div>
           {detailsStatus==="loading" && <p className="detail-loading">Loading specifications…</p>}
           {detailsStatus==="unavailable" && <p className="detail-loading">Detailed specifications are unavailable.</p>}
-          {Object.keys(specs).length>0 && <section className="detail-data-section"><h2>Technical specifications {selected.specifications_verified ? "· VERIFIED" : "· SOURCE CHECK PENDING"}</h2><div className="detail-data-grid">{Object.entries(specs).filter(([,v])=>v!==null&&v!=="").map(([k,v])=><div key={k}><small>{k.replace(/_/g," ")}</small><b>{displayValue(v)}</b></div>)}</div></section>}
-          {Object.keys(features).length>0 && <section className="detail-data-section"><h2>Variant features {selected.features_verified ? "· VERIFIED" : "· SOURCE CHECK PENDING"}</h2>{Object.entries(features).map(([group,values])=><div className="feature-group" key={group}><h3>{group.replace(/_/g," ")}</h3>{Object.entries(values || {}).map(([key,value])=><div className="feature-line" key={key}><span>{key.replace(/_/g," ")}</span><b className={value===true?"feature-yes":value===false||value==="None"?"feature-no":""}>{displayValue(value)}</b></div>)}</div>)}</section>}
+          {Object.keys(specs).length>0 && <section className="detail-data-section"><h2>Technical specifications {selected.specifications_verified ? "· VERIFIED" : "· IMPORTED — VERIFY"}</h2><div className="detail-data-grid">{Object.entries(specs).filter(([,v])=>v!==null&&v!=="").map(([k,v])=><div key={k}><small>{k.replace(/_/g," ")}</small><b>{displayValue(v)}</b></div>)}</div></section>}
+          {Object.keys(features).length>0 && <section className="detail-data-section"><h2>Variant features {selected.features_verified ? "· VERIFIED" : "· IMPORTED — VERIFY"}</h2>{Object.entries(features).map(([group,values])=><div className="feature-group" key={group}><h3>{group.replace(/_/g," ")}</h3>{Object.entries(values || {}).map(([key,value])=><div className="feature-line" key={key}><span>{key.replace(/_/g," ")}</span><b className={value===true?"feature-yes":value===false||value==="None"?"feature-no":""}>{displayValue(value)}</b></div>)}</div>)}</section>}
           {details?.colours?.length>0 && <section className="detail-data-section"><h2>Available colours</h2><div className="colour-list">{details.colours.map((colour,index)=><span key={index}><i style={{background:colour.hex || "#777"}}/>{colour.name || "Colour option"}</span>)}</div></section>}
           <EMICalculator price={price}/><div className="detail-note"><ShieldCheck size={18}/><p>Features vary by exact variant. “Not listed” means the source did not provide a value; it does not mean the feature is absent.</p></div>
         </div>
@@ -156,8 +156,8 @@ function ComparePanel({ cars, onClose, onRemove }) {
     return ()=>{cancelled=true;};
   },[(cars || []).map(car=>car.id).join("|")]);
   if (!cars) return null;
-  const specs = car => detailsById[car.id]?.variant?.specifications_verified ? (detailsById[car.id]?.specifications || {}) : {};
-  const features = car => detailsById[car.id]?.variant?.features_verified ? (detailsById[car.id]?.features || {}) : {};
+  const specs = car => detailsById[car.id]?.specifications || {};
+  const features = car => detailsById[car.id]?.features || {};
   const metrics = [
     {label:"Ex-showroom price",key:"price",best:"min",get:c=>c.priceVerified?Number(c.price):NaN,show:c=>c.priceVerified?money(c.price):"Not verified"},
     {label:"Claimed efficiency",key:"mileage",best:"max",get:c=>Number(specs(c).claimed_mileage_kmpl),show:c=>specs(c).claimed_mileage_kmpl ? specs(c).claimed_mileage_kmpl+(String(c.fuel).toLowerCase().includes("cng")?" km/kg":" km/l"):"Not listed"},
@@ -179,7 +179,7 @@ function ComparePanel({ cars, onClose, onRemove }) {
   const label=value=>value===true?"Yes":value===false||value==="None"?"No":value===null||value===undefined||value===""?"Not listed":String(value);
   return <div className="overlay compare-overlay" role="presentation" onMouseDown={event=>event.target===event.currentTarget&&onClose()}>
     <section className="compare-panel compare-fullscreen" role="dialog" aria-modal="true" aria-label="Compare cars">
-      <div className="compare-fullscreen-top"><div><span className="eyebrow">SIDE-BY-SIDE ANALYSIS</span><h2>Compare cars</h2><p>Best value is highlighted for measurable categories. Feature availability is shown variant by variant.</p></div><button className="close-button" onClick={onClose} aria-label="Close comparison"><X/></button></div>
+      <div className="compare-fullscreen-top"><div><span className="eyebrow">SIDE-BY-SIDE ANALYSIS</span><h2>Compare cars</h2><p>Imported values are shown with their verification status. Best available values are highlighted; check sources before buying.</p></div><button className="close-button" onClick={onClose} aria-label="Close comparison"><X/></button></div>
       {cars.length<2?<div className="compare-empty"><GitCompareArrows/><h3>Add one more car</h3><p>Select at least two cars to compare them.</p><button className="primary-action" onClick={onClose}>Browse catalogue</button></div>:
       <>{loading&&<p className="detail-loading">Loading full specifications…</p>}<div className="compare-table-wrap"><table className="compare-table compare-full-table"><thead><tr><th>Specification</th>{cars.map(car=><th key={car.id}>{car.image ? <img src={car.image} alt=""/> : <div className="compare-no-image">OFFICIAL PHOTO PENDING</div>}<b>{car.brand} {car.model}</b><small>{car.variant}</small><button onClick={()=>onRemove(car)}><X size={13}/> Remove</button></th>)}</tr></thead><tbody>
         <tr className="compare-section-row"><th colSpan={cars.length+1}>CORE INFORMATION</th></tr>
@@ -189,7 +189,7 @@ function ComparePanel({ cars, onClose, onRemove }) {
         <tr className="compare-section-row"><th colSpan={cars.length+1}>FEATURE-BY-FEATURE</th></tr>
         {featureKeys.length ? featureKeys.map(key=><tr key={key}><th>{key.replace(/[._]/g," ")}</th>{cars.map(c=>{const value=flattenFeatureRows(features(c))[key];return <td key={c.id} className={value===true?"feature-cell-yes":value===false||value==="None"?"feature-cell-no":""}>{label(value)}</td>;})}</tr>) : <tr><td colSpan={cars.length+1}>No manufacturer-verified feature data is available for these selected variants yet.</td></tr>}
       </tbody></table></div></>}
-      <p className="compare-disclaimer">BEST means lowest price or highest efficiency, range, power, torque, battery capacity, seating, boot space or airbag count among the cars with available values. Only manufacturer-verified values participate in winner calculations and feature comparisons. “Not listed” is not treated as No.</p>
+      <p className="compare-disclaimer">BEST means lowest price or highest efficiency, range, power, torque, battery capacity, seating, boot space or airbag count among the cars with available values. Values from the original imported catalogue are provisional until checked against a current manufacturer source. Winner highlights use the displayed numeric values and should be treated as indicative when a value is unverified. “Not listed” is not treated as No.</p>
     </section>
   </div>;
 }
