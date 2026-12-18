@@ -232,7 +232,7 @@
     },
     {
       "id": "mg-windsor-ev",
-      "source_url": "https://www.mgmotor.co.in/"
+      "source_url": "https://www.mgmotor.co.in/vehicles/windsor-ev-electric-car-in-india"
     },
     {
       "id": "mg-zs-ev",
@@ -411,6 +411,189 @@
       "url": "https://www.mgmotor.co.in/content/dam/mgmotor/images/windsor-ev/cuv-img-dsc-046.png",
       "source": "manufacturer_website",
       "source_url": "https://www.mgmotor.co.in/vehicles/windsor-ev-electric-car-in-india"
+    }
+  ],
+  "variants": [
+    {
+      "id": "mg-windsor-excite",
+      "model_id": "mg-windsor-ev",
+      "brand_id": 9,
+      "name": "Excite",
+      "fuel_type": "Electric",
+      "transmission": "Automatic",
+      "price": 1469800,
+      "source_url": "https://www.mgmotor.co.in/vehicles/windsor-ev-electric-car-in-india",
+      "specifications": {
+        "power_ps": 136,
+        "torque_nm": 200,
+        "seating_capacity": 5,
+        "battery_kwh": 38,
+        "claimed_range_km": 331
+      },
+      "features": {
+        "safety": {
+          "airbags": 6,
+          "esp": true,
+          "electronic_parking_brake": true,
+          "adas_level_2": false
+        },
+        "comfort": {
+          "aero_lounge_seats_135_degree": true,
+          "panoramic_glass_roof": false,
+          "ventilated_front_seats": false
+        },
+        "infotainment": {
+          "display_inches": 10.1,
+          "wireless_android_auto": true,
+          "wireless_apple_carplay": true
+        }
+      }
+    },
+    {
+      "id": "mg-windsor-exclusive",
+      "model_id": "mg-windsor-ev",
+      "brand_id": 9,
+      "name": "Exclusive",
+      "fuel_type": "Electric",
+      "transmission": "Automatic",
+      "price": 1599800,
+      "source_url": "https://www.mgmotor.co.in/vehicles/windsor-ev-electric-car-in-india",
+      "specifications": {
+        "power_ps": 136,
+        "torque_nm": 200,
+        "seating_capacity": 5,
+        "battery_kwh": 38,
+        "claimed_range_km": 331
+      },
+      "features": {
+        "safety": {
+          "airbags": 6,
+          "esp": true,
+          "electronic_parking_brake": true,
+          "adas_level_2": false,
+          "camera_360": true
+        },
+        "comfort": {
+          "aero_lounge_seats_135_degree": true,
+          "panoramic_glass_roof": false,
+          "ventilated_front_seats": false,
+          "powered_driver_seat_6_way": true
+        },
+        "infotainment": {
+          "display_inches": 15.6,
+          "connected_features_count": 80
+        }
+      }
+    },
+    {
+      "id": "mg-windsor-essence",
+      "model_id": "mg-windsor-ev",
+      "brand_id": 9,
+      "name": "Essence",
+      "fuel_type": "Electric",
+      "transmission": "Automatic",
+      "price": 1699800,
+      "source_url": "https://www.mgmotor.co.in/vehicles/windsor-ev-electric-car-in-india",
+      "specifications": {
+        "power_ps": 136,
+        "torque_nm": 200,
+        "seating_capacity": 5,
+        "battery_kwh": 38,
+        "claimed_range_km": 331
+      },
+      "features": {
+        "safety": {
+          "airbags": 6,
+          "esp": true,
+          "electronic_parking_brake": true,
+          "adas_level_2": false
+        },
+        "comfort": {
+          "aero_lounge_seats_135_degree": true,
+          "panoramic_glass_roof": true,
+          "ventilated_front_seats": true,
+          "ambient_lighting_256_colors": true,
+          "pm2_5_filter": true
+        },
+        "infotainment": {
+          "infinity_9_speaker_audio": true
+        }
+      }
+    },
+    {
+      "id": "mg-windsor-exclusive-pro",
+      "model_id": "mg-windsor-ev",
+      "brand_id": 9,
+      "name": "Exclusive Pro",
+      "fuel_type": "Electric",
+      "transmission": "Automatic",
+      "price": 1789800,
+      "source_url": "https://www.mgmotor.co.in/vehicles/windsor-ev-electric-car-in-india",
+      "specifications": {
+        "power_ps": 136,
+        "torque_nm": 200,
+        "seating_capacity": 5,
+        "battery_kwh": 52.9,
+        "claimed_range_km": 449
+      },
+      "features": {
+        "safety": {
+          "airbags": 6,
+          "esp": true,
+          "electronic_parking_brake": true,
+          "adas_level_2": false
+        },
+        "comfort": {
+          "aero_lounge_seats_135_degree": true,
+          "panoramic_glass_roof": false,
+          "dual_tone_ivory_interior": true
+        },
+        "infotainment": {
+          "infinity_9_speaker_audio": true
+        },
+        "ev": {
+          "vehicle_to_load": null,
+          "vehicle_to_vehicle": null
+        }
+      }
+    },
+    {
+      "id": "mg-windsor-essence-pro",
+      "model_id": "mg-windsor-ev",
+      "brand_id": 9,
+      "name": "Essence Pro",
+      "fuel_type": "Electric",
+      "transmission": "Automatic",
+      "price": 1899800,
+      "source_url": "https://www.mgmotor.co.in/vehicles/windsor-ev-electric-car-in-india",
+      "specifications": {
+        "power_ps": 136,
+        "torque_nm": 200,
+        "seating_capacity": 5,
+        "battery_kwh": 52.9,
+        "claimed_range_km": 449
+      },
+      "features": {
+        "safety": {
+          "airbags": 6,
+          "esp": true,
+          "electronic_parking_brake": true,
+          "adas_level_2": true
+        },
+        "comfort": {
+          "aero_lounge_seats_135_degree": true,
+          "panoramic_glass_roof": null,
+          "ventilated_front_seats": null,
+          "dual_tone_ivory_interior": true
+        },
+        "infotainment": {
+          "infinity_9_speaker_audio": true
+        },
+        "ev": {
+          "vehicle_to_load": true,
+          "vehicle_to_vehicle": true
+        }
+      }
     }
   ]
 }
