@@ -18,6 +18,50 @@ from app.core.database import get_cars_collection, get_client
 
 router = APIRouter(prefix="/cars", tags=["Cars"])
 
+OFFICIAL_MEDIA_SOURCES = {"manufacturer", "official", "manufacturer_website"}
+LEGACY_SPEC_FIELDS = (
+    "engine_cc", "battery_kwh", "power_bhp", "power_ps", "torque_nm",
+    "claimed_mileage_kmpl", "claimed_mileage_km_per_kg", "claimed_range_km",
+    "seating_capacity", "boot_space_litres", "ground_clearance_mm", "tyre_size",
+)
+LEGACY_FEATURE_FIELDS = {
+    "safety": ("airbags", "ncap_rating", "adas", "adas_level_2", "abs", "esc", "camera"),
+    "comfort": ("sunroof", "panoramic_sunroof", "panoramic_glass_roof",
+                "ventilated_front_seats", "ventilated_rear_seats", "climate_control",
+                "rear_ac_vents", "powered_seats"),
+    "infotainment": ("speaker_count", "speaker_brand", "touchscreen_inches",
+                     "wireless_android_auto_carplay"),
+}
+
+
+def _legacy_variant_values(record: dict[str, Any] | None) -> tuple[dict[str, Any], dict[str, Any]]:
+    """Read legacy values whether stored flat or under document/data/raw."""
+    if not record:
+        return {}, {}
+    merged: dict[str, Any] = {}
+    for candidate in (record, record.get("document"), record.get("data"), record.get("raw")):
+        if isinstance(candidate, dict):
+            merged.update(candidate)
+    for key in ("specifications", "specs", "technical_specifications"):
+        nested = merged.get(key)
+        if isinstance(nested, dict):
+            merged.update(nested)
+    specs = {key: merged[key] for key in LEGACY_SPEC_FIELDS if merged.get(key) not in (None, "")}
+    features: dict[str, dict[str, Any]] = {}
+    nested_features = merged.get("features") or merged.get("feature_groups")
+    if isinstance(nested_features, dict):
+        features = {str(group): dict(values) for group, values in nested_features.items()
+                    if isinstance(values, dict)}
+    for group, keys in LEGACY_FEATURE_FIELDS.items():
+        values = {key: merged[key] for key in keys if merged.get(key) not in (None, "")}
+        if values:
+            features.setdefault(group, {}).update(values)
+    return specs, features
+
+
+def _is_official_media(record: dict[str, Any]) -> bool:
+    return record.get("verified") is True or record.get("source") in OFFICIAL_MEDIA_SOURCES
+
 # The old flat endpoint remains available for compatibility during the transition.
 SORT_FIELDS = {"price_asc": ("price", 1), "price_desc": ("price", -1), "name_asc": ("model", 1)}
 
@@ -122,9 +166,19 @@ def list_normalized_catalogue(
             "localField": "model_id",
             "foreignField": "model_id",
             "pipeline": [
-                {"$match": {"source": {"$in": ["manufacturer", "official", "manufacturer_website"]}}},
-                {"$addFields": {"_display_priority": {"$cond": [{"$eq": ["$category", "primary"]}, 0, 1]}}},
-                {"$sort": {"_display_priority": 1, "_id": 1}},
+                {"$match": {"url": {"$type": "string", "$ne": ""}}},
+                {"$addFields": {
+                    "_official_priority": {"$cond": [
+                        {"$or": [
+                            {"$eq": ["$verified", True]},
+                            {"$in": ["$source", ["manufacturer", "official", "manufacturer_website"]]},
+                        ]}, 0, 1,
+                    ]},
+                    "_category_priority": {"$cond": [
+                        {"$in": ["$category", ["primary", "exterior"]]}, 0, 1,
+                    ]},
+                }},
+                {"$sort": {"_official_priority": 1, "_category_priority": 1, "_id": 1}},
             ],
             "as": "media_records",
         }},
@@ -134,9 +188,10 @@ def list_normalized_catalogue(
                 {"$ifNull": [{"$arrayElemAt": ["$brand_record.brand_name", 0]}, "Unknown brand"]},
             ]},
             "price_value": {"$ifNull": [{"$arrayElemAt": ["$price_records.amount", 0]}, "$price_min_inr"]},
-            # Customer-facing cards use manufacturer-verified media only. Old catalogue
-            # and Wikimedia images are intentionally not shown as current model photography.
+            # Prefer official manufacturer media, then use a labelled reference fallback.
             "image_value": {"$arrayElemAt": ["$media_records.url", 0]},
+            "image_source_value": {"$arrayElemAt": ["$media_records.source", 0]},
+            "image_official_value": {"$eq": [{"$arrayElemAt": ["$media_records._official_priority", 0]}, 0]},
             "specification_value": {"$ifNull": [{"$arrayElemAt": ["$specification_records.values", 0]}, {}]},
         }},
     ]
@@ -173,6 +228,8 @@ def list_normalized_catalogue(
                     "transmission": "$variant_record.transmission",
                     "price": "$price_value",
                     "image": "$image_value",
+                    "imageSource": "$image_source_value",
+                    "imageOfficial": "$image_official_value",
                     "mileage": {"$ifNull": ["$specification_value.claimed_mileage_kmpl", "$specification_value.claimed_mileage_km_per_kg"]},
                     "mileageUnit": {"$cond": [{"$ne": ["$specification_value.claimed_mileage_km_per_kg", None]}, "km/kg", "km/l"]},
                     "sourceDataStatus": {"$ifNull": [{"$arrayElemAt": ["$specification_records.source_status", 0]}, "legacy_unverified"]},
@@ -218,21 +275,37 @@ def get_catalogue_car_details(model_id: str, variant_id: str) -> dict[str, Any]:
         brand = database["brands"].find_one({"_id": str(model.get("brand_id"))}) or {}
         specifications = database["specifications"].find_one({"variant_id": variant_id}) or {}
         features = database["features"].find_one({"variant_id": variant_id}) or {}
+        legacy_variant = database["legacy_variants"].find_one({
+            "$or": [{"variant_id": variant_id}, {"_id": variant_id}]
+        }) or {}
+        legacy_specs, legacy_features = _legacy_variant_values(legacy_variant)
+        specification_values = specifications.get("values") or legacy_specs
+        feature_values = features.get("groups") or legacy_features
         all_model_variants = list(database["variants"].find({"model_id": model_id}).sort("name", 1))
         verified_model_variants = [item for item in all_model_variants if item.get("variant_verification_status") == "verified"]
         model_variants = verified_model_variants or all_model_variants
         if verified_model_variants and variant_id not in {item.get("variant_id") for item in verified_model_variants}:
             raise HTTPException(status_code=404, detail="This variant has not been verified for the current showroom catalogue.")
         variant_ids = [item.get("variant_id") for item in model_variants]
-        all_specs = {item["variant_id"]: item.get("values", {}) for item in database["specifications"].find({"variant_id": {"$in": variant_ids}})}
-        all_features = {item["variant_id"]: item.get("groups", {}) for item in database["features"].find({"variant_id": {"$in": variant_ids}})}
-        all_prices = {item["variant_id"]: item.get("amount") for item in database["prices"].find({"variant_id": {"$in": variant_ids}, "price_type": "ex_showroom"})}
+        spec_records = {item["variant_id"]: item for item in database["specifications"].find({"variant_id": {"$in": variant_ids}})}
+        feature_records = {item["variant_id"]: item for item in database["features"].find({"variant_id": {"$in": variant_ids}})}
+        legacy_records = list(database["legacy_variants"].find({"$or": [
+            {"variant_id": {"$in": variant_ids}}, {"_id": {"$in": variant_ids}}
+        ]}))
+        legacy_by_id = {item.get("variant_id") or str(item.get("_id")): item for item in legacy_records}
+        all_specs: dict[str, dict[str, Any]] = {}
+        all_features: dict[str, dict[str, Any]] = {}
+        for current_id in variant_ids:
+            legacy_spec_values, legacy_feature_values = _legacy_variant_values(legacy_by_id.get(current_id))
+            all_specs[current_id] = (spec_records.get(current_id) or {}).get("values") or legacy_spec_values
+            all_features[current_id] = (feature_records.get(current_id) or {}).get("groups") or legacy_feature_values
+        all_prices = {item["variant_id"]: item for item in database["prices"].find({"variant_id": {"$in": variant_ids}, "price_type": "ex_showroom"})}
         colours = list(database["colours"].find({
             "model_id": model_id,
             "available_in_variants": variant_id,
         }))
         prices = list(database["prices"].find({"variant_id": variant_id, "price_type": "ex_showroom"}))
-        media = list(database["media"].find({"model_id": model_id}).sort(
+        media = list(database["media"].find({"model_id": model_id, "url": {"$type": "string", "$ne": ""}}).sort(
             [("category", 1), ("_id", 1)]
         ))
 
@@ -249,23 +322,23 @@ def get_catalogue_car_details(model_id: str, variant_id: str) -> dict[str, Any]:
                 "name": variant.get("name"),
                 "fuel_type": variant.get("fuel_type"),
                 "transmission": variant.get("transmission"),
-                "specifications_verified": bool(variant.get("specifications_verified_at")),
-                "features_verified": bool(variant.get("features_verified_at")),
-                "price_verified": bool(variant.get("price_verified_at")),
+                "specifications_verified": bool(variant.get("specifications_verified_at") or specifications.get("verified_at")),
+                "features_verified": bool(variant.get("features_verified_at") or features.get("verified_at")),
+                "price_verified": bool(prices and (prices[0].get("verified_at") or prices[0].get("source_url"))),
             },
             "price": prices[0].get("amount") if prices else model.get("price_min_inr"),
-            "price_verified": bool(prices),
-            "specifications": specifications.get("values", {}),
-            "features": features.get("groups", {}),
+            "price_verified": bool(prices and (prices[0].get("verified_at") or prices[0].get("source_url"))),
+            "specifications": specification_values,
+            "features": feature_values,
             "variants": [{
                 "id": item.get("variant_id"), "name": item.get("name"),
                 "fuel_type": item.get("fuel_type"), "transmission": item.get("transmission"),
-                "price": all_prices.get(item.get("variant_id")),
+                "price": (all_prices.get(item.get("variant_id")) or {}).get("amount"),
                 "specifications": all_specs.get(item.get("variant_id"), {}),
                 "features": all_features.get(item.get("variant_id"), {}),
-                "specifications_verified": bool(item.get("specifications_verified_at")),
-                "features_verified": bool(item.get("features_verified_at")),
-                "price_verified": bool(item.get("price_verified_at")),
+                "specifications_verified": bool(item.get("specifications_verified_at") or (spec_records.get(item.get("variant_id")) or {}).get("verified_at")),
+                "features_verified": bool(item.get("features_verified_at") or (feature_records.get(item.get("variant_id")) or {}).get("verified_at")),
+                "price_verified": bool((all_prices.get(item.get("variant_id")) or {}).get("verified_at") or (all_prices.get(item.get("variant_id")) or {}).get("source_url")),
             } for item in model_variants],
             "colours": [
                 {"name": colour.get("name") or colour.get("colour_name"), "hex": colour.get("hex_code") or colour.get("hex")}
@@ -274,7 +347,8 @@ def get_catalogue_car_details(model_id: str, variant_id: str) -> dict[str, Any]:
             "media": [
                 {"url": item.get("url"), "category": item.get("category"), "title": item.get("title"),
                  "source": item.get("source"),
-                 "official": item.get("source") in {"manufacturer", "official", "manufacturer_website"}}
+                 "official": _is_official_media(item),
+                 "label": "Official manufacturer media" if _is_official_media(item) else "Reference image — not verified as official"}
                 for item in media if item.get("url")
             ],
         }
