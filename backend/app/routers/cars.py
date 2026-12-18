@@ -97,6 +97,15 @@ def list_normalized_catalogue(
             "as": "brand_record",
         }},
         {"$lookup": {"from": "variants", "localField": "model_id", "foreignField": "model_id", "as": "variant_record"}},
+        {"$addFields": {"verified_variant_records": {"$filter": {
+            "input": "$variant_record", "as": "variant",
+            "cond": {"$eq": ["$variant.variant_verification_status", "verified"]},
+        }}}},
+        {"$addFields": {"variant_record": {"$cond": [
+            {"$gt": [{"$size": "$verified_variant_records"}, 0]},
+            "$verified_variant_records", "$variant_record",
+        ]}}},
+        {"$unset": "verified_variant_records"},
         {"$unwind": "$variant_record"},
         {"$lookup": {"from": "prices", "localField": "variant_record.variant_id", "foreignField": "variant_id", "as": "price_records"}},
         # MongoDB does not promise lookup array order. Put the model's primary image first
