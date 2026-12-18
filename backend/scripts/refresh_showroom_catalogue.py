@@ -157,20 +157,29 @@ def build_legacy_variant_values(document: dict[str, Any]) -> tuple[dict[str, Any
         "claimed_mileage_kmpl", "claimed_mileage_km_per_kg", "claimed_range_km",
         "seating_capacity", "boot_space_litres", "ground_clearance_mm", "tyre_size",
     )
+    merged = dict(document)
+    for nested_key in ("specifications", "specs", "technical_specifications"):
+        nested = merged.get(nested_key)
+        if isinstance(nested, dict):
+            merged.update(nested)
     specifications = {
-        key: document.get(key) for key in specification_keys
-        if document.get(key) not in (None, "")
+        key: merged.get(key) for key in specification_keys
+        if merged.get(key) not in (None, "")
     }
     feature_groups = {
         "safety": ("airbags", "ncap_rating", "adas", "camera"),
         "comfort": ("sunroof", "ventilated_front_seats", "ventilated_rear_seats", "climate_control"),
         "infotainment": ("speaker_count", "speaker_brand", "touchscreen_inches", "wireless_android_auto_carplay"),
     }
-    features = {
-        group: {key: document.get(key) for key in keys if document.get(key) not in (None, "")}
-        for group, keys in feature_groups.items()
-    }
-    features = {group: values for group, values in features.items() if values}
+    features = {}
+    nested_features = merged.get("features") or merged.get("feature_groups")
+    if isinstance(nested_features, dict):
+        features.update({str(group): dict(values) for group, values in nested_features.items()
+                         if isinstance(values, dict)})
+    for group, keys in feature_groups.items():
+        values = {key: merged.get(key) for key in keys if merged.get(key) not in (None, "")}
+        if values:
+            features.setdefault(group, {}).update(values)
     return specifications, features
 
 
@@ -297,7 +306,7 @@ def main() -> int:
         provisional_features = 0
         for legacy in database["legacy_variants"].find({"model_id": {"$in": model_ids}}):
             variant_id = legacy.get("variant_id") or legacy.get("_id")
-            document = legacy.get("document") or {}
+            document = legacy.get("document") or legacy.get("data") or legacy.get("raw") or legacy
             if not variant_id or not isinstance(document, dict):
                 continue
             specs_values, feature_values = build_legacy_variant_values(document)
