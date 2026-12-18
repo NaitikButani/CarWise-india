@@ -107,3 +107,8 @@
 
 .variant-data-status{display:inline-block;margin-top:5px;color:#a7b09f;font:8px var(--mono);letter-spacing:.8px}
 .variant-data-status.verified{color:var(--lime)}
+
+/* Catalogue media provenance labels */
+.car-image-source{position:absolute;left:15px;bottom:14px;padding:6px 8px;font:8px var(--mono);letter-spacing:.8px;background:#101311d9;color:#f1f2ed;border:1px solid var(--line);z-index:2}
+.car-image-source.official{border-color:#d6f36a80;color:var(--lime)}
+.car-image-source.reference{border-color:#e6b86b80;color:#f0c982}
