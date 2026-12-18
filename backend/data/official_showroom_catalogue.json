@@ -455,6 +455,96 @@
       "url": "https://www.mgmotor.co.in/content/dam/mgmotor/images/windsor-ev/cuv-img-dsc-046.png",
       "source": "manufacturer_website",
       "source_url": "https://www.mgmotor.co.in/vehicles/windsor-ev-electric-car-in-india"
+    },
+    {
+      "id": "hyundai-venue-exterior-front",
+      "model_id": "hyundai-venue",
+      "brand_id": 5,
+      "category": "exterior",
+      "title": "Hyundai Venue official front exterior",
+      "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Venue/Exterior/pc/venueextfront1.jpg",
+      "source": "manufacturer_website",
+      "source_url": "https://www.hyundai.com/in/en/find-a-car/venue/exterior"
+    },
+    {
+      "id": "hyundai-venue-exterior-side",
+      "model_id": "hyundai-venue",
+      "brand_id": 5,
+      "category": "exterior",
+      "title": "Hyundai Venue official side exterior",
+      "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Venue/Exterior/pc/venueextside1.jpg",
+      "source": "manufacturer_website",
+      "source_url": "https://www.hyundai.com/in/en/find-a-car/venue/exterior"
+    },
+    {
+      "id": "hyundai-venue-interior-seats",
+      "model_id": "hyundai-venue",
+      "brand_id": 5,
+      "category": "interior",
+      "title": "Hyundai Venue official cabin and seats",
+      "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Venue/Interior/pc/venueintimg1.jpg",
+      "source": "manufacturer_website",
+      "source_url": "https://www.hyundai.com/in/en/find-a-car/venue/interior"
+    },
+    {
+      "id": "kia-sonet-exterior-banner",
+      "model_id": "kia-sonet",
+      "brand_id": 6,
+      "category": "exterior",
+      "title": "Kia Sonet official exterior photo",
+      "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/sonet-pe/image/1920_10802.jpg",
+      "source": "manufacturer_website",
+      "source_url": "https://www.kia.com/in/our-vehicles/sonet/showroom.html"
+    },
+    {
+      "id": "kia-sonet-interior-dashboard",
+      "model_id": "kia-sonet",
+      "brand_id": 6,
+      "category": "interior",
+      "title": "Kia Sonet official dashboard photo",
+      "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/sonet/slider/interior/2023/1-d.jpg",
+      "source": "manufacturer_website",
+      "source_url": "https://www.kia.com/in/our-vehicles/sonet/showroom.html"
+    },
+    {
+      "id": "nissan-magnite-exterior",
+      "model_id": "nissan-magnite",
+      "brand_id": 13,
+      "category": "exterior",
+      "title": "Nissan Magnite official exterior photo",
+      "url": "https://www-asia.nissan-cdn.net/content/dam/Nissan/in/vehicles/new/magnite/overview/section/1-Nissan-MC-VLP-Desktop-2880-x-2048-21-Nov.jpg",
+      "source": "manufacturer_website",
+      "source_url": "https://www.nissan.in/vehicles/new/nissan-magnite.html"
+    },
+    {
+      "id": "nissan-magnite-interior-seats",
+      "model_id": "nissan-magnite",
+      "brand_id": 13,
+      "category": "interior",
+      "title": "Nissan Magnite official cabin seats",
+      "url": "https://www-asia.nissan-cdn.net/content/dam/Nissan/in/vehicles/new/magnite/overview/section/34-Nissan-MC-INTERIOR-Desktop_764-x-1144_pix.jpg",
+      "source": "manufacturer_website",
+      "source_url": "https://www.nissan.in/vehicles/new/nissan-magnite.html"
+    },
+    {
+      "id": "volvo-xc60-exterior",
+      "model_id": "volvo-xc60",
+      "brand_id": 21,
+      "category": "exterior",
+      "title": "Volvo XC60 official exterior studio photo",
+      "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/blte40f98f18a2a3fea/68d3bb0f87f3da301fa76313/xc60-exterior-studio-gallery-4x5-india.jpg?branch=prod_alias&format=auto&iar=0&quality=85&w=3840",
+      "source": "manufacturer_website",
+      "source_url": "https://www.volvocars.com/in/cars/xc60/"
+    },
+    {
+      "id": "volvo-xc60-interior",
+      "model_id": "volvo-xc60",
+      "brand_id": 21,
+      "category": "interior",
+      "title": "Volvo XC60 official cockpit photo",
+      "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/bltf65e777b296a810c/67b451f9a2c9e76f5f06804d/xc60-fuel-spotlighthero-4x5.jpg?branch=prod_alias&format=auto&iar=0&quality=85&w=3840",
+      "source": "manufacturer_website",
+      "source_url": "https://www.volvocars.com/in/cars/xc60/"
     }
   ],
   "variants": [
