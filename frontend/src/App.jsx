@@ -156,8 +156,8 @@ function ComparePanel({ cars, onClose, onRemove }) {
     return ()=>{cancelled=true;};
   },[(cars || []).map(car=>car.id).join("|")]);
   if (!cars) return null;
-  const specs = car => detailsById[car.id]?.specifications || {};
-  const features = car => detailsById[car.id]?.features || {};
+  const specs = car => detailsById[car.id]?.variant?.specifications_verified ? (detailsById[car.id]?.specifications || {}) : {};
+  const features = car => detailsById[car.id]?.variant?.features_verified ? (detailsById[car.id]?.features || {}) : {};
   const metrics = [
     {label:"Ex-showroom price",key:"price",best:"min",get:c=>c.priceVerified?Number(c.price):NaN,show:c=>c.priceVerified?money(c.price):"Not verified"},
     {label:"Claimed efficiency",key:"mileage",best:"max",get:c=>Number(specs(c).claimed_mileage_kmpl),show:c=>specs(c).claimed_mileage_kmpl ? specs(c).claimed_mileage_kmpl+(String(c.fuel).toLowerCase().includes("cng")?" km/kg":" km/l"):"Not listed"},
