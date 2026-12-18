@@ -51,3 +51,5 @@ The `models` collection also uses:
 - `showroom_verified_at`: timestamp for the latest model-lineup verification.
 
 The `media` collection can store `source_url` and `verified_at`; only records with source `manufacturer`, `official`, or `manufacturer_website` are eligible for customer-facing car photography.
+
+- Variant-level `specifications_verified_at` and `features_verified_at` timestamps identify data manually checked against the exact manufacturer's current variant page or brochure. Until present, the detail UI labels the data as source-check pending.
