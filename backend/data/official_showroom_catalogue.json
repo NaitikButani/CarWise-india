@@ -140,7 +140,7 @@
     },
     {
       "id": "hyundai-creta",
-      "source_url": "https://www.hyundai.com/in/en/find-a-car"
+      "source_url": "https://www.hyundai.com/in/en/find-a-car/creta/features"
     },
     {
       "id": "hyundai-creta-electric",
@@ -592,6 +592,1032 @@
         "ev": {
           "vehicle_to_load": true,
           "vehicle_to_vehicle": true
+        }
+      }
+    },
+    {
+      "id": "hyundai-creta-e-petrol-manual",
+      "model_id": "hyundai-creta",
+      "brand_id": 5,
+      "name": "E · 1.5L MPI Petrol · Manual",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "price": null,
+      "source_url": "https://www.hyundai.com/in/en/find-a-car/creta/features",
+      "specifications": {
+        "engine": "1.5L MPI Petrol",
+        "engine_displacement_cc": 1497,
+        "seating_capacity": 5
+      },
+      "features": {
+        "safety": {
+          "airbags": 6,
+          "adas_level_2": false,
+          "rear_camera": false,
+          "surround_view_camera": false,
+          "front_parking_sensors": false
+        },
+        "comfort": {
+          "panoramic_sunroof": false,
+          "ventilated_front_seats": false,
+          "dual_zone_auto_climate": false,
+          "automatic_headlamps": false,
+          "cruise_control": false,
+          "smart_cruise_control_stop_go": false,
+          "paddle_shifters": false,
+          "drive_mode_select": false
+        },
+        "infotainment": {
+          "touchscreen_inches": null,
+          "bose_8_speaker_audio": false,
+          "bluelink_connected_car": false,
+          "ota_updates": false,
+          "digital_cluster": false
+        }
+      }
+    },
+    {
+      "id": "hyundai-creta-e-diesel-manual",
+      "model_id": "hyundai-creta",
+      "brand_id": 5,
+      "name": "E · 1.5L U2 CRDi Diesel · Manual",
+      "fuel_type": "Diesel",
+      "transmission": "Manual",
+      "price": null,
+      "source_url": "https://www.hyundai.com/in/en/find-a-car/creta/features",
+      "specifications": {
+        "engine": "1.5L U2 CRDi Diesel",
+        "engine_displacement_cc": 1497,
+        "seating_capacity": 5
+      },
+      "features": {
+        "safety": {
+          "airbags": 6,
+          "adas_level_2": false,
+          "rear_camera": false,
+          "surround_view_camera": false,
+          "front_parking_sensors": false
+        },
+        "comfort": {
+          "panoramic_sunroof": false,
+          "ventilated_front_seats": false,
+          "dual_zone_auto_climate": false,
+          "automatic_headlamps": false,
+          "cruise_control": false,
+          "smart_cruise_control_stop_go": false,
+          "paddle_shifters": false,
+          "drive_mode_select": false
+        },
+        "infotainment": {
+          "touchscreen_inches": null,
+          "bose_8_speaker_audio": false,
+          "bluelink_connected_car": false,
+          "ota_updates": false,
+          "digital_cluster": false
+        }
+      }
+    },
+    {
+      "id": "hyundai-creta-ex-petrol-manual",
+      "model_id": "hyundai-creta",
+      "brand_id": 5,
+      "name": "EX · 1.5L MPI Petrol · Manual",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "price": null,
+      "source_url": "https://www.hyundai.com/in/en/find-a-car/creta/features",
+      "specifications": {
+        "engine": "1.5L MPI Petrol",
+        "engine_displacement_cc": 1497,
+        "seating_capacity": 5
+      },
+      "features": {
+        "safety": {
+          "airbags": 6,
+          "adas_level_2": false,
+          "rear_camera": false,
+          "surround_view_camera": false,
+          "front_parking_sensors": false
+        },
+        "comfort": {
+          "panoramic_sunroof": false,
+          "ventilated_front_seats": false,
+          "dual_zone_auto_climate": false,
+          "automatic_headlamps": false,
+          "cruise_control": false,
+          "smart_cruise_control_stop_go": false,
+          "paddle_shifters": false,
+          "drive_mode_select": false
+        },
+        "infotainment": {
+          "touchscreen_inches": null,
+          "bose_8_speaker_audio": false,
+          "bluelink_connected_car": false,
+          "ota_updates": false,
+          "digital_cluster": false
+        }
+      }
+    },
+    {
+      "id": "hyundai-creta-ex-diesel-manual",
+      "model_id": "hyundai-creta",
+      "brand_id": 5,
+      "name": "EX · 1.5L U2 CRDi Diesel · Manual",
+      "fuel_type": "Diesel",
+      "transmission": "Manual",
+      "price": null,
+      "source_url": "https://www.hyundai.com/in/en/find-a-car/creta/features",
+      "specifications": {
+        "engine": "1.5L U2 CRDi Diesel",
+        "engine_displacement_cc": 1497,
+        "seating_capacity": 5
+      },
+      "features": {
+        "safety": {
+          "airbags": 6,
+          "adas_level_2": false,
+          "rear_camera": false,
+          "surround_view_camera": false,
+          "front_parking_sensors": false
+        },
+        "comfort": {
+          "panoramic_sunroof": false,
+          "ventilated_front_seats": false,
+          "dual_zone_auto_climate": false,
+          "automatic_headlamps": false,
+          "cruise_control": false,
+          "smart_cruise_control_stop_go": false,
+          "paddle_shifters": false,
+          "drive_mode_select": false
+        },
+        "infotainment": {
+          "touchscreen_inches": null,
+          "bose_8_speaker_audio": false,
+          "bluelink_connected_car": false,
+          "ota_updates": false,
+          "digital_cluster": false
+        }
+      }
+    },
+    {
+      "id": "hyundai-creta-exo-petrol-manual",
+      "model_id": "hyundai-creta",
+      "brand_id": 5,
+      "name": "EX(O) · 1.5L MPI Petrol · Manual",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "price": null,
+      "source_url": "https://www.hyundai.com/in/en/find-a-car/creta/features",
+      "specifications": {
+        "engine": "1.5L MPI Petrol",
+        "engine_displacement_cc": 1497,
+        "seating_capacity": 5
+      },
+      "features": {
+        "safety": {
+          "airbags": 6,
+          "adas_level_2": false,
+          "rear_camera": "Summer Edition option",
+          "surround_view_camera": false,
+          "front_parking_sensors": false
+        },
+        "comfort": {
+          "panoramic_sunroof": true,
+          "ventilated_front_seats": false,
+          "dual_zone_auto_climate": false,
+          "automatic_headlamps": false,
+          "cruise_control": false,
+          "smart_cruise_control_stop_go": false,
+          "paddle_shifters": false,
+          "drive_mode_select": false
+        },
+        "infotainment": {
+          "touchscreen_inches": 8,
+          "bose_8_speaker_audio": false,
+          "bluelink_connected_car": false,
+          "ota_updates": false,
+          "digital_cluster": false
+        }
+      }
+    },
+    {
+      "id": "hyundai-creta-exo-petrol-ivt",
+      "model_id": "hyundai-creta",
+      "brand_id": 5,
+      "name": "EX(O) · 1.5L MPI Petrol · IVT",
+      "fuel_type": "Petrol",
+      "transmission": "IVT",
+      "price": null,
+      "source_url": "https://www.hyundai.com/in/en/find-a-car/creta/features",
+      "specifications": {
+        "engine": "1.5L MPI Petrol",
+        "engine_displacement_cc": 1497,
+        "seating_capacity": 5
+      },
+      "features": {
+        "safety": {
+          "airbags": 6,
+          "adas_level_2": false,
+          "rear_camera": "Summer Edition option",
+          "surround_view_camera": false,
+          "front_parking_sensors": false
+        },
+        "comfort": {
+          "panoramic_sunroof": true,
+          "ventilated_front_seats": false,
+          "dual_zone_auto_climate": false,
+          "automatic_headlamps": false,
+          "cruise_control": false,
+          "smart_cruise_control_stop_go": false,
+          "paddle_shifters": false,
+          "drive_mode_select": false
+        },
+        "infotainment": {
+          "touchscreen_inches": 8,
+          "bose_8_speaker_audio": false,
+          "bluelink_connected_car": false,
+          "ota_updates": false,
+          "digital_cluster": false
+        }
+      }
+    },
+    {
+      "id": "hyundai-creta-exo-diesel-manual",
+      "model_id": "hyundai-creta",
+      "brand_id": 5,
+      "name": "EX(O) · 1.5L U2 CRDi Diesel · Manual",
+      "fuel_type": "Diesel",
+      "transmission": "Manual",
+      "price": null,
+      "source_url": "https://www.hyundai.com/in/en/find-a-car/creta/features",
+      "specifications": {
+        "engine": "1.5L U2 CRDi Diesel",
+        "engine_displacement_cc": 1497,
+        "seating_capacity": 5
+      },
+      "features": {
+        "safety": {
+          "airbags": 6,
+          "adas_level_2": false,
+          "rear_camera": "Summer Edition option",
+          "surround_view_camera": false,
+          "front_parking_sensors": false
+        },
+        "comfort": {
+          "panoramic_sunroof": true,
+          "ventilated_front_seats": false,
+          "dual_zone_auto_climate": false,
+          "automatic_headlamps": false,
+          "cruise_control": false,
+          "smart_cruise_control_stop_go": false,
+          "paddle_shifters": false,
+          "drive_mode_select": false
+        },
+        "infotainment": {
+          "touchscreen_inches": 8,
+          "bose_8_speaker_audio": false,
+          "bluelink_connected_car": false,
+          "ota_updates": false,
+          "digital_cluster": false
+        }
+      }
+    },
+    {
+      "id": "hyundai-creta-exo-diesel-automatic",
+      "model_id": "hyundai-creta",
+      "brand_id": 5,
+      "name": "EX(O) · 1.5L U2 CRDi Diesel · Automatic",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "price": null,
+      "source_url": "https://www.hyundai.com/in/en/find-a-car/creta/features",
+      "specifications": {
+        "engine": "1.5L U2 CRDi Diesel",
+        "engine_displacement_cc": 1497,
+        "seating_capacity": 5
+      },
+      "features": {
+        "safety": {
+          "airbags": 6,
+          "adas_level_2": false,
+          "rear_camera": "Summer Edition option",
+          "surround_view_camera": false,
+          "front_parking_sensors": false
+        },
+        "comfort": {
+          "panoramic_sunroof": true,
+          "ventilated_front_seats": false,
+          "dual_zone_auto_climate": false,
+          "automatic_headlamps": false,
+          "cruise_control": false,
+          "smart_cruise_control_stop_go": false,
+          "paddle_shifters": false,
+          "drive_mode_select": false
+        },
+        "infotainment": {
+          "touchscreen_inches": 8,
+          "bose_8_speaker_audio": false,
+          "bluelink_connected_car": false,
+          "ota_updates": false,
+          "digital_cluster": false
+        }
+      }
+    },
+    {
+      "id": "hyundai-creta-so-petrol-manual",
+      "model_id": "hyundai-creta",
+      "brand_id": 5,
+      "name": "S(O) · 1.5L MPI Petrol · Manual",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "price": null,
+      "source_url": "https://www.hyundai.com/in/en/find-a-car/creta/features",
+      "specifications": {
+        "engine": "1.5L MPI Petrol",
+        "engine_displacement_cc": 1497,
+        "seating_capacity": 5
+      },
+      "features": {
+        "safety": {
+          "airbags": 6,
+          "adas_level_2": false,
+          "rear_camera": true,
+          "surround_view_camera": false,
+          "front_parking_sensors": false
+        },
+        "comfort": {
+          "panoramic_sunroof": true,
+          "ventilated_front_seats": false,
+          "dual_zone_auto_climate": true,
+          "automatic_headlamps": true,
+          "cruise_control": true,
+          "smart_cruise_control_stop_go": false,
+          "paddle_shifters": false,
+          "drive_mode_select": false
+        },
+        "infotainment": {
+          "touchscreen_inches": 8,
+          "bose_8_speaker_audio": false,
+          "bluelink_connected_car": false,
+          "ota_updates": false,
+          "digital_cluster": false
+        }
+      }
+    },
+    {
+      "id": "hyundai-creta-so-petrol-ivt",
+      "model_id": "hyundai-creta",
+      "brand_id": 5,
+      "name": "S(O) · 1.5L MPI Petrol · IVT",
+      "fuel_type": "Petrol",
+      "transmission": "IVT",
+      "price": null,
+      "source_url": "https://www.hyundai.com/in/en/find-a-car/creta/features",
+      "specifications": {
+        "engine": "1.5L MPI Petrol",
+        "engine_displacement_cc": 1497,
+        "seating_capacity": 5
+      },
+      "features": {
+        "safety": {
+          "airbags": 6,
+          "adas_level_2": false,
+          "rear_camera": true,
+          "surround_view_camera": false,
+          "front_parking_sensors": false
+        },
+        "comfort": {
+          "panoramic_sunroof": true,
+          "ventilated_front_seats": false,
+          "dual_zone_auto_climate": true,
+          "automatic_headlamps": true,
+          "cruise_control": true,
+          "smart_cruise_control_stop_go": false,
+          "paddle_shifters": true,
+          "drive_mode_select": true
+        },
+        "infotainment": {
+          "touchscreen_inches": 8,
+          "bose_8_speaker_audio": false,
+          "bluelink_connected_car": false,
+          "ota_updates": false,
+          "digital_cluster": false
+        }
+      }
+    },
+    {
+      "id": "hyundai-creta-so-diesel-manual",
+      "model_id": "hyundai-creta",
+      "brand_id": 5,
+      "name": "S(O) · 1.5L U2 CRDi Diesel · Manual",
+      "fuel_type": "Diesel",
+      "transmission": "Manual",
+      "price": null,
+      "source_url": "https://www.hyundai.com/in/en/find-a-car/creta/features",
+      "specifications": {
+        "engine": "1.5L U2 CRDi Diesel",
+        "engine_displacement_cc": 1497,
+        "seating_capacity": 5
+      },
+      "features": {
+        "safety": {
+          "airbags": 6,
+          "adas_level_2": false,
+          "rear_camera": true,
+          "surround_view_camera": false,
+          "front_parking_sensors": false
+        },
+        "comfort": {
+          "panoramic_sunroof": true,
+          "ventilated_front_seats": false,
+          "dual_zone_auto_climate": true,
+          "automatic_headlamps": true,
+          "cruise_control": true,
+          "smart_cruise_control_stop_go": false,
+          "paddle_shifters": false,
+          "drive_mode_select": false
+        },
+        "infotainment": {
+          "touchscreen_inches": 8,
+          "bose_8_speaker_audio": false,
+          "bluelink_connected_car": false,
+          "ota_updates": false,
+          "digital_cluster": false
+        }
+      }
+    },
+    {
+      "id": "hyundai-creta-so-diesel-automatic",
+      "model_id": "hyundai-creta",
+      "brand_id": 5,
+      "name": "S(O) · 1.5L U2 CRDi Diesel · Automatic",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "price": null,
+      "source_url": "https://www.hyundai.com/in/en/find-a-car/creta/features",
+      "specifications": {
+        "engine": "1.5L U2 CRDi Diesel",
+        "engine_displacement_cc": 1497,
+        "seating_capacity": 5
+      },
+      "features": {
+        "safety": {
+          "airbags": 6,
+          "adas_level_2": false,
+          "rear_camera": true,
+          "surround_view_camera": false,
+          "front_parking_sensors": false
+        },
+        "comfort": {
+          "panoramic_sunroof": true,
+          "ventilated_front_seats": false,
+          "dual_zone_auto_climate": true,
+          "automatic_headlamps": true,
+          "cruise_control": true,
+          "smart_cruise_control_stop_go": false,
+          "paddle_shifters": true,
+          "drive_mode_select": true
+        },
+        "infotainment": {
+          "touchscreen_inches": 8,
+          "bose_8_speaker_audio": false,
+          "bluelink_connected_car": false,
+          "ota_updates": false,
+          "digital_cluster": false
+        }
+      }
+    },
+    {
+      "id": "hyundai-creta-so-knight-petrol-manual",
+      "model_id": "hyundai-creta",
+      "brand_id": 5,
+      "name": "S(O) Knight · 1.5L MPI Petrol · Manual",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "price": null,
+      "source_url": "https://www.hyundai.com/in/en/find-a-car/creta/features",
+      "specifications": {
+        "engine": "1.5L MPI Petrol",
+        "engine_displacement_cc": 1497,
+        "seating_capacity": 5
+      },
+      "features": {
+        "safety": {
+          "airbags": 6,
+          "adas_level_2": false,
+          "rear_camera": true,
+          "surround_view_camera": false,
+          "front_parking_sensors": false
+        },
+        "comfort": {
+          "panoramic_sunroof": true,
+          "ventilated_front_seats": false,
+          "dual_zone_auto_climate": true,
+          "automatic_headlamps": true,
+          "cruise_control": true,
+          "smart_cruise_control_stop_go": false,
+          "paddle_shifters": false,
+          "drive_mode_select": false
+        },
+        "infotainment": {
+          "touchscreen_inches": 8,
+          "bose_8_speaker_audio": false,
+          "bluelink_connected_car": false,
+          "ota_updates": false,
+          "digital_cluster": false
+        }
+      }
+    },
+    {
+      "id": "hyundai-creta-so-knight-diesel-manual",
+      "model_id": "hyundai-creta",
+      "brand_id": 5,
+      "name": "S(O) Knight · 1.5L U2 CRDi Diesel · Manual",
+      "fuel_type": "Diesel",
+      "transmission": "Manual",
+      "price": null,
+      "source_url": "https://www.hyundai.com/in/en/find-a-car/creta/features",
+      "specifications": {
+        "engine": "1.5L U2 CRDi Diesel",
+        "engine_displacement_cc": 1497,
+        "seating_capacity": 5
+      },
+      "features": {
+        "safety": {
+          "airbags": 6,
+          "adas_level_2": false,
+          "rear_camera": true,
+          "surround_view_camera": false,
+          "front_parking_sensors": false
+        },
+        "comfort": {
+          "panoramic_sunroof": true,
+          "ventilated_front_seats": false,
+          "dual_zone_auto_climate": true,
+          "automatic_headlamps": true,
+          "cruise_control": true,
+          "smart_cruise_control_stop_go": false,
+          "paddle_shifters": false,
+          "drive_mode_select": false
+        },
+        "infotainment": {
+          "touchscreen_inches": 8,
+          "bose_8_speaker_audio": false,
+          "bluelink_connected_car": false,
+          "ota_updates": false,
+          "digital_cluster": false
+        }
+      }
+    },
+    {
+      "id": "hyundai-creta-sx-petrol-manual",
+      "model_id": "hyundai-creta",
+      "brand_id": 5,
+      "name": "SX · 1.5L MPI Petrol · Manual",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "price": null,
+      "source_url": "https://www.hyundai.com/in/en/find-a-car/creta/features",
+      "specifications": {
+        "engine": "1.5L MPI Petrol",
+        "engine_displacement_cc": 1497,
+        "seating_capacity": 5
+      },
+      "features": {
+        "safety": {
+          "airbags": 6,
+          "adas_level_2": false,
+          "rear_camera": true,
+          "surround_view_camera": false,
+          "front_parking_sensors": false
+        },
+        "comfort": {
+          "panoramic_sunroof": true,
+          "ventilated_front_seats": false,
+          "dual_zone_auto_climate": true,
+          "automatic_headlamps": true,
+          "cruise_control": true,
+          "smart_cruise_control_stop_go": false,
+          "paddle_shifters": false,
+          "drive_mode_select": false
+        },
+        "infotainment": {
+          "touchscreen_inches": 8,
+          "bose_8_speaker_audio": false,
+          "bluelink_connected_car": true,
+          "ota_updates": true,
+          "digital_cluster": "Summer Edition option"
+        }
+      }
+    },
+    {
+      "id": "hyundai-creta-sx-premium-petrol-manual",
+      "model_id": "hyundai-creta",
+      "brand_id": 5,
+      "name": "SX Premium · 1.5L MPI Petrol · Manual",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "price": null,
+      "source_url": "https://www.hyundai.com/in/en/find-a-car/creta/features",
+      "specifications": {
+        "engine": "1.5L MPI Petrol",
+        "engine_displacement_cc": 1497,
+        "seating_capacity": 5
+      },
+      "features": {
+        "safety": {
+          "airbags": 6,
+          "adas_level_2": false,
+          "rear_camera": true,
+          "surround_view_camera": "Summer Edition option",
+          "front_parking_sensors": "Summer Edition option"
+        },
+        "comfort": {
+          "panoramic_sunroof": true,
+          "ventilated_front_seats": true,
+          "dual_zone_auto_climate": true,
+          "automatic_headlamps": true,
+          "cruise_control": true,
+          "smart_cruise_control_stop_go": false,
+          "paddle_shifters": false,
+          "drive_mode_select": false
+        },
+        "infotainment": {
+          "touchscreen_inches": 10.25,
+          "bose_8_speaker_audio": true,
+          "bluelink_connected_car": true,
+          "ota_updates": true,
+          "digital_cluster": "Summer Edition option"
+        }
+      }
+    },
+    {
+      "id": "hyundai-creta-sx-premium-petrol-ivt",
+      "model_id": "hyundai-creta",
+      "brand_id": 5,
+      "name": "SX Premium · 1.5L MPI Petrol · IVT",
+      "fuel_type": "Petrol",
+      "transmission": "IVT",
+      "price": null,
+      "source_url": "https://www.hyundai.com/in/en/find-a-car/creta/features",
+      "specifications": {
+        "engine": "1.5L MPI Petrol",
+        "engine_displacement_cc": 1497,
+        "seating_capacity": 5
+      },
+      "features": {
+        "safety": {
+          "airbags": 6,
+          "adas_level_2": false,
+          "rear_camera": true,
+          "surround_view_camera": "Summer Edition option",
+          "front_parking_sensors": "Summer Edition option"
+        },
+        "comfort": {
+          "panoramic_sunroof": true,
+          "ventilated_front_seats": true,
+          "dual_zone_auto_climate": true,
+          "automatic_headlamps": true,
+          "cruise_control": true,
+          "smart_cruise_control_stop_go": false,
+          "paddle_shifters": true,
+          "drive_mode_select": true
+        },
+        "infotainment": {
+          "touchscreen_inches": 10.25,
+          "bose_8_speaker_audio": true,
+          "bluelink_connected_car": true,
+          "ota_updates": true,
+          "digital_cluster": "Summer Edition option"
+        }
+      }
+    },
+    {
+      "id": "hyundai-creta-sx-premium-diesel-manual",
+      "model_id": "hyundai-creta",
+      "brand_id": 5,
+      "name": "SX Premium · 1.5L U2 CRDi Diesel · Manual",
+      "fuel_type": "Diesel",
+      "transmission": "Manual",
+      "price": null,
+      "source_url": "https://www.hyundai.com/in/en/find-a-car/creta/features",
+      "specifications": {
+        "engine": "1.5L U2 CRDi Diesel",
+        "engine_displacement_cc": 1497,
+        "seating_capacity": 5
+      },
+      "features": {
+        "safety": {
+          "airbags": 6,
+          "adas_level_2": false,
+          "rear_camera": true,
+          "surround_view_camera": "Summer Edition option",
+          "front_parking_sensors": "Summer Edition option"
+        },
+        "comfort": {
+          "panoramic_sunroof": true,
+          "ventilated_front_seats": true,
+          "dual_zone_auto_climate": true,
+          "automatic_headlamps": true,
+          "cruise_control": true,
+          "smart_cruise_control_stop_go": false,
+          "paddle_shifters": false,
+          "drive_mode_select": false
+        },
+        "infotainment": {
+          "touchscreen_inches": 10.25,
+          "bose_8_speaker_audio": true,
+          "bluelink_connected_car": true,
+          "ota_updates": true,
+          "digital_cluster": "Summer Edition option"
+        }
+      }
+    },
+    {
+      "id": "hyundai-creta-king-petrol-manual",
+      "model_id": "hyundai-creta",
+      "brand_id": 5,
+      "name": "King · 1.5L MPI Petrol · Manual",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "price": null,
+      "source_url": "https://www.hyundai.com/in/en/find-a-car/creta/features",
+      "specifications": {
+        "engine": "1.5L MPI Petrol",
+        "engine_displacement_cc": 1497,
+        "seating_capacity": 5
+      },
+      "features": {
+        "safety": {
+          "airbags": 6,
+          "adas_level_2": true,
+          "rear_camera": true,
+          "surround_view_camera": true,
+          "front_parking_sensors": true
+        },
+        "comfort": {
+          "panoramic_sunroof": true,
+          "ventilated_front_seats": true,
+          "dual_zone_auto_climate": true,
+          "automatic_headlamps": true,
+          "cruise_control": true,
+          "smart_cruise_control_stop_go": false,
+          "paddle_shifters": false,
+          "drive_mode_select": false
+        },
+        "infotainment": {
+          "touchscreen_inches": 10.25,
+          "bose_8_speaker_audio": true,
+          "bluelink_connected_car": true,
+          "ota_updates": true,
+          "digital_cluster": true
+        }
+      }
+    },
+    {
+      "id": "hyundai-creta-king-petrol-ivt",
+      "model_id": "hyundai-creta",
+      "brand_id": 5,
+      "name": "King · 1.5L MPI Petrol · IVT",
+      "fuel_type": "Petrol",
+      "transmission": "IVT",
+      "price": null,
+      "source_url": "https://www.hyundai.com/in/en/find-a-car/creta/features",
+      "specifications": {
+        "engine": "1.5L MPI Petrol",
+        "engine_displacement_cc": 1497,
+        "seating_capacity": 5
+      },
+      "features": {
+        "safety": {
+          "airbags": 6,
+          "adas_level_2": true,
+          "rear_camera": true,
+          "surround_view_camera": true,
+          "front_parking_sensors": true
+        },
+        "comfort": {
+          "panoramic_sunroof": true,
+          "ventilated_front_seats": true,
+          "dual_zone_auto_climate": true,
+          "automatic_headlamps": true,
+          "cruise_control": true,
+          "smart_cruise_control_stop_go": true,
+          "paddle_shifters": true,
+          "drive_mode_select": true
+        },
+        "infotainment": {
+          "touchscreen_inches": 10.25,
+          "bose_8_speaker_audio": true,
+          "bluelink_connected_car": true,
+          "ota_updates": true,
+          "digital_cluster": true
+        }
+      }
+    },
+    {
+      "id": "hyundai-creta-king-diesel-manual",
+      "model_id": "hyundai-creta",
+      "brand_id": 5,
+      "name": "King · 1.5L U2 CRDi Diesel · Manual",
+      "fuel_type": "Diesel",
+      "transmission": "Manual",
+      "price": null,
+      "source_url": "https://www.hyundai.com/in/en/find-a-car/creta/features",
+      "specifications": {
+        "engine": "1.5L U2 CRDi Diesel",
+        "engine_displacement_cc": 1497,
+        "seating_capacity": 5
+      },
+      "features": {
+        "safety": {
+          "airbags": 6,
+          "adas_level_2": true,
+          "rear_camera": true,
+          "surround_view_camera": true,
+          "front_parking_sensors": true
+        },
+        "comfort": {
+          "panoramic_sunroof": true,
+          "ventilated_front_seats": true,
+          "dual_zone_auto_climate": true,
+          "automatic_headlamps": true,
+          "cruise_control": true,
+          "smart_cruise_control_stop_go": false,
+          "paddle_shifters": false,
+          "drive_mode_select": false
+        },
+        "infotainment": {
+          "touchscreen_inches": 10.25,
+          "bose_8_speaker_audio": true,
+          "bluelink_connected_car": true,
+          "ota_updates": true,
+          "digital_cluster": true
+        }
+      }
+    },
+    {
+      "id": "hyundai-creta-king-diesel-automatic",
+      "model_id": "hyundai-creta",
+      "brand_id": 5,
+      "name": "King · 1.5L U2 CRDi Diesel · Automatic",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "price": null,
+      "source_url": "https://www.hyundai.com/in/en/find-a-car/creta/features",
+      "specifications": {
+        "engine": "1.5L U2 CRDi Diesel",
+        "engine_displacement_cc": 1497,
+        "seating_capacity": 5
+      },
+      "features": {
+        "safety": {
+          "airbags": 6,
+          "adas_level_2": true,
+          "rear_camera": true,
+          "surround_view_camera": true,
+          "front_parking_sensors": true
+        },
+        "comfort": {
+          "panoramic_sunroof": true,
+          "ventilated_front_seats": true,
+          "dual_zone_auto_climate": true,
+          "automatic_headlamps": true,
+          "cruise_control": true,
+          "smart_cruise_control_stop_go": true,
+          "paddle_shifters": true,
+          "drive_mode_select": true
+        },
+        "infotainment": {
+          "touchscreen_inches": 10.25,
+          "bose_8_speaker_audio": true,
+          "bluelink_connected_car": true,
+          "ota_updates": true,
+          "digital_cluster": true
+        }
+      }
+    },
+    {
+      "id": "hyundai-creta-king-petrol-dct",
+      "model_id": "hyundai-creta",
+      "brand_id": 5,
+      "name": "King · 1.5L Turbo GDi Petrol · DCT",
+      "fuel_type": "Petrol",
+      "transmission": "DCT",
+      "price": null,
+      "source_url": "https://www.hyundai.com/in/en/find-a-car/creta/features",
+      "specifications": {
+        "engine": "1.5L Turbo GDi Petrol",
+        "engine_displacement_cc": 1497,
+        "seating_capacity": 5,
+        "power_ps": 160
+      },
+      "features": {
+        "safety": {
+          "airbags": 6,
+          "adas_level_2": true,
+          "rear_camera": true,
+          "surround_view_camera": true,
+          "front_parking_sensors": true
+        },
+        "comfort": {
+          "panoramic_sunroof": true,
+          "ventilated_front_seats": true,
+          "dual_zone_auto_climate": true,
+          "automatic_headlamps": true,
+          "cruise_control": true,
+          "smart_cruise_control_stop_go": true,
+          "paddle_shifters": true,
+          "drive_mode_select": true
+        },
+        "infotainment": {
+          "touchscreen_inches": 10.25,
+          "bose_8_speaker_audio": true,
+          "bluelink_connected_car": true,
+          "ota_updates": true,
+          "digital_cluster": true
+        }
+      }
+    },
+    {
+      "id": "hyundai-creta-king-knight-petrol-ivt",
+      "model_id": "hyundai-creta",
+      "brand_id": 5,
+      "name": "King Knight · 1.5L MPI Petrol · IVT",
+      "fuel_type": "Petrol",
+      "transmission": "IVT",
+      "price": null,
+      "source_url": "https://www.hyundai.com/in/en/find-a-car/creta/features",
+      "specifications": {
+        "engine": "1.5L MPI Petrol",
+        "engine_displacement_cc": 1497,
+        "seating_capacity": 5
+      },
+      "features": {
+        "safety": {
+          "airbags": 6,
+          "adas_level_2": true,
+          "rear_camera": true,
+          "surround_view_camera": true,
+          "front_parking_sensors": true
+        },
+        "comfort": {
+          "panoramic_sunroof": true,
+          "ventilated_front_seats": true,
+          "dual_zone_auto_climate": true,
+          "automatic_headlamps": true,
+          "cruise_control": true,
+          "smart_cruise_control_stop_go": true,
+          "paddle_shifters": true,
+          "drive_mode_select": true
+        },
+        "infotainment": {
+          "touchscreen_inches": 10.25,
+          "bose_8_speaker_audio": true,
+          "bluelink_connected_car": true,
+          "ota_updates": true,
+          "digital_cluster": true
+        }
+      }
+    },
+    {
+      "id": "hyundai-creta-king-knight-diesel-automatic",
+      "model_id": "hyundai-creta",
+      "brand_id": 5,
+      "name": "King Knight · 1.5L U2 CRDi Diesel · Automatic",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "price": null,
+      "source_url": "https://www.hyundai.com/in/en/find-a-car/creta/features",
+      "specifications": {
+        "engine": "1.5L U2 CRDi Diesel",
+        "engine_displacement_cc": 1497,
+        "seating_capacity": 5
+      },
+      "features": {
+        "safety": {
+          "airbags": 6,
+          "adas_level_2": true,
+          "rear_camera": true,
+          "surround_view_camera": true,
+          "front_parking_sensors": true
+        },
+        "comfort": {
+          "panoramic_sunroof": true,
+          "ventilated_front_seats": true,
+          "dual_zone_auto_climate": true,
+          "automatic_headlamps": true,
+          "cruise_control": true,
+          "smart_cruise_control_stop_go": true,
+          "paddle_shifters": true,
+          "drive_mode_select": true
+        },
+        "infotainment": {
+          "touchscreen_inches": 10.25,
+          "bose_8_speaker_audio": true,
+          "bluelink_connected_car": true,
+          "ota_updates": true,
+          "digital_cluster": true
         }
       }
     }
