@@ -17,6 +17,7 @@ function toCardModel(car) {
     id: String(car.id || car._id || car.variant_id || car.model_id || `${brand}-${model}`),
     modelId: car.modelId || car.model_id || "",
     variantId: car.variantId || car.variant_id || "",
+    variantVerified: car.variantVerified === true,
     brand,
     model,
     variant: car.variant || car.variant_name || car.name_of_variant || "Explore available variants",
