@@ -17,7 +17,7 @@ def test_official_showroom_manifest_has_expected_coverage():
 
     assert len(payload["models"]) == 78
     assert len(payload["variants"]) == 30
-    assert len(payload["media"]) == 23
+    assert len(payload["media"]) == 27
 
 
 def test_refresh_plan_contains_only_published_variant_prices():
