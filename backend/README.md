@@ -71,4 +71,4 @@ If the dry-run is valid, apply it explicitly:
 python -m scripts.refresh_showroom_catalogue --manifest data/official_showroom_catalogue.json --apply
 ```
 
-The script is locked to `MONGODB_DATABASE=carwise_india_v2`. It marks models unverified by default, marks only the 67 models in the current official-lineup manifest as available, and upserts ten official Toyota Glanza, Hyundai Creta and Kia Seltos exterior/interior images. It does not delete models or touch the original database. Models outside the manifest remain stored but are hidden until verified.
+The script is locked to `MONGODB_DATABASE=carwise_india_v2`. It marks models unverified by default, marks only the 67 models in the current official-lineup manifest as available, and upserts 14 official Toyota Glanza, Hyundai Creta, Kia Seltos and MG Windsor EV exterior/interior images. It does not delete models or touch the original database. Models outside the manifest remain stored but are hidden until verified.
