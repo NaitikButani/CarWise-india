@@ -41,7 +41,7 @@ function CarCard({ car, index, saved, compared, onSave, onCompare, onDetails }) 
   const [imageFailed, setImageFailed] = useState(false);
   return <article className="car-card" style={{ "--card-index": index }}>
     <div className="car-image-wrap">
-      {car.image && !imageFailed ? <img src={car.image} alt={car.brand + " " + car.model} loading="lazy" onError={() => setImageFailed(true)}/> : <div className="car-image-placeholder"><CarFront size={34}/><span>OFFICIAL PHOTO PENDING</span></div>}
+      {car.image && !imageFailed ? <><img src={car.image} alt={car.brand + " " + car.model} loading="lazy" onError={() => setImageFailed(true)}/><span className={car.imageOfficial ? "car-image-source official" : "car-image-source reference"}>{car.imageOfficial ? "OFFICIAL PHOTO" : "REFERENCE IMAGE"}</span></> : <div className="car-image-placeholder"><CarFront size={34}/><span>PHOTO NOT AVAILABLE</span></div>}
       <span className="car-tag">{car.bodyType || car.tag || "Explore"}</span>
       <div className="car-image-actions">
         <button className={saved ? "icon-action active" : "icon-action"} type="button" onClick={() => onSave(car)} aria-label={saved ? "Remove saved car" : "Save car"}><Heart size={17} fill={saved ? "currentColor" : "none"}/></button>
@@ -99,9 +99,10 @@ function DetailPanel({ car, onClose, onSave, saved, onCompare, compared }) {
   const features = selected.features || details?.features || {};
   const price = selected.price ?? details?.price ?? car.price;
   const media = details?.media || [];
-  const gallery = media.filter(item => item.official === true && !failedImages.includes(item.url) && (item.category === "exterior" || item.category === "interior" || item.category === "details"));
-  const active = gallery.find(item => item.url === activeImage) || gallery[0];
-  const official = gallery.filter(item => item.official);
+  const gallery = media.filter(item => item.url && !failedImages.includes(item.url));
+  const orderedGallery = [...gallery].sort((left, right) => Number(right.official === true) - Number(left.official === true));
+  const active = orderedGallery.find(item => item.url === activeImage) || orderedGallery[0];
+  const official = orderedGallery.filter(item => item.official);
   const displayValue = value => value === true ? "Yes" : value === false || value === "None" ? "No" : value === null || value === undefined || value === "" ? "Not listed" : typeof value === "object" ? JSON.stringify(value) : String(value);
   return <div className="overlay detail-overlay" role="presentation" onMouseDown={event => event.target === event.currentTarget && onClose()}>
     <section className="detail-panel detail-fullscreen" role="dialog" aria-modal="true" aria-label={car.brand + " " + car.model + " details"}>
@@ -110,11 +111,11 @@ function DetailPanel({ car, onClose, onSave, saved, onCompare, compared }) {
       </div>
       <div className="detail-fullscreen-grid">
         <div className="detail-gallery-column">
-          <div className="detail-gallery-main">{active ? <img src={active.url} alt={active.title || car.model} onError={()=>setFailedImages(current=>current.includes(active.url)?current:[...current,active.url])}/> : <div className="gallery-no-image"><CarFront size={42}/><b>Official photo pending</b><span>We will not label an unverified image as manufacturer media.</span></div>}
+          <div className="detail-gallery-main">{active ? <img src={active.url} alt={active.title || car.model} onError={()=>setFailedImages(current=>current.includes(active.url)?current:[...current,active.url])}/> : <div className="gallery-no-image"><CarFront size={42}/><b>Photo not available</b><span>No usable manufacturer or reference image is currently stored for this model.</span></div>}
             {active && <span className="gallery-image-label">{active.category} · {active.official ? "Official manufacturer media" : "Reference image — not verified as official"}</span>}
           </div>
-          <div className="detail-gallery-thumbs">{gallery.map((item,index)=><button key={item.url + index} className={(active?.url===item.url?"active ":"") + (item.category==="interior"?"interior-thumb":"")} onClick={()=>setActiveImage(item.url)}><img src={item.url} alt={item.title || item.category} onError={()=>setFailedImages(current=>current.includes(item.url)?current:[...current,item.url])}/><span>{item.category || "Photo"}</span></button>)}</div>
-          <p className="detail-source-note"><ShieldCheck size={16}/>{official.length ? "Official manufacturer media available." : "Current catalogue images are reference-only. Official exterior and interior photos are awaiting verification."}</p>
+          <div className="detail-gallery-thumbs">{orderedGallery.map((item,index)=><button key={item.url + index} className={(active?.url===item.url?"active ":"") + (item.category==="interior"?"interior-thumb":"")} onClick={()=>setActiveImage(item.url)}><img src={item.url} alt={item.title || item.category} onError={()=>setFailedImages(current=>current.includes(item.url)?current:[...current,item.url])}/><span>{item.category || "Photo"}</span></button>)}</div>
+          <p className="detail-source-note"><ShieldCheck size={16}/>{official.length ? "Official manufacturer media is prioritized; reference images are labelled separately." : orderedGallery.length ? "Showing reference images only; these are not verified as official manufacturer photos." : "No usable photos are currently available for this model."}</p>
         </div>
         <div className="detail-info-column">
           <p className="eyebrow detail-brand">{car.brand} · {car.bodyType || "CAR"}</p><h1>{car.model}</h1>
