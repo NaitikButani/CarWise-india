@@ -51,7 +51,7 @@ function CarCard({ car, index, saved, compared, onSave, onCompare, onDetails }) 
     </div>
     <div className="car-card-body">
       <div className="car-title-line"><div><p className="eyebrow">{car.brand}</p><h3>{car.model}</h3></div><span className="car-price">{money(car.price)}<small>ex-showroom*</small></span></div>
-      <p className="variant-name">{car.variant || "Explore available variants"}</p>
+      <p className="variant-name">{car.variant || "Explore available variants"}</p><span className={car.variantVerified ? "variant-data-status verified" : "variant-data-status"}>{car.variantVerified ? "OFFICIAL VARIANT DATA" : "VARIANT CHECK PENDING"}</span>
       <div className="car-specs"><span><Fuel size={14}/>{car.fuel || "—"}</span><span><Gauge size={14}/>{car.mileage || "—"}</span><span><Zap size={14}/>{car.transmission || "—"}</span></div>
       <button className="card-link" type="button" onClick={() => onDetails(car)}>Explore car <ArrowRight size={16}/></button>
     </div>
