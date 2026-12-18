@@ -243,7 +243,7 @@ def main() -> int:
         price_result = None
         if plan["prices"]:
             price_result = database["prices"].bulk_write([
-                UpdateOne({"variant_id": item["variant_id"]}, {"$set": {
+                UpdateOne({"variant_id": item["variant_id"], "price_type": "ex_showroom"}, {"$set": {
                     "amount": item["amount"], "price_type": item["price_type"],
                     "currency": item["currency"], "source_url": item["source_url"],
                     "verified_at": item["verified_at"],
@@ -263,11 +263,11 @@ def main() -> int:
             "write_performed": True,
             "models_marked_available": model_result.matched_count,
             "models_still_unverified": database["models"].count_documents({"showroom_status": "unverified"}),
-            "variants_marked_verified": variant_result.matched_count if variant_result else 0,
+            "variants_marked_verified": (variant_result.matched_count + variant_result.upserted_count) if variant_result else 0,
             "variants_still_provisional": database["variants"].count_documents({"variant_verification_status": "unverified"}),
-            "feature_sets_updated": feature_result.matched_count if feature_result else 0,
-            "specification_sets_updated": specification_result.matched_count if specification_result else 0,
-            "prices_updated": price_result.matched_count if price_result else 0,
+            "feature_sets_updated": (feature_result.matched_count + feature_result.upserted_count) if feature_result else 0,
+            "specification_sets_updated": (specification_result.matched_count + specification_result.upserted_count) if specification_result else 0,
+            "prices_updated": (price_result.matched_count + price_result.upserted_count) if price_result else 0,
             "official_media_upserted": (media_result.upserted_count + media_result.modified_count) if media_result else 0,
         })
         print(json.dumps(summary, indent=2))
