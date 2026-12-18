@@ -25,6 +25,7 @@ CarWise V2 must show cars that are currently listed in an Indian manufacturer's 
 These are starting points for model-by-model verification, not a substitute for checking each model's product page:
 
 - Maruti Suzuki: https://www.marutisuzuki.com/
+- Tata EV: https://ev.tata.cars/
 - Toyota India: https://www.toyotabharat.com/
 - Hyundai India: https://www.hyundai.com/in/en/find-a-car
 - Kia India: https://www.kia.com/in/home.html
