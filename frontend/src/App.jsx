@@ -123,8 +123,8 @@ function DetailPanel({ car, onClose, onSave, saved, onCompare, compared }) {
           <div className="detail-spec-grid"><div><Fuel/><small>Fuel</small><b>{selected.fuel_type || car.fuel || "Not listed"}</b></div><div><Zap/><small>Transmission</small><b>{selected.transmission || car.transmission || "Not listed"}</b></div><div><Gauge/><small>Mileage / range</small><b>{displayValue(specs.claimed_mileage_kmpl || specs.claimed_range_km || car.mileage)}</b></div><div><CarFront/><small>Body type</small><b>{car.bodyType || "Not listed"}</b></div></div>
           {detailsStatus==="loading" && <p className="detail-loading">Loading specifications…</p>}
           {detailsStatus==="unavailable" && <p className="detail-loading">Detailed specifications are unavailable.</p>}
-          {Object.keys(specs).length>0 && <section className="detail-data-section"><h2>Technical specifications</h2><div className="detail-data-grid">{Object.entries(specs).filter(([,v])=>v!==null&&v!=="").map(([k,v])=><div key={k}><small>{k.replace(/_/g," ")}</small><b>{displayValue(v)}</b></div>)}</div></section>}
-          {Object.keys(features).length>0 && <section className="detail-data-section"><h2>Variant features</h2>{Object.entries(features).map(([group,values])=><div className="feature-group" key={group}><h3>{group.replace(/_/g," ")}</h3>{Object.entries(values || {}).map(([key,value])=><div className="feature-line" key={key}><span>{key.replace(/_/g," ")}</span><b className={value===true?"feature-yes":value===false||value==="None"?"feature-no":""}>{displayValue(value)}</b></div>)}</div>)}</section>}
+          {Object.keys(specs).length>0 && <section className="detail-data-section"><h2>Technical specifications {selected.specifications_verified ? "· VERIFIED" : "· SOURCE CHECK PENDING"}</h2><div className="detail-data-grid">{Object.entries(specs).filter(([,v])=>v!==null&&v!=="").map(([k,v])=><div key={k}><small>{k.replace(/_/g," ")}</small><b>{displayValue(v)}</b></div>)}</div></section>}
+          {Object.keys(features).length>0 && <section className="detail-data-section"><h2>Variant features {selected.features_verified ? "· VERIFIED" : "· SOURCE CHECK PENDING"}</h2>{Object.entries(features).map(([group,values])=><div className="feature-group" key={group}><h3>{group.replace(/_/g," ")}</h3>{Object.entries(values || {}).map(([key,value])=><div className="feature-line" key={key}><span>{key.replace(/_/g," ")}</span><b className={value===true?"feature-yes":value===false||value==="None"?"feature-no":""}>{displayValue(value)}</b></div>)}</div>)}</section>}
           {details?.colours?.length>0 && <section className="detail-data-section"><h2>Available colours</h2><div className="colour-list">{details.colours.map((colour,index)=><span key={index}><i style={{background:colour.hex || "#777"}}/>{colour.name || "Colour option"}</span>)}</div></section>}
           <EMICalculator price={price}/><div className="detail-note"><ShieldCheck size={18}/><p>Features vary by exact variant. “Not listed” means the source did not provide a value; it does not mean the feature is absent.</p></div>
         </div>
@@ -159,12 +159,14 @@ function ComparePanel({ cars, onClose, onRemove }) {
   const features = car => detailsById[car.id]?.features || {};
   const metrics = [
     {label:"Ex-showroom price",key:"price",best:"min",get:c=>Number(c.price),show:c=>money(c.price)},
-    {label:"Claimed mileage (km/l)",key:"mileage",best:"max",get:c=>Number(specs(c).claimed_mileage_kmpl),show:c=>specs(c).claimed_mileage_kmpl ? specs(c).claimed_mileage_kmpl+" km/l":"Not listed"},
+    {label:"Claimed efficiency",key:"mileage",best:"max",get:c=>Number(specs(c).claimed_mileage_kmpl),show:c=>specs(c).claimed_mileage_kmpl ? specs(c).claimed_mileage_kmpl+(String(c.fuel).toLowerCase().includes("cng")?" km/kg":" km/l"):"Not listed"},
     {label:"Claimed range (km)",key:"range",best:"max",get:c=>Number(specs(c).claimed_range_km),show:c=>specs(c).claimed_range_km ? specs(c).claimed_range_km+" km":"Not listed"},
     {label:"Power (bhp)",key:"power",best:"max",get:c=>Number(specs(c).power_bhp),show:c=>specs(c).power_bhp ? specs(c).power_bhp+" bhp":"Not listed"},
     {label:"Torque (Nm)",key:"torque",best:"max",get:c=>Number(specs(c).torque_nm),show:c=>specs(c).torque_nm ? specs(c).torque_nm+" Nm":"Not listed"},
     {label:"Battery (kWh)",key:"battery",best:"max",get:c=>Number(specs(c).battery_kwh),show:c=>specs(c).battery_kwh ? specs(c).battery_kwh+" kWh":"Not listed"},
-    {label:"Seating capacity",key:"seats",best:"max",get:c=>Number(specs(c).seating_capacity),show:c=>specs(c).seating_capacity ? specs(c).seating_capacity+" seats":"Not listed"}
+    {label:"Seating capacity",key:"seats",best:"max",get:c=>Number(specs(c).seating_capacity),show:c=>specs(c).seating_capacity ? specs(c).seating_capacity+" seats":"Not listed"},
+    {label:"Boot space (litres)",key:"boot",best:"max",get:c=>Number(specs(c).boot_space_litres),show:c=>specs(c).boot_space_litres ? specs(c).boot_space_litres+" L":"Not listed"},
+    {label:"Airbags",key:"airbags",best:"max",get:c=>Number(features(c).safety?.airbags),show:c=>features(c).safety?.airbags ? features(c).safety.airbags+" airbags":"Not listed"}
   ];
   const winners = row => {
     const values=cars.map(c=>({id:c.id,value:row.get(c)})).filter(x=>Number.isFinite(x.value)&&x.value>0);
@@ -186,7 +188,7 @@ function ComparePanel({ cars, onClose, onRemove }) {
         <tr className="compare-section-row"><th colSpan={cars.length+1}>FEATURE-BY-FEATURE</th></tr>
         {featureKeys.map(key=><tr key={key}><th>{key.replace(/[._]/g," ")}</th>{cars.map(c=>{const value=flattenFeatureRows(features(c))[key];return <td key={c.id} className={value===true?"feature-cell-yes":value===false||value==="None"?"feature-cell-no":""}>{label(value)}</td>;})}</tr>)}
       </tbody></table></div></>}
-      <p className="compare-disclaimer">BEST means lowest price or highest mileage, range, power, torque, battery capacity or seating among the cars with available values. “Not listed” is not treated as No.</p>
+      <p className="compare-disclaimer">BEST means lowest price or highest efficiency, range, power, torque, battery capacity, seating, boot space or airbag count among the cars with available values. Imported specification and feature values still require manufacturer-level variant verification. “Not listed” is not treated as No.</p>
     </section>
   </div>;
 }
