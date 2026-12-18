@@ -2,7 +2,7 @@
  * PURPOSE: Deliver the complete CarWise India V2 discovery experience.
  * LIBRARIES: React hooks manage catalogue/UI state; Lucide React supplies interface icons.
  * ALGORITHMS: Client-side search, filters, sorting, pagination, saved-car persistence and
- * side-by-side comparison operate on normalized API records. API failures retain preview data.
+ * side-by-side comparison operate on normalized V2 API records. No legacy preview fallback is used.
  * DATA FLOW: FastAPI catalogue -> normalized cards -> discovery/detail/compare interfaces.
  * CUSTOMIZE: Add card fields in api.js and extend the detail/compare sections below.
  */
@@ -15,7 +15,7 @@ import {
 import { getCars, getCarDetails } from "./lib/api.js";
 
 const money = value => value ? new Intl.NumberFormat("en-IN", { style: "currency", currency: "INR", maximumFractionDigits: 0 }).format(Number(value)) : "Price unavailable";
-const imageFallback = "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=80";
+
 
 function BrandMark() {
   return <a className="brand-mark" href="#top" aria-label="CarWise India home"><span className="brand-symbol"><CarFront size={21}/></span><span>carwise<span className="brand-dot">.</span><small>INDIA</small></span></a>;
@@ -41,7 +41,7 @@ function CarCard({ car, index, saved, compared, onSave, onCompare, onDetails }) 
   const [imageFailed, setImageFailed] = useState(false);
   return <article className="car-card" style={{ "--card-index": index }}>
     <div className="car-image-wrap">
-      <img src={!imageFailed && car.image ? car.image : imageFallback} alt={car.brand + " " + car.model} loading="lazy" onError={() => setImageFailed(true)}/>
+      {car.image && !imageFailed ? <img src={car.image} alt={car.brand + " " + car.model} loading="lazy" onError={() => setImageFailed(true)}/> : <div className="car-image-placeholder"><CarFront size={34}/><span>OFFICIAL PHOTO PENDING</span></div>}
       <span className="car-tag">{car.bodyType || car.tag || "Explore"}</span>
       <div className="car-image-actions">
         <button className={saved ? "icon-action active" : "icon-action"} type="button" onClick={() => onSave(car)} aria-label={saved ? "Remove saved car" : "Save car"}><Heart size={17} fill={saved ? "currentColor" : "none"}/></button>
@@ -98,7 +98,7 @@ function DetailPanel({ car, onClose, onSave, saved, onCompare, compared }) {
   const features = selected.features || details?.features || {};
   const price = selected.price ?? details?.price ?? car.price;
   const media = details?.media || [];
-  const gallery = media.filter(item => item.category === "exterior" || item.category === "interior" || item.category === "details");
+  const gallery = media.filter(item => item.official === true && (item.category === "exterior" || item.category === "interior" || item.category === "details"));
   const active = gallery.find(item => item.url === activeImage) || gallery[0];
   const official = gallery.filter(item => item.official);
   const displayValue = value => value === true ? "Yes" : value === false || value === "None" ? "No" : value === null || value === undefined || value === "" ? "Not listed" : typeof value === "object" ? JSON.stringify(value) : String(value);
@@ -178,7 +178,7 @@ function ComparePanel({ cars, onClose, onRemove }) {
     <section className="compare-panel compare-fullscreen" role="dialog" aria-modal="true" aria-label="Compare cars">
       <div className="compare-fullscreen-top"><div><span className="eyebrow">SIDE-BY-SIDE ANALYSIS</span><h2>Compare cars</h2><p>Best value is highlighted for measurable categories. Feature availability is shown variant by variant.</p></div><button className="close-button" onClick={onClose} aria-label="Close comparison"><X/></button></div>
       {cars.length<2?<div className="compare-empty"><GitCompareArrows/><h3>Add one more car</h3><p>Select at least two cars to compare them.</p><button className="primary-action" onClick={onClose}>Browse catalogue</button></div>:
-      <>{loading&&<p className="detail-loading">Loading full specifications…</p>}<div className="compare-table-wrap"><table className="compare-table compare-full-table"><thead><tr><th>Specification</th>{cars.map(car=><th key={car.id}><img src={car.image||imageFallback} alt=""/><b>{car.brand} {car.model}</b><small>{car.variant}</small><button onClick={()=>onRemove(car)}><X size={13}/> Remove</button></th>)}</tr></thead><tbody>
+      <>{loading&&<p className="detail-loading">Loading full specifications…</p>}<div className="compare-table-wrap"><table className="compare-table compare-full-table"><thead><tr><th>Specification</th>{cars.map(car=><th key={car.id}>{car.image ? <img src={car.image} alt=""/> : <div className="compare-no-image">OFFICIAL PHOTO PENDING</div>}<b>{car.brand} {car.model}</b><small>{car.variant}</small><button onClick={()=>onRemove(car)}><X size={13}/> Remove</button></th>)}</tr></thead><tbody>
         <tr className="compare-section-row"><th colSpan={cars.length+1}>CORE INFORMATION</th></tr>
         {[["Fuel",c=>c.fuel||"Not listed"],["Transmission",c=>c.transmission||"Not listed"],["Body type",c=>c.bodyType||"Not listed"]].map(([name,get])=><tr key={name}><th>{name}</th>{cars.map(c=><td key={c.id}>{get(c)}</td>)}</tr>)}
         <tr className="compare-section-row"><th colSpan={cars.length+1}>PERFORMANCE & VALUE</th></tr>
@@ -195,7 +195,7 @@ function SavedPanel({ cars, onClose, onOpen, onRemove }) {
   return <div className="overlay" role="presentation" onMouseDown={event => event.target === event.currentTarget && onClose()}>
     <section className="saved-panel" role="dialog" aria-modal="true" aria-label="Saved cars">
       <div className="panel-top"><div><span className="eyebrow">YOUR SHORTLIST</span><h2>Saved cars <small>{cars.length}</small></h2></div><button className="close-button" onClick={onClose} aria-label="Close saved cars"><X/></button></div>
-      {cars.length ? <div className="saved-list">{cars.map(car => <div className="saved-row" key={car.id}><img src={car.image || imageFallback} alt=""/><div><b>{car.brand} {car.model}</b><small>{car.variant}</small><strong>{money(car.price)}</strong></div><button onClick={() => onOpen(car)}>View</button><button className="remove-saved" onClick={() => onRemove(car)} aria-label="Remove saved car"><X size={16}/></button></div>)}</div> : <div className="compare-empty"><Bookmark size={30}/><h3>No saved cars yet</h3><p>Tap the heart on any car card to keep it in your shortlist.</p></div>}
+      {cars.length ? <div className="saved-list">{cars.map(car => <div className="saved-row" key={car.id}>{car.image ? <img src={car.image} alt=""/> : <div className="compare-no-image">OFFICIAL PHOTO PENDING</div>}<div><b>{car.brand} {car.model}</b><small>{car.variant}</small><strong>{money(car.price)}</strong></div><button onClick={() => onOpen(car)}>View</button><button className="remove-saved" onClick={() => onRemove(car)} aria-label="Remove saved car"><X size={16}/></button></div>)}</div> : <div className="compare-empty"><Bookmark size={30}/><h3>No saved cars yet</h3><p>Tap the heart on any car card to keep it in your shortlist.</p></div>}
     </section>
   </div>;
 }
