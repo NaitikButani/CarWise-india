@@ -24,7 +24,7 @@ function toCardModel(car) {
     variant: car.variant || car.variant_name || car.name_of_variant || "Explore available variants",
     bodyType: car.bodyType || car.body_type || car.category || "",
     fuel: car.fuel || car.fuel_type || "",
-    mileage: car.mileage || car.range || car.range_km || "—",
+    mileage: car.mileage ? `${car.mileage} ${car.mileageUnit || "km/l"}` : car.range || car.range_km || "—",
     transmission: car.transmission || "",
     price: Number(rawPrice) || 0,
     image: car.image || car.image_url || car.primary_image_url || "",
