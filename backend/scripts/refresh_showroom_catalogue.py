@@ -302,10 +302,10 @@ def main() -> int:
                 continue
             specs_values, feature_values = build_legacy_variant_values(document)
             if specs_values:
-                current = database["specifications"].find_one({"_id": variant_id})
+                current = database["specifications"].find_one({"variant_id": variant_id})
                 if not current or not current.get("verified_at"):
                     database["specifications"].update_one(
-                        {"_id": variant_id},
+                        {"_id": current["_id"] if current else variant_id},
                         {"$set": {"variant_id": variant_id, "model_id": legacy.get("model_id"),
                                   "values": specs_values, "source_status": "legacy_unverified",
                                   "source_note": "Imported from the original project catalogue; verify against the current manufacturer source."}},
@@ -313,10 +313,10 @@ def main() -> int:
                     )
                     provisional_specs += 1
             if feature_values:
-                current = database["features"].find_one({"_id": variant_id})
+                current = database["features"].find_one({"variant_id": variant_id})
                 if not current or not current.get("verified_at"):
                     database["features"].update_one(
-                        {"_id": variant_id},
+                        {"_id": current["_id"] if current else variant_id},
                         {"$set": {"variant_id": variant_id, "model_id": legacy.get("model_id"),
                                   "groups": feature_values, "source_status": "legacy_unverified",
                                   "source_note": "Imported from the original project catalogue; verify against the current manufacturer source."}},
