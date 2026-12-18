@@ -54,4 +54,4 @@ The `media` collection can store `source_url` and `verified_at`; only records wi
 
 - Variant-level `specifications_verified_at` and `features_verified_at` timestamps identify data manually checked against the exact manufacturer's current variant page or brochure. Until present, the detail UI labels the data as source-check pending.
 
-The first verified trim set currently covers MG Windsor EV: Excite, Exclusive, Essence, Exclusive Pro and Essence Pro. Each verified trim has an official source URL, ex-showroom price, technical specification values and feature groups. Other variants remain marked `variant_verification_status=unverified` until their current manufacturer source is checked.
+The first verified trim sets cover MG Windsor EV (five trims) and Hyundai Creta (25 trim/powertrain combinations). Each verified variant has an official source URL and feature/specification data; MG Windsor variants also have verified ex-showroom prices. Creta variant prices remain provisional until published trim-level prices are added. Other variants remain marked `variant_verification_status=unverified` until their current manufacturer source is checked.
