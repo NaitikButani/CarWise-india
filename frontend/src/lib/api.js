@@ -31,8 +31,8 @@ function toCardModel(car) {
 }
 
 /**
- * Fetch the initial catalogue page. Returning an empty array lets App.jsx retain
- * its preview data if the API is unavailable or has no records yet.
+ * Fetch only the verified V2 showroom catalogue. Errors propagate to App.jsx so
+ * it can show a connection state instead of silently rendering stale sample cars.
  */
 export async function getCars() {
   const response = await fetch(`${API_BASE_URL}/api/v1/cars/catalogue?limit=500&sort=name_asc`, {
