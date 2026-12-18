@@ -92,3 +92,10 @@
 .compare-disclaimer{max-width:1700px;margin:18px auto 0}
 @media(max-width:900px){.detail-fullscreen-grid{grid-template-columns:1fr}.detail-gallery-main{height:48vh;min-height:260px}.detail-info-column>h1{font-size:42px}.detail-fullscreen,.compare-fullscreen{padding:18px 18px 35px}}
 @media(max-width:600px){.detail-fullscreen-top,.compare-fullscreen-top{align-items:flex-start}.detail-fullscreen-top{flex-wrap:wrap}.detail-top-actions{width:100%;justify-content:flex-end}.detail-top-actions .secondary-action{padding:10px}.detail-gallery-main{height:38vh;min-height:220px}.detail-gallery-thumbs button{flex-basis:105px}.detail-gallery-thumbs img{height:65px}.detail-info-column>h1{font-size:36px}.detail-spec-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.compare-full-table thead th:first-child{width:125px}.compare-full-table thead th:not(:first-child){width:210px}.compare-full-table thead th img{height:110px}.compare-full-table tbody th,.compare-full-table tbody td{padding:12px 10px;font-size:10px}}
+
+/* Official-media placeholders keep outdated catalogue photos out of the customer-facing UI. */
+.car-image-placeholder,.compare-no-image,.saved-no-image{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px;background:linear-gradient(145deg,#202720,#141915);color:#879286;text-align:center;font:9px var(--mono);letter-spacing:1px}
+.car-image-placeholder{width:100%;height:100%;min-height:180px}
+.car-image-placeholder svg{color:#d6f36a}
+.compare-no-image{height:clamp(110px,18vw,220px);padding:12px}
+.saved-no-image{width:105px;height:72px;font-size:8px}
