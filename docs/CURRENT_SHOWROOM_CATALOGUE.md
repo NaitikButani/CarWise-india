@@ -7,7 +7,7 @@ CarWise V2 must show cars that are currently listed in an Indian manufacturer's 
 ## Verification rules
 
 - A model is eligible for the customer-facing showroom catalogue only after its current listing is checked on the official Indian manufacturer website.
-- Record the model ID, official product URL, verification date, and status (`available`, `discontinued`, or `upcoming`).
+- Record the model ID, official manufacturer lineup or product URL, verification date, and status (`available`, `discontinued`, or `upcoming`).
 - Recheck official lineups periodically. If a model disappears from the manufacturer's current range, mark it discontinued rather than deleting its historical record.
 - Never use the legacy flat `cars` collection as a fallback for the V2 showroom.
 - Do not present an upcoming model as currently available.
@@ -38,3 +38,10 @@ These are starting points for model-by-model verification, not a substitute for 
 ## Current implementation status
 
 The API is locked to `carwise_india_v2`, excludes source records marked upcoming, and returns variant-level specifications/features for details and comparison. The UI uses full-screen detail/comparison workspaces and only displays explicitly verified official media. The imported source's 164 `on_sale` model labels still require a model-by-model current-lineup verification pass before the catalogue can be described as a fully current showroom list.
+
+
+## First curated data wave
+
+The manifest currently contains 67 model IDs from ten manufacturer groups: Maruti Suzuki, Tata EV, Toyota, Hyundai, Kia, Honda, Mahindra, MG, Škoda and Renault. It also contains ten official exterior/interior images for Toyota Glanza, Hyundai Creta and Kia Seltos. Other verified models intentionally show an official-photo placeholder until their own manufacturer gallery has been checked and added.
+
+Model lineup verification is separate from variant verification. Imported variant names, specifications and features are still labelled as pending manufacturer checks until a verified timestamp is written to the variant record. This prevents the UI from implying that older imported ADAS, sunroof or equipment data has been freshly confirmed.
