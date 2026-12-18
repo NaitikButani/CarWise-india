@@ -1,0 +1,318 @@
+{
+  "version": 1,
+  "note": "Initial official-lineup verification wave. Models not listed here remain hidden until their current Indian manufacturer lineup is checked. Do not infer availability from the legacy on_sale field.",
+  "models": [
+    {
+      "id": "maruti-suzuki-alto-k10",
+      "source_url": "https://www.marutisuzuki.com/"
+    },
+    {
+      "id": "maruti-suzuki-s-presso",
+      "source_url": "https://www.marutisuzuki.com/"
+    },
+    {
+      "id": "maruti-suzuki-celerio",
+      "source_url": "https://www.marutisuzuki.com/"
+    },
+    {
+      "id": "maruti-suzuki-wagon-r",
+      "source_url": "https://www.marutisuzuki.com/"
+    },
+    {
+      "id": "maruti-suzuki-swift",
+      "source_url": "https://www.marutisuzuki.com/"
+    },
+    {
+      "id": "maruti-suzuki-dzire",
+      "source_url": "https://www.marutisuzuki.com/"
+    },
+    {
+      "id": "maruti-suzuki-baleno",
+      "source_url": "https://www.marutisuzuki.com/"
+    },
+    {
+      "id": "maruti-suzuki-fronx",
+      "source_url": "https://www.marutisuzuki.com/"
+    },
+    {
+      "id": "maruti-suzuki-brezza",
+      "source_url": "https://www.marutisuzuki.com/"
+    },
+    {
+      "id": "maruti-suzuki-ertiga",
+      "source_url": "https://www.marutisuzuki.com/"
+    },
+    {
+      "id": "maruti-suzuki-grand-vitara",
+      "source_url": "https://www.marutisuzuki.com/"
+    },
+    {
+      "id": "maruti-suzuki-xl6",
+      "source_url": "https://www.marutisuzuki.com/"
+    },
+    {
+      "id": "maruti-suzuki-jimny",
+      "source_url": "https://www.marutisuzuki.com/"
+    },
+    {
+      "id": "maruti-suzuki-eeco",
+      "source_url": "https://www.marutisuzuki.com/"
+    },
+    {
+      "id": "maruti-suzuki-invicto",
+      "source_url": "https://www.marutisuzuki.com/"
+    },
+    {
+      "id": "maruti-suzuki-e-vitara",
+      "source_url": "https://www.marutisuzuki.com/"
+    },
+    {
+      "id": "toyota-urban-cruiser-hyryder",
+      "source_url": "https://www.toyotabharat.com/"
+    },
+    {
+      "id": "toyota-glanza",
+      "source_url": "https://www.toyotabharat.com/"
+    },
+    {
+      "id": "toyota-taisor",
+      "source_url": "https://www.toyotabharat.com/"
+    },
+    {
+      "id": "toyota-rumion",
+      "source_url": "https://www.toyotabharat.com/"
+    },
+    {
+      "id": "toyota-innova-crysta",
+      "source_url": "https://www.toyotabharat.com/"
+    },
+    {
+      "id": "toyota-innova-hycross",
+      "source_url": "https://www.toyotabharat.com/"
+    },
+    {
+      "id": "toyota-hilux",
+      "source_url": "https://www.toyotabharat.com/"
+    },
+    {
+      "id": "toyota-fortuner",
+      "source_url": "https://www.toyotabharat.com/"
+    },
+    {
+      "id": "toyota-vellfire",
+      "source_url": "https://www.toyotabharat.com/"
+    },
+    {
+      "id": "toyota-land-cruiser-300",
+      "source_url": "https://www.toyotabharat.com/"
+    },
+    {
+      "id": "hyundai-grand-i10-nios",
+      "source_url": "https://www.hyundai.com/in/en/find-a-car"
+    },
+    {
+      "id": "hyundai-exter",
+      "source_url": "https://www.hyundai.com/in/en/find-a-car"
+    },
+    {
+      "id": "hyundai-aura",
+      "source_url": "https://www.hyundai.com/in/en/find-a-car"
+    },
+    {
+      "id": "hyundai-i20",
+      "source_url": "https://www.hyundai.com/in/en/find-a-car"
+    },
+    {
+      "id": "hyundai-venue",
+      "source_url": "https://www.hyundai.com/in/en/find-a-car"
+    },
+    {
+      "id": "hyundai-verna",
+      "source_url": "https://www.hyundai.com/in/en/find-a-car"
+    },
+    {
+      "id": "hyundai-alcazar",
+      "source_url": "https://www.hyundai.com/in/en/find-a-car"
+    },
+    {
+      "id": "hyundai-ioniq-5",
+      "source_url": "https://www.hyundai.com/in/en/find-a-car"
+    },
+    {
+      "id": "hyundai-creta",
+      "source_url": "https://www.hyundai.com/in/en/find-a-car"
+    },
+    {
+      "id": "hyundai-creta-electric",
+      "source_url": "https://www.hyundai.com/in/en/find-a-car"
+    },
+    {
+      "id": "kia-sonet",
+      "source_url": "https://www.kia.com/in/home.html"
+    },
+    {
+      "id": "kia-syros",
+      "source_url": "https://www.kia.com/in/home.html"
+    },
+    {
+      "id": "kia-carens",
+      "source_url": "https://www.kia.com/in/home.html"
+    },
+    {
+      "id": "kia-carnival",
+      "source_url": "https://www.kia.com/in/home.html"
+    },
+    {
+      "id": "kia-ev6",
+      "source_url": "https://www.kia.com/in/home.html"
+    },
+    {
+      "id": "kia-ev9",
+      "source_url": "https://www.kia.com/in/home.html"
+    },
+    {
+      "id": "kia-seltos",
+      "source_url": "https://www.kia.com/in/home.html"
+    },
+    {
+      "id": "honda-amaze",
+      "source_url": "https://www.hondacarindia.com/"
+    },
+    {
+      "id": "honda-city-e-hev",
+      "source_url": "https://www.hondacarindia.com/"
+    },
+    {
+      "id": "honda-elevate",
+      "source_url": "https://www.hondacarindia.com/"
+    },
+    {
+      "id": "mahindra-xuv-3xo",
+      "source_url": "https://auto.mahindra.com/suv"
+    },
+    {
+      "id": "mahindra-bolero-neo",
+      "source_url": "https://auto.mahindra.com/suv"
+    },
+    {
+      "id": "mahindra-thar",
+      "source_url": "https://auto.mahindra.com/suv"
+    },
+    {
+      "id": "mahindra-thar-roxx",
+      "source_url": "https://auto.mahindra.com/suv"
+    },
+    {
+      "id": "mahindra-scorpio-classic",
+      "source_url": "https://auto.mahindra.com/suv"
+    },
+    {
+      "id": "mahindra-be-6",
+      "source_url": "https://auto.mahindra.com/suv"
+    },
+    {
+      "id": "mahindra-xev-9e",
+      "source_url": "https://auto.mahindra.com/suv"
+    },
+    {
+      "id": "mahindra-scorpio-n",
+      "source_url": "https://auto.mahindra.com/suv"
+    },
+    {
+      "id": "mg-comet-ev",
+      "source_url": "https://www.mgmotor.co.in/"
+    },
+    {
+      "id": "mg-astor",
+      "source_url": "https://www.mgmotor.co.in/"
+    },
+    {
+      "id": "mg-hector",
+      "source_url": "https://www.mgmotor.co.in/"
+    },
+    {
+      "id": "mg-windsor-ev",
+      "source_url": "https://www.mgmotor.co.in/"
+    },
+    {
+      "id": "mg-zs-ev",
+      "source_url": "https://www.mgmotor.co.in/"
+    },
+    {
+      "id": "skoda-kylaq",
+      "source_url": "https://www.skoda-auto.co.in/models/range"
+    },
+    {
+      "id": "skoda-slavia",
+      "source_url": "https://www.skoda-auto.co.in/models/range"
+    },
+    {
+      "id": "skoda-kushaq",
+      "source_url": "https://www.skoda-auto.co.in/models/range"
+    },
+    {
+      "id": "skoda-kodiaq",
+      "source_url": "https://www.skoda-auto.co.in/models/range"
+    },
+    {
+      "id": "renault-triber",
+      "source_url": "https://www.renault.co.in/all-renault-cars.html"
+    },
+    {
+      "id": "renault-duster-new-gen",
+      "source_url": "https://www.renault.co.in/all-renault-cars.html"
+    }
+  ],
+  "media": [
+    {
+      "id": "toyota-glanza-exterior-01",
+      "model_id": "toyota-glanza",
+      "brand_id": 7,
+      "category": "exterior",
+      "title": "Toyota Glanza official exterior photo 1",
+      "url": "https://static3.toyotabharat.com/images/showroom/glanza/new/exterior/01.webp",
+      "source": "manufacturer_website",
+      "source_url": "https://www.toyotabharat.com/showroom/glanza/index.html"
+    },
+    {
+      "id": "toyota-glanza-exterior-02",
+      "model_id": "toyota-glanza",
+      "brand_id": 7,
+      "category": "exterior",
+      "title": "Toyota Glanza official exterior photo 2",
+      "url": "https://static3.toyotabharat.com/images/showroom/glanza/new/exterior/02.webp",
+      "source": "manufacturer_website",
+      "source_url": "https://www.toyotabharat.com/showroom/glanza/index.html"
+    },
+    {
+      "id": "toyota-glanza-exterior-03",
+      "model_id": "toyota-glanza",
+      "brand_id": 7,
+      "category": "exterior",
+      "title": "Toyota Glanza official exterior photo 3",
+      "url": "https://static3.toyotabharat.com/images/showroom/glanza/new/exterior/03.webp",
+      "source": "manufacturer_website",
+      "source_url": "https://www.toyotabharat.com/showroom/glanza/index.html"
+    },
+    {
+      "id": "toyota-glanza-interior-01",
+      "model_id": "toyota-glanza",
+      "brand_id": 7,
+      "category": "interior",
+      "title": "Toyota Glanza official interior photo 1",
+      "url": "https://static3.toyotabharat.com/images/showroom/glanza/new/interior/01.webp",
+      "source": "manufacturer_website",
+      "source_url": "https://www.toyotabharat.com/showroom/glanza/index.html"
+    },
+    {
+      "id": "toyota-glanza-interior-03",
+      "model_id": "toyota-glanza",
+      "brand_id": 7,
+      "category": "interior",
+      "title": "Toyota Glanza official interior photo 3",
+      "url": "https://static3.toyotabharat.com/images/showroom/glanza/new/interior/03-new.webp",
+      "source": "manufacturer_website",
+      "source_url": "https://www.toyotabharat.com/showroom/glanza/index.html"
+    }
+  ]
+}
