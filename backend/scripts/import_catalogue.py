@@ -74,8 +74,18 @@ def write_bundle(bundle: Any, uri: str, database_name: str, batch_size: int) -> 
             elif name == "media":
                 collection.create_index("model_id")
 
-            for offset in range(0, len(documents), batch_size):
-                chunk = documents[offset:offset + batch_size]
+            # Manufacturer-verified feature/spec/price records must survive a source ZIP re-import.
+            protected_ids: set[Any] = set()
+            if name in ("features", "specifications", "prices"):
+                protected_ids = {
+                    row["_id"] for row in collection.find(
+                        {"verified_at": {"$exists": True}}, {"_id": 1}
+                    )
+                }
+            write_documents = [doc for doc in documents if doc["_id"] not in protected_ids]
+
+            for offset in range(0, len(write_documents), batch_size):
+                chunk = write_documents[offset:offset + batch_size]
                 operations = [
                     UpdateOne(
                         {"_id": doc["_id"]},
@@ -85,7 +95,7 @@ def write_bundle(bundle: Any, uri: str, database_name: str, batch_size: int) -> 
                     for doc in chunk
                 ]
                 collection.bulk_write(operations, ordered=False)
-            written[name] = len(documents)
+            written[name] = len(write_documents)
         return written
     finally:
         client.close()
