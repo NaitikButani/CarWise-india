@@ -62,6 +62,15 @@ def _legacy_variant_values(record: dict[str, Any] | None) -> tuple[dict[str, Any
 def _is_official_media(record: dict[str, Any]) -> bool:
     return record.get("verified") is True or record.get("source") in OFFICIAL_MEDIA_SOURCES
 
+
+def _merge_feature_groups(fallback: dict[str, Any], preferred: dict[str, Any]) -> dict[str, Any]:
+    """Merge provisional legacy fields with curated fields; curated values take precedence."""
+    merged = {group: dict(values) for group, values in fallback.items() if isinstance(values, dict)}
+    for group, values in preferred.items():
+        if isinstance(values, dict):
+            merged.setdefault(group, {}).update(values)
+    return merged
+
 # The old flat endpoint remains available for compatibility during the transition.
 SORT_FIELDS = {"price_asc": ("price", 1), "price_desc": ("price", -1), "name_asc": ("model", 1)}
 
@@ -279,8 +288,8 @@ def get_catalogue_car_details(model_id: str, variant_id: str) -> dict[str, Any]:
             "$or": [{"variant_id": variant_id}, {"_id": variant_id}]
         }) or {}
         legacy_specs, legacy_features = _legacy_variant_values(legacy_variant)
-        specification_values = specifications.get("values") or legacy_specs
-        feature_values = features.get("groups") or legacy_features
+        specification_values = {**legacy_specs, **(specifications.get("values") or {})}
+        feature_values = _merge_feature_groups(legacy_features, features.get("groups") or {})
         all_model_variants = list(database["variants"].find({"model_id": model_id}).sort("name", 1))
         verified_model_variants = [item for item in all_model_variants if item.get("variant_verification_status") == "verified"]
         model_variants = verified_model_variants or all_model_variants
@@ -297,8 +306,10 @@ def get_catalogue_car_details(model_id: str, variant_id: str) -> dict[str, Any]:
         all_features: dict[str, dict[str, Any]] = {}
         for current_id in variant_ids:
             legacy_spec_values, legacy_feature_values = _legacy_variant_values(legacy_by_id.get(current_id))
-            all_specs[current_id] = (spec_records.get(current_id) or {}).get("values") or legacy_spec_values
-            all_features[current_id] = (feature_records.get(current_id) or {}).get("groups") or legacy_feature_values
+            all_specs[current_id] = {**legacy_spec_values, **((spec_records.get(current_id) or {}).get("values") or {})}
+            all_features[current_id] = _merge_feature_groups(
+                legacy_feature_values, (feature_records.get(current_id) or {}).get("groups") or {}
+            )
         all_prices = {item["variant_id"]: item for item in database["prices"].find({"variant_id": {"$in": variant_ids}, "price_type": "ex_showroom"})}
         colours = list(database["colours"].find({
             "model_id": model_id,
