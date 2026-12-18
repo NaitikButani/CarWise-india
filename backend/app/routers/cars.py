@@ -174,7 +174,7 @@ def list_normalized_catalogue(
                     "price": "$price_value",
                     "image": "$image_value",
                     "mileage": {"$ifNull": ["$specification_value.claimed_mileage_kmpl", "$specification_value.claimed_mileage_km_per_kg"]},
-                    "mileageUnit": {"$cond": [{"$ne": ["$specification_value.claimed_mileage_km_per_kg", null]}, "km/kg", "km/l"]},
+                    "mileageUnit": {"$cond": [{"$ne": ["$specification_value.claimed_mileage_km_per_kg", None]}, "km/kg", "km/l"]},
                     "sourceDataStatus": {"$ifNull": [{"$arrayElemAt": ["$specification_records.source_status", 0]}, "legacy_unverified"]},
                     "tag": "$body_type",
                 }},
