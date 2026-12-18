@@ -92,6 +92,7 @@ def build_plan(payload: dict[str, Any], verified_at: str) -> dict[str, list[dict
         variant_id = item["id"]
         source_url = item["source_url"]
         plan["variants"].append({
+            "_id": variant_id,
             "variant_id": variant_id,
             "model_id": item["model_id"],
             "brand_id": item["brand_id"],
@@ -216,7 +217,7 @@ def main() -> int:
         variant_result = None
         if plan["variants"]:
             variant_result = database["variants"].bulk_write([
-                UpdateOne({"variant_id": item["variant_id"]}, {"$set": item}, upsert=True)
+                UpdateOne({"_id": item["_id"]}, {"$set": {key: value for key, value in item.items() if key != "_id"}}, upsert=True)
                 for item in plan["variants"]
             ], ordered=True)
 
