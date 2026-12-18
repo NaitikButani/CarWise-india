@@ -28,6 +28,8 @@ function toCardModel(car) {
     transmission: car.transmission || "",
     price: Number(rawPrice) || 0,
     image: car.image || car.image_url || car.primary_image_url || "",
+    imageSource: car.imageSource || car.image_source || "",
+    imageOfficial: car.imageOfficial === true || car.image_official === true,
     tag: car.tag || car.body_type || car.category || "Explore",
   };
 }
