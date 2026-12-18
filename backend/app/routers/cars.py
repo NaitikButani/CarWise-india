@@ -107,7 +107,10 @@ def list_normalized_catalogue(
         ]}}},
         {"$unset": "verified_variant_records"},
         {"$unwind": "$variant_record"},
-        {"$lookup": {"from": "prices", "localField": "variant_record.variant_id", "foreignField": "variant_id", "as": "price_records"}},
+        {"$lookup": {
+            "from": "prices", "localField": "variant_record.variant_id", "foreignField": "variant_id",
+            "pipeline": [{"$match": {"price_type": "ex_showroom"}}], "as": "price_records",
+        }},
         # MongoDB does not promise lookup array order. Put the model's primary image first
         # so the card never accidentally displays an unrelated gallery photo.
         {"$lookup": {
@@ -219,7 +222,7 @@ def get_catalogue_car_details(model_id: str, variant_id: str) -> dict[str, Any]:
             "model_id": model_id,
             "available_in_variants": variant_id,
         }))
-        prices = list(database["prices"].find({"variant_id": variant_id}))
+        prices = list(database["prices"].find({"variant_id": variant_id, "price_type": "ex_showroom"}))
         media = list(database["media"].find({"model_id": model_id}).sort(
             [("category", 1), ("_id", 1)]
         ))
