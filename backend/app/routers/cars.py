@@ -216,6 +216,8 @@ def get_catalogue_car_details(model_id: str, variant_id: str) -> dict[str, Any]:
             "brand": brand.get("name") or brand.get("brand_name") or "Unknown brand",
             "model": model.get("name"),
             "body_type": model.get("body_type"),
+            "showroom_source_url": model.get("showroom_source_url"),
+            "showroom_verified_at": model.get("showroom_verified_at"),
             "variant": {
                 "id": variant_id,
                 "name": variant.get("name"),
