@@ -1,6 +1,6 @@
 """Purpose: Run a safe dry-run or explicit V2 catalogue import.
 Libraries: argparse/json/os (standard library), PyMongo only for --apply.
-Algorithms: Validate first, then chunk deterministic ReplaceOne(upsert=True) operations.
+Algorithms: Validate first, then chunk deterministic UpdateOne($set, upsert=True) operations.
 Data flow: ZIP -> validation report -> optional writes to carwise_india_v2.
 Customize: TARGET_DATABASE is intentionally fixed to the approved V2 database.
 """
@@ -36,7 +36,7 @@ def build_report(bundle: Any, zip_path: str) -> dict[str, Any]:
 
 def write_bundle(bundle: Any, uri: str, database_name: str, batch_size: int) -> dict[str, int]:
     """Upsert records in the V2 database; this function has no delete/drop operation."""
-    from pymongo import MongoClient, ReplaceOne
+    from pymongo import MongoClient, UpdateOne
 
     if database_name != TARGET_DATABASE:
         raise ValueError(f"Refusing to write to database '{database_name}'")
@@ -76,7 +76,14 @@ def write_bundle(bundle: Any, uri: str, database_name: str, batch_size: int) -> 
 
             for offset in range(0, len(documents), batch_size):
                 chunk = documents[offset:offset + batch_size]
-                operations = [ReplaceOne({"_id": doc["_id"]}, doc, upsert=True) for doc in chunk]
+                operations = [
+                    UpdateOne(
+                        {"_id": doc["_id"]},
+                        {"$set": {key: value for key, value in doc.items() if key != "_id"}},
+                        upsert=True,
+                    )
+                    for doc in chunk
+                ]
                 collection.bulk_write(operations, ordered=False)
             written[name] = len(documents)
         return written
