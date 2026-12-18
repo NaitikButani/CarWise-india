@@ -261,6 +261,14 @@
     {
       "id": "renault-duster-new-gen",
       "source_url": "https://www.renault.co.in/all-renault-cars.html"
+    },
+    {
+      "id": "tata-tiago-ev",
+      "source_url": "https://ev.tata.cars/"
+    },
+    {
+      "id": "tata-punch-ev",
+      "source_url": "https://ev.tata.cars/"
     }
   ],
   "media": [
