@@ -12,7 +12,6 @@ import {
   Compass, Fuel, Gauge, Heart, Menu, Search, SlidersHorizontal, Sparkles,
   X, Zap, GitCompareArrows, CarFront, RotateCcw, IndianRupee, ShieldCheck
 } from "lucide-react";
-import { previewCars } from "./data/cars.js";
 import { getCars, getCarDetails } from "./lib/api.js";
 
 const money = value => value ? new Intl.NumberFormat("en-IN", { style: "currency", currency: "INR", maximumFractionDigits: 0 }).format(Number(value)) : "Price unavailable";
@@ -81,53 +80,113 @@ function EMICalculator({ price }) {
 function DetailPanel({ car, onClose, onSave, saved, onCompare, compared }) {
   const [details, setDetails] = useState(null);
   const [detailsStatus, setDetailsStatus] = useState("loading");
+  const [selectedVariantId, setSelectedVariantId] = useState(car?.variantId || "");
+  const [activeImage, setActiveImage] = useState("");
   useEffect(() => {
     let cancelled = false;
     setDetails(null);
     setDetailsStatus("loading");
+    setSelectedVariantId(car?.variantId || "");
     getCarDetails(car).then(value => { if (!cancelled) { setDetails(value); setDetailsStatus("loaded"); } })
       .catch(() => { if (!cancelled) setDetailsStatus("unavailable"); });
     return () => { cancelled = true; };
   }, [car]);
   if (!car) return null;
-  return <div className="overlay" role="presentation" onMouseDown={event => event.target === event.currentTarget && onClose()}>
-    <section className="detail-panel" role="dialog" aria-modal="true" aria-label={car.brand + " " + car.model + " details"}>
-      <div className="panel-top"><span className="eyebrow">CAR OVERVIEW / INDIA</span><button className="close-button" onClick={onClose} aria-label="Close details"><X/></button></div>
-      <div className="detail-image"><img src={car.image || imageFallback} alt={car.brand + " " + car.model}/><span>{car.bodyType || "CAR"} · {car.fuel || "FUEL TYPE NOT LISTED"}</span></div>
-      <p className="eyebrow detail-brand">{car.brand}</p><h2>{car.model}</h2><p className="detail-variant">{car.variant}</p>
-      <div className="detail-price"><span>Starting listed price</span><strong>{money(car.price)}</strong><small>Ex-showroom estimate from imported catalogue. Verify with the brand/dealer.</small></div>
-      <EMICalculator price={car.price}/>
-      <div className="detail-spec-grid">
-        <div><Fuel/><small>Fuel</small><b>{car.fuel || "Not listed"}</b></div>
-        <div><Zap/><small>Transmission</small><b>{car.transmission || "Not listed"}</b></div>
-        <div><Gauge/><small>Mileage / range</small><b>{car.mileage || "Not listed"}</b></div>
-        <div><CarFront/><small>Body type</small><b>{car.bodyType || "Not listed"}</b></div>
+  const variants = details?.variants || [];
+  const selected = variants.find(item => item.id === selectedVariantId) || details?.variant || {};
+  const specs = selected.specifications || details?.specifications || {};
+  const features = selected.features || details?.features || {};
+  const price = selected.price ?? details?.price ?? car.price;
+  const media = details?.media || [];
+  const gallery = media.filter(item => item.category === "exterior" || item.category === "interior" || item.category === "details");
+  const active = gallery.find(item => item.url === activeImage) || gallery[0];
+  const official = gallery.filter(item => item.official);
+  const displayValue = value => value === true ? "Yes" : value === false || value === "None" ? "No" : value === null || value === undefined || value === "" ? "Not listed" : typeof value === "object" ? JSON.stringify(value) : String(value);
+  return <div className="overlay detail-overlay" role="presentation" onMouseDown={event => event.target === event.currentTarget && onClose()}>
+    <section className="detail-panel detail-fullscreen" role="dialog" aria-modal="true" aria-label={car.brand + " " + car.model + " details"}>
+      <div className="detail-fullscreen-top"><div><span className="eyebrow">CARWISE INDIA / VEHICLE PROFILE</span><b>{car.brand}</b></div>
+        <div className="detail-top-actions"><button className="secondary-action" onClick={() => onCompare(car)}><GitCompareArrows size={16}/>{compared ? "In comparison" : "Compare"}</button><button className="secondary-action" onClick={() => onSave(car)}><Heart size={16} fill={saved ? "currentColor" : "none"}/>{saved ? "Saved" : "Save"}</button><button className="close-button" onClick={onClose} aria-label="Close details"><X/></button></div>
       </div>
-      {detailsStatus === "loading" && <p className="detail-loading">Loading detailed specifications…</p>}
-      {detailsStatus === "unavailable" && <p className="detail-loading">Additional specifications are not available for this preview record.</p>}
-      {details && Object.keys(details.specifications || {}).length > 0 && <section className="detail-data-section"><h3>Technical specifications</h3><div className="detail-data-grid">{Object.entries(details.specifications).map(([key, value]) => <div key={key}><small>{key.replace(/_/g, " ")}</small><b>{typeof value === "object" ? JSON.stringify(value) : String(value)}</b></div>)}</div></section>}
-      {details && Object.keys(details.features || {}).length > 0 && <section className="detail-data-section"><h3>Features</h3>{Object.entries(details.features).map(([group, values]) => <div className="feature-group" key={group}><b>{group.replace(/_/g, " ")}</b><p>{Array.isArray(values) ? values.join(" · ") : typeof values === "object" ? Object.entries(values).map(([key, value]) => `${key}: ${value}`).join(" · ") : String(values)}</p></div>)}</section>}
-      {details?.colours?.length > 0 && <section className="detail-data-section"><h3>Available colours</h3><div className="colour-list">{details.colours.map((colour, index) => <span key={index}><i style={{background: colour.hex || "#777"}}/>{colour.name || "Colour option"}</span>)}</div></section>}
-      <div className="detail-note"><ShieldCheck size={18}/><p>CarWise displays catalogue information for discovery. Prices, specifications and availability can change by city, variant and date.</p></div>
-      <div className="detail-actions"><button className="primary-action" onClick={() => onCompare(car)}><GitCompareArrows size={17}/>{compared ? "In comparison" : "Add to compare"}</button><button className="secondary-action" onClick={() => onSave(car)}><Heart size={17} fill={saved ? "currentColor" : "none"}/>{saved ? "Saved" : "Save car"}</button></div>
+      <div className="detail-fullscreen-grid">
+        <div className="detail-gallery-column">
+          <div className="detail-gallery-main">{active ? <img src={active.url} alt={active.title || car.model}/> : <div className="gallery-no-image"><CarFront size={42}/><b>Official photo pending</b><span>We will not label an unverified image as manufacturer media.</span></div>}
+            {active && <span className="gallery-image-label">{active.category} · {active.official ? "Official manufacturer media" : "Reference image — not verified as official"}</span>}
+          </div>
+          <div className="detail-gallery-thumbs">{gallery.map((item,index)=><button key={item.url + index} className={(active?.url===item.url?"active ":"") + (item.category==="interior"?"interior-thumb":"")} onClick={()=>setActiveImage(item.url)}><img src={item.url} alt={item.title || item.category}/><span>{item.category || "Photo"}</span></button>)}</div>
+          <p className="detail-source-note"><ShieldCheck size={16}/>{official.length ? "Official manufacturer media available." : "Current catalogue images are reference-only. Official exterior and interior photos are awaiting verification."}</p>
+        </div>
+        <div className="detail-info-column">
+          <p className="eyebrow detail-brand">{car.brand} · {car.bodyType || "CAR"}</p><h1>{car.model}</h1>
+          <p className="detail-variant">{selected.name || car.variant} · {selected.fuel_type || car.fuel || "Fuel not listed"} · {selected.transmission || car.transmission || "Transmission not listed"}</p>
+          {variants.length > 0 && <label className="variant-picker"><span>SELECT VARIANT</span><select value={selectedVariantId} onChange={event=>setSelectedVariantId(event.target.value)}>{variants.map(item=><option key={item.id} value={item.id}>{item.name} · {item.fuel_type || "Fuel N/A"}</option>)}</select></label>}
+          <div className="detail-price"><span>Listed ex-showroom price</span><strong>{money(price)}</strong><small>Confirm current price and showroom availability with the manufacturer.</small></div>
+          <div className="detail-spec-grid"><div><Fuel/><small>Fuel</small><b>{selected.fuel_type || car.fuel || "Not listed"}</b></div><div><Zap/><small>Transmission</small><b>{selected.transmission || car.transmission || "Not listed"}</b></div><div><Gauge/><small>Mileage / range</small><b>{displayValue(specs.claimed_mileage_kmpl || specs.claimed_range_km || car.mileage)}</b></div><div><CarFront/><small>Body type</small><b>{car.bodyType || "Not listed"}</b></div></div>
+          {detailsStatus==="loading" && <p className="detail-loading">Loading specifications…</p>}
+          {detailsStatus==="unavailable" && <p className="detail-loading">Detailed specifications are unavailable.</p>}
+          {Object.keys(specs).length>0 && <section className="detail-data-section"><h2>Technical specifications</h2><div className="detail-data-grid">{Object.entries(specs).filter(([,v])=>v!==null&&v!=="").map(([k,v])=><div key={k}><small>{k.replace(/_/g," ")}</small><b>{displayValue(v)}</b></div>)}</div></section>}
+          {Object.keys(features).length>0 && <section className="detail-data-section"><h2>Variant features</h2>{Object.entries(features).map(([group,values])=><div className="feature-group" key={group}><h3>{group.replace(/_/g," ")}</h3>{Object.entries(values || {}).map(([key,value])=><div className="feature-line" key={key}><span>{key.replace(/_/g," ")}</span><b className={value===true?"feature-yes":value===false||value==="None"?"feature-no":""}>{displayValue(value)}</b></div>)}</div>)}</section>}
+          {details?.colours?.length>0 && <section className="detail-data-section"><h2>Available colours</h2><div className="colour-list">{details.colours.map((colour,index)=><span key={index}><i style={{background:colour.hex || "#777"}}/>{colour.name || "Colour option"}</span>)}</div></section>}
+          <EMICalculator price={price}/><div className="detail-note"><ShieldCheck size={18}/><p>Features vary by exact variant. “Not listed” means the source did not provide a value; it does not mean the feature is absent.</p></div>
+        </div>
+      </div>
     </section>
   </div>;
 }
 
+function flattenFeatureRows(features) {
+  const result = {};
+  Object.entries(features || {}).forEach(([group, values]) => {
+    Object.entries(values || {}).forEach(([key, value]) => {
+      if (value !== null && value !== undefined && value !== "") result[group + "." + key] = value;
+    });
+  });
+  return result;
+}
+
 function ComparePanel({ cars, onClose, onRemove }) {
+  const [detailsById,setDetailsById] = useState({});
+  const [loading,setLoading] = useState(false);
+  useEffect(() => {
+    let cancelled=false;
+    setLoading(true);
+    Promise.all((cars || []).map(async car => { try { return [car.id,await getCarDetails(car)]; } catch { return [car.id,null]; } }))
+      .then(rows=>{if(!cancelled)setDetailsById(Object.fromEntries(rows));})
+      .finally(()=>{if(!cancelled)setLoading(false);});
+    return ()=>{cancelled=true;};
+  },[(cars || []).map(car=>car.id).join("|")]);
   if (!cars) return null;
-  const rows = [
-    ["Brand", car => car.brand], ["Model", car => car.model], ["Variant", car => car.variant],
-    ["Price", car => money(car.price)], ["Body type", car => car.bodyType || "—"],
-    ["Fuel", car => car.fuel || "—"], ["Transmission", car => car.transmission || "—"],
-    ["Mileage / range", car => car.mileage || "—"]
+  const specs = car => detailsById[car.id]?.specifications || {};
+  const features = car => detailsById[car.id]?.features || {};
+  const metrics = [
+    {label:"Ex-showroom price",key:"price",best:"min",get:c=>Number(c.price),show:c=>money(c.price)},
+    {label:"Claimed mileage (km/l)",key:"mileage",best:"max",get:c=>Number(specs(c).claimed_mileage_kmpl),show:c=>specs(c).claimed_mileage_kmpl ? specs(c).claimed_mileage_kmpl+" km/l":"Not listed"},
+    {label:"Claimed range (km)",key:"range",best:"max",get:c=>Number(specs(c).claimed_range_km),show:c=>specs(c).claimed_range_km ? specs(c).claimed_range_km+" km":"Not listed"},
+    {label:"Power (bhp)",key:"power",best:"max",get:c=>Number(specs(c).power_bhp),show:c=>specs(c).power_bhp ? specs(c).power_bhp+" bhp":"Not listed"},
+    {label:"Torque (Nm)",key:"torque",best:"max",get:c=>Number(specs(c).torque_nm),show:c=>specs(c).torque_nm ? specs(c).torque_nm+" Nm":"Not listed"},
+    {label:"Battery (kWh)",key:"battery",best:"max",get:c=>Number(specs(c).battery_kwh),show:c=>specs(c).battery_kwh ? specs(c).battery_kwh+" kWh":"Not listed"},
+    {label:"Seating capacity",key:"seats",best:"max",get:c=>Number(specs(c).seating_capacity),show:c=>specs(c).seating_capacity ? specs(c).seating_capacity+" seats":"Not listed"}
   ];
-  return <div className="overlay" role="presentation" onMouseDown={event => event.target === event.currentTarget && onClose()}>
-    <section className="compare-panel" role="dialog" aria-modal="true" aria-label="Compare cars">
-      <div className="panel-top"><div><span className="eyebrow">MAKE AN INFORMED CHOICE</span><h2>Compare cars</h2></div><button className="close-button" onClick={onClose} aria-label="Close comparison"><X/></button></div>
-      {cars.length < 2 ? <div className="compare-empty"><GitCompareArrows size={30}/><h3>Add one more car</h3><p>Select at least two cars from the catalogue to compare them side by side.</p><button className="primary-action" onClick={onClose}>Browse catalogue</button></div> :
-      <div className="compare-table-wrap"><table className="compare-table"><thead><tr><th>Specification</th>{cars.map(car => <th key={car.id}><img src={car.image || imageFallback} alt=""/><b>{car.brand} {car.model}</b><button onClick={() => onRemove(car)}><X size={13}/> Remove</button></th>)}</tr></thead><tbody>{rows.map(([label, getter]) => <tr key={label}><th>{label}</th>{cars.map(car => <td key={car.id}>{getter(car)}</td>)}</tr>)}</tbody></table></div>}
-      <p className="compare-disclaimer">Only information available in the current catalogue is shown. Missing specifications are not assumed.</p>
+  const winners = row => {
+    const values=cars.map(c=>({id:c.id,value:row.get(c)})).filter(x=>Number.isFinite(x.value)&&x.value>0);
+    if(values.length<2)return [];
+    const best=row.best==="min"?Math.min(...values.map(x=>x.value)):Math.max(...values.map(x=>x.value));
+    return values.filter(x=>x.value===best).map(x=>x.id);
+  };
+  const featureKeys=[...new Set(cars.flatMap(c=>Object.keys(flattenFeatureRows(features(c)))))].sort();
+  const label=value=>value===true?"Yes":value===false||value==="None"?"No":value===null||value===undefined||value===""?"Not listed":String(value);
+  return <div className="overlay compare-overlay" role="presentation" onMouseDown={event=>event.target===event.currentTarget&&onClose()}>
+    <section className="compare-panel compare-fullscreen" role="dialog" aria-modal="true" aria-label="Compare cars">
+      <div className="compare-fullscreen-top"><div><span className="eyebrow">SIDE-BY-SIDE ANALYSIS</span><h2>Compare cars</h2><p>Best value is highlighted for measurable categories. Feature availability is shown variant by variant.</p></div><button className="close-button" onClick={onClose} aria-label="Close comparison"><X/></button></div>
+      {cars.length<2?<div className="compare-empty"><GitCompareArrows/><h3>Add one more car</h3><p>Select at least two cars to compare them.</p><button className="primary-action" onClick={onClose}>Browse catalogue</button></div>:
+      <>{loading&&<p className="detail-loading">Loading full specifications…</p>}<div className="compare-table-wrap"><table className="compare-table compare-full-table"><thead><tr><th>Specification</th>{cars.map(car=><th key={car.id}><img src={car.image||imageFallback} alt=""/><b>{car.brand} {car.model}</b><small>{car.variant}</small><button onClick={()=>onRemove(car)}><X size={13}/> Remove</button></th>)}</tr></thead><tbody>
+        <tr className="compare-section-row"><th colSpan={cars.length+1}>CORE INFORMATION</th></tr>
+        {[["Fuel",c=>c.fuel||"Not listed"],["Transmission",c=>c.transmission||"Not listed"],["Body type",c=>c.bodyType||"Not listed"]].map(([name,get])=><tr key={name}><th>{name}</th>{cars.map(c=><td key={c.id}>{get(c)}</td>)}</tr>)}
+        <tr className="compare-section-row"><th colSpan={cars.length+1}>PERFORMANCE & VALUE</th></tr>
+        {metrics.map(row=>{const best=winners(row);return <tr key={row.key}><th>{row.label}</th>{cars.map(c=><td key={c.id} className={best.includes(c.id)?"compare-winner":""}>{row.show(c)}{best.includes(c.id)&&<span className="winner-label">BEST</span>}</td>)}</tr>;})}
+        <tr className="compare-section-row"><th colSpan={cars.length+1}>FEATURE-BY-FEATURE</th></tr>
+        {featureKeys.map(key=><tr key={key}><th>{key.replace(/[._]/g," ")}</th>{cars.map(c=>{const value=flattenFeatureRows(features(c))[key];return <td key={c.id} className={value===true?"feature-cell-yes":value===false||value==="None"?"feature-cell-no":""}>{label(value)}</td>;})}</tr>)}
+      </tbody></table></div></>}
+      <p className="compare-disclaimer">BEST means lowest price or highest mileage, range, power, torque, battery capacity or seating among the cars with available values. “Not listed” is not treated as No.</p>
     </section>
   </div>;
 }
@@ -142,7 +201,7 @@ function SavedPanel({ cars, onClose, onOpen, onRemove }) {
 }
 
 export default function App() {
-  const [cars, setCars] = useState(previewCars);
+  const [cars, setCars] = useState([]);
   const [query, setQuery] = useState("");
   const [fuel, setFuel] = useState("All");
   const [body, setBody] = useState("All");
@@ -160,8 +219,8 @@ export default function App() {
 
   useEffect(() => {
     let cancelled = false;
-    getCars().then(data => { if (!cancelled) { setCars(data.length ? data : previewCars); setApiStatus(data.length ? "live" : "preview"); } })
-      .catch(() => { if (!cancelled) setApiStatus("preview"); });
+    getCars().then(data => { if (!cancelled) { setCars(data); setApiStatus(data.length ? "live" : "empty"); } })
+      .catch(() => { if (!cancelled) setApiStatus("error"); });
     return () => { cancelled = true; };
   }, []);
 
@@ -225,7 +284,7 @@ export default function App() {
         <label>Maximum ex-showroom price<select value={maxPrice} onChange={event => {setMaxPrice(event.target.value);setPage(1);}}><option value="Any">Any budget</option><option value="500000">Up to ₹5 lakh</option><option value="1000000">Up to ₹10 lakh</option><option value="1500000">Up to ₹15 lakh</option><option value="2500000">Up to ₹25 lakh</option><option value="5000000">Up to ₹50 lakh</option></select></label>
         <button className="reset-button" onClick={resetFilters}><RotateCcw size={14}/> Reset all</button>
       </div>}
-      <div className="results-line"><span>{filteredCars.length.toLocaleString("en-IN")} VEHICLES TO EXPLORE</span><span className="data-status"><i className={apiStatus === "live" ? "status-live" : ""}/>{apiStatus === "loading" ? "CONNECTING" : apiStatus === "live" ? "LIVE CATALOGUE" : "PREVIEW CATALOGUE"}</span></div>
+      <div className="results-line"><span>{filteredCars.length.toLocaleString("en-IN")} VEHICLES TO EXPLORE</span><span className="data-status"><i className={apiStatus === "live" ? "status-live" : ""}/>{apiStatus === "loading" ? "CONNECTING" : apiStatus === "live" ? "V2 CATALOGUE" : apiStatus === "error" ? "API CONNECTION ERROR" : "NO CARS FOUND"}</span></div>
       {visibleCars.length ? <div className="car-grid">{visibleCars.map((car, index) => <CarCard key={car.id} car={car} index={(page - 1) * pageSize + index} saved={savedIds.includes(car.id)} compared={compareIds.includes(car.id)} onSave={toggleSaved} onCompare={toggleCompare} onDetails={openDetails}/>)}</div> :
         <div className="empty-state"><Search size={25}/><h3>No cars found</h3><p>Try another search or change your filters.</p><button onClick={resetFilters}>Clear filters</button></div>}
       {pageCount > 1 && <div className="pagination"><button disabled={page === 1} onClick={() => {setPage(p => p - 1);document.getElementById("discover")?.scrollIntoView();}}><ArrowLeft size={15}/> Previous</button><span>PAGE {page} OF {pageCount}</span><button disabled={page === pageCount} onClick={() => {setPage(p => p + 1);document.getElementById("discover")?.scrollIntoView();}}>Next <ArrowRight size={15}/></button></div>}
