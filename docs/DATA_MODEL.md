@@ -41,3 +41,13 @@ and media for the detail view.
   detail drawer.
 - Verify the original source data before treating any value as current market
   pricing or manufacturer-confirmed specifications.
+
+
+## Official showroom verification fields
+
+The `models` collection also uses:
+- `showroom_status`: `available` or `unverified`; only `available` is returned by the public catalogue API.
+- `showroom_source_url`: official Indian manufacturer lineup page used for the model check.
+- `showroom_verified_at`: timestamp for the latest model-lineup verification.
+
+The `media` collection can store `source_url` and `verified_at`; only records with source `manufacturer`, `official`, or `manufacturer_website` are eligible for customer-facing car photography.
