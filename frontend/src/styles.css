@@ -104,3 +104,6 @@
 
 .official-source-link{display:inline-block;margin-top:9px;color:var(--lime);font:9px var(--mono);letter-spacing:.6px;text-decoration:none}
 .official-source-link:hover{text-decoration:underline}
+
+.variant-data-status{display:inline-block;margin-top:5px;color:#a7b09f;font:8px var(--mono);letter-spacing:.8px}
+.variant-data-status.verified{color:var(--lime)}
