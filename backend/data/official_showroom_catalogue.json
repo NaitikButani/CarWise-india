@@ -371,6 +371,46 @@
       "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/new-seltos/showroom/interior/int_desk_4.png",
       "source": "manufacturer_website",
       "source_url": "https://www.kia.com/in/our-vehicles/seltos/showroom.html"
+    },
+    {
+      "id": "mg-windsor-exterior-white",
+      "model_id": "mg-windsor-ev",
+      "brand_id": 9,
+      "category": "exterior",
+      "title": "MG Windsor EV official exterior in Pearl White",
+      "url": "https://mgmotor.scene7.com/is/image/mgmotor/wd_4002ECU_ECL_PW",
+      "source": "manufacturer_website",
+      "source_url": "https://www.mgmotor.co.in/vehicles/windsor-ev-electric-car-in-india"
+    },
+    {
+      "id": "mg-windsor-exterior-black",
+      "model_id": "mg-windsor-ev",
+      "brand_id": 9,
+      "category": "exterior",
+      "title": "MG Windsor EV official exterior in black",
+      "url": "https://mgmotor.scene7.com/is/image/mgmotor/wd_4003ECU_ECL_AE",
+      "source": "manufacturer_website",
+      "source_url": "https://www.mgmotor.co.in/vehicles/windsor-ev-electric-car-in-india"
+    },
+    {
+      "id": "mg-windsor-exterior-teal",
+      "model_id": "mg-windsor-ev",
+      "brand_id": 9,
+      "category": "exterior",
+      "title": "MG Windsor EV official exterior in Turquoise Green",
+      "url": "https://mgmotor.scene7.com/is/image/mgmotor/wd_4003ECU_ECL_TG",
+      "source": "manufacturer_website",
+      "source_url": "https://www.mgmotor.co.in/vehicles/windsor-ev-electric-car-in-india"
+    },
+    {
+      "id": "mg-windsor-interior-layout",
+      "model_id": "mg-windsor-ev",
+      "brand_id": 9,
+      "category": "interior",
+      "title": "MG Windsor EV official top-down cabin layout",
+      "url": "https://www.mgmotor.co.in/content/dam/mgmotor/images/windsor-ev/cuv-img-dsc-046.png",
+      "source": "manufacturer_website",
+      "source_url": "https://www.mgmotor.co.in/vehicles/windsor-ev-electric-car-in-india"
     }
   ]
 }
