@@ -159,6 +159,7 @@ def list_normalized_catalogue(
                     "modelId": "$model_id",
                     "variantId": "$variant_record.variant_id",
             "variantVerified": {"$eq": ["$variant_record.variant_verification_status", "verified"]},
+                    "priceVerified": {"$gt": [{"$size": "$price_records"}, 0]},
                     "brand": "$brand_label",
                     "model": "$name",
                     "variant": "$variant_record.name",
@@ -242,8 +243,10 @@ def get_catalogue_car_details(model_id: str, variant_id: str) -> dict[str, Any]:
                 "transmission": variant.get("transmission"),
                 "specifications_verified": bool(variant.get("specifications_verified_at")),
                 "features_verified": bool(variant.get("features_verified_at")),
+                "price_verified": bool(variant.get("price_verified_at")),
             },
             "price": prices[0].get("amount") if prices else model.get("price_min_inr"),
+            "price_verified": bool(prices),
             "specifications": specifications.get("values", {}),
             "features": features.get("groups", {}),
             "variants": [{
@@ -254,6 +257,7 @@ def get_catalogue_car_details(model_id: str, variant_id: str) -> dict[str, Any]:
                 "features": all_features.get(item.get("variant_id"), {}),
                 "specifications_verified": bool(item.get("specifications_verified_at")),
                 "features_verified": bool(item.get("features_verified_at")),
+                "price_verified": bool(item.get("price_verified_at")),
             } for item in model_variants],
             "colours": [
                 {"name": colour.get("name") or colour.get("colour_name"), "hex": colour.get("hex_code") or colour.get("hex")}
