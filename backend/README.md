@@ -55,3 +55,20 @@ Change the allow-listed sort fields and response projection in
 `app/routers/cars.py`. Add detail fields in the variant-detail endpoint and
 map them in `frontend/src/lib/api.js`. Update the data contract in
 `docs/DATA_MODEL.md` whenever normalized collection relationships change.
+
+
+## Official showroom refresh
+
+From the `backend` directory, validate the curated manufacturer lineup first:
+
+```powershell
+python -m scripts.refresh_showroom_catalogue --manifest data/official_showroom_catalogue.json
+```
+
+If the dry-run is valid, apply it explicitly:
+
+```powershell
+python -m scripts.refresh_showroom_catalogue --manifest data/official_showroom_catalogue.json --apply
+```
+
+The script is locked to `MONGODB_DATABASE=carwise_india_v2`. It marks models unverified by default, marks only the 65 models in the current official-lineup manifest as available, and upserts the five official Toyota Glanza exterior/interior images. It does not delete models or touch the original database. Models outside the manifest remain stored but are hidden until verified.
