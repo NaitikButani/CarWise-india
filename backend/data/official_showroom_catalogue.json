@@ -269,6 +269,50 @@
     {
       "id": "tata-punch-ev",
       "source_url": "https://ev.tata.cars/"
+    },
+    {
+      "id": "volkswagen-taigun",
+      "source_url": "https://www.volkswagen.co.in/en/models.html"
+    },
+    {
+      "id": "volkswagen-virtus",
+      "source_url": "https://www.volkswagen.co.in/en/models.html"
+    },
+    {
+      "id": "volkswagen-golf-gti",
+      "source_url": "https://www.volkswagen.co.in/en/models.html"
+    },
+    {
+      "id": "nissan-magnite",
+      "source_url": "https://www.nissan.in/vehicles/new/nissan-magnite.html"
+    },
+    {
+      "id": "byd-atto-3",
+      "source_url": "https://www.bydautoindia.com/car-dealer/electric-car-price"
+    },
+    {
+      "id": "byd-sealion-7",
+      "source_url": "https://www.bydautoindia.com/car-dealer/electric-car-price"
+    },
+    {
+      "id": "volvo-ex30",
+      "source_url": "https://www.volvocars.com/in/cars/family-cars/"
+    },
+    {
+      "id": "volvo-xc60",
+      "source_url": "https://www.volvocars.com/in/cars/family-cars/"
+    },
+    {
+      "id": "volvo-xc90",
+      "source_url": "https://www.volvocars.com/in/cars/family-cars/"
+    },
+    {
+      "id": "vinfast-vf-6",
+      "source_url": "https://www.vinfastauto.in/en/vf6"
+    },
+    {
+      "id": "vinfast-vf-7",
+      "source_url": "https://www.vinfastautoindia.com/model"
     }
   ],
   "media": [
